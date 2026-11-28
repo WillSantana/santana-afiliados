@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-11-28T23:10:47.942802+00:00",
+  "generated_at": "2026-11-28T23:16:50.868041+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 120,
+  "total": 121,
   "offers": [
+    {
+      "id": "2303",
+      "item_id": "AMZNB0CDJ4L7CZ",
+      "title": "Sanduicheira Elétrica Cadence Click - 127V",
+      "price": 70.38,
+      "original_price": 159.9,
+      "discount_pct": 56,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51UxR8FHe-L._AC_SL1000_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0CDJ4L7CZ?tag=willjsantana-20",
+      "published_at": "2026-11-28T23:16:50.843765+00:00"
+    },
     {
       "id": "2297",
       "item_id": "MLB45790666",
