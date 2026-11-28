@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-11-28T23:16:50.868041+00:00",
+  "generated_at": "2026-11-28T23:43:11.292123+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 121,
+  "total": 120,
   "offers": [
+    {
+      "id": "2304",
+      "item_id": "MLB4656717446",
+      "title": "Óculos De Sol Masculino Quadrado Acetato Uv400 Original",
+      "price": 62.63,
+      "original_price": 149.9,
+      "discount_pct": 58,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_865440-MLB105751851557_012026-O-oculos-de-sol-masculino-quadrado-acetato-uv400-original.webp",
+      "affiliate_url": "https://meli.la/1fpq6XM",
+      "published_at": "2026-11-28T23:27:27.023318+00:00"
+    },
     {
       "id": "2303",
       "item_id": "AMZNB0CDJ4L7CZ",
@@ -18,7 +33,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51UxR8FHe-L._AC_SL1000_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B0CDJ4L7CZ?tag=willjsantana-20",
-      "published_at": "2026-11-28T23:16:50.843765+00:00"
+      "published_at": "2026-11-28T23:17:08.989023+00:00"
     },
     {
       "id": "2297",
@@ -1789,36 +1804,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_752647-MLA118763433664_102026-O.webp",
       "affiliate_url": "https://meli.la/2B3f8Dw",
       "published_at": "2026-11-27T11:28:17.876984+00:00"
-    },
-    {
-      "id": "1977",
-      "item_id": "MLB53410760",
-      "title": "Processador Amd Ryzen 7 5700x Oem Sem Cooler",
-      "price": 1075.5,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "TECHOFF",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-O.webp",
-      "affiliate_url": "https://meli.la/1xmSm7q",
-      "published_at": "2026-11-27T02:10:36.654903+00:00"
-    },
-    {
-      "id": "1768",
-      "item_id": "AMZNB0CP31L73X",
-      "title": "Kindle 16 GB (modelo 2024) - Leve e compacto, com tela antirreflexo, trocas de página rápidas, luz frontal ajustável e bateria de longa duração - Cor Preta",
-      "price": 519.0,
-      "original_price": 899.0,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71STno2PC1L._AC_SL1500_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B0CP31L73X?tag=willjsantana-20",
-      "published_at": "2026-11-27T01:51:47.844355+00:00"
     }
   ]
 }
