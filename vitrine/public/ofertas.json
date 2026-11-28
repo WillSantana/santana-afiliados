@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-11-28T20:36:27.519177+00:00",
+  "generated_at": "2026-11-28T21:46:06.655229+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 119,
   "offers": [
+    {
+      "id": "2277",
+      "item_id": "MLB46220824",
+      "title": "Webcam Camera Full Hd Zoom 1080p 360 Graus Videoconferencia Streamcam Web Cam Entrada Usb 2.0 Com Microfone- GoodVision",
+      "price": 36.98,
+      "original_price": 78.98,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_807092-MLA100966388363_122025-O.webp",
+      "affiliate_url": "https://meli.la/1GqWYAR",
+      "published_at": "2026-11-28T20:47:39.990176+00:00"
+    },
+    {
+      "id": "2280",
+      "item_id": "MLB44361342",
+      "title": "Cabo De Rede Internet 30m 30 Metros Cat6 Azul Crimpado Giga Lan Ethernet Boyu Cell",
+      "price": 42.9,
+      "original_price": 64.9,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_795187-MLA107571017470_032026-O.webp",
+      "affiliate_url": "https://meli.la/1PhXmzY",
+      "published_at": "2026-11-28T20:41:11.615031+00:00"
+    },
     {
       "id": "2271",
       "item_id": "MLB37318481",
@@ -1759,36 +1789,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_768513-MLA118347420432_102026-O.webp",
       "affiliate_url": "https://meli.la/2ENvBW5",
       "published_at": "2026-11-27T00:24:57.222727+00:00"
-    },
-    {
-      "id": "1960",
-      "item_id": "MLB21546099",
-      "title": "Teclado Mecânico Redragon Lakshmi Rainbow Switch Red K606R ABNT2 Cor de teclado Preto",
-      "price": 94.49,
-      "original_price": 199.9,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_722979-MLB50891226807_072022-O.webp",
-      "affiliate_url": "https://meli.la/2jxSANB",
-      "published_at": "2026-11-27T00:12:13.230266+00:00"
-    },
-    {
-      "id": "1953",
-      "item_id": "MLB1813668288",
-      "title": "Kit 5 Calcinhas Fitness Modeladora Cós Alto Alta Compressão",
-      "price": 33.15,
-      "original_price": 57.2,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_969078-MLB85067715824_052025-O-kit-5-calcinhas-fitness-modeladora-cos-alto-alta-compresso.webp",
-      "affiliate_url": "https://meli.la/2BanJer",
-      "published_at": "2026-11-26T23:47:22.575635+00:00"
     }
   ]
 }
