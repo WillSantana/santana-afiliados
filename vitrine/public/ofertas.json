@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-11-28T19:08:37.088923+00:00",
+  "generated_at": "2026-11-28T20:36:27.519177+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 120,
+  "total": 119,
   "offers": [
+    {
+      "id": "2271",
+      "item_id": "MLB37318481",
+      "title": "Headset Gamer Havit Gamenote H2015e Preto",
+      "price": 185.78,
+      "original_price": 350.0,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_910813-MLA96128478305_102025-O.webp",
+      "affiliate_url": "https://meli.la/2pxMUKX",
+      "published_at": "2026-11-28T19:19:52.132637+00:00"
+    },
+    {
+      "id": "2273",
+      "item_id": "MLB7645346310",
+      "title": "Tênis Masculino Mizuno 12s Macio Caminhada Treino Oferta",
+      "price": 150.9,
+      "original_price": 549.9,
+      "discount_pct": 73,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_615745-MLB117703812895_092026-O-tnis-masculino-mizuno-12s-macio-caminhada-treino-oferta.webp",
+      "affiliate_url": "https://meli.la/2n5xX6i",
+      "published_at": "2026-11-28T19:14:30.678909+00:00"
+    },
     {
       "id": "2274",
       "item_id": "AMZNB0H9C66PJR",
@@ -18,7 +48,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51DO7LjvIhL._AC_SL1000_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B0H9C66PJR?tag=willjsantana-20",
-      "published_at": "2026-11-28T19:08:37.075302+00:00"
+      "published_at": "2026-11-28T19:09:05.730795+00:00"
     },
     {
       "id": "2261",
@@ -1759,51 +1789,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_969078-MLB85067715824_052025-O-kit-5-calcinhas-fitness-modeladora-cos-alto-alta-compresso.webp",
       "affiliate_url": "https://meli.la/2BanJer",
       "published_at": "2026-11-26T23:47:22.575635+00:00"
-    },
-    {
-      "id": "1950",
-      "item_id": "MLB25656157",
-      "title": "Patinete Infantil 3 Rodas Com Led Som E Cesta Menino Menina Cor Rosa",
-      "price": 99.9,
-      "original_price": 149.9,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_829394-MLA99479039346_112025-O.webp",
-      "affiliate_url": "https://meli.la/2kpZkRo",
-      "published_at": "2026-11-26T23:32:04.930405+00:00"
-    },
-    {
-      "id": "1948",
-      "item_id": "MLB6229011632",
-      "title": "Kit 2 Macaquinho Feminino Fitness Alcinha Zero Transparência",
-      "price": 60.8,
-      "original_price": 159.0,
-      "discount_pct": 62,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_647674-MLB115442912512_082026-O-kit-2-macaquinho-feminino-fitness-alcinha-zero-transparncia.webp",
-      "affiliate_url": "https://meli.la/163Q8M6",
-      "published_at": "2026-11-26T23:25:58.708078+00:00"
-    },
-    {
-      "id": "1952",
-      "item_id": "MLB24326256",
-      "title": "Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 40ml",
-      "price": 64.37,
-      "original_price": 109.9,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_695558-MLA119937437423_102026-O.webp",
-      "affiliate_url": "https://meli.la/2MQUFBf",
-      "published_at": "2026-11-26T23:19:11.396996+00:00"
     }
   ]
 }
