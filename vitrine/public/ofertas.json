@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-11-28T21:46:06.655229+00:00",
+  "generated_at": "2026-11-28T21:48:48.874071+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 119,
+  "total": 120,
   "offers": [
+    {
+      "id": "1661",
+      "item_id": "AMZNB08XQWLDKP",
+      "title": "Bosch Parafusadeira Furadeira Gsr 1000 Smart 12V Com 1 Bateria 1 Carregador E Maleta",
+      "price": 229.0,
+      "original_price": 399.0,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61nXSgxFHeL._AC_SL1000_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B08XQWLDKP?tag=willjsantana-20",
+      "published_at": "2026-11-28T21:48:48.859513+00:00"
+    },
     {
       "id": "2277",
       "item_id": "MLB46220824",
