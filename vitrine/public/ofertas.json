@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T12:04:02.848101+00:00",
+  "generated_at": "2026-11-29T13:45:49.557994+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 120,
+  "total": 117,
   "offers": [
     {
       "id": "2358",
@@ -1759,51 +1759,6 @@
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81P0r5+MpdL._AC_SL1500_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B08LBQWQV4?tag=willjsantana-20",
       "published_at": "2026-11-27T13:57:11.522466+00:00"
-    },
-    {
-      "id": "2022",
-      "item_id": "MLB23452813",
-      "title": "Relógio Technos Riviera Feminino Bicolor Prata E Dourado 2015CEP/1K Aço",
-      "price": 470.13,
-      "original_price": 799.0,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_928933-MLA113779850997_062026-O.webp",
-      "affiliate_url": "https://meli.la/2nCWo7r",
-      "published_at": "2026-11-27T13:40:53.582122+00:00"
-    },
-    {
-      "id": "2024",
-      "item_id": "MLB3645306613",
-      "title": "Tênis Nike Flex Experience 12 Masculino",
-      "price": 249.99,
-      "original_price": 349.99,
-      "discount_pct": 29,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_707495-MLB84757709369_052025-O-tnis-nike-flex-experience-12-masculino.webp",
-      "affiliate_url": "https://meli.la/24VDsUu",
-      "published_at": "2026-11-27T13:34:57.220114+00:00"
-    },
-    {
-      "id": "1816",
-      "item_id": "AMZNB09XJL4B9H",
-      "title": "Electrolux, Pote Hermetico, 12 unidades, A23122901, cinza",
-      "price": 64.9,
-      "original_price": 129.9,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51uccv-jBiL._AC_SL1000_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B09XJL4B9H?tag=willjsantana-20",
-      "published_at": "2026-11-27T13:29:16.883122+00:00"
     }
   ]
 }
