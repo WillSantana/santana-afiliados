@@ -1,10 +1,55 @@
 {
-  "generated_at": "2026-11-29T01:31:22.530483+00:00",
+  "generated_at": "2026-11-29T02:11:05.131536+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "offers": [
+    {
+      "id": "2356",
+      "item_id": "MLB1528626239",
+      "title": "Kit 10 Pares Meias Lupo Algodão Cano Médio Alto Atoalhada",
+      "price": 104.49,
+      "original_price": 299.0,
+      "discount_pct": 65,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_647818-MLB51677515456_092022-O-kit-10-pares-meias-lupo-algodo-cano-medio-alto-atoalhada.webp",
+      "affiliate_url": "https://meli.la/32LLan4",
+      "published_at": "2026-11-29T02:07:21.557309+00:00"
+    },
+    {
+      "id": "2354",
+      "item_id": "MLB61425816",
+      "title": "Relógio Orient Masculino MPSS1064P1PX Preto Aço Inoxidável 50m",
+      "price": 418.04,
+      "original_price": 594.25,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_805739-MLA96733507169_102025-O.webp",
+      "affiliate_url": "https://meli.la/2jdmPiL",
+      "published_at": "2026-11-29T02:02:03.364811+00:00"
+    },
+    {
+      "id": "2350",
+      "item_id": "MLB36709502",
+      "title": "Faqueiro Tramontina Búzios Em Aço Inox Com Detalhe 24 Peças",
+      "price": 59.31,
+      "original_price": 108.99,
+      "discount_pct": 46,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_792646-MLA100029915779_122025-O.webp",
+      "affiliate_url": "https://meli.la/2hpwhFY",
+      "published_at": "2026-11-29T01:52:17.013690+00:00"
+    },
     {
       "id": "2346",
       "item_id": "MLB38520495",
@@ -1759,51 +1804,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_842482-MLA97781301544_112025-O.webp",
       "affiliate_url": "https://meli.la/2otB4ek",
       "published_at": "2026-11-27T12:57:25.856392+00:00"
-    },
-    {
-      "id": "2018",
-      "item_id": "AMZNB0DVK15DR4",
-      "title": "Tenis Feminino New Balance 413v3",
-      "price": 199.9,
-      "original_price": 349.99,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/514uMh-FSTL._AC_SL1000_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B0DVK15DR4?tag=willjsantana-20",
-      "published_at": "2026-11-27T12:52:08.018332+00:00"
-    },
-    {
-      "id": "2015",
-      "item_id": "MLB42156556",
-      "title": "Bicicleta Spinning Ergométrica U Star Semi Profissional Bike Preto",
-      "price": 358.71,
-      "original_price": 530.0,
-      "discount_pct": 32,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_965675-MLA114375489350_082026-O.webp",
-      "affiliate_url": "https://meli.la/2DKZQ5B",
-      "published_at": "2026-11-27T12:41:36.859920+00:00"
-    },
-    {
-      "id": "2006",
-      "item_id": "MLB62797467",
-      "title": "Floratta Flores Secretas 75ml O Boticário Feminino",
-      "price": 86.9,
-      "original_price": 174.9,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_889465-MLA99767551238_122025-O.webp",
-      "affiliate_url": "https://meli.la/2rhmwj9",
-      "published_at": "2026-11-27T12:36:21.449005+00:00"
     }
   ]
 }
