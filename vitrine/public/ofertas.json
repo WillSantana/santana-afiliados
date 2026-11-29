@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-11-29T20:41:09.965564+00:00",
+  "generated_at": "2026-11-29T21:13:12.694749+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "offers": [
+    {
+      "id": "2482",
+      "item_id": "MLB65442354",
+      "title": "3 Body Splash Very Sexy Delight Roses Barbour's Beauty",
+      "price": 99.9,
+      "original_price": 184.9,
+      "discount_pct": 46,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_927784-MLA115526162361_082026-O.webp",
+      "affiliate_url": "https://meli.la/2MaXcm8",
+      "published_at": "2026-11-29T20:48:05.811140+00:00"
+    },
+    {
+      "id": "2484",
+      "item_id": "MLB81505279",
+      "title": "aweshine Kit 2 Luzes De Natal Solares 22m Decoração Externa Festiva Pisca Pisca Led Fio De Fada Cordão Jardim Festas Branco Quente",
+      "price": 45.12,
+      "original_price": 109.0,
+      "discount_pct": 59,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_606413-MLA120800207455_112026-O.webp",
+      "affiliate_url": "https://meli.la/1mXiqaT",
+      "published_at": "2026-11-29T20:41:41.135416+00:00"
+    },
     {
       "id": "2480",
       "item_id": "MLB24384528",
@@ -1774,36 +1804,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_620576-MLA99958768953_112025-O.webp",
       "affiliate_url": "https://meli.la/2LhNpD8",
       "published_at": "2026-11-28T00:20:40.723786+00:00"
-    },
-    {
-      "id": "2179",
-      "item_id": "MLB54051371",
-      "title": "Teclado Mecânico Gamer Titorion TM-002 60% com Switch Vermelho para PC",
-      "price": 139.9,
-      "original_price": 249.9,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_738186-MLA99518020132_112025-O.webp",
-      "affiliate_url": "https://meli.la/2BkqmdV",
-      "published_at": "2026-11-28T00:15:20.963083+00:00"
-    },
-    {
-      "id": "2171",
-      "item_id": "MLB62801003",
-      "title": "Kit 10 Pendentes Pelúcia Enfeite Árvore Natal Pingentes Papai Noel Grande 16cm Decoração Luvinco",
-      "price": 37.99,
-      "original_price": 84.9,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_823051-MLA118633342896_102026-O.webp",
-      "affiliate_url": "https://meli.la/2skXA3q",
-      "published_at": "2026-11-28T00:05:18.972277+00:00"
     }
   ]
 }
