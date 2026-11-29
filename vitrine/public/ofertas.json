@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-11-28T23:43:11.292123+00:00",
+  "generated_at": "2026-11-29T00:15:07.131093+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "offers": [
+    {
+      "id": "2316",
+      "item_id": "MLB18995413",
+      "title": "Proteína Black Skull Whey 100% HD em pó sabor Chocolate x 900g",
+      "price": 84.01,
+      "original_price": 149.9,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_953920-MLA111544908875_052026-O.webp",
+      "affiliate_url": "https://meli.la/1kMzrVz",
+      "published_at": "2026-11-29T00:11:30.354948+00:00"
+    },
+    {
+      "id": "2309",
+      "item_id": "MLB64873425",
+      "title": "Display Wolf M96 Gratuito - Teclado Mecânico Para Jogos Equi Cor De Teclado Caffeine",
+      "price": 169.2,
+      "original_price": 180.0,
+      "discount_pct": 6,
+      "coupon": "MELINAFINAL",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_862830-MLA105612807995_012026-O.webp",
+      "affiliate_url": "https://meli.la/1kKv4jZ",
+      "published_at": "2026-11-28T23:43:46.509706+00:00"
+    },
     {
       "id": "2304",
       "item_id": "MLB4656717446",
@@ -1774,36 +1804,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_838906-MLA86702461397_062025-O.webp",
       "affiliate_url": "https://meli.la/2XyXGxy",
       "published_at": "2026-11-27T11:47:59.540952+00:00"
-    },
-    {
-      "id": "1982",
-      "item_id": "MLB55871106",
-      "title": "Fonte Rise Mode Elektra 650w Rm-psu-elk-650-b Para Pc Preto",
-      "price": 224.5,
-      "original_price": 427.0,
-      "discount_pct": 47,
-      "coupon": "CORREBLACK",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_604192-MLA99991317979_112025-O.webp",
-      "affiliate_url": "https://meli.la/2REYduz",
-      "published_at": "2026-11-27T11:40:39.763378+00:00"
-    },
-    {
-      "id": "1994",
-      "item_id": "MLB81264731",
-      "title": "Bundle Nintendo Switch 2 + EA Sports FC 27",
-      "price": 3989.05,
-      "original_price": 4699.9,
-      "discount_pct": 15,
-      "coupon": "MADRUXPTMANA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_752647-MLA118763433664_102026-O.webp",
-      "affiliate_url": "https://meli.la/2B3f8Dw",
-      "published_at": "2026-11-27T11:28:17.876984+00:00"
     }
   ]
 }
