@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-11-29T02:11:05.131536+00:00",
+  "generated_at": "2026-11-29T02:44:45.077735+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "offers": [
+    {
+      "id": "2358",
+      "item_id": "MLB44958956",
+      "title": "Monitor Gamer 34\" Curvo 1ms, 165Hz, UltraWide (QHD) - 3440x1440 AMD FreeSync, HDMI, DP, HQ Premium HQ34C16",
+      "price": 1112.28,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "MELINAFINAL",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_949541-MLA99941683289_112025-O.webp",
+      "affiliate_url": "https://meli.la/28rfcGX",
+      "published_at": "2026-11-29T02:17:54.983297+00:00"
+    },
+    {
+      "id": "2357",
+      "item_id": "MLB38075103",
+      "title": "Fonte Corsair CX650, 650W, 80 plus bronze, Preto",
+      "price": 355.54,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "MELINAFINAL",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_649288-MLA119050109136_112026-O.webp",
+      "affiliate_url": "https://meli.la/2RKvZtg",
+      "published_at": "2026-11-29T02:12:37.969124+00:00"
+    },
     {
       "id": "2356",
       "item_id": "MLB1528626239",
@@ -1774,36 +1804,6 @@
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51uccv-jBiL._AC_SL1000_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B09XJL4B9H?tag=willjsantana-20",
       "published_at": "2026-11-27T13:29:16.883122+00:00"
-    },
-    {
-      "id": "2020",
-      "item_id": "MLB26826554",
-      "title": "Caixa de Som Speaker AIWA SP-01 20W Bluetooth 15H IP65 RGB USB TWS",
-      "price": 159.0,
-      "original_price": 349.9,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_812534-MLA99524049864_122025-O.webp",
-      "affiliate_url": "https://meli.la/2v44cy8",
-      "published_at": "2026-11-27T13:15:55.208698+00:00"
-    },
-    {
-      "id": "2016",
-      "item_id": "MLB23191928",
-      "title": "Electrolux Kit 12 Potes Herméticos de Plástico Retangulares",
-      "price": 69.9,
-      "original_price": 119.0,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_842482-MLA97781301544_112025-O.webp",
-      "affiliate_url": "https://meli.la/2otB4ek",
-      "published_at": "2026-11-27T12:57:25.856392+00:00"
     }
   ]
 }
