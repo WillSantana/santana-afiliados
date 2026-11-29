@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T18:16:14.572640+00:00",
+  "generated_at": "2026-11-29T18:25:38.127117+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 120,
+  "total": 119,
   "offers": [
     {
       "id": "2439",
@@ -18,7 +18,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61DFgTmj9xL._AC_SL1500_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B0DHL93XCN?tag=willjsantana-20",
-      "published_at": "2026-11-29T18:16:14.550928+00:00"
+      "published_at": "2026-11-29T18:16:34.643020+00:00"
     },
     {
       "id": "2427",
@@ -1789,21 +1789,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_652140-MLA120275014644_112026-O.webp",
       "affiliate_url": "https://meli.la/1vtcLLJ",
       "published_at": "2026-11-27T20:34:04.945990+00:00"
-    },
-    {
-      "id": "2102",
-      "item_id": "MLB74725743",
-      "title": "Kit Renovadores Gota De Colágeno E Rosa Mosqueta Kokeshi",
-      "price": 52.15,
-      "original_price": 93.9,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_772837-MLA118361737956_102026-O.webp",
-      "affiliate_url": "https://meli.la/24j54BK",
-      "published_at": "2026-11-27T20:17:34.825832+00:00"
     }
   ]
 }
