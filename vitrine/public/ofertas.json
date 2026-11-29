@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-11-29T17:49:43.251095+00:00",
+  "generated_at": "2026-11-29T18:16:14.572640+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 119,
+  "total": 120,
   "offers": [
+    {
+      "id": "2439",
+      "item_id": "AMZNB0DHL93XCN",
+      "title": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Beam 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
+      "price": 243.78,
+      "original_price": 369.0,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61DFgTmj9xL._AC_SL1500_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0DHL93XCN?tag=willjsantana-20",
+      "published_at": "2026-11-29T18:16:14.550928+00:00"
+    },
     {
       "id": "2427",
       "item_id": "MLB23535579",
