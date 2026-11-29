@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-11-29T01:00:04.924172+00:00",
+  "generated_at": "2026-11-29T01:31:22.530483+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "offers": [
+    {
+      "id": "2346",
+      "item_id": "MLB38520495",
+      "title": "Protetor Solar Facial Antioleosidade Toque Seco, FPS 60, Reduz Acne e Poros Acabamento Invisível Com Niacinamida e Ácido Salicílico, Cor 2.0, Capital Soleil UV-Clear Vichy 40g",
+      "price": 76.47,
+      "original_price": 109.9,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_824691-MLU77648947832_072024-O.webp",
+      "affiliate_url": "https://meli.la/2442Z1q",
+      "published_at": "2026-11-29T01:14:20.022085+00:00"
+    },
+    {
+      "id": "2339",
+      "item_id": "MLB3535631203",
+      "title": "Chinelos Masculino Leve Nuvem Confortável Massagem Slide",
+      "price": 59.84,
+      "original_price": 158.0,
+      "discount_pct": 62,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_743110-MLB83372076020_042025-O-chinelos-masculino-leve-nuvem-confortavel-massagem-slide.webp",
+      "affiliate_url": "https://meli.la/2iaUTov",
+      "published_at": "2026-11-29T01:01:12.816536+00:00"
+    },
     {
       "id": "2333",
       "item_id": "MLB28563189",
@@ -1774,36 +1804,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_889465-MLA99767551238_122025-O.webp",
       "affiliate_url": "https://meli.la/2rhmwj9",
       "published_at": "2026-11-27T12:36:21.449005+00:00"
-    },
-    {
-      "id": "2007",
-      "item_id": "MLB45160657",
-      "title": "Mouse Gamer M711 Cobra Chroma Redragon Com fio Para Jogos 12.400 DPI Com Led RGB Preto",
-      "price": 58.41,
-      "original_price": 143.43,
-      "discount_pct": 59,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_898286-MLA95664298408_102025-O.webp",
-      "affiliate_url": "https://meli.la/2W6JKjg",
-      "published_at": "2026-11-27T12:31:04.311654+00:00"
-    },
-    {
-      "id": "2008",
-      "item_id": "MLB40183187",
-      "title": "Whey Protein Concentrado 1kg Cookies & Cream Dark Lab",
-      "price": 122.4,
-      "original_price": 349.9,
-      "discount_pct": 65,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_787532-MLA99872063625_112025-O.webp",
-      "affiliate_url": "https://meli.la/1rzTdnm",
-      "published_at": "2026-11-27T12:25:48.713624+00:00"
     }
   ]
 }
