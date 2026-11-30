@@ -1666,11 +1666,53 @@ def _send_button(browser):
     return False
 
 
-def _try_send_visual_card_in_whatsapp(browser, card_image_path, caption):
+class OfferDeferredForNextWindow(Exception):
+    """Indica que a oferta foi preparada mas aguarda a próxima janela/cooldown dos grupos."""
+
+
+def _insert_text_with_emojis(browser, element, text):
+    """
+    Insere texto com emojis (incluindo fora do BMP, como 🔥, 👉, 🎟️, ⚠️) em editores
+    contenteditable/Lexical do WhatsApp Web sem sofrer erro BMP do ChromeDriver.
+    """
+    from selenium.webdriver.common.keys import Keys
+
+    element.click()
+    time.sleep(0.15)
+    lines = (text or '').splitlines()
+    for idx, line in enumerate(lines):
+        if line:
+            browser.execute_script(
+                """
+                const el = arguments[0];
+                const txt = arguments[1];
+                el.focus();
+                try {
+                    const dt = new DataTransfer();
+                    dt.setData('text/plain', txt);
+                    const ev = new ClipboardEvent('paste', {
+                        clipboardData: dt,
+                        bubbles: true,
+                        cancelable: true,
+                    });
+                    el.dispatchEvent(ev);
+                } catch (e) {
+                    document.execCommand('insertText', false, txt);
+                }
+                """,
+                element,
+                line,
+            )
+            time.sleep(0.05)
+        if idx < len(lines) - 1:
+            element.send_keys(Keys.SHIFT, Keys.ENTER)
+
+
+def _try_send_visual_card_in_whatsapp(browser, card_image_path, caption, required_url=''):
     """
     Envia o card visual (PNG 1080x1080 com foto do produto + selo % OFF + preço)
-    com a legenda formatada via WhatsApp Web. Retorna True se enviado com sucesso,
-    ou False para permitir fallback seguro ao envio com prévia de link.
+    com a legenda formatada via WhatsApp Web. Só envia se confirmar que a legenda
+    (incluindo link do produto e convite VIP, quando houver) foi preenchida corretamente.
     """
     from selenium.webdriver.common.by import By
     from selenium.webdriver.common.keys import Keys
@@ -1716,7 +1758,7 @@ def _try_send_visual_card_in_whatsapp(browser, card_image_path, caption):
             return False
 
         file_inputs[0].send_keys(os.path.abspath(card_image_path))
-        time.sleep(1.6)
+        time.sleep(1.8)
 
         # Aguarda o botão de envio do overlay de mídia ficar visível
         def _find_media_send_btn(drv):
@@ -1736,23 +1778,45 @@ def _try_send_visual_card_in_whatsapp(browser, card_image_path, caption):
 
         send_btn = WebDriverWait(browser, 10, poll_frequency=0.4).until(_find_media_send_btn)
 
-        # Digita a legenda no campo de legenda da mídia (fora do #main footer)
-        caption_box = browser.execute_script(
-            """
-            const boxes = Array.from(document.querySelectorAll('div[contenteditable="true"]'))
-                .filter(el => el.offsetParent !== null && !el.closest('#side') && !el.closest('#main footer'));
-            return boxes.length ? boxes[boxes.length - 1] : null;
-            """
-        )
-        if caption_box:
-            caption_box.click()
-            lines = (caption or '').splitlines()
-            for idx, line in enumerate(lines):
-                if line:
-                    caption_box.send_keys(line)
-                if idx < len(lines) - 1:
-                    caption_box.send_keys(Keys.SHIFT, Keys.ENTER)
+        # Localiza o campo de legenda da mídia (fora do #side e do #main footer)
+        def _find_caption_box(drv):
+            return drv.execute_script(
+                """
+                const priority = [
+                    'div[contenteditable="true"][aria-label*="legenda" i]',
+                    'div[contenteditable="true"][aria-label*="caption" i]',
+                    'div[contenteditable="true"][data-lexical-editor="true"]',
+                    'div[contenteditable="true"]',
+                ];
+                for (const sel of priority) {
+                    const boxes = Array.from(document.querySelectorAll(sel))
+                        .filter(el => el.offsetParent !== null && !el.closest('#side') && !el.closest('#main footer'));
+                    if (boxes.length) return boxes[boxes.length - 1];
+                }
+                return null;
+                """
+            )
+
+        caption_box = WebDriverWait(browser, 6, poll_frequency=0.3).until(_find_caption_box)
+        if not caption_box:
+            ActionChains(browser).send_keys(Keys.ESCAPE).perform()
+            return False
+
+        _insert_text_with_emojis(browser, caption_box, caption)
+        time.sleep(0.5)
+
+        # Confirma que a legenda (link da oferta e, se presente na copy, link VIP) realmente entrou na caixa
+        typed_text = browser.execute_script('return (arguments[0].innerText || "").trim();', caption_box) or ''
+        vip_invite = (getattr(settings, 'AFFILIATE_BOT_VIP_INVITE_LINK', '') or '').strip()
+        needs_vip = bool(vip_invite and vip_invite in (caption or ''))
+        if (required_url and required_url not in typed_text) or (needs_vip and vip_invite not in typed_text):
+            logger.warning(
+                'Legenda do card visual não confirmou link/convite VIP (%s chars); abortando card e usando fallback.',
+                len(typed_text),
+            )
+            ActionChains(browser).send_keys(Keys.ESCAPE).perform()
             time.sleep(0.4)
+            return False
 
         send_btn.click()
         time.sleep(1.5)
@@ -1816,13 +1880,7 @@ def _publish_offer_to_group(browser, whatsapp_tab, target_group, message, affili
         comp = _message_composer(browser)
         if not comp:
             comp = WebDriverWait(browser, 15).until(_message_composer)
-        comp.click()
-        lines = message.splitlines()
-        for index, line in enumerate(lines):
-            if line:
-                comp.send_keys(line)
-            if index < len(lines) - 1:
-                comp.send_keys(Keys.SHIFT, Keys.ENTER)
+        _insert_text_with_emojis(browser, comp, message)
         # Espaço final ajuda o WhatsApp Web a disparar a prévia do link
         comp.send_keys(Keys.SPACE)
         return comp
@@ -1838,8 +1896,10 @@ def _publish_offer_to_group(browser, whatsapp_tab, target_group, message, affili
             f'Campo de mensagem não ficou disponível em “{target_group}”.'
         ) from exc
 
-    # Passo 2: se houver Card Visual gerado (foto + selo % OFF + preço), envia como imagem com legenda
-    if card_image_path and _try_send_visual_card_in_whatsapp(browser, card_image_path, message):
+    # Passo 2: se houver Card Visual gerado (foto + selo % OFF + preço), envia como imagem com legenda verificada
+    if card_image_path and _try_send_visual_card_in_whatsapp(
+        browser, card_image_path, message, required_url=affiliate_url
+    ):
         return
 
     _type_full_message()
@@ -2181,6 +2241,7 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
 
     priority_groups, overflow_groups = select_balanced_target_groups(target_groups, store=offer_store)
     deliveries_result = []
+    deferred_by_schedule = [0]
 
     card_image_path = None
     send_visual_card = str(getattr(settings, 'AFFILIATE_BOT_SEND_VISUAL_CARD', 'True') or '').strip().lower() in (
@@ -2254,6 +2315,7 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                 if (getattr(settings, 'AFFILIATE_BOT_VIP_PEAK_WINDOWS', '') or '').strip():
                     active_peak_win = get_active_vip_peak_window(group_daily_limit)
                     if not active_peak_win:
+                        deferred_by_schedule[0] += 1
                         logger.info('Grupo “%s” fora dos horários de pico configurados; pulando.', group_name)
                         continue
                     win_start, win_end, win_quota = active_peak_win
@@ -2264,6 +2326,7 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                         sent_at__lte=win_end,
                     ).count()
                     if group_sent_window >= win_quota:
+                        deferred_by_schedule[0] += 1
                         logger.info(
                             'Grupo “%s” atingiu cota da janela atual (%s/%s); reservando saldo para próximos períodos.',
                             group_name,
@@ -2279,6 +2342,7 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                         status=PublicationDeliveryStatus.SUCCESS,
                         sent_at__gte=cooldown_since,
                     ).exists():
+                        deferred_by_schedule[0] += 1
                         logger.info(
                             'Grupo “%s” recebeu oferta há menos de %s min; aguardando intervalo anti-spam.',
                             group_name,
@@ -2408,6 +2472,10 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                 pass
 
     if not deliveries_result:
+        if deferred_by_schedule[0] > 0:
+            raise OfferDeferredForNextWindow(
+                'Oferta preparada e aguardando próxima janela de pico/intervalo dos grupos.'
+            )
         return 'Todos os grupos autorizados já haviam recebido esta oferta anteriormente.'
 
     success_count = sum(1 for d in deliveries_result if d['success'])
@@ -2837,6 +2905,13 @@ def process_offer(inbox, browser, whatsapp_tab, affiliate_tab, target_groups, pu
                 inbox=inbox,
                 publication=publication,
             )
+        except OfferDeferredForNextWindow as defer_exc:
+            inbox.status = IncomingOfferStatus.PREPARED
+            inbox.affiliate_url = affiliate_url
+            inbox.error_message = ''
+            inbox.processed_at = timezone.now()
+            inbox.save(update_fields=['status', 'affiliate_url', 'error_message', 'processed_at', 'updated_at'])
+            return f'Oferta na fila para próxima janela: {title} ({defer_exc})'
         except WhatsAppSendUncertainError:
             send_attempted = True
             raise
