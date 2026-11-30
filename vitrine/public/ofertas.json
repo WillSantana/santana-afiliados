@@ -1,10 +1,55 @@
 {
-  "generated_at": "2026-11-30T00:48:42.178415+00:00",
+  "generated_at": "2026-11-30T01:02:39.155152+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 120,
+  "total": 121,
   "offers": [
+    {
+      "id": "2539",
+      "item_id": "AMZNB0DSXX6XB3",
+      "title": "Celular Samsung Galaxy S25 5G, 256GB, 12GB RAM, Câmera Tripla de 50+12+10, Tela Grande de 6.2\", Prata",
+      "price": 3499.0,
+      "original_price": 6999.0,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61ypIBTp6vL._AC_SL1500_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0DSXX6XB3?tag=willjsantana-20",
+      "published_at": "2026-11-30T01:02:39.142104+00:00"
+    },
+    {
+      "id": "2537",
+      "item_id": "MLB64066830",
+      "title": "Fone De Ouvido Com Microfone USB Headset Call Center Telemarketing Reuniao Jogos Empresa Trabalho Profissional Com Fio Atendimento Call Center Headsets Home Office Computador Notebook Telefone PC",
+      "price": 45.9,
+      "original_price": 62.9,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_653965-MLA119273010873_102026-O.webp",
+      "affiliate_url": "https://meli.la/22eoT83",
+      "published_at": "2026-11-30T00:57:18.350662+00:00"
+    },
+    {
+      "id": "2538",
+      "item_id": "MLB50862092",
+      "title": "Armário de Cozinha Modulada Compacta 4 Pçs com Balcão para Cooktop Veneza Multimóveis MP2261 Cor Preto/Dourado",
+      "price": 1129.55,
+      "original_price": 1555.54,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_747581-MLA95629842862_102025-O.webp",
+      "affiliate_url": "https://meli.la/2XrP9UB",
+      "published_at": "2026-11-30T00:49:17.377039+00:00"
+    },
     {
       "id": "2534",
       "item_id": "MLB69957741",
@@ -1774,36 +1819,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_605983-MLB113454898750_072026-O-escapamento-cb-250-esportivo-modelo-twister-2016-a-2022.webp",
       "affiliate_url": "https://meli.la/1rvStSp",
       "published_at": "2026-11-28T12:15:20.315739+00:00"
-    },
-    {
-      "id": "2215",
-      "item_id": "MLB10923642",
-      "title": "Piscina Inflável Redonda Mor 1000Litros Splash Fun Azul",
-      "price": 103.59,
-      "original_price": 169.99,
-      "discount_pct": 39,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_717751-MLA99439703092_112025-O.webp",
-      "affiliate_url": "https://meli.la/2ioGDnj",
-      "published_at": "2026-11-28T12:09:56.153873+00:00"
-    },
-    {
-      "id": "2232",
-      "item_id": "MLB58890133",
-      "title": "Cadeira De Escritório Gamer Nitro Ergonômica Estofado Couro Sintético Reclinável Altura Ajustável Apoio Para Pés Cor Preto Luvinco",
-      "price": 499.66,
-      "original_price": 899.9,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_682821-MLA101424826295_122025-O.webp",
-      "affiliate_url": "https://meli.la/112D26V",
-      "published_at": "2026-11-28T11:52:49.168448+00:00"
     }
   ]
 }
