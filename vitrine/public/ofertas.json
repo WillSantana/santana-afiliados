@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-11-30T02:55:16.420266+00:00",
+  "generated_at": "2026-11-30T03:40:56.817315+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 121,
+  "total": 120,
   "offers": [
+    {
+      "id": "2548",
+      "item_id": "MLB66279092",
+      "title": "Kit 10 Potes Herméticos De Vidro Borossilicato 370ml Com Tampa Trava Marmita Fitness Freezer Micro-ondas Geladeira Lancheira Organizador Alimentos Yab",
+      "price": 75.04,
+      "original_price": 200.0,
+      "discount_pct": 62,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_927235-MLB122424255569_112026-O.webp",
+      "affiliate_url": "https://meli.la/2XksBiT",
+      "published_at": "2026-11-30T03:00:56.746372+00:00"
+    },
     {
       "id": "2547",
       "item_id": "AMZNB0F9ZX2DSL",
@@ -18,7 +33,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61UKDsyvpCL._AC_SL1500_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B0F9ZX2DSL?tag=willjsantana-20",
-      "published_at": "2026-11-30T02:55:16.407017+00:00"
+      "published_at": "2026-11-30T02:55:35.731062+00:00"
     },
     {
       "id": "2541",
@@ -1789,36 +1804,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_812719-MLB92851761813_092025-O-mochila-grande-alca-reforcada-resistente-faculdade-trabalho.webp",
       "affiliate_url": "https://meli.la/12V7LKR",
       "published_at": "2026-11-28T12:57:51.432595+00:00"
-    },
-    {
-      "id": "2242",
-      "item_id": "MLB5453920876",
-      "title": "Bicicleta Elétrica Scooter Bikelete Mt2 500w Bateria 48v",
-      "price": 2859.94,
-      "original_price": 5199.9,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_707904-MLB96517092225_102025-O-bicicleta-eletrica-scooter-bikelete-mt2-500w-bateria-48v.webp",
-      "affiliate_url": "https://meli.la/1i4cTnd",
-      "published_at": "2026-11-28T12:51:53.351167+00:00"
-    },
-    {
-      "id": "2239",
-      "item_id": "MLB22530387",
-      "title": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
-      "price": 298.99,
-      "original_price": 716.9,
-      "discount_pct": 58,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_775407-MLA99776749612_122025-O.webp",
-      "affiliate_url": "https://meli.la/29qBJqW",
-      "published_at": "2026-11-28T12:46:06.116742+00:00"
     }
   ]
 }
