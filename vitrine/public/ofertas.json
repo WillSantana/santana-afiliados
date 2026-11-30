@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-11-30T12:14:24.282582+00:00",
+  "generated_at": "2026-11-30T12:15:35.212016+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 120,
+  "total": 121,
   "offers": [
+    {
+      "id": "2557",
+      "item_id": "AMZNB0HGGNZY3Y",
+      "title": "EA Sports FC 27 - PlayStation 5",
+      "price": 260.55,
+      "original_price": 379.9,
+      "discount_pct": 31,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/716TAfDJvhL._AC_SL1000_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0HGGNZY3Y?tag=willjsantana-20",
+      "published_at": "2026-11-30T12:15:35.177650+00:00"
+    },
     {
       "id": "2553",
       "item_id": "MLB66786875",
