@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T14:51:35.965013+00:00",
+  "generated_at": "2026-11-30T15:01:15.934710+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 121,
+  "total": 120,
   "offers": [
     {
       "id": "2566",
@@ -18,7 +18,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71wAKlRXI1L._AC_SL1500_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B099KPQQWF?tag=willjsantana-20",
-      "published_at": "2026-11-30T14:51:35.934403+00:00"
+      "published_at": "2026-11-30T14:51:54.122216+00:00"
     },
     {
       "id": "2561",
@@ -1804,21 +1804,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_676983-MLA98405599008_112025-O.webp",
       "affiliate_url": "https://meli.la/2NkUeDS",
       "published_at": "2026-11-28T17:40:58.483547+00:00"
-    },
-    {
-      "id": "2262",
-      "item_id": "MLB64609980",
-      "title": "Mouse Sem Fio Gamer Base Carregamento 12000dpi Titorion Velar Paw3311 Tri-Mode (Dongle 2,4GHz, Bluetooth e cabo) Preto",
-      "price": 129.9,
-      "original_price": 299.9,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_677021-MLA105361369435_012026-O.webp",
-      "affiliate_url": "https://meli.la/1w2vMBQ",
-      "published_at": "2026-11-28T17:35:36.810605+00:00"
     }
   ]
 }
