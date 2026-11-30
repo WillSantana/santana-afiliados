@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-11-30T01:13:45.334334+00:00",
+  "generated_at": "2026-11-30T02:10:33.480417+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 121,
+  "total": 120,
   "offers": [
+    {
+      "id": "2541",
+      "item_id": "MLB22881382",
+      "title": "Filtro de Linha com Protetor de Surto DPS iClamper Energia 5 Tomadas 3 Pinos 10 Amperes com Tecnologia LCF Anti Raio Clamper Cor Preto",
+      "price": 64.78,
+      "original_price": 100.0,
+      "discount_pct": 35,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_866018-MLA99534240446_122025-O.webp",
+      "affiliate_url": "https://meli.la/2XVKcYZ",
+      "published_at": "2026-11-30T01:24:53.572229+00:00"
+    },
+    {
+      "id": "2543",
+      "item_id": "MLB80064278",
+      "title": "Furadeira Elétrica Brushless Sem Fio 120nm 21v 2 Bateria",
+      "price": 197.31,
+      "original_price": 469.0,
+      "discount_pct": 58,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_841334-MLA118448246147_092026-O.webp",
+      "affiliate_url": "https://meli.la/1HwLWfe",
+      "published_at": "2026-11-30T01:19:28.084159+00:00"
+    },
     {
       "id": "2542",
       "item_id": "AMZNB088DDY2SM",
@@ -18,7 +48,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51l0+jop8aL._AC_SL1000_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B088DDY2SM?tag=willjsantana-20",
-      "published_at": "2026-11-30T01:13:45.221076+00:00"
+      "published_at": "2026-11-30T01:14:05.691448+00:00"
     },
     {
       "id": "2540",
@@ -1774,51 +1804,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_775407-MLA99776749612_122025-O.webp",
       "affiliate_url": "https://meli.la/29qBJqW",
       "published_at": "2026-11-28T12:46:06.116742+00:00"
-    },
-    {
-      "id": "2236",
-      "item_id": "MLB74798127",
-      "title": "Lavadora Lava Jato Portátil De Alta Pressão Com 2 Baterias Preto 127/220v 50hz/60hz Sensacional",
-      "price": 89.99,
-      "original_price": 234.9,
-      "discount_pct": 62,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_711205-MLA121462991423_112026-O.webp",
-      "affiliate_url": "https://meli.la/2SvwXn3",
-      "published_at": "2026-11-28T12:39:59.732238+00:00"
-    },
-    {
-      "id": "2234",
-      "item_id": "MLB76092898",
-      "title": "Mop Click Easy Floor Multiuso Para Piso Chão Paredes Janela Verde",
-      "price": 59.2,
-      "original_price": 99.8,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_982718-MLA119038742374_112026-O.webp",
-      "affiliate_url": "https://meli.la/2HqgCbt",
-      "published_at": "2026-11-28T12:34:28.798657+00:00"
-    },
-    {
-      "id": "2233",
-      "item_id": "MLB78857841",
-      "title": "Cascata Natal Luz Fixa 400 Leds 10 Metros Branco Quente Extensível Macho Fêmea A Prova D'agua área interna e externa LARUNO",
-      "price": 61.65,
-      "original_price": 249.9,
-      "discount_pct": 75,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_633444-MLA116500347702_092026-O.webp",
-      "affiliate_url": "https://meli.la/2WkDNmb",
-      "published_at": "2026-11-28T12:29:06.528132+00:00"
     }
   ]
 }
