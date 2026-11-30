@@ -1,10 +1,55 @@
 {
-  "generated_at": "2026-11-30T16:44:21.663147+00:00",
+  "generated_at": "2026-11-30T17:19:25.314289+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "offers": [
+    {
+      "id": "2605",
+      "item_id": "MLB3939705755",
+      "title": "Capa Capinha Case Compatível Airtag À Prova Dágua Chaveiro",
+      "price": 20.39,
+      "original_price": 30.99,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_797845-MLB105602158238_012026-O-capa-capinha-case-compativel-airtag-prova-dagua-chaveiro.webp",
+      "affiliate_url": "https://meli.la/1AR5kwu",
+      "published_at": "2026-11-30T17:15:33.089497+00:00"
+    },
+    {
+      "id": "2604",
+      "item_id": "MLB51907008",
+      "title": "Noue Tonalizante Camuflage Medium Marrom Profissional 140ml",
+      "price": 99.96,
+      "original_price": 147.0,
+      "discount_pct": 32,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_975168-MLA100004808183_112025-O.webp",
+      "affiliate_url": "https://meli.la/1E8zd3c",
+      "published_at": "2026-11-30T17:09:32.794359+00:00"
+    },
+    {
+      "id": "2601",
+      "item_id": "MLB50243717",
+      "title": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 Branco",
+      "price": 111.34,
+      "original_price": 338.81,
+      "discount_pct": 67,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_857350-MLA107653770031_022026-O.webp",
+      "affiliate_url": "https://meli.la/2RhEmHa",
+      "published_at": "2026-11-30T17:04:08.984592+00:00"
+    },
     {
       "id": "2591",
       "item_id": "MLB66787358",
@@ -1759,51 +1804,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_898095-MLB77257172690_072024-O-conjunto-segunda-pele-termica-flanelado-frio-intenso-preto.webp",
       "affiliate_url": "https://meli.la/1KPTdBu",
       "published_at": "2026-11-28T22:31:18.688256+00:00"
-    },
-    {
-      "id": "2288",
-      "item_id": "MLB63209472",
-      "title": "Cabo Carregador Usb-c Tipo C Para Starlink Mini 2m Prova Dágua 65w-100w Powerbank Cinza Escuro Carregamento Rápido Potente E Robusto - Internet Ilimitada - Yuso Cinza Ou Preto 127/220v",
-      "price": 33.99,
-      "original_price": 59.9,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_659546-MLA110936301518_052026-O.webp",
-      "affiliate_url": "https://meli.la/2w4McYt",
-      "published_at": "2026-11-28T22:26:00.109149+00:00"
-    },
-    {
-      "id": "2291",
-      "item_id": "MLB5317759134",
-      "title": "Camisa Manga Curta Gola Padre Masculina Festa Trabalho",
-      "price": 37.95,
-      "original_price": 79.9,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_864042-MLB91039082398_092025-O-camisa-manga-curta-gola-padre-masculina-festa-trabalho.webp",
-      "affiliate_url": "https://meli.la/16mpELn",
-      "published_at": "2026-11-28T22:17:35.692181+00:00"
-    },
-    {
-      "id": "2285",
-      "item_id": "MLB57490795",
-      "title": "Mini Compressor Digital Portátil Bomba De Encher Pneus Bola Inflável Para Carro Moto Bicicleta Com Calibrador De Ar Preto",
-      "price": 58.05,
-      "original_price": 157.98,
-      "discount_pct": 63,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_826381-MLA110944602250_052026-O.webp",
-      "affiliate_url": "https://meli.la/1Kfvnp9",
-      "published_at": "2026-11-28T22:04:55.484400+00:00"
     }
   ]
 }
