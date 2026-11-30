@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-11-30T17:59:15.750361+00:00",
+  "generated_at": "2026-11-30T23:17:04.253861+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "offers": [
+    {
+      "id": "2636",
+      "item_id": "MLB37943617",
+      "title": "Chuveiro Elétrico Fame Intense Eletrônico Luxo White Potente Cor Branco Potência 5400 W",
+      "price": 285.54,
+      "original_price": 407.39,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_827922-MLA98777542521_112025-O.webp",
+      "affiliate_url": "https://meli.la/2FmbMBu",
+      "published_at": "2026-11-30T23:03:23.457934+00:00"
+    },
     {
       "id": "2617",
       "item_id": "MLB72906246",
@@ -1789,21 +1804,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_847269-MLA118288506502_102026-O.webp",
       "affiliate_url": "https://meli.la/1tvLoJH",
       "published_at": "2026-11-29T00:17:22.091187+00:00"
-    },
-    {
-      "id": "2316",
-      "item_id": "MLB18995413",
-      "title": "Proteína Black Skull Whey 100% HD em pó sabor Chocolate x 900g",
-      "price": 84.01,
-      "original_price": 149.9,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_953920-MLA111544908875_052026-O.webp",
-      "affiliate_url": "https://meli.la/1kMzrVz",
-      "published_at": "2026-11-29T00:11:30.354948+00:00"
     }
   ]
 }
