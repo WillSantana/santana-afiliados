@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-11-30T14:29:02.003014+00:00",
+  "generated_at": "2026-11-30T14:51:35.965013+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 120,
+  "total": 121,
   "offers": [
+    {
+      "id": "2566",
+      "item_id": "AMZNB099KPQQWF",
+      "title": "Fralda Turma da Mônica Baby Mega XXG 36 Unidades",
+      "price": 29.89,
+      "original_price": 50.04,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71wAKlRXI1L._AC_SL1500_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B099KPQQWF?tag=willjsantana-20",
+      "published_at": "2026-11-30T14:51:35.934403+00:00"
+    },
+    {
+      "id": "2561",
+      "item_id": "MLB81596898",
+      "title": "Cartão De Memória 256GB Micro SD Ultra Classe 10 Alta Velocidade Para Celular Smartphone Câmera De Segurança WiFi Filmadora Drone Tablet Notebook Fotos Vídeos Gravação Full HD Armazenamento Expansível",
+      "price": 38.89,
+      "original_price": 59.0,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_700548-MLA119230722104_112026-O.webp",
+      "affiliate_url": "https://meli.la/1RubDTy",
+      "published_at": "2026-11-30T14:42:03.097874+00:00"
+    },
     {
       "id": "2559",
       "item_id": "MLB58954768",
@@ -1789,21 +1819,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_677021-MLA105361369435_012026-O.webp",
       "affiliate_url": "https://meli.la/1w2vMBQ",
       "published_at": "2026-11-28T17:35:36.810605+00:00"
-    },
-    {
-      "id": "2253",
-      "item_id": "MLB62705555",
-      "title": "Kit C/2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70",
-      "price": 60.79,
-      "original_price": 109.99,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_628480-MLA118655411158_102026-O.webp",
-      "affiliate_url": "https://meli.la/2ZqrKhD",
-      "published_at": "2026-11-28T16:34:13.898706+00:00"
     }
   ]
 }
