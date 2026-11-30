@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-11-30T12:15:35.212016+00:00",
+  "generated_at": "2026-11-30T13:56:02.969770+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 121,
+  "total": 120,
   "offers": [
+    {
+      "id": "2559",
+      "item_id": "MLB58954768",
+      "title": "Carrinho Elétrico Infantil Mini Jipe Ride On 12v Maxi Toys - Cinza",
+      "price": 692.67,
+      "original_price": 1599.9,
+      "discount_pct": 57,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_967684-MLA99880613389_112025-O.webp",
+      "affiliate_url": "https://meli.la/1xikatu",
+      "published_at": "2026-11-30T12:26:53.794059+00:00"
+    },
     {
       "id": "2557",
       "item_id": "AMZNB0HGGNZY3Y",
@@ -18,7 +33,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/716TAfDJvhL._AC_SL1000_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B0HGGNZY3Y?tag=willjsantana-20",
-      "published_at": "2026-11-30T12:15:35.177650+00:00"
+      "published_at": "2026-11-30T12:15:53.921081+00:00"
     },
     {
       "id": "2553",
@@ -1789,36 +1804,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_628480-MLA118655411158_102026-O.webp",
       "affiliate_url": "https://meli.la/2ZqrKhD",
       "published_at": "2026-11-28T16:34:13.898706+00:00"
-    },
-    {
-      "id": "2255",
-      "item_id": "AMZNB0GQWK8Y7F",
-      "title": "Apple iPhone 17 de 256 GB — Branco",
-      "price": 5390.28,
-      "original_price": 7999.0,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41i8XYawSOL._AC_SL1000_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B0GQWK8Y7F?tag=willjsantana-20",
-      "published_at": "2026-11-28T16:06:26.077824+00:00"
-    },
-    {
-      "id": "2246",
-      "item_id": "MLB21361292",
-      "title": "Loção Hidratante Corporal 3 Ceramidas Hidratação 120h CeraVe 473ml",
-      "price": 87.66,
-      "original_price": 143.9,
-      "discount_pct": 39,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_930930-MLA118355221530_102026-O.webp",
-      "affiliate_url": "https://meli.la/26Cmc9m",
-      "published_at": "2026-11-28T14:09:39.344667+00:00"
     }
   ]
 }
