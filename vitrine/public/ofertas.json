@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-11-30T16:13:19.407693+00:00",
+  "generated_at": "2026-11-30T16:44:21.663147+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "offers": [
+    {
+      "id": "2591",
+      "item_id": "MLB66787358",
+      "title": "Riscadeira Cortador Manual Pisos Porcelanatos Profissional 160cm Com Guia Laser 27 Rolamentos Ttc1600u The Black Tools",
+      "price": 1089.9,
+      "original_price": 1990.9,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_860836-MLA108940493265_032026-O.webp",
+      "affiliate_url": "https://meli.la/2ZGPfrG",
+      "published_at": "2026-11-30T16:24:12.517962+00:00"
+    },
+    {
+      "id": "2585",
+      "item_id": "MLB6087971",
+      "title": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Morango x 1kg",
+      "price": 99.9,
+      "original_price": 179.84,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_608162-MLA112813208483_062026-O.webp",
+      "affiliate_url": "https://meli.la/2SxyNnD",
+      "published_at": "2026-11-30T16:14:58.792062+00:00"
+    },
     {
       "id": "2581",
       "item_id": "MLB19795010",
@@ -1774,36 +1804,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_826381-MLA110944602250_052026-O.webp",
       "affiliate_url": "https://meli.la/1Kfvnp9",
       "published_at": "2026-11-28T22:04:55.484400+00:00"
-    },
-    {
-      "id": "2282",
-      "item_id": "MLB13409957",
-      "title": "Chaleira Elétrica 1,8L 1200W Unitermi",
-      "price": 39.9,
-      "original_price": 58.77,
-      "discount_pct": 32,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_825064-MLA114330355526_082026-O.webp",
-      "affiliate_url": "https://meli.la/2BEVoxw",
-      "published_at": "2026-11-28T21:54:56.753294+00:00"
-    },
-    {
-      "id": "1661",
-      "item_id": "AMZNB08XQWLDKP",
-      "title": "Bosch Parafusadeira Furadeira Gsr 1000 Smart 12V Com 1 Bateria 1 Carregador E Maleta",
-      "price": 229.0,
-      "original_price": 399.0,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61nXSgxFHeL._AC_SL1000_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B08XQWLDKP?tag=willjsantana-20",
-      "published_at": "2026-11-28T21:49:06.047997+00:00"
     }
   ]
 }
