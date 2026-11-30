@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-11-30T01:02:39.155152+00:00",
+  "generated_at": "2026-11-30T01:13:45.334334+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 121,
   "offers": [
+    {
+      "id": "2542",
+      "item_id": "AMZNB088DDY2SM",
+      "title": "Pipoqueira Pó Cine PP02 Vermelho com Dosador 1200W 220V Agratto",
+      "price": 89.9,
+      "original_price": 128.0,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51l0+jop8aL._AC_SL1000_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B088DDY2SM?tag=willjsantana-20",
+      "published_at": "2026-11-30T01:13:45.221076+00:00"
+    },
+    {
+      "id": "2540",
+      "item_id": "MLB7006107748",
+      "title": "Conjunto Feminino Linho Calça Pantalona E Blusa Regata",
+      "price": 55.09,
+      "original_price": 189.99,
+      "discount_pct": 71,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_767685-MLB112399341046_062026-O-conjunto-feminino-linho-calca-pantalona-e-blusa-regata.webp",
+      "affiliate_url": "https://meli.la/1jF1hdi",
+      "published_at": "2026-11-30T01:08:20.816519+00:00"
+    },
     {
       "id": "2539",
       "item_id": "AMZNB0DSXX6XB3",
@@ -18,7 +48,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61ypIBTp6vL._AC_SL1500_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B0DSXX6XB3?tag=willjsantana-20",
-      "published_at": "2026-11-30T01:02:39.142104+00:00"
+      "published_at": "2026-11-30T01:02:59.339353+00:00"
     },
     {
       "id": "2537",
@@ -1789,36 +1819,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_633444-MLA116500347702_092026-O.webp",
       "affiliate_url": "https://meli.la/2WkDNmb",
       "published_at": "2026-11-28T12:29:06.528132+00:00"
-    },
-    {
-      "id": "2226",
-      "item_id": "MLB62807030",
-      "title": "Saia Tapete Base Árvore De Natal Decoração Papai Noel Enfeite Natalino Luxo Modelo 10 Pelúcia Luvinco",
-      "price": 29.91,
-      "original_price": 47.37,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_884430-MLA116956231944_092026-O.webp",
-      "affiliate_url": "https://meli.la/23vq2yj",
-      "published_at": "2026-11-28T12:23:20.851968+00:00"
-    },
-    {
-      "id": "2216",
-      "item_id": "MLB5301906528",
-      "title": "Escapamento Cb 250 Esportivo Modelo Twister 2016 A 2022",
-      "price": 193.04,
-      "original_price": 313.56,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_605983-MLB113454898750_072026-O-escapamento-cb-250-esportivo-modelo-twister-2016-a-2022.webp",
-      "affiliate_url": "https://meli.la/1rvStSp",
-      "published_at": "2026-11-28T12:15:20.315739+00:00"
     }
   ]
 }
