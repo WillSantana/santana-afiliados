@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-11-30T02:53:45.543835+00:00",
+  "generated_at": "2026-11-30T02:55:16.420266+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 120,
+  "total": 121,
   "offers": [
+    {
+      "id": "2547",
+      "item_id": "AMZNB0F9ZX2DSL",
+      "title": "Panela de Pressão Ceramic Life Pressure 4,2L com Indução Areia Brinox",
+      "price": 165.24,
+      "original_price": 338.59,
+      "discount_pct": 51,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61UKDsyvpCL._AC_SL1500_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0F9ZX2DSL?tag=willjsantana-20",
+      "published_at": "2026-11-30T02:55:16.407017+00:00"
+    },
     {
       "id": "2541",
       "item_id": "MLB22881382",
