@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T22:09:35.732733+00:00",
+  "generated_at": "2026-12-01T22:46:36.444876+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 65,
+  "total": 64,
   "offers": [
     {
       "id": "2865",
@@ -964,21 +964,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_876027-MLB116396900257_082026-O-pisca-pisca-meteoro-dreamland-30cmx8-led-luzes-de-natal.webp",
       "affiliate_url": "https://meli.la/1XtngpA",
       "published_at": "2026-11-29T22:49:44.252354+00:00"
-    },
-    {
-      "id": "2519",
-      "item_id": "MLB76520185",
-      "title": "Mochila Escolar Feminina Jiesipote de 24L Impermeável para Notebook 15.6\" e Viagem",
-      "price": 66.5,
-      "original_price": 198.0,
-      "discount_pct": 66,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_660681-MLA114422693250_082026-O.webp",
-      "affiliate_url": "https://meli.la/1EcEHqg",
-      "published_at": "2026-11-29T22:38:08.068042+00:00"
     }
   ]
 }
