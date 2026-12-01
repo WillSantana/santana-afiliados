@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T16:18:14.029465+00:00",
+  "generated_at": "2026-12-01T16:24:24.881454+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 90,
+  "total": 89,
   "offers": [
     {
       "id": "2717",
@@ -1339,21 +1339,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_650275-MLA114597010784_082026-O.webp",
       "affiliate_url": "https://meli.la/28VEzvS",
       "published_at": "2026-11-29T16:31:08.856996+00:00"
-    },
-    {
-      "id": "2402",
-      "item_id": "MLB63041009",
-      "title": "Misturador Elétrico De Argamassa 1400w Tinta Gesso Rejunte Textura Profissional Mestri M-235",
-      "price": 232.36,
-      "original_price": 696.4,
-      "discount_pct": 67,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_878782-MLA118420701208_102026-O.webp",
-      "affiliate_url": "https://meli.la/2xeQFKX",
-      "published_at": "2026-11-29T16:18:29.316499+00:00"
     }
   ]
 }
