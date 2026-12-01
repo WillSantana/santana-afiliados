@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T01:04:23.483204+00:00",
+  "generated_at": "2026-12-01T03:04:00.474573+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 114,
+  "total": 108,
   "offers": [
     {
       "id": "2656",
@@ -1624,96 +1624,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_776441-MLA117231441035_092026-O.webp",
       "affiliate_url": "https://meli.la/2dQCPDT",
       "published_at": "2026-11-29T13:49:18.112897+00:00"
-    },
-    {
-      "id": "2358",
-      "item_id": "MLB44958956",
-      "title": "Monitor Gamer 34\" Curvo 1ms, 165Hz, UltraWide (QHD) - 3440x1440 AMD FreeSync, HDMI, DP, HQ Premium HQ34C16",
-      "price": 1112.28,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "MELINAFINAL",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_949541-MLA99941683289_112025-O.webp",
-      "affiliate_url": "https://meli.la/28rfcGX",
-      "published_at": "2026-11-29T02:17:54.983297+00:00"
-    },
-    {
-      "id": "2357",
-      "item_id": "MLB38075103",
-      "title": "Fonte Corsair CX650, 650W, 80 plus bronze, Preto",
-      "price": 355.54,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "MELINAFINAL",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_649288-MLA119050109136_112026-O.webp",
-      "affiliate_url": "https://meli.la/2RKvZtg",
-      "published_at": "2026-11-29T02:12:37.969124+00:00"
-    },
-    {
-      "id": "2356",
-      "item_id": "MLB1528626239",
-      "title": "Kit 10 Pares Meias Lupo Algodão Cano Médio Alto Atoalhada",
-      "price": 104.49,
-      "original_price": 299.0,
-      "discount_pct": 65,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_647818-MLB51677515456_092022-O-kit-10-pares-meias-lupo-algodo-cano-medio-alto-atoalhada.webp",
-      "affiliate_url": "https://meli.la/32LLan4",
-      "published_at": "2026-11-29T02:07:21.557309+00:00"
-    },
-    {
-      "id": "2354",
-      "item_id": "MLB61425816",
-      "title": "Relógio Orient Masculino MPSS1064P1PX Preto Aço Inoxidável 50m",
-      "price": 418.04,
-      "original_price": 594.25,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_805739-MLA96733507169_102025-O.webp",
-      "affiliate_url": "https://meli.la/2jdmPiL",
-      "published_at": "2026-11-29T02:02:03.364811+00:00"
-    },
-    {
-      "id": "2350",
-      "item_id": "MLB36709502",
-      "title": "Faqueiro Tramontina Búzios Em Aço Inox Com Detalhe 24 Peças",
-      "price": 59.31,
-      "original_price": 108.99,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_792646-MLA100029915779_122025-O.webp",
-      "affiliate_url": "https://meli.la/2hpwhFY",
-      "published_at": "2026-11-29T01:52:17.013690+00:00"
-    },
-    {
-      "id": "2346",
-      "item_id": "MLB38520495",
-      "title": "Protetor Solar Facial Antioleosidade Toque Seco, FPS 60, Reduz Acne e Poros Acabamento Invisível Com Niacinamida e Ácido Salicílico, Cor 2.0, Capital Soleil UV-Clear Vichy 40g",
-      "price": 76.47,
-      "original_price": 109.9,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_824691-MLU77648947832_072024-O.webp",
-      "affiliate_url": "https://meli.la/2442Z1q",
-      "published_at": "2026-11-29T01:14:20.022085+00:00"
     }
   ]
 }
