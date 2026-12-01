@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T23:21:38.265130+00:00",
+  "generated_at": "2026-12-01T23:58:28.689927+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 59,
+  "total": 54,
   "offers": [
     {
       "id": "2865",
@@ -814,81 +814,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_744022-MLA117281808570_102026-O.webp",
       "affiliate_url": "https://meli.la/1zMgFzW",
       "published_at": "2026-11-29T23:58:42.819673+00:00"
-    },
-    {
-      "id": "2501",
-      "item_id": "MLB68956726",
-      "title": "Kit Facial Kokeshi Completo 3 Passos Olhos de Gueixa, Pele de Porcelana e Gota de Colágeno",
-      "price": 41.76,
-      "original_price": 80.9,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_980292-MLA115592849216_092026-O.webp",
-      "affiliate_url": "https://meli.la/1FVHxf1",
-      "published_at": "2026-11-29T23:53:21.738693+00:00"
-    },
-    {
-      "id": "2487",
-      "item_id": "MLB2604979309",
-      "title": "Cortina Rolo Blackout Quarto/sala 1,60x1,60 0% Luz",
-      "price": 139.0,
-      "original_price": 243.7,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_648438-MLB83902123140_042025-O-cortina-rolo-blackout-quartosala-160x160-0-luz.webp",
-      "affiliate_url": "https://meli.la/2uTitLV",
-      "published_at": "2026-11-29T23:43:13.587976+00:00"
-    },
-    {
-      "id": "2485",
-      "item_id": "MLB25748650",
-      "title": "Caixa de Som Philco PCX6700 Amplificada 650W Ex Bass",
-      "price": 599.0,
-      "original_price": 899.0,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_977921-MLA96972461760_112025-O.webp",
-      "affiliate_url": "https://meli.la/32ZQ8kT",
-      "published_at": "2026-11-29T23:36:27.224896+00:00"
-    },
-    {
-      "id": "2518",
-      "item_id": "MLB1951411678",
-      "title": "Mochila Feminina Minnie Menina Passeio Escolar Infantil",
-      "price": 45.22,
-      "original_price": 68.99,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_801420-MLB112330916939_052026-O-mochila-feminina-minnie-menina-passeio-escolar-infantil.webp",
-      "affiliate_url": "https://meli.la/1PFZAmr",
-      "published_at": "2026-11-29T23:28:21.342295+00:00"
-    },
-    {
-      "id": "2504",
-      "item_id": "MLB37826359",
-      "title": "Jogo De Chave Boca E Estrela Combinada 12 Pçs Aço 6 22 Mm Cromada IF-12 The Black Tools",
-      "price": 64.9,
-      "original_price": 99.9,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_706296-MLA99379227310_112025-O.webp",
-      "affiliate_url": "https://meli.la/2cg3b6W",
-      "published_at": "2026-11-29T23:23:00.216267+00:00"
     }
   ]
 }
