@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T22:46:36.444876+00:00",
+  "generated_at": "2026-12-01T23:21:38.265130+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 64,
+  "total": 59,
   "offers": [
     {
       "id": "2865",
@@ -889,81 +889,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_706296-MLA99379227310_112025-O.webp",
       "affiliate_url": "https://meli.la/2cg3b6W",
       "published_at": "2026-11-29T23:23:00.216267+00:00"
-    },
-    {
-      "id": "2520",
-      "item_id": "MLB5039179504",
-      "title": "Calça Legging Leg Zero Transparência Cintura Alta Academia",
-      "price": 29.86,
-      "original_price": 49.9,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_939486-MLB90652136179_082025-O-calca-legging-leg-zero-transparncia-cintura-alta-academia.webp",
-      "affiliate_url": "https://meli.la/167xXVc",
-      "published_at": "2026-11-29T23:17:30.414057+00:00"
-    },
-    {
-      "id": "2515",
-      "item_id": "MLB5286342618",
-      "title": "Tênis Nike Uplift Sc Masculino",
-      "price": 299.99,
-      "original_price": 499.99,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_759705-MLB110979590226_052026-O-tnis-nike-uplift-sc-masculino.webp",
-      "affiliate_url": "https://meli.la/2cAAGbG",
-      "published_at": "2026-11-29T23:09:29.710333+00:00"
-    },
-    {
-      "id": "2491",
-      "item_id": "MLB63323182",
-      "title": "Fechadura Digital De Sobrepor Fd 1000 D Intelbras Preta",
-      "price": 249.0,
-      "original_price": 359.9,
-      "discount_pct": 31,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_764625-MLA112051292545_052026-O.webp",
-      "affiliate_url": "https://meli.la/1xP4nDn",
-      "published_at": "2026-11-29T23:04:05.542428+00:00"
-    },
-    {
-      "id": "2521",
-      "item_id": "MLB1837525408",
-      "title": "Kit Com 10 Cuecas Boxer Masculina Microfibra Original",
-      "price": 75.04,
-      "original_price": 138.0,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_882952-MLB106804965837_022026-O-kit-com-10-cuecas-boxer-masculina-microfibra-original.webp",
-      "affiliate_url": "https://meli.la/28oSCY2",
-      "published_at": "2026-11-29T22:58:37.593708+00:00"
-    },
-    {
-      "id": "2486",
-      "item_id": "MLB6759087192",
-      "title": "Pisca Pisca Meteoro Dreamland 30cmx8 Led Luzes De Natal",
-      "price": 46.55,
-      "original_price": 99.0,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_876027-MLB116396900257_082026-O-pisca-pisca-meteoro-dreamland-30cmx8-led-luzes-de-natal.webp",
-      "affiliate_url": "https://meli.la/1XtngpA",
-      "published_at": "2026-11-29T22:49:44.252354+00:00"
     }
   ]
 }
