@@ -636,9 +636,12 @@ def open_whatsapp_group(browser, group_name, timeout=30):
     # Remove caracteres fora do plano BMP apenas na digitação da busca do ChromeDriver
     full_query = ''.join(ch for ch in group_name if ord(ch) <= 0xFFFF).strip() or group_name
     full_query = re.sub(r'\s+', ' ', full_query)
-    words = full_query.split()
+    clean_query = re.sub(r'^@+\s*', '', full_query).replace('_', ' ').split('(', 1)[0].strip()
+    words = clean_query.split()
     short_query = ' '.join(words[:2]) if len(words) >= 3 else ''
-    queries = [full_query] + ([short_query] if short_query and short_query != full_query else [])
+    queries = list(dict.fromkeys(
+        q for q in (full_query, clean_query, short_query) if q and len(q) >= 3
+    ))
 
     for query in queries:
         clear_search_box()
@@ -1718,12 +1721,68 @@ def _insert_text_with_emojis(browser, element, text):
             element.send_keys(Keys.SHIFT, Keys.ENTER)
 
 
+def _dismiss_whatsapp_media_overlay(browser):
+    """
+    Fecha qualquer tela de anexo/figurinha aberta no WhatsApp Web e confirma automaticamente
+    o diálogo 'Deseja descartar a seleção?' -> 'Descartar', evitando travamentos na tela.
+    """
+    from selenium.webdriver.common.action_chains import ActionChains
+    from selenium.webdriver.common.keys import Keys
+
+    try:
+        def _click_discard_if_present():
+            return browser.execute_script(
+                """
+                const dialogs = Array.from(document.querySelectorAll('[role="dialog"]'));
+                for (const dlg of dialogs) {
+                    const btns = Array.from(dlg.querySelectorAll('button, [role="button"]'));
+                    for (const btn of btns) {
+                        const txt = (btn.innerText || '').trim().toLowerCase();
+                        if (txt === 'descartar' || txt === 'discard') {
+                            btn.click();
+                            return true;
+                        }
+                    }
+                }
+                return false;
+                """
+            )
+
+        if _click_discard_if_present():
+            time.sleep(0.4)
+
+        closed_x = browser.execute_script(
+            """
+            const closeBtn = document.querySelector(
+                'button[aria-label*="Fechar" i], button[aria-label*="Close" i], span[data-icon="x"]'
+            );
+            if (closeBtn && !closeBtn.closest('#side')) {
+                (closeBtn.closest('button, [role="button"]') || closeBtn).click();
+                return true;
+            }
+            return false;
+            """
+        )
+        if closed_x:
+            time.sleep(0.4)
+            if _click_discard_if_present():
+                time.sleep(0.4)
+
+        ActionChains(browser).send_keys(Keys.ESCAPE).perform()
+        time.sleep(0.25)
+        if _click_discard_if_present():
+            time.sleep(0.4)
+    except Exception:
+        pass
+
+
 def _try_send_visual_card_in_whatsapp(browser, card_image_path, caption, required_url=''):
     """
     Envia o card visual (PNG 1080x1080 com foto do produto + selo % OFF + preço)
     com a legenda formatada via WhatsApp Web. Só envia se confirmar que a legenda
     (incluindo link do produto e convite VIP, quando houver) foi preenchida corretamente.
     """
+    from selenium.webdriver.common.action_chains import ActionChains
     from selenium.webdriver.common.by import By
     from selenium.webdriver.common.keys import Keys
     from selenium.webdriver.support.ui import WebDriverWait
@@ -1760,9 +1819,20 @@ def _try_send_visual_card_in_whatsapp(browser, card_image_path, caption, require
             return False
         time.sleep(0.7)
 
-        file_inputs = browser.find_elements(By.CSS_SELECTOR, 'input[type="file"][accept*="image"]')
+        # Seleciona ESPECIFICAMENTE o input de "Fotos e vídeos" (accept contém image E video),
+        # evitando o input de "Nova figurinha" (accept apenas image/*), que abre o editor de figurinhas sem legenda!
+        file_inputs = browser.find_elements(
+            By.CSS_SELECTOR,
+            'input[type="file"][accept*="image"][accept*="video"]',
+        )
         if not file_inputs:
-            file_inputs = browser.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
+            # Fallback: procura input cujo accept mencione image e mp4/video
+            all_inputs = browser.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
+            file_inputs = [
+                el for el in all_inputs
+                if 'image' in (el.get_attribute('accept') or '').lower()
+                and 'video' in (el.get_attribute('accept') or '').lower()
+            ]
         if not file_inputs:
             ActionChains(browser).send_keys(Keys.ESCAPE).perform()
             return False
@@ -1824,20 +1894,18 @@ def _try_send_visual_card_in_whatsapp(browser, card_image_path, caption, require
                 'Legenda do card visual não confirmou link/convite VIP (%s chars); abortando card e usando fallback.',
                 len(typed_text),
             )
-            ActionChains(browser).send_keys(Keys.ESCAPE).perform()
-            time.sleep(0.4)
+            _dismiss_whatsapp_media_overlay(browser)
             return False
 
-        send_btn.click()
-        time.sleep(1.5)
+        try:
+            send_btn.click()
+        except Exception:
+            browser.execute_script('arguments[0].click()', send_btn)
+        time.sleep(1.6)
         return True
     except Exception:
         logger.warning('Falha ao enviar card visual no WhatsApp; usando fallback de prévia.', exc_info=True)
-        try:
-            ActionChains(browser).send_keys(Keys.ESCAPE).perform()
-            time.sleep(0.3)
-        except Exception:
-            pass
+        _dismiss_whatsapp_media_overlay(browser)
         return False
 
 
@@ -1852,6 +1920,7 @@ def _publish_offer_to_group(browser, whatsapp_tab, target_group, message, affili
         )
 
     browser.switch_to.window(whatsapp_tab)
+    _dismiss_whatsapp_media_overlay(browser)
     open_whatsapp_group(browser, target_group)
     opened_group = _current_group_name(browser)
     if is_blocked_send_group(opened_group):
@@ -1886,6 +1955,7 @@ def _publish_offer_to_group(browser, whatsapp_tab, target_group, message, affili
         pass
 
     def _type_full_message():
+        _dismiss_whatsapp_media_overlay(browser)
         _clear_message_composer(browser)
         comp = _message_composer(browser)
         if not comp:
@@ -2053,14 +2123,11 @@ def select_balanced_target_groups(target_groups, store=None, max_lead=None):
             eligible = active_eligible
             eligible_names = [item['name'] if isinstance(item, dict) else item for item in eligible]
 
+    # Balanceia pela contagem TOTAL de envios bem-sucedidos de hoje (somando todas as lojas),
+    # garantindo que todos os grupos ativos recebam na mesma proporção diária (diferença máx. = max_lead).
     deliveries_qs = PublicationDelivery.objects.filter(
         target_group_name__in=eligible_names,
     )
-    if store:
-        deliveries_qs = deliveries_qs.filter(
-            Q(incoming_offer__store=store)
-            | Q(incoming_offer__isnull=True, publication__product__store=store)
-        )
 
     counts_rows = (
         deliveries_qs.filter(status=PublicationDeliveryStatus.SUCCESS)
@@ -2158,14 +2225,11 @@ def sync_vip_group_members_count(browser, whatsapp_tab):
         return None
 
     try:
+        from selenium.webdriver.common.action_chains import ActionChains
+        from selenium.webdriver.common.keys import Keys
+
         browser.switch_to.window(whatsapp_tab)
-        try:
-            ActionChains(browser).send_keys(Keys.ESCAPE).perform()
-            time.sleep(0.25)
-            ActionChains(browser).send_keys(Keys.ESCAPE).perform()
-            time.sleep(0.25)
-        except Exception:
-            pass
+        _dismiss_whatsapp_media_overlay(browser)
 
         current_header = browser.execute_script(
             """
@@ -2265,6 +2329,7 @@ def send_scheduled_vip_invite_posts(browser, whatsapp_tab):
     """
     import json
     import tempfile
+    from .group_config import get_destination_groups, get_whatsapp_groups
 
     vip_invite_link = (getattr(settings, 'AFFILIATE_BOT_VIP_INVITE_LINK', '') or '').strip()
     vip_group_name = (getattr(settings, 'AFFILIATE_BOT_VIP_GROUP_NAME', 'Garimpo de Ofertas') or '').strip()

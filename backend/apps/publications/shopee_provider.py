@@ -108,13 +108,11 @@ def _resolve_shopee_via_open_api(source_link):
     item_id = f'SHP{shop_id}_{prod_id}'
 
     query = (
-        'query($itemId: Int64) {'
-        ' productOfferV2(itemId: $itemId, limit: 1) {'
+        f'{{ productOfferV2(itemId: {int(prod_id)}, limit: 1) {{'
         '  nodes { itemId productName priceMin priceMax priceDiscountRate ratingStar imageUrl productLink offerLink }'
-        ' }'
-        '}'
+        ' } }'
     )
-    data = _call_shopee_graphql(query, {'itemId': int(prod_id)})
+    data = _call_shopee_graphql(query)
     nodes = ((data.get('productOfferV2') or {}).get('nodes')) or []
     if not nodes:
         raise AffiliateAutomationError(f'Produto Shopee {prod_id} não encontrado na Open API de Afiliados.')
