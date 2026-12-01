@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-01T14:57:53.577719+00:00",
+  "generated_at": "2026-12-01T15:40:43.363732+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 97,
+  "total": 94,
   "offers": [
+    {
+      "id": "2684",
+      "item_id": "MLB38715192",
+      "title": "Teclado Mecânico Aula F75 RGB, Sem Fio, Bluetooth, Wireless 2.4ghz, Tri-Mode. Switch Leobog",
+      "price": 357.93,
+      "original_price": 799.0,
+      "discount_pct": 55,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_843447-MLA99995615829_112025-O.webp",
+      "affiliate_url": "https://meli.la/1xaEovb",
+      "published_at": "2026-12-01T15:15:42.230621+00:00"
+    },
     {
       "id": "2656",
       "item_id": "MLB4028845341",
@@ -1399,66 +1414,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_731065-MLB121671069123_112026-O.webp",
       "affiliate_url": "https://meli.la/2A5mrmE",
       "published_at": "2026-11-29T15:47:35.766051+00:00"
-    },
-    {
-      "id": "2392",
-      "item_id": "MLB4096917772",
-      "title": "Short Masculino Bermuda Praia 2 Bolsos Zíper Secagem Rápida",
-      "price": 29.7,
-      "original_price": 44.99,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_913708-MLB79953362788_102024-O-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida.webp",
-      "affiliate_url": "https://meli.la/2Mhiemg",
-      "published_at": "2026-11-29T15:36:26.395877+00:00"
-    },
-    {
-      "id": "2390",
-      "item_id": "MLB28618095",
-      "title": "Relógio Smartwatch Qcy Watch Gs S6 Bluetooth Ipx8 Cor Preto",
-      "price": 193.03,
-      "original_price": 302.0,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_762395-MLA99815790929_112025-O.webp",
-      "affiliate_url": "https://meli.la/1A5QNFx",
-      "published_at": "2026-11-29T15:31:05.242098+00:00"
-    },
-    {
-      "id": "2391",
-      "item_id": "MLB46301720",
-      "title": "Luminária de Emergência Bloco LED 5w 1200 lm Bivolt com Autonomia de 4h 6500k Branco Frio Para Parede e Teto Cod: ALUT000802 Alut by Avant",
-      "price": 41.56,
-      "original_price": 107.0,
-      "discount_pct": 61,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_677649-MLA114592181373_072026-O.webp",
-      "affiliate_url": "https://meli.la/1o18CgR",
-      "published_at": "2026-11-29T15:25:47.062020+00:00"
-    },
-    {
-      "id": "2383",
-      "item_id": "MLB4582996670",
-      "title": "4 Camisetas Masculina Dry Fit Premium Camisa Academia Kit",
-      "price": 56.9,
-      "original_price": 131.45,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_663616-MLB79052309007_092024-O-4-camisetas-masculina-dry-fit-premium-camisa-academia-kit.webp",
-      "affiliate_url": "https://meli.la/14RM7vZ",
-      "published_at": "2026-11-29T15:05:30.182045+00:00"
     }
   ]
 }
