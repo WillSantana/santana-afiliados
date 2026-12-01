@@ -272,7 +272,34 @@ class Command(BaseCommand):
                 300,
                 int(getattr(settings, 'AFFILIATE_BOT_CLICKS_SYNC_INTERVAL_SECONDS', 1800)),
             )
+            source_fail_counts = {}
+            source_paused_until = {}
+            source_pause_seconds = 1800
+            from selenium.common.exceptions import InvalidSessionIdException, NoSuchWindowException, WebDriverException
             while True:
+                try:
+                    # Verifica rapidamente se a sessão do Chrome/WhatsApp ainda está viva
+                    _ = browser.window_handles
+                except (InvalidSessionIdException, NoSuchWindowException, WebDriverException):
+                    self.stdout.write(
+                        self.style.WARNING(
+                            'Sessão do Chrome/WhatsApp desconectada; tentando reconectar em 20s...'
+                        )
+                    )
+                    try:
+                        disconnect_automation_browser(browser)
+                    except Exception:
+                        pass
+                    time.sleep(20)
+                    try:
+                        browser = open_automation_browser()
+                        whatsapp_tab = browser.current_window_handle
+                        self.stdout.write(self.style.SUCCESS('Reconectado ao Chrome dedicado (9222).'))
+                    except Exception as rec_exc:
+                        self.stdout.write(
+                            self.style.WARNING(f'Ainda aguardando Chrome (9222): {rec_exc}')
+                        )
+                    continue
                 # Sincroniza cliques oficiais periodicamente (a cada 30 min por padrão)
                 if not options['once'] and (time.monotonic() - last_clicks_sync_ts) >= clicks_sync_interval:
                     try:
@@ -409,6 +436,9 @@ class Command(BaseCommand):
                         self.stdout.write(result)
                         processed += 1
                         pending.refresh_from_db()
+                        if pending.status == IncomingOfferStatus.PREPARED and options['send']:
+                            # Oferta adiada aguardando janela/cooldown dos grupos; sai do loop interno até o próximo ciclo
+                            break
                         if pending.status in (
                             IncomingOfferStatus.FAILED,
                             IncomingOfferStatus.UNCERTAIN,
@@ -425,13 +455,20 @@ class Command(BaseCommand):
 
                 # --- 2. Varrer os grupos para identificar novas ofertas ---
                 if not skip_rescan:
+                    now_mono = time.monotonic()
                     for source_group in current_sources:
-                        browser.switch_to.window(whatsapp_tab)
+                        if now_mono < source_paused_until.get(source_group, 0):
+                            continue
+                        try:
+                            browser.switch_to.window(whatsapp_tab)
+                        except (InvalidSessionIdException, NoSuchWindowException, WebDriverException):
+                            break
                         try:
                             if source_group not in seen_links_by_group:
                                 initial_offers = read_group_offers(browser, source_group)
                                 record_startup_baseline(initial_offers, source_group)
                                 seen_links_by_group[source_group] = set(initial_offers)
+                                source_fail_counts[source_group] = 0
                                 self.stdout.write(
                                     self.style.WARNING(
                                         f'Nova origem “{source_group}”; links atuais registrados como histórico.'
@@ -440,6 +477,7 @@ class Command(BaseCommand):
                                 continue
 
                             offers = read_group_offers(browser, source_group)
+                            source_fail_counts[source_group] = 0
                             seen_links = seen_links_by_group[source_group]
                             unseen_offers = {
                                 link: coupon
@@ -452,12 +490,25 @@ class Command(BaseCommand):
                                 self.stdout.write(
                                     f'Novo link registrado em “{source_group}”: {offer.source_link}'
                                 )
+                        except (InvalidSessionIdException, NoSuchWindowException):
+                            break
                         except Exception as exc:
-                            self.stdout.write(
-                                self.style.WARNING(
-                                    f'Aviso ao verificar "{source_group}": {exc}. Continuando...'
+                            fails = source_fail_counts.get(source_group, 0) + 1
+                            source_fail_counts[source_group] = fails
+                            if fails >= 3:
+                                source_paused_until[source_group] = time.monotonic() + source_pause_seconds
+                                source_fail_counts[source_group] = 0
+                                self.stdout.write(
+                                    self.style.WARNING(
+                                        f'Origem "{source_group}" pausada por 30 min após 3 falhas seguidas ao abrir ({exc}).'
+                                    )
                                 )
-                            )
+                            else:
+                                self.stdout.write(
+                                    self.style.WARNING(
+                                        f'Aviso ao verificar "{source_group}": {exc}. Continuando...'
+                                    )
+                                )
 
                 time.sleep(poll_interval)
         except AffiliateAutomationError as exc:

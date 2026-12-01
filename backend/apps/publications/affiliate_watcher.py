@@ -1022,6 +1022,7 @@ def resolve_product_page(browser, url, expected_text=''):
             """) or []
             links = []
             featured_links = []
+            fallback_links = []
             for anchor in anchors:
                 label = ' '.join((anchor.get('label') or '').split()).casefold()
                 raw_href = (anchor.get('href') or '').strip()
@@ -1035,21 +1036,24 @@ def resolve_product_page(browser, url, expected_text=''):
                 product_url = urlunsplit((parts.scheme, parts.netloc, parts.path, '', ''))
                 if not ProductOffer.is_valid_listing_permalink(product_url, item_id):
                     continue
-                if 'ir para produto' in label or 'ir para o produto' in label:
+                if any(cta in label for cta in ('ir para produto', 'ir para o produto', 'ver produto', 'ver oferta', 'comprar')):
                     links.append(product_url)
                 elif 'card-featured' in raw_href:
                     featured_links.append(product_url)
-            return list(dict.fromkeys(links or featured_links))
+                else:
+                    fallback_links.append(product_url)
+            ordered = list(dict.fromkeys(links or featured_links or fallback_links[:3]))
+            return ordered
 
         try:
-            links = WebDriverWait(browser, 30, poll_frequency=0.5).until(
+            links = WebDriverWait(browser, 22, poll_frequency=0.5).until(
                 lambda driver: primary_offer_links(driver) or False
             )
         except TimeoutException:
             links = []
         if not links:
-            raise AffiliateAutomationError(
-                'A página social não mostrou o botão “Ir para produto” da oferta principal.'
+            raise OfferUnavailableSkip(
+                'Página social do Mercado Livre sem oferta principal ativa (encerrada ou lista genérica).'
             )
         if not expected_text.strip():
             raise AffiliateAutomationError(
@@ -1668,6 +1672,10 @@ def _send_button(browser):
 
 class OfferDeferredForNextWindow(Exception):
     """Indica que a oferta foi preparada mas aguarda a próxima janela/cooldown dos grupos."""
+
+
+class OfferUnavailableSkip(Exception):
+    """Indica que a página de origem não possui oferta ativa/válida e deve ser marcada como SKIPPED."""
 
 
 def _insert_text_with_emojis(browser, element, text):
@@ -2432,6 +2440,11 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                 deliveries_result.append({'group': group_name, 'success': True})
                 batch_success += 1
                 _ADMIN_ONLY_SKIP_UNTIL.pop(group_name, None)
+                if is_vip_group:
+                    try:
+                        sync_vip_group_members_count(browser, whatsapp_tab)
+                    except Exception:
+                        pass
                 time.sleep(random.uniform(3.0, 7.5))
             except GroupAdminOnlySkip as skip_exc:
                 cooldown_sec = max(
@@ -2933,6 +2946,12 @@ def process_offer(inbox, browser, whatsapp_tab, affiliate_tab, target_groups, pu
         except Exception:
             logger.warning('Falha ao atualizar ofertas.json da vitrine após publicação.', exc_info=True)
         return f'Oferta publicada: {title} ({publish_result})'
+    except OfferUnavailableSkip as skip_exc:
+        inbox.status = IncomingOfferStatus.SKIPPED
+        inbox.error_message = str(skip_exc)[:1000]
+        inbox.processed_at = timezone.now()
+        inbox.save(update_fields=['status', 'error_message', 'processed_at', 'updated_at'])
+        return f'Oferta ignorada: {skip_exc}'
     except Exception as exc:
         logger.exception('Falha ao processar oferta recebida %s.', inbox.source_link)
         inbox.status = (

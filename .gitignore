@@ -36,6 +36,8 @@ staticfiles/
 node_modules/
 frontend/dist/
 frontend/.next/
+vitrine/dist/
+vitrine/.vite/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
