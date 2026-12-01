@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T14:49:13.174484+00:00",
+  "generated_at": "2026-12-01T14:57:53.577719+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 98,
+  "total": 97,
   "offers": [
     {
       "id": "2656",
@@ -1459,21 +1459,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_663616-MLB79052309007_092024-O-4-camisetas-masculina-dry-fit-premium-camisa-academia-kit.webp",
       "affiliate_url": "https://meli.la/14RM7vZ",
       "published_at": "2026-11-29T15:05:30.182045+00:00"
-    },
-    {
-      "id": "2380",
-      "item_id": "MLB81561218",
-      "title": "Kit 2 Rádios Comunicadores WalkieTalkie BF-777S Alta Performance UHF 16 Canais Longo Alcance com Fones de Ouvido, Baterias Recarregáveis e Carregadores para Segurança, Eventos, Obras Sígux",
-      "price": 111.87,
-      "original_price": 199.0,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_867795-MLA119167492610_112026-O.webp",
-      "affiliate_url": "https://meli.la/12VVTJx",
-      "published_at": "2026-11-29T14:54:40.311107+00:00"
     }
   ]
 }
