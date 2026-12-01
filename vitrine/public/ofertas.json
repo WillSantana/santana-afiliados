@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T18:59:02.097149+00:00",
+  "generated_at": "2026-12-01T19:20:21.993976+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 81,
+  "total": 78,
   "offers": [
     {
       "id": "2865",
@@ -1174,51 +1174,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_892933-MLA109381501354_042026-O.webp",
       "affiliate_url": "https://meli.la/1tHyPob",
       "published_at": "2026-11-29T19:24:48.155392+00:00"
-    },
-    {
-      "id": "2460",
-      "item_id": "MLB4049279695",
-      "title": "Tênis Kappa Park 2.0 Original Unissex Caminhada Academia",
-      "price": 89.99,
-      "original_price": 169.99,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_957035-MLB116464211603_082026-O-tnis-kappa-park-20-original-unissex-caminhada-academia.webp",
-      "affiliate_url": "https://meli.la/34eCp1R",
-      "published_at": "2026-11-29T19:19:27.880174+00:00"
-    },
-    {
-      "id": "2456",
-      "item_id": "MLB66789516",
-      "title": "Fogão 4 Bocas Atlas Coliseum Plus com Mesa de Inox Manual Branco",
-      "price": 599.0,
-      "original_price": 825.0,
-      "discount_pct": 27,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_881193-MLA108945015979_032026-O.webp",
-      "affiliate_url": "https://meli.la/2mcfREL",
-      "published_at": "2026-11-29T19:10:14.561879+00:00"
-    },
-    {
-      "id": "2453",
-      "item_id": "MLB5605533776",
-      "title": "Piercing Titânio Mini Florzinha Australiano Labret Push Pin",
-      "price": 31.35,
-      "original_price": 59.9,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_688393-MLB112258705826_062026-O-piercing-titnio-mini-florzinha-australiano-labret-push-pin.webp",
-      "affiliate_url": "https://meli.la/1YZEAyj",
-      "published_at": "2026-11-29T19:00:56.958795+00:00"
     }
   ]
 }
