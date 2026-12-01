@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-01T18:30:57.460694+00:00",
+  "generated_at": "2026-12-01T18:59:02.097149+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 84,
+  "total": 81,
   "offers": [
+    {
+      "id": "2865",
+      "item_id": "SHP787840001_58270705886",
+      "title": "Kit 2 Casinhas de Natal com Luz LED e Vela Inclusa 10 cm e 7 cm Enfeite de Mesa Aparador Vila Natalina",
+      "price": 44.73,
+      "original_price": 63.9,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-820lp-mueavqsjhwxtb1",
+      "affiliate_url": "https://s.shopee.com.br/gS5BzcBRP",
+      "published_at": "2026-12-01T18:44:31.230846+00:00"
+    },
     {
       "id": "2864",
       "item_id": "SHP1604777165_55655017179",
@@ -1204,66 +1219,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_688393-MLB112258705826_062026-O-piercing-titnio-mini-florzinha-australiano-labret-push-pin.webp",
       "affiliate_url": "https://meli.la/1YZEAyj",
       "published_at": "2026-11-29T19:00:56.958795+00:00"
-    },
-    {
-      "id": "2442",
-      "item_id": "MLB22607777",
-      "title": "Sanduicheira e Grill Mondial Master Grill S-20 Inox 750W",
-      "price": 108.44,
-      "original_price": 154.9,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_684525-MLU72639791707_112023-O.webp",
-      "affiliate_url": "https://meli.la/1H2vHo7",
-      "published_at": "2026-11-29T18:50:37.383051+00:00"
-    },
-    {
-      "id": "2446",
-      "item_id": "MLB62476916",
-      "title": "Enssu Aparador De Pelos Corporais Para Homens Cor Preto",
-      "price": 138.0,
-      "original_price": 258.0,
-      "discount_pct": 47,
-      "coupon": "MAISDESCONTO",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_812878-MLA110327338990_052026-O.webp",
-      "affiliate_url": "https://meli.la/1eC3pc7",
-      "published_at": "2026-11-29T18:44:38.105960+00:00"
-    },
-    {
-      "id": "2451",
-      "item_id": "MLB19731776",
-      "title": "Robô aspirador Robot W90 varre aspira e passa pano 30w Wap cor preto",
-      "price": 324.67,
-      "original_price": 514.14,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_748103-MLA99906601653_112025-O.webp",
-      "affiliate_url": "https://meli.la/2gHebyN",
-      "published_at": "2026-11-29T18:39:18.659815+00:00"
-    },
-    {
-      "id": "2450",
-      "item_id": "MLB4112006280",
-      "title": "Vestido Curto Lastex Alcinha Regulável Moda Verão Soltinho",
-      "price": 38.95,
-      "original_price": 78.0,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_857956-MLB111355899046_052026-O-vestido-curto-lastex-alcinha-regulavel-moda-vero-soltinho.webp",
-      "affiliate_url": "https://meli.la/2tSJrqw",
-      "published_at": "2026-11-29T18:33:59.444074+00:00"
     }
   ]
 }
