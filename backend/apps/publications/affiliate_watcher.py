@@ -410,7 +410,9 @@ def _normalize_group_name(name):
         ch for ch in unicodedata.normalize('NFKD', cleaned)
         if not unicodedata.combining(ch)
     )
-    # Normaliza espaços em torno de símbolos (&, -, /, |) — ex.: "Vendas&rolos" == "Vendas & Rolos"
+    # Normaliza espaços em torno de símbolos (&, -, /, |, _) e remove @ inicial
+    cleaned = cleaned.replace('_', ' ')
+    cleaned = re.sub(r'^@+\s*', '', cleaned)
     cleaned = re.sub(r'\s*([&/\-|])\s*', r' \1 ', cleaned)
     cleaned = re.sub(r'\s+', ' ', cleaned).strip().lower()
     return cleaned
@@ -2229,6 +2231,114 @@ def sync_vip_group_members_count(browser, whatsapp_tab):
     except Exception:
         logger.warning('Não foi possível ler o número de membros do grupo VIP.', exc_info=True)
         return None
+
+
+def build_vip_invite_post_message(invite_link, is_vip_group=False):
+    """
+    Copy do post promocional de convite para o grupo VIP (com imagem vip_invite_banner.jpg).
+    """
+    if is_vip_group:
+        return (
+            '*CONVIDE UM AMIGO PARA APROVEITAR AS PROMOÇÕES COM VOCÊ!*\n\n'
+            'Compartilhe essa oportunidade com um amigo para que ele também possa aproveitar '
+            'todas as ofertas, cupons e descontos incríveis que vão rolar no Mercado Livre, '
+            'na Shopee e na Amazon! 🛍️🔥\n\n'
+            'É só encaminhar essa mensagem junto com o link do nosso grupo!\n\n'
+            f'👇 *LINK DO GRUPO:*\n{invite_link}\n\n'
+            '💛 Chame seu amigo e aproveitem juntos todas as oportunidades!'
+        )
+    return (
+        '🔥 *PARTICIPE DO NOSSO GRUPO DE PROMOÇÕES TODOS OS DIAS!*\n\n'
+        'Aproveite todas as ofertas verificadas, cupons e descontos incríveis do '
+        '*Mercado Livre, Shopee e Amazon* — sem spam e sem chat travado! 🛍️\n\n'
+        f'👇 *LINK DO GRUPO:*\n{invite_link}\n\n'
+        '💛 Entre agora e chame seu amigo para aproveitar junto todas as oportunidades!'
+    )
+
+
+def send_scheduled_vip_invite_posts(browser, whatsapp_tab):
+    """
+    Envia o post com imagem promocional (backend/assets/vip_invite_banner.jpg) convidando
+    para o grupo VIP nos 3 turnos de pico (manhã, almoço e noite = 1x por turno por grupo aberto),
+    e 1x por semana (sexta/domingo à noite) dentro do próprio grupo VIP.
+    Usa arquivo de estado em temp para nunca duplicar envios no mesmo turno.
+    """
+    import json
+    import tempfile
+
+    vip_invite_link = (getattr(settings, 'AFFILIATE_BOT_VIP_INVITE_LINK', '') or '').strip()
+    vip_group_name = (getattr(settings, 'AFFILIATE_BOT_VIP_GROUP_NAME', 'Garimpo de Ofertas') or '').strip()
+    if not vip_invite_link:
+        return 0
+
+    banner_path = Path(settings.BASE_DIR) / 'assets' / 'vip_invite_banner.jpg'
+    if not banner_path.exists():
+        return 0
+
+    active_win = get_active_vip_peak_window(10)
+    if not active_win:
+        return 0
+    win_start, win_end, _ = active_win
+    today_str = timezone.localdate().isoformat()
+    win_key = f'{today_str}|{win_start.strftime("%H:%M")}-{win_end.strftime("%H:%M")}'
+
+    state_file = Path(tempfile.gettempdir()) / 'santana_vip_invite_banner_state.json'
+    try:
+        state = json.loads(state_file.read_text(encoding='utf-8')) if state_file.exists() else {}
+    except Exception:
+        state = {}
+
+    # Mantém apenas registros dos últimos 7 dias
+    sent_keys = set(state.get('sent_keys') or [])
+    configured_groups = get_whatsapp_groups()
+    dest_groups = get_destination_groups(configured_groups)
+    local_now = timezone.localtime(timezone.now())
+    is_vip_invite_day = local_now.weekday() in (4, 6) and local_now.hour >= 19  # sexta ou domingo à noite
+
+    sent_now = 0
+    for item in dest_groups:
+        group_name = item['name'] if isinstance(item, dict) else item
+        if is_blocked_send_group(group_name):
+            continue
+        is_vip = _is_group_match(group_name, vip_group_name) if vip_group_name else False
+        if is_vip and not is_vip_invite_day:
+            continue
+
+        dedup_key = f'{win_key}|{group_name}'
+        if dedup_key in sent_keys:
+            continue
+
+        # Respeita grupos trancados em memória
+        if time.monotonic() < _ADMIN_ONLY_SKIP_UNTIL.get(group_name, 0):
+            continue
+
+        caption = build_vip_invite_post_message(vip_invite_link, is_vip_group=is_vip)
+        try:
+            _publish_offer_to_group(
+                browser,
+                whatsapp_tab,
+                group_name,
+                caption,
+                vip_invite_link,
+                card_image_path=str(banner_path),
+            )
+            sent_keys.add(dedup_key)
+            sent_now += 1
+            logger.info('Post de convite VIP com banner enviado para “%s” (%s).', group_name, win_key)
+            time.sleep(random.uniform(3.0, 6.5))
+        except GroupAdminOnlySkip:
+            _ADMIN_ONLY_SKIP_UNTIL[group_name] = time.monotonic() + 3600
+        except Exception:
+            logger.warning('Não foi possível enviar post de convite VIP para “%s”.', group_name, exc_info=True)
+
+    if sent_now > 0:
+        # Limita tamanho do arquivo de estado aos últimos 400 registros
+        state['sent_keys'] = sorted(sent_keys)[-400:]
+        try:
+            state_file.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding='utf-8')
+        except Exception:
+            pass
+    return sent_now
 
 
 def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, affiliate_url, inbox=None, publication=None):

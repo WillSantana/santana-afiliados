@@ -330,6 +330,24 @@ class Command(BaseCommand):
                         self.stdout.write(
                             self.style.WARNING(f'Aviso ao sincronizar cliques oficiais: {exc}')
                         )
+
+                # Disparo agendado do banner promocional de convite para o grupo VIP (1x por turno)
+                if options['send'] and not options['once']:
+                    try:
+                        from apps.publications.affiliate_watcher import send_scheduled_vip_invite_posts
+                        sent_invites = send_scheduled_vip_invite_posts(browser, whatsapp_tab)
+                        if sent_invites:
+                            self.stdout.write(
+                                self.style.SUCCESS(
+                                    f'Banner de convite VIP enviado para {sent_invites} grupo(s) neste turno.'
+                                )
+                            )
+                    except (InvalidSessionIdException, NoSuchWindowException, WebDriverException):
+                        continue
+                    except Exception as inv_exc:
+                        self.stdout.write(
+                            self.style.WARNING(f'Aviso no disparo do banner de convite VIP: {inv_exc}')
+                        )
                 if all_groups_mode:
                     current_sources = source_groups
                 else:

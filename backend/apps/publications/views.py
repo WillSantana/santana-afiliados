@@ -213,8 +213,7 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 'last_sent_at': row['last_sent_at'].isoformat() if row['last_sent_at'] else None,
             }
             for row in group_stats_rows
-            if row['target_group_name']
-            and (row['target_group_name'] in dest_group_set or row['total_success'] > 0)
+            if row['target_group_name'] and row['target_group_name'] in dest_group_set
         }
         for dest_name in dest_groups:
             stats_by_name.setdefault(
