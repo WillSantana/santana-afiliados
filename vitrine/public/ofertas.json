@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T14:17:49.888865+00:00",
+  "generated_at": "2026-12-01T14:49:13.174484+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 104,
+  "total": 98,
   "offers": [
     {
       "id": "2656",
@@ -1474,96 +1474,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_867795-MLA119167492610_112026-O.webp",
       "affiliate_url": "https://meli.la/12VVTJx",
       "published_at": "2026-11-29T14:54:40.311107+00:00"
-    },
-    {
-      "id": "2376",
-      "item_id": "MLB5536937206",
-      "title": "Bermuda 2 Em 1 Short Duplo Masculino Academia Corrida Treino",
-      "price": 29.99,
-      "original_price": 49.9,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_857081-MLB115216942507_072026-O-bermuda-2-em-1-short-duplo-masculino-academia-corrida-treino.webp",
-      "affiliate_url": "https://meli.la/29VNPPg",
-      "published_at": "2026-11-29T14:48:44.953741+00:00"
-    },
-    {
-      "id": "2378",
-      "item_id": "MLB69336408",
-      "title": "Rodo Mágico Limpa Vidro Dupla Face Com Esfregão Cabo Extensor",
-      "price": 26.94,
-      "original_price": 49.9,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_765423-MLA111398432261_052026-O.webp",
-      "affiliate_url": "https://meli.la/27aSKEm",
-      "published_at": "2026-11-29T14:43:21.038945+00:00"
-    },
-    {
-      "id": "2373",
-      "item_id": "MLB60968045",
-      "title": "Principia Kit Essencial Gl-03 + Ch + Vc + Ps-01",
-      "price": 117.99,
-      "original_price": 211.0,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_792011-MLA96077651979_102025-O.webp",
-      "affiliate_url": "https://meli.la/1xvTsxC",
-      "published_at": "2026-11-29T14:33:59.285352+00:00"
-    },
-    {
-      "id": "2372",
-      "item_id": "MLB75345456",
-      "title": "Case Para HD Externo USB 3.0 Para HD/SSD SATA 2,5\" Adaptador Gaveta Portátil Alta Velocidade Para Notebook PCs Consoles Transparente",
-      "price": 27.59,
-      "original_price": 53.9,
-      "discount_pct": 49,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_904681-MLA114375889925_072026-O.webp",
-      "affiliate_url": "https://meli.la/1L9K5cf",
-      "published_at": "2026-11-29T14:28:42.360612+00:00"
-    },
-    {
-      "id": "2371",
-      "item_id": "MLB2700228785",
-      "title": "Cortina Blackout Em Tecido 6,00x2,80 Corta Luz Avelã",
-      "price": 156.23,
-      "original_price": 239.99,
-      "discount_pct": 35,
-      "coupon": "ACHADOINCRIVEL",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_786744-MLB80221805750_112024-O-cortina-blackout-em-tecido-600x280-corta-luz-avel.webp",
-      "affiliate_url": "https://meli.la/2z71wFc",
-      "published_at": "2026-11-29T14:23:23.192362+00:00"
-    },
-    {
-      "id": "2375",
-      "item_id": "MLB80508624",
-      "title": "Jogo de Panelas Antiaderente 7 Camadas 10 Peças Kit Cozinha Casa Nova com Tampas de Vidro, Caçarolas, Frigideiras Fundas, Fervedor Leiteira e Utensílios Conjunto Compacto Dia a Dia Preto e Bege",
-      "price": 165.21,
-      "original_price": 264.9,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_846694-MLA120225355865_102026-O.webp",
-      "affiliate_url": "https://meli.la/1EyEgxL",
-      "published_at": "2026-11-29T14:18:03.716187+00:00"
     }
   ]
 }
