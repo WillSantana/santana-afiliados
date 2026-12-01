@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T19:20:21.993976+00:00",
+  "generated_at": "2026-12-01T19:56:05.573611+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 78,
+  "total": 73,
   "offers": [
     {
       "id": "2865",
@@ -1099,81 +1099,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_785193-MLB119325213892_112026-O.webp",
       "affiliate_url": "https://meli.la/1SUKYZC",
       "published_at": "2026-11-29T20:00:37.899289+00:00"
-    },
-    {
-      "id": "2470",
-      "item_id": "MLB49256662",
-      "title": "Teclado Musical AZ Keys Sense KS61BT com 61 Teclas Sensíveis, Bluetooth e MIDI USB",
-      "price": 539.0,
-      "original_price": 937.77,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_804918-MLA99469257548_112025-O.webp",
-      "affiliate_url": "https://meli.la/2Q7XRDf",
-      "published_at": "2026-11-29T19:55:18.761004+00:00"
-    },
-    {
-      "id": "2468",
-      "item_id": "MLB26643506",
-      "title": "Whey Protein Concentrado 100% 900g Refil Dark Lab Sabor Cookies",
-      "price": 139.43,
-      "original_price": 499.9,
-      "discount_pct": 72,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_888864-MLA119411382194_112026-O.webp",
-      "affiliate_url": "https://meli.la/2diFfFj",
-      "published_at": "2026-11-29T19:46:14.517198+00:00"
-    },
-    {
-      "id": "2466",
-      "item_id": "MLB66425728",
-      "title": "Lanterna Tática LED Recarregável USB Com Zoom Para Camping e Pesca VBS BRASIL",
-      "price": 27.89,
-      "original_price": 58.17,
-      "discount_pct": 52,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_653589-MLA116506950308_092026-O.webp",
-      "affiliate_url": "https://meli.la/2kwj95M",
-      "published_at": "2026-11-29T19:40:53.754290+00:00"
-    },
-    {
-      "id": "2465",
-      "item_id": "MLB5226291572",
-      "title": "Olevs Relógio Masculino Original Aço À Prova D'água 2892",
-      "price": 132.99,
-      "original_price": 283.0,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_807917-MLB81483674753_122024-O-olevs-relogio-masculino-original-aco-prova-dagua-2892.webp",
-      "affiliate_url": "https://meli.la/1Kv5VWm",
-      "published_at": "2026-11-29T19:35:33.166747+00:00"
-    },
-    {
-      "id": "2461",
-      "item_id": "MLB67742137",
-      "title": "Kit Balcão de Cozinha Multimóveis Veneza para Pia e Cooktop 190 cm Preto e Dourado",
-      "price": 617.49,
-      "original_price": 888.88,
-      "discount_pct": 31,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_892933-MLA109381501354_042026-O.webp",
-      "affiliate_url": "https://meli.la/1tHyPob",
-      "published_at": "2026-11-29T19:24:48.155392+00:00"
     }
   ]
 }
