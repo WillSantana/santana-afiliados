@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T13:46:28.322722+00:00",
+  "generated_at": "2026-12-01T14:17:49.888865+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 108,
+  "total": 104,
   "offers": [
     {
       "id": "2656",
@@ -1564,66 +1564,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_846694-MLA120225355865_102026-O.webp",
       "affiliate_url": "https://meli.la/1EyEgxL",
       "published_at": "2026-11-29T14:18:03.716187+00:00"
-    },
-    {
-      "id": "2370",
-      "item_id": "MLB34801962",
-      "title": "Impressora Multifuncional HP Smart Tank 584 - Preta",
-      "price": 538.53,
-      "original_price": 1363.49,
-      "discount_pct": 61,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_614260-MLA120174945612_112026-O.webp",
-      "affiliate_url": "https://meli.la/2Q2D26E",
-      "published_at": "2026-11-29T14:12:45.450390+00:00"
-    },
-    {
-      "id": "2366",
-      "item_id": "MLB30144703",
-      "title": "Parafusadeira Furadeira De Impacto The Black Tools Profissional TB-21PX 2 Baterias Com Maleta 60Hz Amarelo",
-      "price": 139.9,
-      "original_price": 259.9,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_981459-MLA117136184907_092026-O.webp",
-      "affiliate_url": "https://meli.la/2BNqon2",
-      "published_at": "2026-11-29T14:03:23.112760+00:00"
-    },
-    {
-      "id": "2369",
-      "item_id": "MLB19140416",
-      "title": "Whey Isolate Protein Fuse 1,8kg Chocolate Dark Lab",
-      "price": 165.53,
-      "original_price": 699.9,
-      "discount_pct": 76,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_959030-MLA99595836842_122025-O.webp",
-      "affiliate_url": "https://meli.la/1Ka7r8n",
-      "published_at": "2026-11-29T13:58:04.048789+00:00"
-    },
-    {
-      "id": "2364",
-      "item_id": "MLB57293665",
-      "title": "Basike Câmera Fotográfica Digital Portátil 4k Uhd 64mp, Zoom 18x, 64mp Câmeras Duplas Frontal E Traseira Com Flash, Foco Automático E Função Webcam, Cartão Sd 32gb, Para Infantil,iniciantes,vlog Preto",
-      "price": 279.99,
-      "original_price": 451.6,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_776441-MLA117231441035_092026-O.webp",
-      "affiliate_url": "https://meli.la/2dQCPDT",
-      "published_at": "2026-11-29T13:49:18.112897+00:00"
     }
   ]
 }
