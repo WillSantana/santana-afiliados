@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-01T00:29:42.350085+00:00",
+  "generated_at": "2026-12-01T00:30:13.760541+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 119,
+  "total": 120,
   "offers": [
+    {
+      "id": "2668",
+      "item_id": "AMZNB0BRL93TYM",
+      "title": "Philips Walita Preta Fritadeira Airfryer Essential XL Digital, 6.2L de capacidade, Garantia internacional de dois anos, 110V, 2000W (RI9270/90), Preto",
+      "price": 339.14,
+      "original_price": 549.9,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51uHfR6Q3tL._AC_SL1000_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0BRL93TYM?tag=willjsantana-20",
+      "published_at": "2026-12-01T00:30:13.734993+00:00"
+    },
     {
       "id": "2656",
       "item_id": "MLB4028845341",
