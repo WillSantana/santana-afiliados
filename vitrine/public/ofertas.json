@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T20:28:44.756341+00:00",
+  "generated_at": "2026-12-01T20:59:54.628140+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 68,
+  "total": 65,
   "offers": [
     {
       "id": "2865",
@@ -979,51 +979,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_660681-MLA114422693250_082026-O.webp",
       "affiliate_url": "https://meli.la/1EcEHqg",
       "published_at": "2026-11-29T22:38:08.068042+00:00"
-    },
-    {
-      "id": "2482",
-      "item_id": "MLB65442354",
-      "title": "3 Body Splash Very Sexy Delight Roses Barbour's Beauty",
-      "price": 99.9,
-      "original_price": 184.9,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_927784-MLA115526162361_082026-O.webp",
-      "affiliate_url": "https://meli.la/2MaXcm8",
-      "published_at": "2026-11-29T20:48:05.811140+00:00"
-    },
-    {
-      "id": "2484",
-      "item_id": "MLB81505279",
-      "title": "aweshine Kit 2 Luzes De Natal Solares 22m Decoração Externa Festiva Pisca Pisca Led Fio De Fada Cordão Jardim Festas Branco Quente",
-      "price": 45.12,
-      "original_price": 109.0,
-      "discount_pct": 59,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_606413-MLA120800207455_112026-O.webp",
-      "affiliate_url": "https://meli.la/1mXiqaT",
-      "published_at": "2026-11-29T20:41:41.135416+00:00"
-    },
-    {
-      "id": "2480",
-      "item_id": "MLB24384528",
-      "title": "Vaso Sanitário Monobloco Caixa Acoplada Preto Privada Tubrax",
-      "price": 805.97,
-      "original_price": 1229.9,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_991636-MLA120493848073_102026-O.webp",
-      "affiliate_url": "https://meli.la/1CVprBa",
-      "published_at": "2026-11-29T20:31:38.864379+00:00"
     }
   ]
 }
