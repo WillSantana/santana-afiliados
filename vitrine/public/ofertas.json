@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T19:56:05.573611+00:00",
+  "generated_at": "2026-12-01T20:28:44.756341+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 73,
+  "total": 68,
   "offers": [
     {
       "id": "2865",
@@ -1024,81 +1024,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_991636-MLA120493848073_102026-O.webp",
       "affiliate_url": "https://meli.la/1CVprBa",
       "published_at": "2026-11-29T20:31:38.864379+00:00"
-    },
-    {
-      "id": "2477",
-      "item_id": "MLB65369406",
-      "title": "Kit 3 Bodys Bebê Liso Manga Curta 100% Algodão Menina Menino Cor Azul-marinho Azul-claro E Branco Tamanho G",
-      "price": 36.19,
-      "original_price": 49.0,
-      "discount_pct": 26,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_960611-MLA106760006275_022026-O.webp",
-      "affiliate_url": "https://meli.la/2KnwS7a",
-      "published_at": "2026-11-29T20:26:17.831326+00:00"
-    },
-    {
-      "id": "2476",
-      "item_id": "MLB79372972",
-      "title": "Árvore De Natal 1.80 Metros 627 Galhos Grande Cheia Pinheiro Verde Escuro Luxo Realista Tradicional 180cm Bargas",
-      "price": 139.99,
-      "original_price": 241.9,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_648997-MLB120591746256_112026-O.webp",
-      "affiliate_url": "https://meli.la/1xuXX82",
-      "published_at": "2026-11-29T20:20:58.454811+00:00"
-    },
-    {
-      "id": "2475",
-      "item_id": "MLB39459770",
-      "title": "Termogênico Therma Burn 210mg De Cafeína 120 Caps Dark Lab Sabor Sem sabor",
-      "price": 33.15,
-      "original_price": 69.3,
-      "discount_pct": 52,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_775206-MLA99638334974_122025-O.webp",
-      "affiliate_url": "https://meli.la/1B2ckAN",
-      "published_at": "2026-11-29T20:15:30.167715+00:00"
-    },
-    {
-      "id": "2471",
-      "item_id": "MLB40535137",
-      "title": "Forno Elétrico Britânia 44L Preto Dupla Resistência 1500W BFE44P 127V",
-      "price": 530.0,
-      "original_price": 841.9,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_692583-MLA100276103564_122025-O.webp",
-      "affiliate_url": "https://meli.la/2ZLNK7d",
-      "published_at": "2026-11-29T20:05:58.097629+00:00"
-    },
-    {
-      "id": "2469",
-      "item_id": "MLB52363091",
-      "title": "Escova Progressiva 150g - Fashion Gold",
-      "price": 75.9,
-      "original_price": 116.9,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_785193-MLB119325213892_112026-O.webp",
-      "affiliate_url": "https://meli.la/1SUKYZC",
-      "published_at": "2026-11-29T20:00:37.899289+00:00"
     }
   ]
 }
