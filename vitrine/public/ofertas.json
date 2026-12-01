@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-01T16:24:24.881454+00:00",
+  "generated_at": "2026-12-01T16:56:09.970674+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 89,
+  "total": 87,
   "offers": [
+    {
+      "id": "2726",
+      "item_id": "MLB2097193552",
+      "title": "Jogo Grand Theft Auto Vi Edição Standard - Playstation 5",
+      "price": 499.9,
+      "original_price": 529.0,
+      "discount_pct": 6,
+      "coupon": "HOMETECH",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_913440-MLB120081159862_112026-O.webp",
+      "affiliate_url": "https://meli.la/2YG2dWc",
+      "published_at": "2026-12-01T16:25:38.942311+00:00"
+    },
     {
       "id": "2717",
       "item_id": "MLB66450720",
@@ -1294,51 +1309,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_947473-MLA122481330589_112026-O.webp",
       "affiliate_url": "https://meli.la/1YfuYfK",
       "published_at": "2026-11-29T16:56:12.425887+00:00"
-    },
-    {
-      "id": "2411",
-      "item_id": "MLB3949149687",
-      "title": "Tênis Nike Air Max Nuaxis Masculino",
-      "price": 309.99,
-      "original_price": 599.99,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_972803-MLB97210602967_112025-O-tnis-nike-air-max-nuaxis-masculino.webp",
-      "affiliate_url": "https://meli.la/2DX2pLQ",
-      "published_at": "2026-11-29T16:45:41.268566+00:00"
-    },
-    {
-      "id": "2405",
-      "item_id": "MLB41863403",
-      "title": "Monitor PC Gamer LG 27” - IPS, 100Hz Full HD, HDMI 2x, Preto-27MS500",
-      "price": 659.0,
-      "original_price": 887.77,
-      "discount_pct": 26,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_762062-MLA99992079481_112025-O.webp",
-      "affiliate_url": "https://meli.la/238ngkZ",
-      "published_at": "2026-11-29T16:36:26.757415+00:00"
-    },
-    {
-      "id": "2404",
-      "item_id": "MLB55898949",
-      "title": "Pistola De Pintura E Pulverizadora Elétrica Portátil Hvlp 1.250l C/5 Bicos E Acessórios 600w Tpp150 The Black Tools",
-      "price": 189.0,
-      "original_price": 299.9,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_650275-MLA114597010784_082026-O.webp",
-      "affiliate_url": "https://meli.la/28VEzvS",
-      "published_at": "2026-11-29T16:31:08.856996+00:00"
     }
   ]
 }
