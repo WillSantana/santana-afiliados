@@ -166,7 +166,7 @@ def _generate_shopee_link_via_open_api(product_url):
 
     mutation = (
         'mutation($originUrl: String!) {'
-        ' generateShortLink(input: { originUrl: $originUrl, subIds: ["santana_whatsapp"] }) { shortLink }'
+        ' generateShortLink(input: { originUrl: $originUrl, subIds: ["garimpodeofertas"] }) { shortLink }'
         '}'
     )
     data = _call_shopee_graphql(mutation, {'originUrl': product_url})

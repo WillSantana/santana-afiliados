@@ -2301,9 +2301,11 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                 is_vip_group = _is_group_match(group_name, vip_group_name) if vip_group_name else False
 
                 today_date = timezone.localdate()
-                open_group_daily_limit = max(1, int(getattr(settings, 'AFFILIATE_BOT_OPEN_GROUP_DAILY_LIMIT', 10)))
-                group_cooldown_minutes = max(0, int(getattr(settings, 'AFFILIATE_BOT_GROUP_MIN_COOLDOWN_MINUTES', 15)))
+                open_group_daily_limit = max(1, int(getattr(settings, 'AFFILIATE_BOT_OPEN_GROUP_DAILY_LIMIT', 12)))
+                vip_cooldown_minutes = max(0, int(getattr(settings, 'AFFILIATE_BOT_GROUP_MIN_COOLDOWN_MINUTES', 15)))
+                open_cooldown_minutes = max(0, int(getattr(settings, 'AFFILIATE_BOT_OPEN_GROUP_COOLDOWN_MINUTES', 45)))
                 group_daily_limit = vip_daily_limit if is_vip_group else open_group_daily_limit
+                effective_cooldown_minutes = vip_cooldown_minutes if is_vip_group else open_cooldown_minutes
 
                 group_sent_today = PublicationDelivery.objects.filter(
                     target_group_name=group_name,
@@ -2320,31 +2322,47 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                     )
                     continue
 
-                if (getattr(settings, 'AFFILIATE_BOT_VIP_PEAK_WINDOWS', '') or '').strip():
-                    active_peak_win = get_active_vip_peak_window(group_daily_limit)
-                    if not active_peak_win:
-                        deferred_by_schedule[0] += 1
-                        logger.info('Grupo “%s” fora dos horários de pico configurados; pulando.', group_name)
-                        continue
-                    win_start, win_end, win_quota = active_peak_win
-                    group_sent_window = PublicationDelivery.objects.filter(
-                        target_group_name=group_name,
-                        status=PublicationDeliveryStatus.SUCCESS,
-                        sent_at__gte=win_start,
-                        sent_at__lte=win_end,
-                    ).count()
-                    if group_sent_window >= win_quota:
-                        deferred_by_schedule[0] += 1
-                        logger.info(
-                            'Grupo “%s” atingiu cota da janela atual (%s/%s); reservando saldo para próximos períodos.',
-                            group_name,
-                            group_sent_window,
-                            win_quota,
-                        )
-                        continue
+                if is_vip_group:
+                    if (getattr(settings, 'AFFILIATE_BOT_VIP_PEAK_WINDOWS', '') or '').strip():
+                        active_peak_win = get_active_vip_peak_window(group_daily_limit)
+                        if not active_peak_win:
+                            deferred_by_schedule[0] += 1
+                            logger.info('Grupo VIP “%s” fora dos horários de pico configurados; pulando.', group_name)
+                            continue
+                        win_start, win_end, win_quota = active_peak_win
+                        group_sent_window = PublicationDelivery.objects.filter(
+                            target_group_name=group_name,
+                            status=PublicationDeliveryStatus.SUCCESS,
+                            sent_at__gte=win_start,
+                            sent_at__lte=win_end,
+                        ).count()
+                        if group_sent_window >= win_quota:
+                            deferred_by_schedule[0] += 1
+                            logger.info(
+                                'Grupo VIP “%s” atingiu cota da janela atual (%s/%s); reservando saldo para próximos períodos.',
+                                group_name,
+                                group_sent_window,
+                                win_quota,
+                            )
+                            continue
+                else:
+                    open_hours_raw = (getattr(settings, 'AFFILIATE_BOT_OPEN_GROUP_ACTIVE_HOURS', '08:00-22:00') or '').strip()
+                    if open_hours_raw and '-' in open_hours_raw:
+                        try:
+                            s_part, e_part = open_hours_raw.split('-', 1)
+                            sh, sm = [int(x) for x in s_part.strip().split(':')]
+                            eh, em = [int(x) for x in e_part.strip().split(':')]
+                            local_now = timezone.localtime(timezone.now())
+                            now_mins = local_now.hour * 60 + local_now.minute
+                            if not ((sh * 60 + sm) <= now_mins <= (eh * 60 + em)):
+                                deferred_by_schedule[0] += 1
+                                logger.info('Grupo aberto “%s” fora do horário ativo (%s); pulando.', group_name, open_hours_raw)
+                                continue
+                        except ValueError:
+                            pass
 
-                if group_cooldown_minutes > 0:
-                    cooldown_since = timezone.now() - timedelta(minutes=group_cooldown_minutes)
+                if effective_cooldown_minutes > 0:
+                    cooldown_since = timezone.now() - timedelta(minutes=effective_cooldown_minutes)
                     if PublicationDelivery.objects.filter(
                         target_group_name=group_name,
                         status=PublicationDeliveryStatus.SUCCESS,
@@ -2354,7 +2372,7 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                         logger.info(
                             'Grupo “%s” recebeu oferta há menos de %s min; aguardando intervalo anti-spam.',
                             group_name,
-                            group_cooldown_minutes,
+                            effective_cooldown_minutes,
                         )
                         continue
 
