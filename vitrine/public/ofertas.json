@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T16:56:09.970674+00:00",
+  "generated_at": "2026-12-01T17:09:29.565486+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 87,
+  "total": 85,
   "offers": [
     {
       "id": "2726",
@@ -1279,36 +1279,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_913600-MLB96869609204_112025-O-kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k.webp",
       "affiliate_url": "https://meli.la/13cinX6",
       "published_at": "2026-11-29T17:14:47.942063+00:00"
-    },
-    {
-      "id": "2416",
-      "item_id": "MLB78188371",
-      "title": "Bolsa Baguete Feminina Preta Willibags de Ombro com Acabamento Ouro",
-      "price": 20.51,
-      "original_price": 39.99,
-      "discount_pct": 49,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_660112-MLA115254616088_082026-O.webp",
-      "affiliate_url": "https://meli.la/2x4fSST",
-      "published_at": "2026-11-29T17:05:24.257927+00:00"
-    },
-    {
-      "id": "2412",
-      "item_id": "MLB40284924",
-      "title": "Protetor Solar Facial Dermatológico Darrow Actine One Sem Cor FPS50, 40g",
-      "price": 37.11,
-      "original_price": 81.99,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_947473-MLA122481330589_112026-O.webp",
-      "affiliate_url": "https://meli.la/1YfuYfK",
-      "published_at": "2026-11-29T16:56:12.425887+00:00"
     }
   ]
 }
