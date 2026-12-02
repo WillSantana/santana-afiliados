@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-02T16:08:40.137819+00:00",
+  "generated_at": "2026-12-02T16:52:27.818544+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 27,
+  "total": 25,
   "offers": [
     {
-      "id": "2979",
-      "item_id": "AMZNB09CC3QFDX",
-      "title": "Cafeteira Elétrica Electrolux inox filtro permanente removivel capacidade 1,5L 38 xicaras função timer painel digital desligamento automatico ECM30 127v, cor aço escovado",
-      "price": 246.91,
-      "original_price": 369.9,
-      "discount_pct": 33,
+      "id": "3121",
+      "item_id": "SHP1129919523_21897617798",
+      "title": "Cobertor Manta Casal 2,00X1,80 Microfibra Fleece Soft lisa",
+      "price": 22.9,
+      "original_price": 44.9,
+      "discount_pct": 49,
       "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
+      "store": "shopee",
+      "store_label": "Shopee",
       "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51rsO-NkHVL._AC_SL1000_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B09CC3QFDX?tag=willjsantana-20",
-      "published_at": "2026-12-02T16:08:40.131409+00:00"
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m26s138p828655",
+      "affiliate_url": "https://s.shopee.com.br/2BGuF7elXB",
+      "published_at": "2026-12-02T16:30:54.725298+00:00"
     },
     {
       "id": "2889",
@@ -379,36 +379,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_857350-MLA107653770031_022026-O.webp",
       "affiliate_url": "https://meli.la/2RhEmHa",
       "published_at": "2026-11-30T17:04:08.984592+00:00"
-    },
-    {
-      "id": "2591",
-      "item_id": "MLB66787358",
-      "title": "Riscadeira Cortador Manual Pisos Porcelanatos Profissional 160cm Com Guia Laser 27 Rolamentos Ttc1600u The Black Tools",
-      "price": 1089.9,
-      "original_price": 1990.9,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_860836-MLA108940493265_032026-O.webp",
-      "affiliate_url": "https://meli.la/2ZGPfrG",
-      "published_at": "2026-11-30T16:24:12.517962+00:00"
-    },
-    {
-      "id": "2585",
-      "item_id": "MLB6087971",
-      "title": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Morango x 1kg",
-      "price": 99.9,
-      "original_price": 179.84,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_608162-MLA112813208483_062026-O.webp",
-      "affiliate_url": "https://meli.la/2SxyNnD",
-      "published_at": "2026-11-30T16:14:58.792062+00:00"
     }
   ]
 }
