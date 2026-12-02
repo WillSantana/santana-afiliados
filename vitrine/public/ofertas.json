@@ -1,10 +1,55 @@
 {
-  "generated_at": "2026-12-02T22:53:06.959774+00:00",
+  "generated_at": "2026-12-02T23:39:17.080442+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 33,
+  "total": 35,
   "offers": [
+    {
+      "id": "2940",
+      "item_id": "SHP1222999175_22094254161",
+      "title": "Combo Tonalizante  Marsala Pigmentador  Shampoo  Condicionador  Máscara Tonalizante Vinho Sem Amonia",
+      "price": 39.8,
+      "original_price": 120.61,
+      "discount_pct": 67,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcbewb7odpsw22",
+      "affiliate_url": "https://s.shopee.com.br/7pvGzPdXiU",
+      "published_at": "2026-12-02T23:27:33.056142+00:00"
+    },
+    {
+      "id": "3260",
+      "item_id": "SHP979730489_23897176041",
+      "title": "Fita de LED Mangueira Neon 5 Metros IP65 Flexível Com ou Sem Fonte | 8 Cores",
+      "price": 20.8,
+      "original_price": 80.0,
+      "discount_pct": 74,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lp9nlkeeniol65",
+      "affiliate_url": "https://s.shopee.com.br/7Kz0R4q1SQ",
+      "published_at": "2026-12-02T23:21:47.084630+00:00"
+    },
+    {
+      "id": "3252",
+      "item_id": "SHP811034337_58261060170",
+      "title": "Secador de Cabelo Philco Motor BLDC Fast Dry 1600W PSDE17A",
+      "price": 329.9,
+      "original_price": 804.63,
+      "discount_pct": 59,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxvxel1qfwicd",
+      "affiliate_url": "https://s.shopee.com.br/1BON5X9XOE",
+      "published_at": "2026-12-02T23:09:06.666706+00:00"
+    },
     {
       "id": "3080",
       "item_id": "SHP639114498_11880009511",
@@ -484,21 +529,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_852419-MLB97073558744_112025-O-tnis-kappa-run-200-original-caminhada-academia.webp",
       "affiliate_url": "https://meli.la/25yxkUT",
       "published_at": "2026-12-01T00:05:05.946347+00:00"
-    },
-    {
-      "id": "2636",
-      "item_id": "MLB37943617",
-      "title": "Chuveiro Elétrico Fame Intense Eletrônico Luxo White Potente Cor Branco Potência 5400 W",
-      "price": 285.54,
-      "original_price": 407.39,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_827922-MLA98777542521_112025-O.webp",
-      "affiliate_url": "https://meli.la/2FmbMBu",
-      "published_at": "2026-11-30T23:03:23.457934+00:00"
     }
   ]
 }
