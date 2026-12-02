@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-02T17:36:38.569887+00:00",
+  "generated_at": "2026-12-02T18:38:34.264340+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 21,
+  "total": 19,
   "offers": [
+    {
+      "id": "3192",
+      "item_id": "MLB80026747",
+      "title": "Kit Com 5 Potes De Vidro Borossilicato Para Marmita Tampa Hermética 370ml Livre de BPA - Cozynook",
+      "price": 42.27,
+      "original_price": 78.59,
+      "discount_pct": 46,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_987271-MLA116846288012_092026-O.webp",
+      "affiliate_url": "https://meli.la/1Z4h1xY",
+      "published_at": "2026-12-02T18:02:37.915769+00:00"
+    },
     {
       "id": "3120",
       "item_id": "SHP869193731_22797545994",
@@ -274,51 +289,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_827922-MLA98777542521_112025-O.webp",
       "affiliate_url": "https://meli.la/2FmbMBu",
       "published_at": "2026-11-30T23:03:23.457934+00:00"
-    },
-    {
-      "id": "2617",
-      "item_id": "MLB72906246",
-      "title": "Cabo Flexível 4 Mm² Illuminix Rolo Com 100 Metros 750v Vermelho",
-      "price": 74.79,
-      "original_price": 154.9,
-      "discount_pct": 52,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_900351-MLA111830799954_062026-O.webp",
-      "affiliate_url": "https://meli.la/1pbf2Bk",
-      "published_at": "2026-11-30T17:49:41.197508+00:00"
-    },
-    {
-      "id": "2613",
-      "item_id": "MLB62311864",
-      "title": "Cascata de LED 400 Luzes Branco Frio 10m com 8 Funções para Decoração",
-      "price": 66.08,
-      "original_price": 98.63,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_657409-MLA118704430554_102026-O.webp",
-      "affiliate_url": "https://meli.la/33aAoU8",
-      "published_at": "2026-11-30T17:44:21.986721+00:00"
-    },
-    {
-      "id": "2612",
-      "item_id": "MLB28013647",
-      "title": "Caneta Crown Esferográfica Diamond Cristal Presente Elegante Cor da tinta Azul Cor do exterior Prata",
-      "price": 76.9,
-      "original_price": 155.87,
-      "discount_pct": 51,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_889642-MLU72741299693_112023-O.webp",
-      "affiliate_url": "https://meli.la/1qoUsrd",
-      "published_at": "2026-11-30T17:39:02.153424+00:00"
     }
   ]
 }
