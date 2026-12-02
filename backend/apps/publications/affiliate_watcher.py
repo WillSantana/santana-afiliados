@@ -2133,6 +2133,7 @@ def select_balanced_target_groups(target_groups, store=None, max_lead=None):
     # Rotação dinâmica anti-abandono:
     # 1º quem recebeu MENOS hoje -> 2º quem está há MAIS TEMPO sem receber (nunca recebeu vai primeiro)
     # -> 3º embaralhamento aleatório no empate (em vez de ordem alfabética fixa).
+    from datetime import datetime
     min_dt = timezone.make_aware(datetime(2000, 1, 1)) if timezone.is_aware(now) else datetime(2000, 1, 1)
     ranked = sorted(
         eligible,
@@ -2225,17 +2226,23 @@ def sync_vip_group_members_count(browser, whatsapp_tab):
             open_whatsapp_group(browser, group_obj.name)
             time.sleep(1.0)
 
-        # Clica no cabeçalho da conversa para abrir os Dados do Grupo
+        # Clica no título/avatar do cabeçalho da conversa para abrir os Dados do Grupo
         browser.execute_script(
             """
             const header = document.querySelector('#main header');
             if (!header) return false;
-            const clickable = header.querySelector('[role="button"]') || header;
+            const clickable =
+                header.querySelector('[data-testid="conversation-info-header-chat-title"]') ||
+                header.querySelector('h2') ||
+                header.querySelector('span[title]') ||
+                header.querySelector('img') ||
+                header.querySelector('[role="button"]') ||
+                header;
             clickable.click();
             return true;
             """
         )
-        time.sleep(1.8)
+        time.sleep(2.0)
 
         raw_text = browser.execute_script(
             """
@@ -2245,15 +2252,25 @@ def sync_vip_group_members_count(browser, whatsapp_tab):
             """
         ) or ''
 
-        # Fecha o painel de informações do grupo com ESC
+        # Fecha o painel de informações do grupo clicando no X do drawer (evita ESC cego que fecha o chat)
         try:
-            ActionChains(browser).send_keys(Keys.ESCAPE).perform()
+            browser.execute_script(
+                """
+                const btns = Array.from(document.querySelectorAll('button[aria-label*="Fechar" i], button[aria-label*="Close" i], span[data-icon="x"]'));
+                const rightBtn = btns.find(b => !b.closest('#side') && !b.closest('#main footer'));
+                if (rightBtn) (rightBtn.closest('button, [role="button"]') || rightBtn).click();
+                """
+            )
             time.sleep(0.3)
         except Exception:
             pass
 
         match = re.search(
             r'(\d[\d\.\,]*)\s*(?:membros?|participantes?|members?|participants?)',
+            raw_text,
+            flags=re.IGNORECASE,
+        ) or re.search(
+            r'(?:grupo|group)\s*[·•\-]\s*(\d[\d\.\,]*)',
             raw_text,
             flags=re.IGNORECASE,
         )
