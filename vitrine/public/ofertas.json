@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-02T18:38:34.264340+00:00",
+  "generated_at": "2026-12-02T19:11:19.813120+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 19,
+  "total": 20,
   "offers": [
+    {
+      "id": "3145",
+      "item_id": "SHP1103918873_18599216011",
+      "title": "Promoção Pijama Curto Em Malha Blogueirinha Short e Blusa Amamentação Botões",
+      "price": 29.99,
+      "original_price": 39.99,
+      "discount_pct": 25,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-msg6gtdtc4quc3",
+      "affiliate_url": "https://s.shopee.com.br/70MA0HfpOi",
+      "published_at": "2026-12-02T18:50:46.549588+00:00"
+    },
     {
       "id": "3192",
       "item_id": "MLB80026747",
