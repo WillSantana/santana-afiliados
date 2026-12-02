@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T14:43:12.509020+00:00",
+  "generated_at": "2026-12-02T15:26:01.340257+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 33,
+  "total": 29,
   "offers": [
     {
       "id": "2928",
@@ -18,7 +18,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51Sz536y4QL._AC_SL1000_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B0DP3G9NKW?tag=willjsantana-20",
-      "published_at": "2026-12-02T14:43:12.495790+00:00"
+      "published_at": "2026-12-02T14:54:55.841608+00:00"
     },
     {
       "id": "2872",
@@ -439,66 +439,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_640991-MLA118082750493_092026-O.webp",
       "affiliate_url": "https://meli.la/14nSJ3J",
       "published_at": "2026-11-30T15:27:46.483201+00:00"
-    },
-    {
-      "id": "2570",
-      "item_id": "MLB73195575",
-      "title": "Adaptador Conversor USB-C Tipo C para HDMI 4K 30Hz 3 em 1 Hub USB 3.0 PD Carregamento Notebook MacBook Celular Tablet TV Ezsias Armarinhos",
-      "price": 25.21,
-      "original_price": 39.99,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_967111-MLA120875297341_112026-O.webp",
-      "affiliate_url": "https://meli.la/299Q2eU",
-      "published_at": "2026-11-30T15:21:29.344850+00:00"
-    },
-    {
-      "id": "2568",
-      "item_id": "MLB5402145264",
-      "title": "Tênis Feminino Sem Cadarço Calce Fácil Confortável Casual",
-      "price": 25.48,
-      "original_price": 78.9,
-      "discount_pct": 68,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_725512-MLB120433033813_102026-O-tnis-feminino-sem-cadarco-calce-facil-confortavel-casual.webp",
-      "affiliate_url": "https://meli.la/2yf49xd",
-      "published_at": "2026-11-30T15:16:09.390412+00:00"
-    },
-    {
-      "id": "2569",
-      "item_id": "MLB78811706",
-      "title": "Máquina de Cortar Cabelo Sem Fio Profissional Ablevaz, com Display LCD e 3500mAh Bateria Recarregável, IPX7, Corte Cabelo Portátil Apara e Modela Cabelo e Barba, Uso Familiar, Barbearias e Crianças",
-      "price": 98.99,
-      "original_price": 229.0,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_685742-MLA120956042140_112026-O.webp",
-      "affiliate_url": "https://meli.la/2siTdfP",
-      "published_at": "2026-11-30T15:10:48.153008+00:00"
-    },
-    {
-      "id": "2566",
-      "item_id": "AMZNB099KPQQWF",
-      "title": "Fralda Turma da Mônica Baby Mega XXG 36 Unidades",
-      "price": 29.89,
-      "original_price": 50.04,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71wAKlRXI1L._AC_SL1500_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B099KPQQWF?tag=willjsantana-20",
-      "published_at": "2026-11-30T14:51:54.122216+00:00"
     }
   ]
 }
