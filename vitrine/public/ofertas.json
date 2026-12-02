@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-02T14:41:56.871127+00:00",
+  "generated_at": "2026-12-02T14:43:12.509020+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 33,
   "offers": [
+    {
+      "id": "2928",
+      "item_id": "AMZNB0DP3G9NKW",
+      "title": "Chaleira Elétrica Oster Inox 2L Ultra - 220V",
+      "price": 113.9,
+      "original_price": 189.9,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51Sz536y4QL._AC_SL1000_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0DP3G9NKW?tag=willjsantana-20",
+      "published_at": "2026-12-02T14:43:12.495790+00:00"
+    },
     {
       "id": "2872",
       "item_id": "SHP386938697_8716065733",
@@ -484,21 +499,6 @@
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71wAKlRXI1L._AC_SL1500_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B099KPQQWF?tag=willjsantana-20",
       "published_at": "2026-11-30T14:51:54.122216+00:00"
-    },
-    {
-      "id": "2561",
-      "item_id": "MLB81596898",
-      "title": "Cartão De Memória 256GB Micro SD Ultra Classe 10 Alta Velocidade Para Celular Smartphone Câmera De Segurança WiFi Filmadora Drone Tablet Notebook Fotos Vídeos Gravação Full HD Armazenamento Expansível",
-      "price": 38.89,
-      "original_price": 59.0,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_700548-MLA119230722104_112026-O.webp",
-      "affiliate_url": "https://meli.la/1RubDTy",
-      "published_at": "2026-11-30T14:42:03.097874+00:00"
     }
   ]
 }
