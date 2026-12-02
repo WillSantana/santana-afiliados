@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-02T20:52:31.914623+00:00",
+  "generated_at": "2026-12-02T21:18:46.238198+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 24,
+  "total": 25,
   "offers": [
+    {
+      "id": "3224",
+      "item_id": "SHP1923625887_22395296881",
+      "title": "Kit Blusinha Feminina de Alcinha Com Bojo Canelada Básica Casual Cores Sortidas",
+      "price": 39.9,
+      "original_price": 79.8,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l4-mtfg8rgrfl6ra9",
+      "affiliate_url": "https://s.shopee.com.br/9AQebbupsn",
+      "published_at": "2026-12-02T20:53:11.170621+00:00"
+    },
     {
       "id": "3004",
       "item_id": "SHP1509055233_58255239538",
@@ -167,7 +182,7 @@
       "store_label": "Amazon",
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51Sz536y4QL._AC_SL1000_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B0DP3G9NKW?tag=willjsantana-20",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0DP3G9NKW?tag=santanaafilia-20",
       "published_at": "2026-12-02T14:54:55.841608+00:00"
     },
     {
