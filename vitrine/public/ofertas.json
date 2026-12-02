@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-02T19:48:55.920050+00:00",
+  "generated_at": "2026-12-02T20:20:15.398628+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 22,
+  "total": 23,
   "offers": [
+    {
+      "id": "2922",
+      "item_id": "SHP409329996_22291628478",
+      "title": "Tapete Grande 3,00 M X 2,00 M Navalhado Bege Sala Quarto Escritório Moderno Elegante Antiderrapante",
+      "price": 151.9,
+      "original_price": 261.9,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9du2jlizwg2e2",
+      "affiliate_url": "https://s.shopee.com.br/2qWb0z1lRm",
+      "published_at": "2026-12-02T20:04:41.139544+00:00"
+    },
     {
       "id": "3213",
       "item_id": "SHP1563601638_23194994755",
