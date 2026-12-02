@@ -149,6 +149,7 @@ AFFILIATE_BOT_CHROME_DEBUGGER_ADDRESS = os.getenv(
     'AFFILIATE_BOT_CHROME_DEBUGGER_ADDRESS',
     '127.0.0.1:9222',
 )
+AFFILIATE_BOT_CHROMEDRIVER_PATH = os.getenv('AFFILIATE_BOT_CHROMEDRIVER_PATH', '')
 
 # Configurações de Envio WhatsApp (Evolution API / Z-API / Webhook)
 WHATSAPP_API_ENABLED = os.getenv('WHATSAPP_API_ENABLED', 'False').lower() in ('true', '1', 'yes')

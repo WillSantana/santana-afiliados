@@ -275,9 +275,14 @@ def open_automation_browser():
 
     options = webdriver.ChromeOptions()
     options.add_experimental_option('debuggerAddress', debugger_address)
+    driver_path = (getattr(settings, 'AFFILIATE_BOT_CHROMEDRIVER_PATH', '') or '').strip()
     browser = None
     try:
-        browser = webdriver.Chrome(options=options)
+        if driver_path and os.path.exists(driver_path):
+            from selenium.webdriver.chrome.service import Service
+            browser = webdriver.Chrome(service=Service(executable_path=driver_path), options=options)
+        else:
+            browser = webdriver.Chrome(options=options)
         WebDriverWait(browser, 180).until(
             lambda driver: next(
                 (
@@ -347,24 +352,23 @@ def close_automation_tab(browser, tab_handle=None, fallback_tab=None, handles_be
             ):
                 tabs_to_close.append(handle)
 
-    # Também recolhe abas temporárias remanescentes de produtos/Link Builder
-    # para impedir acúmulo no Chrome dedicado (sem tocar no WhatsApp Web nem no painel).
-    temp_url_markers = (
-        'mercadolivre.com.br/afiliados/linkbuilder',
-        'produto.mercadolivre.com.br/',
-        'mercadolivre.com.br/p/',
-        'mercadolivre.com.br/social/',
-        'meli.la/',
-        'amazon.com.br/dp/',
-        'amzn.to/',
+    # Fecha qualquer aba que NÃO seja de execução essencial (mantém apenas WhatsApp Web e Dashboard/Vitrine),
+    # eliminando acúmulo de abas about:blank, chrome://newtab, data:, produtos e Link Builder.
+    keep_url_markers = (
+        'web.whatsapp.com',
+        'localhost:5173',
+        '127.0.0.1:5173',
+        'localhost:5174',
+        '127.0.0.1:5174',
+        'santana-afiliados.vercel.app',
     )
     for handle in handles:
         if handle == fallback_tab or handle in tabs_to_close:
             continue
         try:
             browser.switch_to.window(handle)
-            url = (browser.current_url or '').lower()
-            if any(marker in url for marker in temp_url_markers):
+            url = (browser.current_url or '').strip().lower()
+            if not url or not any(marker in url for marker in keep_url_markers):
                 tabs_to_close.append(handle)
         except Exception:
             continue
@@ -1723,54 +1727,27 @@ def _insert_text_with_emojis(browser, element, text):
 
 def _dismiss_whatsapp_media_overlay(browser):
     """
-    Fecha qualquer tela de anexo/figurinha aberta no WhatsApp Web e confirma automaticamente
-    o diálogo 'Deseja descartar a seleção?' -> 'Descartar', evitando travamentos na tela.
+    Fecha APENAS diálogos de descarte ('Deseja descartar a seleção?') ou menus suspensos
+    de anexo abertos no WhatsApp Web. NUNCA envia ESC cego (pois ESC fecha a conversa ativa!).
     """
-    from selenium.webdriver.common.action_chains import ActionChains
-    from selenium.webdriver.common.keys import Keys
-
     try:
-        def _click_discard_if_present():
-            return browser.execute_script(
-                """
-                const dialogs = Array.from(document.querySelectorAll('[role="dialog"]'));
-                for (const dlg of dialogs) {
-                    const btns = Array.from(dlg.querySelectorAll('button, [role="button"]'));
-                    for (const btn of btns) {
-                        const txt = (btn.innerText || '').trim().toLowerCase();
-                        if (txt === 'descartar' || txt === 'discard') {
-                            btn.click();
-                            return true;
-                        }
+        clicked_discard = browser.execute_script(
+            """
+            const dialogs = Array.from(document.querySelectorAll('[role="dialog"]'));
+            for (const dlg of dialogs) {
+                const btns = Array.from(dlg.querySelectorAll('button, [role="button"]'));
+                for (const btn of btns) {
+                    const txt = (btn.innerText || '').trim().toLowerCase();
+                    if (txt === 'descartar' || txt === 'discard') {
+                        btn.click();
+                        return true;
                     }
                 }
-                return false;
-                """
-            )
-
-        if _click_discard_if_present():
-            time.sleep(0.4)
-
-        closed_x = browser.execute_script(
-            """
-            const closeBtn = document.querySelector(
-                'button[aria-label*="Fechar" i], button[aria-label*="Close" i], span[data-icon="x"]'
-            );
-            if (closeBtn && !closeBtn.closest('#side')) {
-                (closeBtn.closest('button, [role="button"]') || closeBtn).click();
-                return true;
             }
             return false;
             """
         )
-        if closed_x:
-            time.sleep(0.4)
-            if _click_discard_if_present():
-                time.sleep(0.4)
-
-        ActionChains(browser).send_keys(Keys.ESCAPE).perform()
-        time.sleep(0.25)
-        if _click_discard_if_present():
+        if clicked_discard:
             time.sleep(0.4)
     except Exception:
         pass
@@ -1955,7 +1932,6 @@ def _publish_offer_to_group(browser, whatsapp_tab, target_group, message, affili
         pass
 
     def _type_full_message():
-        _dismiss_whatsapp_media_overlay(browser)
         _clear_message_composer(browser)
         comp = _message_composer(browser)
         if not comp:
@@ -2129,16 +2105,20 @@ def select_balanced_target_groups(target_groups, store=None, max_lead=None):
         target_group_name__in=eligible_names,
     )
 
+    from django.db.models import Max
+
     counts_rows = (
         deliveries_qs.filter(status=PublicationDeliveryStatus.SUCCESS)
         .values('target_group_name')
         .annotate(
             today_count=Count('id', filter=Q(sent_at__date=today)),
             total_count=Count('id'),
+            last_sent_at=Max('sent_at'),
         )
     )
     today_counts = {row['target_group_name']: row['today_count'] for row in counts_rows}
     total_counts = {row['target_group_name']: row['total_count'] for row in counts_rows}
+    last_sent_map = {row['target_group_name']: row['last_sent_at'] for row in counts_rows}
 
     last_status_by_group = {}
     recent_today = (
@@ -2150,12 +2130,16 @@ def select_balanced_target_groups(target_groups, store=None, max_lead=None):
         if g_name not in last_status_by_group:
             last_status_by_group[g_name] = g_status
 
+    # Rotação dinâmica anti-abandono:
+    # 1º quem recebeu MENOS hoje -> 2º quem está há MAIS TEMPO sem receber (nunca recebeu vai primeiro)
+    # -> 3º embaralhamento aleatório no empate (em vez de ordem alfabética fixa).
+    min_dt = timezone.make_aware(datetime(2000, 1, 1)) if timezone.is_aware(now) else datetime(2000, 1, 1)
     ranked = sorted(
         eligible,
         key=lambda item: (
             today_counts.get(item['name'] if isinstance(item, dict) else item, 0),
-            total_counts.get(item['name'] if isinstance(item, dict) else item, 0),
-            (item['name'] if isinstance(item, dict) else item).casefold(),
+            last_sent_map.get(item['name'] if isinstance(item, dict) else item) or min_dt,
+            random.random(),
         ),
     )
 
@@ -2356,9 +2340,13 @@ def send_scheduled_vip_invite_posts(browser, whatsapp_tab):
     # Mantém apenas registros dos últimos 7 dias
     sent_keys = set(state.get('sent_keys') or [])
     configured_groups = get_whatsapp_groups()
-    dest_groups = get_destination_groups(configured_groups)
+    dest_groups = list(get_destination_groups(configured_groups))
+    random.shuffle(dest_groups)
     local_now = timezone.localtime(timezone.now())
     is_vip_invite_day = local_now.weekday() in (4, 6) and local_now.hour >= 19  # sexta ou domingo à noite
+    use_banner_img = str(getattr(settings, 'AFFILIATE_BOT_SEND_VISUAL_CARD', 'False') or '').strip().lower() in (
+        '1', 'true', 'yes', 'on',
+    )
 
     sent_now = 0
     for item in dest_groups:
@@ -2385,7 +2373,7 @@ def send_scheduled_vip_invite_posts(browser, whatsapp_tab):
                 group_name,
                 caption,
                 vip_invite_link,
-                card_image_path=str(banner_path),
+                card_image_path=str(banner_path) if use_banner_img else None,
             )
             sent_keys.add(dedup_key)
             sent_now += 1

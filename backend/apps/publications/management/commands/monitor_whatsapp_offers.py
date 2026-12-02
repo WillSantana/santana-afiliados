@@ -172,6 +172,7 @@ class Command(BaseCommand):
 
             browser = open_automation_browser()
             whatsapp_tab = browser.current_window_handle
+            close_automation_tab(browser, fallback_tab=whatsapp_tab)
 
             # --- Modo --all-groups: descobrir todos os grupos do WhatsApp Web ---
             if all_groups_mode:
