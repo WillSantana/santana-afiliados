@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T12:06:44.692967+00:00",
+  "generated_at": "2026-12-02T13:00:04.278649+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 36,
+  "total": 33,
   "offers": [
     {
       "id": "2872",
@@ -499,51 +499,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_700548-MLA119230722104_112026-O.webp",
       "affiliate_url": "https://meli.la/1RubDTy",
       "published_at": "2026-11-30T14:42:03.097874+00:00"
-    },
-    {
-      "id": "2559",
-      "item_id": "MLB58954768",
-      "title": "Carrinho Elétrico Infantil Mini Jipe Ride On 12v Maxi Toys - Cinza",
-      "price": 692.67,
-      "original_price": 1599.9,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_967684-MLA99880613389_112025-O.webp",
-      "affiliate_url": "https://meli.la/1xikatu",
-      "published_at": "2026-11-30T12:26:53.794059+00:00"
-    },
-    {
-      "id": "2557",
-      "item_id": "AMZNB0HGGNZY3Y",
-      "title": "EA Sports FC 27 - PlayStation 5",
-      "price": 260.55,
-      "original_price": 379.9,
-      "discount_pct": 31,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/716TAfDJvhL._AC_SL1000_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B0HGGNZY3Y?tag=willjsantana-20",
-      "published_at": "2026-11-30T12:15:53.921081+00:00"
-    },
-    {
-      "id": "2553",
-      "item_id": "MLB66786875",
-      "title": "Leave-in com Proteção Térmica até 230°C, Tratamento Multibenefícios, Antifrizz e Condicionamento Leve sem Pesar, One United Redken 200ml",
-      "price": 94.04,
-      "original_price": 173.9,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_975652-MLA116949412432_092026-O.webp",
-      "affiliate_url": "https://meli.la/1omTTv7",
-      "published_at": "2026-11-30T12:10:14.479314+00:00"
     }
   ]
 }
