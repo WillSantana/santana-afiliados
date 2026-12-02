@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-12-02T19:11:19.813120+00:00",
+  "generated_at": "2026-12-02T19:48:55.920050+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 20,
+  "total": 22,
   "offers": [
+    {
+      "id": "3213",
+      "item_id": "SHP1563601638_23194994755",
+      "title": "Scanner Automotivo OBD2 Profissional Diagnóstico Veicular Lê e Apaga Códigos de Erro Compatível Carros 1996+",
+      "price": 87.99,
+      "original_price": 199.98,
+      "discount_pct": 56,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztf-ml5szjbaujgma5",
+      "affiliate_url": "https://s.shopee.com.br/7fbqodOHWT",
+      "published_at": "2026-12-02T19:40:41.714463+00:00"
+    },
+    {
+      "id": "3206",
+      "item_id": "SHP1563601638_58274013250",
+      "title": "Trampolim Jump Profissional 90cm 200kg com Barra de Apoio Cama Elástica Reforçada para Academia Fitness",
+      "price": 179.0,
+      "original_price": 639.29,
+      "discount_pct": 72,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259h-mtqjj45streqf7",
+      "affiliate_url": "https://s.shopee.com.br/4fyFF1TG3O",
+      "published_at": "2026-12-02T19:17:02.052155+00:00"
+    },
     {
       "id": "3145",
       "item_id": "SHP1103918873_18599216011",
