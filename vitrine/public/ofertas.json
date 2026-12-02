@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T11:22:49.140502+00:00",
+  "generated_at": "2026-12-02T12:06:44.692967+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 39,
+  "total": 36,
   "offers": [
     {
       "id": "2872",
@@ -544,51 +544,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_975652-MLA116949412432_092026-O.webp",
       "affiliate_url": "https://meli.la/1omTTv7",
       "published_at": "2026-11-30T12:10:14.479314+00:00"
-    },
-    {
-      "id": "2554",
-      "item_id": "MLB5666693524",
-      "title": "Tênis New Balance 520v9 Original Feminino De Corrida",
-      "price": 384.66,
-      "original_price": 592.99,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_760902-MLB91268813732_092025-O-tnis-new-balance-520v9-original-feminino-de-corrida.webp",
-      "affiliate_url": "https://meli.la/2fwH6Ap",
-      "published_at": "2026-11-30T12:04:52.728674+00:00"
-    },
-    {
-      "id": "2552",
-      "item_id": "MLB63966639",
-      "title": "Filamento Pla Plus 1kg Impressão 3d Nacional - Cores Cor Preto",
-      "price": 101.99,
-      "original_price": 219.3,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_903418-MLA107165042644_022026-O.webp",
-      "affiliate_url": "https://meli.la/1vZc3Wr",
-      "published_at": "2026-11-30T11:59:28.655631+00:00"
-    },
-    {
-      "id": "2551",
-      "item_id": "MLB61392562",
-      "title": "Parafusadeira Furadeira Bosch 12v Gsb120li + Kit 300 Peças - Azul - 60hz",
-      "price": 469.99,
-      "original_price": 818.0,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_856921-MLA99469929186_112025-O.webp",
-      "affiliate_url": "https://meli.la/22xE9PS",
-      "published_at": "2026-11-30T11:54:06.023785+00:00"
     }
   ]
 }
