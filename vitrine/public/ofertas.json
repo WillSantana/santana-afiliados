@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T02:12:13.118218+00:00",
+  "generated_at": "2026-12-02T03:19:24.681985+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 40,
+  "total": 38,
   "offers": [
     {
       "id": "2865",
@@ -574,36 +574,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_856921-MLA99469929186_112025-O.webp",
       "affiliate_url": "https://meli.la/22xE9PS",
       "published_at": "2026-11-30T11:54:06.023785+00:00"
-    },
-    {
-      "id": "2548",
-      "item_id": "MLB66279092",
-      "title": "Kit 10 Potes Herméticos De Vidro Borossilicato 370ml Com Tampa Trava Marmita Fitness Freezer Micro-ondas Geladeira Lancheira Organizador Alimentos Yab",
-      "price": 75.04,
-      "original_price": 200.0,
-      "discount_pct": 62,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_927235-MLB122424255569_112026-O.webp",
-      "affiliate_url": "https://meli.la/2XksBiT",
-      "published_at": "2026-11-30T03:00:56.746372+00:00"
-    },
-    {
-      "id": "2547",
-      "item_id": "AMZNB0F9ZX2DSL",
-      "title": "Panela de Pressão Ceramic Life Pressure 4,2L com Indução Areia Brinox",
-      "price": 165.24,
-      "original_price": 338.59,
-      "discount_pct": 51,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61UKDsyvpCL._AC_SL1500_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B0F9ZX2DSL?tag=willjsantana-20",
-      "published_at": "2026-11-30T02:55:35.731062+00:00"
     }
   ]
 }
