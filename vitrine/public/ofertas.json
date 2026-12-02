@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-02T20:20:15.398628+00:00",
+  "generated_at": "2026-12-02T20:52:31.914623+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 23,
+  "total": 24,
   "offers": [
+    {
+      "id": "3004",
+      "item_id": "SHP1509055233_58255239538",
+      "title": "Chinelo BABUCHE PLATAFORMA ALTA NUVEM MACIA 100 % DECORADA COM BÓTONS PINGENTES EM ABS CONFORTÁVELSandália Confortável",
+      "price": 36.99,
+      "original_price": 80.41,
+      "discount_pct": 54,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81zu9-mkpc3fgyf0u9e5",
+      "affiliate_url": "https://s.shopee.com.br/114wqjXBet",
+      "published_at": "2026-12-02T20:28:24.873132+00:00"
+    },
     {
       "id": "2922",
       "item_id": "SHP409329996_22291628478",
