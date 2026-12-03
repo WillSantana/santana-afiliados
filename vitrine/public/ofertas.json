@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-03T19:46:34.856337+00:00",
+  "generated_at": "2026-12-03T20:24:47.062338+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 30,
+  "total": 31,
   "offers": [
+    {
+      "id": "3170",
+      "item_id": "SHP1650547425_47252245470",
+      "title": "Sougayilang Novo Tipo 1.8M Vara De Pesca De Fibra De Carbono 2 Seções Fiação/Fundição Para Ao Ar Livre Arrasto Máximo 6-",
+      "price": 73.8,
+      "original_price": 180.0,
+      "discount_pct": 59,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mo3nv7hdt6o1dc",
+      "affiliate_url": "https://s.shopee.com.br/8VAxoei3F3",
+      "published_at": "2026-12-03T20:10:47.144807+00:00"
+    },
     {
       "id": "3005",
       "item_id": "SHP505682429_55009919746",
