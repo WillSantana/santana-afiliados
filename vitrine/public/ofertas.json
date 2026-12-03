@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-03T21:57:13.476077+00:00",
+  "generated_at": "2026-12-03T22:49:58.396226+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 31,
+  "total": 32,
   "offers": [
+    {
+      "id": "2881",
+      "item_id": "SHP1462768289_22793699561",
+      "title": "Kit 3 Bermuda Esportiva Bermuda Adulto Bermuda Para academia",
+      "price": 42.75,
+      "original_price": 99.42,
+      "discount_pct": 57,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfoj7ia2g4cn53",
+      "affiliate_url": "https://s.shopee.com.br/2Vtmgj48CO",
+      "published_at": "2026-12-03T22:02:48.128696+00:00"
+    },
     {
       "id": "3170",
       "item_id": "SHP1650547425_47252245470",
