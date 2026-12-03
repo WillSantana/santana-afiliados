@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T16:56:09.857447+00:00",
+  "generated_at": "2026-12-03T17:26:58.291134+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 37,
+  "total": 35,
   "offers": [
     {
       "id": "3005",
@@ -529,36 +529,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_642824-MLA99375931234_112025-O.webp",
       "affiliate_url": "https://meli.la/1Tdfebq",
       "published_at": "2026-12-01T17:58:51.855346+00:00"
-    },
-    {
-      "id": "2858",
-      "item_id": "SHP1782039369_58208874836",
-      "title": "Cadeira de Escritório Ergonômica Com Apoio Lombar e Apoio de Cabeça Cinza com estofado de mesh",
-      "price": 409.0,
-      "original_price": 1202.94,
-      "discount_pct": 66,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-mrlccp1ihix27e",
-      "affiliate_url": "https://s.shopee.com.br/8KrWFNU1Bt",
-      "published_at": "2026-12-01T17:17:55.147916+00:00"
-    },
-    {
-      "id": "2734",
-      "item_id": "MLB84230036",
-      "title": "Galaxy A57 5G (128GB) - Cinza + Galaxy Watch8 BT 40mm - Grafite",
-      "price": 2518.2,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "HOMETECH",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_691433-MLA120716971628_112026-O.webp",
-      "affiliate_url": "https://meli.la/1RY2dDm",
-      "published_at": "2026-12-01T17:11:51.320165+00:00"
     }
   ]
 }
