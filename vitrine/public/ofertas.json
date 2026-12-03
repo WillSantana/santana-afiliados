@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T16:25:25.737467+00:00",
+  "generated_at": "2026-12-03T16:56:09.857447+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 38,
+  "total": 37,
   "offers": [
     {
       "id": "3005",
@@ -559,21 +559,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_691433-MLA120716971628_112026-O.webp",
       "affiliate_url": "https://meli.la/1RY2dDm",
       "published_at": "2026-12-01T17:11:51.320165+00:00"
-    },
-    {
-      "id": "2726",
-      "item_id": "MLB2097193552",
-      "title": "Jogo Grand Theft Auto Vi Edição Standard - Playstation 5",
-      "price": 499.9,
-      "original_price": 529.0,
-      "discount_pct": 6,
-      "coupon": "HOMETECH",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_913440-MLB120081159862_112026-O.webp",
-      "affiliate_url": "https://meli.la/2YG2dWc",
-      "published_at": "2026-12-01T16:25:38.942311+00:00"
     }
   ]
 }
