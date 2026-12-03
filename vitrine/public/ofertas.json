@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T14:52:45.518208+00:00",
+  "generated_at": "2026-12-03T15:23:32.084035+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 40,
+  "total": 39,
   "offers": [
     {
       "id": "3005",
@@ -589,21 +589,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_756229-MLA108699529971_032026-O.webp",
       "affiliate_url": "https://meli.la/2t47K6p",
       "published_at": "2026-12-01T15:51:09.431282+00:00"
-    },
-    {
-      "id": "2684",
-      "item_id": "MLB38715192",
-      "title": "Teclado Mecânico Aula F75 RGB, Sem Fio, Bluetooth, Wireless 2.4ghz, Tri-Mode. Switch Leobog",
-      "price": 357.93,
-      "original_price": 799.0,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_843447-MLA99995615829_112025-O.webp",
-      "affiliate_url": "https://meli.la/1xaEovb",
-      "published_at": "2026-12-01T15:15:42.230621+00:00"
     }
   ]
 }
