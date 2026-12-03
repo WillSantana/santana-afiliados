@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T15:23:32.084035+00:00",
+  "generated_at": "2026-12-03T15:54:29.148934+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 39,
+  "total": 38,
   "offers": [
     {
       "id": "3005",
@@ -574,21 +574,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_913440-MLB120081159862_112026-O.webp",
       "affiliate_url": "https://meli.la/2YG2dWc",
       "published_at": "2026-12-01T16:25:38.942311+00:00"
-    },
-    {
-      "id": "2717",
-      "item_id": "MLB66450720",
-      "title": "Teclado Magnético Gamer 60% 8000hz Rt0,01 | Switch Huano Preto Português Brasil",
-      "price": 299.9,
-      "original_price": 399.9,
-      "discount_pct": 25,
-      "coupon": "HOMETECH",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_756229-MLA108699529971_032026-O.webp",
-      "affiliate_url": "https://meli.la/2t47K6p",
-      "published_at": "2026-12-01T15:51:09.431282+00:00"
     }
   ]
 }
