@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T18:28:31.522148+00:00",
+  "generated_at": "2026-12-03T18:59:08.311950+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 31,
+  "total": 30,
   "offers": [
     {
       "id": "3005",
@@ -454,21 +454,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lk-mvghpi7124g30b",
       "affiliate_url": "https://s.shopee.com.br/7AfZ0upoP2",
       "published_at": "2026-12-02T11:07:40.452448+00:00"
-    },
-    {
-      "id": "2865",
-      "item_id": "SHP787840001_58270705886",
-      "title": "Kit 2 Casinhas de Natal com Luz LED e Vela Inclusa 10 cm e 7 cm Enfeite de Mesa Aparador Vila Natalina",
-      "price": 44.73,
-      "original_price": 63.9,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-820lp-mueavqsjhwxtb1",
-      "affiliate_url": "https://s.shopee.com.br/gS5BzcBRP",
-      "published_at": "2026-12-01T18:44:31.230846+00:00"
     }
   ]
 }
