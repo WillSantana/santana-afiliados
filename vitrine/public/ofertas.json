@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T13:05:54.123939+00:00",
+  "generated_at": "2026-12-04T14:05:30.833910+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 38,
+  "total": 40,
   "site_analysis": {
-    "total_offers_analyzed": 875,
-    "offers_with_discount": 819,
+    "total_offers_analyzed": 877,
+    "offers_with_discount": 821,
     "avg_discount_pct": 39.7,
     "max_discount_pct": 79,
-    "avg_savings_brl": 172.17
+    "avg_savings_brl": 172.39
   },
   "featured_deals": [
     {
@@ -74,6 +74,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "3112",
+      "item_id": "SHP1531785174_58215800426",
+      "title": "Cascata Cortina 300 Leds 3x3 Metros Amarelo Festa/Casamento/Eventos Quente e Branco",
+      "price": 35.0,
+      "original_price": 64.81,
+      "discount_pct": 46,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e",
+      "affiliate_url": "https://s.shopee.com.br/7Kz3a6byba",
+      "published_at": "2026-12-04T13:26:58.842595+00:00"
+    },
+    {
+      "id": "3322",
+      "item_id": "MLB67435555",
+      "title": "Tênis Asics Sonicblast - Masculino",
+      "price": 999.9,
+      "original_price": 1499.9,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_810547-MLA109813610953_032026-O.webp",
+      "affiliate_url": "https://meli.la/1YtU2H1",
+      "published_at": "2026-12-04T13:17:19.976694+00:00"
+    },
     {
       "id": "2917",
       "item_id": "SHP1195625127_51407167846",
