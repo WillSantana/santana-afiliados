@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T11:36:11.336890+00:00",
+  "generated_at": "2026-12-04T12:10:37.949928+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 35,
+  "total": 36,
   "site_analysis": {
-    "total_offers_analyzed": 872,
-    "offers_with_discount": 816,
+    "total_offers_analyzed": 873,
+    "offers_with_discount": 817,
     "avg_discount_pct": 39.7,
     "max_discount_pct": 79,
     "avg_savings_brl": 172.25
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "3117",
+      "item_id": "SHP869244099_20994510611",
+      "title": "111000 RPM POP Barbeadores P620 Aparador De Barba Masculino Elétrico Profissional Barbeador De Lâmina Dupla Máquina De Corte De Cabelo USB",
+      "price": 173.93,
+      "original_price": 347.86,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rbnb-ln6u2olf5sooec",
+      "affiliate_url": "https://s.shopee.com.br/20xX7YX8Au",
+      "published_at": "2026-12-04T11:48:16.270049+00:00"
+    },
     {
       "id": "3308",
       "item_id": "MLB64526284",
