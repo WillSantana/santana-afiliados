@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T12:10:37.949928+00:00",
+  "generated_at": "2026-12-04T13:05:54.123939+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 36,
+  "total": 38,
   "site_analysis": {
-    "total_offers_analyzed": 873,
-    "offers_with_discount": 817,
+    "total_offers_analyzed": 875,
+    "offers_with_discount": 819,
     "avg_discount_pct": 39.7,
     "max_discount_pct": 79,
-    "avg_savings_brl": 172.25
+    "avg_savings_brl": 172.17
   },
   "featured_deals": [
     {
@@ -74,6 +74,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "2917",
+      "item_id": "SHP1195625127_51407167846",
+      "title": "Tapete Para Sala Lavável à Máquina 100% Algodão Grande",
+      "price": 169.16,
+      "original_price": 313.26,
+      "discount_pct": 46,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-mlrvy2ot3wg622",
+      "affiliate_url": "https://s.shopee.com.br/6L6WK9hfM7",
+      "published_at": "2026-12-04T12:41:33.515040+00:00"
+    },
+    {
+      "id": "2892",
+      "item_id": "SHP359168917_20999203046",
+      "title": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
+      "price": 145.99,
+      "original_price": 275.45,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lg-mralqrfevhfp9f",
+      "affiliate_url": "https://s.shopee.com.br/907HULc5Wy",
+      "published_at": "2026-12-04T12:17:28.860097+00:00"
+    },
     {
       "id": "3117",
       "item_id": "SHP869244099_20994510611",
