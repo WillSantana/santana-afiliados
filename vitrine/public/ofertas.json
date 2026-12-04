@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T18:14:40.334234+00:00",
+  "generated_at": "2026-12-04T18:59:27.368626+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 55,
+  "total": 56,
   "site_analysis": {
-    "total_offers_analyzed": 898,
-    "offers_with_discount": 840,
+    "total_offers_analyzed": 900,
+    "offers_with_discount": 841,
     "avg_discount_pct": 39.7,
     "max_discount_pct": 79,
-    "avg_savings_brl": 169.56
+    "avg_savings_brl": 169.39
   },
   "featured_deals": [
     {
@@ -74,6 +74,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "3319",
+      "item_id": "SHP998773037_21798770237",
+      "title": "Caixa De Som Bluetooth Portátil Led Rgb 31BTL 33BTL Alto Falante Multimídia Fm P2 Usb 15w 30w",
+      "price": 45.99,
+      "original_price": 69.68,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mf-msftcvsvym8444",
+      "affiliate_url": "https://s.shopee.com.br/4B22915j2G",
+      "published_at": "2026-12-04T18:27:16.241586+00:00"
+    },
+    {
+      "id": "3361",
+      "item_id": "MLB19444510",
+      "title": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
+      "price": 699.0,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "CASAINTELIGENTE",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_823694-MLA115010793575_072026-O.webp",
+      "affiliate_url": "https://meli.la/1ktYMed",
+      "published_at": "2026-12-04T18:19:13.509189+00:00"
+    },
     {
       "id": "3296",
       "item_id": "SHP1312114484_58250861204",
@@ -883,21 +913,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259h-mtqjj45streqf7",
       "affiliate_url": "https://s.shopee.com.br/4fyFF1TG3O",
       "published_at": "2026-12-02T19:17:02.052155+00:00"
-    },
-    {
-      "id": "3145",
-      "item_id": "SHP1103918873_18599216011",
-      "title": "Promoção Pijama Curto Em Malha Blogueirinha Short e Blusa Amamentação Botões",
-      "price": 29.99,
-      "original_price": 39.99,
-      "discount_pct": 25,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-msg6gtdtc4quc3",
-      "affiliate_url": "https://s.shopee.com.br/70MA0HfpOi",
-      "published_at": "2026-12-02T18:50:46.549588+00:00"
     }
   ]
 }
