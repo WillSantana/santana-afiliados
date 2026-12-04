@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T19:36:40.244209+00:00",
+  "generated_at": "2026-12-04T20:17:09.735791+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 56,
   "site_analysis": {
-    "total_offers_analyzed": 901,
-    "offers_with_discount": 842,
-    "avg_discount_pct": 39.7,
+    "total_offers_analyzed": 903,
+    "offers_with_discount": 844,
+    "avg_discount_pct": 39.8,
     "max_discount_pct": 79,
-    "avg_savings_brl": 169.48
+    "avg_savings_brl": 169.28
   },
   "featured_deals": [
     {
@@ -74,6 +74,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "4529",
+      "item_id": "MLB66201277",
+      "title": "Perfume Masculino Year One Polo Club Parfum Verde Classico",
+      "price": 75.0,
+      "original_price": 169.9,
+      "discount_pct": 56,
+      "coupon": "DESCONTODOML22",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_955154-MLA108189092861_032026-O.webp",
+      "affiliate_url": "https://meli.la/2t7wMQG",
+      "published_at": "2026-12-04T20:14:26.126165+00:00"
+    },
+    {
+      "id": "4530",
+      "item_id": "MLB68069768",
+      "title": "Mesa Dobrável Retrátil Tática de Aço para Camping e Pesca",
+      "price": 78.99,
+      "original_price": 159.9,
+      "discount_pct": 51,
+      "coupon": "PEGAESSA30",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_973861-MLA110483829477_042026-O.webp",
+      "affiliate_url": "https://meli.la/2u7Q6qG",
+      "published_at": "2026-12-04T19:47:47.862327+00:00"
+    },
     {
       "id": "4526",
       "item_id": "MLB79838320",
@@ -883,36 +913,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81zu9-mkpc3fgyf0u9e5",
       "affiliate_url": "https://s.shopee.com.br/114wqjXBet",
       "published_at": "2026-12-02T20:28:24.873132+00:00"
-    },
-    {
-      "id": "2922",
-      "item_id": "SHP409329996_22291628478",
-      "title": "Tapete Grande 3,00 M X 2,00 M Navalhado Bege Sala Quarto Escritório Moderno Elegante Antiderrapante",
-      "price": 151.9,
-      "original_price": 261.9,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9du2jlizwg2e2",
-      "affiliate_url": "https://s.shopee.com.br/2qWb0z1lRm",
-      "published_at": "2026-12-02T20:04:41.139544+00:00"
-    },
-    {
-      "id": "3213",
-      "item_id": "SHP1563601638_23194994755",
-      "title": "Scanner Automotivo OBD2 Profissional Diagnóstico Veicular Lê e Apaga Códigos de Erro Compatível Carros 1996+",
-      "price": 87.99,
-      "original_price": 199.98,
-      "discount_pct": 56,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztf-ml5szjbaujgma5",
-      "affiliate_url": "https://s.shopee.com.br/7fbqodOHWT",
-      "published_at": "2026-12-02T19:40:41.714463+00:00"
     }
   ]
 }
