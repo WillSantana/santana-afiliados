@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T14:05:30.833910+00:00",
+  "generated_at": "2026-12-04T14:44:20.016103+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 40,
+  "total": 42,
   "site_analysis": {
-    "total_offers_analyzed": 877,
-    "offers_with_discount": 821,
+    "total_offers_analyzed": 879,
+    "offers_with_discount": 823,
     "avg_discount_pct": 39.7,
     "max_discount_pct": 79,
-    "avg_savings_brl": 172.39
+    "avg_savings_brl": 172.08
   },
   "featured_deals": [
     {
@@ -74,6 +74,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "3283",
+      "item_id": "SHP1462595809_23793879757",
+      "title": "Camiseta Daily T-shirt Insider",
+      "price": 75.0,
+      "original_price": 138.89,
+      "discount_pct": 46,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82598-mr9fgqn9qnt38d",
+      "affiliate_url": "https://s.shopee.com.br/7fbu2V7hvr",
+      "published_at": "2026-12-04T14:21:45.451000+00:00"
+    },
+    {
+      "id": "3113",
+      "item_id": "SHP798214037_21297578652",
+      "title": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
+      "price": 38.0,
+      "original_price": 59.38,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
+      "affiliate_url": "https://s.shopee.com.br/9zzolfSvpm",
+      "published_at": "2026-12-04T14:12:26.452280+00:00"
+    },
     {
       "id": "3112",
       "item_id": "SHP1531785174_58215800426",
