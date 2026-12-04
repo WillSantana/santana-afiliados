@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T20:17:09.735791+00:00",
+  "generated_at": "2026-12-04T22:07:18.332818+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 56,
+  "total": 53,
   "site_analysis": {
-    "total_offers_analyzed": 903,
-    "offers_with_discount": 844,
+    "total_offers_analyzed": 905,
+    "offers_with_discount": 845,
     "avg_discount_pct": 39.8,
     "max_discount_pct": 79,
-    "avg_savings_brl": 169.28
+    "avg_savings_brl": 169.44
   },
   "featured_deals": [
     {
@@ -74,6 +74,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "4585",
+      "item_id": "MLB42834339",
+      "title": "Carrinho Organizador Multiuso 3 Prateleiras Com Rodinha Preto e Marrom",
+      "price": 297.9,
+      "original_price": 599.0,
+      "discount_pct": 50,
+      "coupon": "DESCONTODOML22",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_606700-MLA99502166568_112025-O.webp",
+      "affiliate_url": "https://meli.la/2ooucCK",
+      "published_at": "2026-12-04T20:36:10.208979+00:00"
+    },
+    {
+      "id": "4584",
+      "item_id": "MLB26731939",
+      "title": "Aspirador Nasal Elétrico Para Bebês, Sugador De Nariz De Beb Cor Branco",
+      "price": 49.9,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "CORREAQUIML25",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_765334-MLA95239602317_102025-O.webp",
+      "affiliate_url": "https://meli.la/1TQ2Spf",
+      "published_at": "2026-12-04T20:27:34.637147+00:00"
+    },
     {
       "id": "4529",
       "item_id": "MLB66201277",
@@ -838,81 +868,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lg-mtffd0ls0zk2fe",
       "affiliate_url": "https://s.shopee.com.br/2qWb4BiuEv",
       "published_at": "2026-12-02T22:18:01.294031+00:00"
-    },
-    {
-      "id": "2938",
-      "item_id": "SHP323429761_58256213399",
-      "title": "Kit 03 Body Splash Arabe Feminino e Masculino Face Beautiful 200ml",
-      "price": 34.5,
-      "original_price": 56.56,
-      "discount_pct": 39,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lo-mlf726kpx5omd1",
-      "affiliate_url": "https://s.shopee.com.br/8AY7N6zIal",
-      "published_at": "2026-12-02T21:51:44.108865+00:00"
-    },
-    {
-      "id": "3079",
-      "item_id": "SHP333540705_23494070884",
-      "title": "Lavadora De Alta Pressão Com Trava De Segurança Ágil 1800 1300psi 1400w Wap",
-      "price": 390.92,
-      "original_price": 651.53,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ma-mvemfim2nkzm0f",
-      "affiliate_url": "https://s.shopee.com.br/9Kk4mDSZ29",
-      "published_at": "2026-12-02T21:43:39.196772+00:00"
-    },
-    {
-      "id": "2916",
-      "item_id": "SHP296363855_23492848273",
-      "title": "Cobertor Casal 200x180 Antialérgico Estampado e Cor Lisa - Toque Macio - Manta Casal Sortido",
-      "price": 34.9,
-      "original_price": 74.26,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rcc8-lrrh84283ffo31",
-      "affiliate_url": "https://s.shopee.com.br/4B1ybK3uo9",
-      "published_at": "2026-12-02T21:33:26.594202+00:00"
-    },
-    {
-      "id": "3224",
-      "item_id": "SHP1923625887_22395296881",
-      "title": "Kit Blusinha Feminina de Alcinha Com Bojo Canelada Básica Casual Cores Sortidas",
-      "price": 39.9,
-      "original_price": 79.8,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l4-mtfg8rgrfl6ra9",
-      "affiliate_url": "https://s.shopee.com.br/9AQebbupsn",
-      "published_at": "2026-12-02T20:53:11.170621+00:00"
-    },
-    {
-      "id": "3004",
-      "item_id": "SHP1509055233_58255239538",
-      "title": "Chinelo BABUCHE PLATAFORMA ALTA NUVEM MACIA 100 % DECORADA COM BÓTONS PINGENTES EM ABS CONFORTÁVELSandália Confortável",
-      "price": 36.99,
-      "original_price": 80.41,
-      "discount_pct": 54,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81zu9-mkpc3fgyf0u9e5",
-      "affiliate_url": "https://s.shopee.com.br/114wqjXBet",
-      "published_at": "2026-12-02T20:28:24.873132+00:00"
     }
   ]
 }
