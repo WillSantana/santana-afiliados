@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T17:14:57.761203+00:00",
+  "generated_at": "2026-12-04T18:14:40.334234+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 52,
+  "total": 55,
   "site_analysis": {
-    "total_offers_analyzed": 893,
-    "offers_with_discount": 836,
+    "total_offers_analyzed": 898,
+    "offers_with_discount": 840,
     "avg_discount_pct": 39.7,
     "max_discount_pct": 79,
-    "avg_savings_brl": 170.32
+    "avg_savings_brl": 169.56
   },
   "featured_deals": [
     {
@@ -33,26 +33,6 @@
       "highlight_reason": "72% OFF (1.8x acima da média do site) · economia de R$ 460,29"
     },
     {
-      "id": "3120",
-      "item_id": "SHP869193731_22797545994",
-      "title": "Calça Legging Flare Flanelada Leg Boca De Sino Bailarina Grossa Zero Transparência",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvkg3crkndkfcc",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "price": 34.9,
-      "original_price": 109.06,
-      "discount_pct": 68,
-      "savings_brl": 74.16,
-      "coupon": "",
-      "deliveries_count": 12,
-      "deal_score": 126.9,
-      "affiliate_url": "https://s.shopee.com.br/2qWb2LOxb7",
-      "published_at": "2026-12-02T17:18:17.970052+00:00",
-      "highlight_badge": "DESCONTO AGRESSIVO",
-      "highlight_reason": "68% OFF (1.7x acima da média do site) · economia de R$ 74,16"
-    },
-    {
       "id": "3260",
       "item_id": "SHP979730489_23897176041",
       "title": "Fita de LED Mangueira Neon 5 Metros IP65 Flexível Com ou Sem Fonte | 8 Cores",
@@ -71,9 +51,104 @@
       "published_at": "2026-12-02T23:21:47.084630+00:00",
       "highlight_badge": "DESCONTO AGRESSIVO",
       "highlight_reason": "74% OFF (1.9x acima da média do site) · economia de R$ 59,20"
+    },
+    {
+      "id": "2940",
+      "item_id": "SHP1222999175_22094254161",
+      "title": "Combo Tonalizante  Marsala Pigmentador  Shampoo  Condicionador  Máscara Tonalizante Vinho Sem Amonia",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcbewb7odpsw22",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "price": 39.8,
+      "original_price": 120.61,
+      "discount_pct": 67,
+      "savings_brl": 80.81,
+      "coupon": "",
+      "deliveries_count": 3,
+      "deal_score": 119.6,
+      "affiliate_url": "https://s.shopee.com.br/7pvGzPdXiU",
+      "published_at": "2026-12-02T23:27:33.056142+00:00",
+      "highlight_badge": "DESCONTO AGRESSIVO",
+      "highlight_reason": "67% OFF (1.7x acima da média do site) · economia de R$ 80,81"
     }
   ],
   "offers": [
+    {
+      "id": "3296",
+      "item_id": "SHP1312114484_58250861204",
+      "title": "KIT Câmera De Segurança Lente Dupla IP66 Wi-Fi 360° Sensor Movimento Visão Noturna+MICROSD 16GB",
+      "price": 149.66,
+      "original_price": 299.32,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8226n-mhcd03fvgg0961",
+      "affiliate_url": "https://s.shopee.com.br/6q2nHjk2dv",
+      "published_at": "2026-12-04T17:55:39.056630+00:00"
+    },
+    {
+      "id": "3288",
+      "item_id": "SHP386716695_23793719467",
+      "title": "Kit 2 Camisetas Polo Manga Longa Camisa Com Ziper Masculina Malha Canelada Camiseta Camisa",
+      "price": 79.73,
+      "original_price": 119.0,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6mv0yniw3fr5a",
+      "affiliate_url": "https://s.shopee.com.br/6q2nHAGFdT",
+      "published_at": "2026-12-04T17:47:25.338164+00:00"
+    },
+    {
+      "id": "3270",
+      "item_id": "SHP413606741_21498283192",
+      "title": "Bota Coturno Militar Masculina Camurça Cano Curto Palmilha Confortável",
+      "price": 97.9,
+      "original_price": 174.82,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820le-muatnlecvima90",
+      "affiliate_url": "https://s.shopee.com.br/6fjN4GRMbb",
+      "published_at": "2026-12-04T17:38:45.840001+00:00"
+    },
+    {
+      "id": "2988",
+      "item_id": "SHP1096453915_58267538621",
+      "title": "Escova De Limpeza Cozinha 4 Em 1 Com Dispenser De Detergente Para Panelas Louças Pia",
+      "price": 29.99,
+      "original_price": 39.99,
+      "discount_pct": 25,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lm-msxzmtykhc7822",
+      "affiliate_url": "https://s.shopee.com.br/AAJFE4CC5z",
+      "published_at": "2026-12-04T17:30:11.118330+00:00"
+    },
+    {
+      "id": "3009",
+      "item_id": "SHP739853463_23693408282",
+      "title": "Kit Mala Maternidade 3 Peças Menino Dinossauro Mala Grande, Mala Média e Mochila Impermeável Enxoval Saída Maternidade",
+      "price": 52.34,
+      "original_price": 75.86,
+      "discount_pct": 31,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0x66hjjve1jac",
+      "affiliate_url": "https://s.shopee.com.br/1qe7H1YTwX",
+      "published_at": "2026-12-04T17:21:06.914350+00:00"
+    },
     {
       "id": "3069",
       "item_id": "SHP1594605605_22094311205",
@@ -823,36 +898,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-msg6gtdtc4quc3",
       "affiliate_url": "https://s.shopee.com.br/70MA0HfpOi",
       "published_at": "2026-12-02T18:50:46.549588+00:00"
-    },
-    {
-      "id": "3192",
-      "item_id": "MLB80026747",
-      "title": "Kit Com 5 Potes De Vidro Borossilicato Para Marmita Tampa Hermética 370ml Livre de BPA - Cozynook",
-      "price": 42.27,
-      "original_price": 78.59,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_987271-MLA116846288012_092026-O.webp",
-      "affiliate_url": "https://meli.la/1Z4h1xY",
-      "published_at": "2026-12-02T18:02:37.915769+00:00"
-    },
-    {
-      "id": "3120",
-      "item_id": "SHP869193731_22797545994",
-      "title": "Calça Legging Flare Flanelada Leg Boca De Sino Bailarina Grossa Zero Transparência",
-      "price": 34.9,
-      "original_price": 109.06,
-      "discount_pct": 68,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvkg3crkndkfcc",
-      "affiliate_url": "https://s.shopee.com.br/2qWb2LOxb7",
-      "published_at": "2026-12-02T17:18:17.970052+00:00"
     }
   ]
 }
