@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T20:25:42.995137+00:00",
+  "generated_at": "2026-12-05T20:57:13.079740+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 71,
+  "total": 72,
   "site_analysis": {
-    "total_offers_analyzed": 938,
-    "offers_with_discount": 876,
+    "total_offers_analyzed": 939,
+    "offers_with_discount": 877,
     "avg_discount_pct": 40.0,
     "max_discount_pct": 79,
-    "avg_savings_brl": 172.11
+    "avg_savings_brl": 171.99
   },
   "featured_deals": [
     {
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "5050",
+      "item_id": "SHP409164022_22698792286",
+      "title": "Led De Papai Noel Luzes Subindo Escadas Bq E Rgb 1,70 Metro e 3,00 metros",
+      "price": 67.55,
+      "original_price": 135.1,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-md3kwoapu1iq15",
+      "affiliate_url": "https://s.shopee.com.br/9V3aBc0ORl",
+      "published_at": "2026-12-05T20:46:56.097785+00:00"
+    },
     {
       "id": "5022",
       "item_id": "MLB60602499",
