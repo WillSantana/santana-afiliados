@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T12:03:16.536975+00:00",
+  "generated_at": "2026-12-05T12:31:21.888135+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 49,
+  "total": 50,
   "site_analysis": {
-    "total_offers_analyzed": 914,
-    "offers_with_discount": 854,
+    "total_offers_analyzed": 916,
+    "offers_with_discount": 856,
     "avg_discount_pct": 39.9,
     "max_discount_pct": 79,
-    "avg_savings_brl": 169.41
+    "avg_savings_brl": 172.3
   },
   "featured_deals": [
     {
@@ -75,6 +75,21 @@
   ],
   "offers": [
     {
+      "id": "4816",
+      "item_id": "MLB2107174292",
+      "title": "Kit Barba Shampoo + Condicionador Balm Óleo E Pasta Modelar",
+      "price": 66.44,
+      "original_price": 129.9,
+      "discount_pct": 49,
+      "coupon": "APROVEITA22",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_976758-MLB120790697144_112026-O.webp",
+      "affiliate_url": "https://meli.la/2CdPRfE",
+      "published_at": "2026-12-05T12:18:41.942016+00:00"
+    },
+    {
       "id": "3974",
       "item_id": "AMZNB0GQW7S1XS",
       "title": "Apple iPhone 17 de 512 GB — Preto",
@@ -87,7 +102,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41HPi5vrxSL._AC_SL1000_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B0GQW7S1XS?tag=santanaafilia-20",
-      "published_at": "2026-12-05T12:03:16.304548+00:00"
+      "published_at": "2026-12-05T12:07:44.441898+00:00"
     },
     {
       "id": "4809",
