@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T00:23:38.463306+00:00",
+  "generated_at": "2026-12-05T00:54:59.252893+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 46,
+  "total": 44,
   "site_analysis": {
     "total_offers_analyzed": 910,
     "offers_with_discount": 850,
@@ -733,36 +733,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mo3nv7hdt6o1dc",
       "affiliate_url": "https://s.shopee.com.br/8VAxoei3F3",
       "published_at": "2026-12-03T20:10:47.144807+00:00"
-    },
-    {
-      "id": "3005",
-      "item_id": "SHP505682429_55009919746",
-      "title": "Aparelho de Jantar 30 Peças - 6 Pratos  + 6 Taças 340ml + 18 Talheres Inox",
-      "price": 78.9,
-      "original_price": 202.31,
-      "discount_pct": 61,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820la-monzcz647ojqda",
-      "affiliate_url": "https://s.shopee.com.br/5qACcMVP2V",
-      "published_at": "2026-12-03T00:46:45.430473+00:00"
-    },
-    {
-      "id": "3284",
-      "item_id": "MLB23159572",
-      "title": "Cabo Adaptador Conversor Usb Para Hdmi Usb 3.0 Multitela Hdmi 1080p Pc Notebook Mac Tv Televisão Entrada Usb E Saída Hdmi Plug And Play - Marca Chrome Technology",
-      "price": 38.89,
-      "original_price": 61.9,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_603736-MLA118396697467_092026-O.webp",
-      "affiliate_url": "https://meli.la/2DcX99b",
-      "published_at": "2026-12-03T00:38:47.008585+00:00"
     }
   ]
 }
