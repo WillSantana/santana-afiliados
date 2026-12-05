@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T10:52:34.865288+00:00",
+  "generated_at": "2026-12-05T11:24:39.647095+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 44,
+  "total": 45,
   "site_analysis": {
-    "total_offers_analyzed": 910,
-    "offers_with_discount": 850,
+    "total_offers_analyzed": 911,
+    "offers_with_discount": 851,
     "avg_discount_pct": 39.8,
     "max_discount_pct": 79,
-    "avg_savings_brl": 169.36
+    "avg_savings_brl": 169.18
   },
   "featured_deals": [
     {
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "4796",
+      "item_id": "MLB77220385",
+      "title": "Suplemento para Cabelos e Pele Gross Triade Turbo com Biotina e Vitaminas A, D e E Sabor Laranja",
+      "price": 41.02,
+      "original_price": 59.89,
+      "discount_pct": 32,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_939579-MLA114728049394_082026-O.webp",
+      "affiliate_url": "https://meli.la/2hzjdzo",
+      "published_at": "2026-12-05T11:15:17.955605+00:00"
+    },
     {
       "id": "4583",
       "item_id": "MLB5491331036",
