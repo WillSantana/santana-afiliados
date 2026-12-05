@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T15:22:52.744383+00:00",
+  "generated_at": "2026-12-05T16:04:03.251176+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 56,
+  "total": 59,
   "site_analysis": {
-    "total_offers_analyzed": 922,
-    "offers_with_discount": 861,
+    "total_offers_analyzed": 925,
+    "offers_with_discount": 864,
     "avg_discount_pct": 40.0,
     "max_discount_pct": 79,
-    "avg_savings_brl": 171.86
+    "avg_savings_brl": 171.62
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "4911",
+      "item_id": "MLB20961952",
+      "title": "No Man's Sky PS5 Edição Standard Disco Jogo Aventura Sci-fi Multiplayer",
+      "price": 144.0,
+      "original_price": 339.9,
+      "discount_pct": 58,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_614809-MLA99512925290_112025-O.webp",
+      "affiliate_url": "https://meli.la/1PvNZxK",
+      "published_at": "2026-12-05T16:00:48.736597+00:00"
+    },
+    {
+      "id": "4949",
+      "item_id": "MLB79127892",
+      "title": "Ferro de Passar a Vapor BETOLAR de 1200W com Base Cerâmica Antiaderente e Cabo Giratório 360 Graus",
+      "price": 69.99,
+      "original_price": 159.9,
+      "discount_pct": 56,
+      "coupon": "MELIVIP18",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_951304-MLA115963759240_092026-O.webp",
+      "affiliate_url": "https://meli.la/1DbRb9S",
+      "published_at": "2026-12-05T15:51:48.299618+00:00"
+    },
+    {
+      "id": "4929",
+      "item_id": "SHP796300491_43779180904",
+      "title": "Biquíni Fio Cortininha Com Bojo Removível Estampado",
+      "price": 49.31,
+      "original_price": 74.71,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m9-mt1ozb89m6mcff",
+      "affiliate_url": "https://s.shopee.com.br/3qPD4xgizE",
+      "published_at": "2026-12-05T15:34:12.073293+00:00"
+    },
     {
       "id": "4919",
       "item_id": "MLB50787566",
