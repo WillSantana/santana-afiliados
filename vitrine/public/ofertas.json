@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T18:12:27.612285+00:00",
+  "generated_at": "2026-12-05T18:50:26.640197+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 68,
+  "total": 71,
   "site_analysis": {
-    "total_offers_analyzed": 934,
-    "offers_with_discount": 873,
+    "total_offers_analyzed": 937,
+    "offers_with_discount": 875,
     "avg_discount_pct": 40.0,
     "max_discount_pct": 79,
-    "avg_savings_brl": 171.89
+    "avg_savings_brl": 172.03
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "5009",
+      "item_id": "SHP1310381126_22998768336",
+      "title": "Sandália Infantil Chinelo Eva Anti-Derrapante",
+      "price": 48.97,
+      "original_price": 87.45,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rdwu-mctk448n09xwda",
+      "affiliate_url": "https://s.shopee.com.br/70MF7wIMSq",
+      "published_at": "2026-12-05T18:42:09.716373+00:00"
+    },
+    {
+      "id": "5006",
+      "item_id": "MLB26263060",
+      "title": "Jogo Colher de Sopa Mesa Kit 24 Peças Conjunto Talher Inox Continental Premium Casa Buffet Restaurante Hotel",
+      "price": 54.98,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "CORREAQUIML25",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_706052-MLA99899796291_112025-O.webp",
+      "affiliate_url": "https://meli.la/1TxyDBB",
+      "published_at": "2026-12-05T18:31:13.197325+00:00"
+    },
+    {
+      "id": "5008",
+      "item_id": "SHP1563601638_58269151060",
+      "title": "Moedor de Carne Eletrico 800W AcoInox 220V com Funil para Linguic 3 Discos e Cortador de Legumes",
+      "price": 379.99,
+      "original_price": 808.49,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ly-mtnowtphyepv8e",
+      "affiliate_url": "https://s.shopee.com.br/5qAHiWfzqq",
+      "published_at": "2026-12-05T18:24:37.476278+00:00"
+    },
     {
       "id": "5000",
       "item_id": "MLB55526520",
