@@ -1,17 +1,37 @@
 {
-  "generated_at": "2026-12-05T11:24:39.647095+00:00",
+  "generated_at": "2026-12-05T11:59:32.735197+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 45,
+  "total": 48,
   "site_analysis": {
-    "total_offers_analyzed": 911,
-    "offers_with_discount": 851,
-    "avg_discount_pct": 39.8,
+    "total_offers_analyzed": 914,
+    "offers_with_discount": 854,
+    "avg_discount_pct": 39.9,
     "max_discount_pct": 79,
-    "avg_savings_brl": 169.18
+    "avg_savings_brl": 169.41
   },
   "featured_deals": [
+    {
+      "id": "4802",
+      "item_id": "MLB4643771409",
+      "title": "Estante Industrial De Aço 4 Prateleiras Para Livros Multiuso",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_607740-MLB112619741137_062026-O-estante-industrial-de-aco-4-prateleiras-para-livros-multiuso.webp",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "price": 191.68,
+      "original_price": 599.0,
+      "discount_pct": 68,
+      "savings_brl": 407.32,
+      "coupon": "APROVEITA22",
+      "deliveries_count": 16,
+      "deal_score": 142.7,
+      "affiliate_url": "https://meli.la/2nVGZhb",
+      "published_at": "2026-12-05T11:42:01.660322+00:00",
+      "highlight_badge": "OFERTA MAIS GRITANTE",
+      "highlight_reason": "68% OFF (1.7x acima da média do site) · economia de R$ 407,32"
+    },
     {
       "id": "4526",
       "item_id": "MLB79838320",
@@ -29,7 +49,7 @@
       "deal_score": 130.3,
       "affiliate_url": "https://meli.la/2mNXLa3",
       "published_at": "2026-12-04T19:20:26.719372+00:00",
-      "highlight_badge": "OFERTA MAIS GRITANTE",
+      "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "61% OFF (1.5x acima da média do site) · economia de R$ 245,00"
     },
     {
@@ -51,29 +71,54 @@
       "published_at": "2026-12-04T20:14:26.126165+00:00",
       "highlight_badge": "DESCONTO AGRESSIVO",
       "highlight_reason": "56% OFF (1.4x acima da média do site) · economia de R$ 94,90"
-    },
-    {
-      "id": "3170",
-      "item_id": "SHP1650547425_47252245470",
-      "title": "Sougayilang Novo Tipo 1.8M Vara De Pesca De Fibra De Carbono 2 Seções Fiação/Fundição Para Ao Ar Livre Arrasto Máximo 6-",
-      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mo3nv7hdt6o1dc",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "price": 73.8,
-      "original_price": 180.0,
-      "discount_pct": 59,
-      "savings_brl": 106.2,
-      "coupon": "",
-      "deliveries_count": 6,
-      "deal_score": 114.0,
-      "affiliate_url": "https://s.shopee.com.br/8VAxoei3F3",
-      "published_at": "2026-12-03T20:10:47.144807+00:00",
-      "highlight_badge": "DESCONTO AGRESSIVO",
-      "highlight_reason": "59% OFF (1.5x acima da média do site) · economia de R$ 106,20"
     }
   ],
   "offers": [
+    {
+      "id": "4809",
+      "item_id": "SHP1134696498_23098645737",
+      "title": "Calça Legging Feminina Tecido Grosso Suplex Cós Alto Lisa Empina Bumbum Preta e Cinza Trabalho e Casual",
+      "price": 29.89,
+      "original_price": 49.82,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ll-murzoii6rif4fc",
+      "affiliate_url": "https://s.shopee.com.br/1BORj7R5i8",
+      "published_at": "2026-12-05T11:49:27.760289+00:00"
+    },
+    {
+      "id": "4802",
+      "item_id": "MLB4643771409",
+      "title": "Estante Industrial De Aço 4 Prateleiras Para Livros Multiuso",
+      "price": 191.68,
+      "original_price": 599.0,
+      "discount_pct": 68,
+      "coupon": "APROVEITA22",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_607740-MLB112619741137_062026-O-estante-industrial-de-aco-4-prateleiras-para-livros-multiuso.webp",
+      "affiliate_url": "https://meli.la/2nVGZhb",
+      "published_at": "2026-12-05T11:42:01.660322+00:00"
+    },
+    {
+      "id": "4801",
+      "item_id": "SHP1177319319_58257139840",
+      "title": "Compressor de Ar Portátil 4 em 1 Sem Fio + Auxiliar de Partida + Power Bank + Lanterna LED Carro Moto",
+      "price": 178.99,
+      "original_price": 458.95,
+      "discount_pct": 61,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820le-mlz1bgcccop350",
+      "affiliate_url": "https://s.shopee.com.br/W8kuN6Ps0",
+      "published_at": "2026-12-05T11:32:18.346801+00:00"
+    },
     {
       "id": "4796",
       "item_id": "MLB77220385",
