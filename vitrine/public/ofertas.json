@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T16:04:03.251176+00:00",
+  "generated_at": "2026-12-05T16:48:52.545519+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 59,
+  "total": 62,
   "site_analysis": {
-    "total_offers_analyzed": 925,
-    "offers_with_discount": 864,
+    "total_offers_analyzed": 928,
+    "offers_with_discount": 867,
     "avg_discount_pct": 40.0,
     "max_discount_pct": 79,
-    "avg_savings_brl": 171.62
+    "avg_savings_brl": 171.83
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "4972",
+      "item_id": "MLB65049024",
+      "title": "Kit 2 Plafon Led Sobrepor Quadrado 30x30 Neutro 4000k 32w Branco",
+      "price": 76.15,
+      "original_price": 98.9,
+      "discount_pct": 23,
+      "coupon": "MELIVIP18",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_899171-MLA117646752440_102026-O.webp",
+      "affiliate_url": "https://meli.la/2qJDVeF",
+      "published_at": "2026-12-05T16:35:32.491864+00:00"
+    },
+    {
+      "id": "4973",
+      "item_id": "SHP1160432655_21799236457",
+      "title": "Urso Pelúcia Grande Teddy 50 cm Antialérgico",
+      "price": 59.99,
+      "original_price": 79.99,
+      "discount_pct": 25,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m0-mtr3cqav4we952",
+      "affiliate_url": "https://s.shopee.com.br/40idOalkTQ",
+      "published_at": "2026-12-05T16:28:09.738782+00:00"
+    },
+    {
+      "id": "4974",
+      "item_id": "SHP1845685452_58213304455",
+      "title": "Smart TV WEYON 32\" LED FULL HD Wi-Fi HDMI USB 100/240V Android 14",
+      "price": 939.9,
+      "original_price": 1593.05,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m9-mv8q24aof3lvf6",
+      "affiliate_url": "https://s.shopee.com.br/20xZ0Y2iqc",
+      "published_at": "2026-12-05T16:07:59.444698+00:00"
+    },
     {
       "id": "4911",
       "item_id": "MLB20961952",
