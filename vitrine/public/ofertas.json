@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T19:21:28.641332+00:00",
+  "generated_at": "2026-12-05T19:54:23.161459+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 71,
+  "total": 72,
   "site_analysis": {
-    "total_offers_analyzed": 937,
-    "offers_with_discount": 875,
+    "total_offers_analyzed": 938,
+    "offers_with_discount": 876,
     "avg_discount_pct": 40.0,
     "max_discount_pct": 79,
-    "avg_savings_brl": 172.03
+    "avg_savings_brl": 172.11
   },
   "featured_deals": [
     {
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "5022",
+      "item_id": "MLB60602499",
+      "title": "Penteadeira de Canto 120cm 6 Gavetas Flex Multimóveis MP4404 Branco",
+      "price": 591.65,
+      "original_price": 833.32,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_907023-MLA96284135402_102025-O.webp",
+      "affiliate_url": "https://meli.la/2k2aJnS",
+      "published_at": "2026-12-05T19:45:03.941371+00:00"
+    },
     {
       "id": "5009",
       "item_id": "SHP1310381126_22998768336",
