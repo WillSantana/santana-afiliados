@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T23:05:00.954688+00:00",
+  "generated_at": "2026-12-05T23:36:42.984940+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 73,
+  "total": 72,
   "site_analysis": {
     "total_offers_analyzed": 941,
     "offers_with_discount": 879,
@@ -1153,21 +1153,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rdwr-lxvke8nwa1dya6",
       "affiliate_url": "https://s.shopee.com.br/8AY9dp8EbN",
       "published_at": "2026-12-04T00:16:33.087782+00:00"
-    },
-    {
-      "id": "3138",
-      "item_id": "SHP724696282_21197629154",
-      "title": "Rasteirinha Feminina Glitter Sandália Plana Tratorada Rasteira com Brilho",
-      "price": 41.9,
-      "original_price": 97.44,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6d30mw82yrpd3",
-      "affiliate_url": "https://s.shopee.com.br/7VIQcDeo1u",
-      "published_at": "2026-12-03T23:06:17.197261+00:00"
     }
   ]
 }
