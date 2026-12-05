@@ -1,17 +1,37 @@
 {
-  "generated_at": "2026-12-05T12:31:21.888135+00:00",
+  "generated_at": "2026-12-05T13:13:05.107563+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 50,
+  "total": 52,
   "site_analysis": {
-    "total_offers_analyzed": 916,
-    "offers_with_discount": 856,
+    "total_offers_analyzed": 918,
+    "offers_with_discount": 857,
     "avg_discount_pct": 39.9,
     "max_discount_pct": 79,
-    "avg_savings_brl": 172.3
+    "avg_savings_brl": 172.29
   },
   "featured_deals": [
+    {
+      "id": "4824",
+      "item_id": "SHP1802348245_50818435964",
+      "title": "Taça Boca Torta de Vidro 600ml 15x13cm para Sobremesas e Decoração",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825al-mtjxjmzwk4jne3",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "price": 42.9,
+      "original_price": 204.29,
+      "discount_pct": 79,
+      "savings_brl": 161.39,
+      "coupon": "",
+      "deliveries_count": 16,
+      "deal_score": 146.2,
+      "affiliate_url": "https://s.shopee.com.br/AUw6smywI9",
+      "published_at": "2026-12-05T12:36:08.328608+00:00",
+      "highlight_badge": "OFERTA MAIS GRITANTE",
+      "highlight_reason": "79% OFF (2.0x acima da média do site) · economia de R$ 161,39"
+    },
     {
       "id": "4802",
       "item_id": "MLB4643771409",
@@ -29,7 +49,7 @@
       "deal_score": 142.7,
       "affiliate_url": "https://meli.la/2nVGZhb",
       "published_at": "2026-12-05T11:42:01.660322+00:00",
-      "highlight_badge": "OFERTA MAIS GRITANTE",
+      "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "68% OFF (1.7x acima da média do site) · economia de R$ 407,32"
     },
     {
@@ -51,29 +71,39 @@
       "published_at": "2026-12-04T19:20:26.719372+00:00",
       "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "61% OFF (1.5x acima da média do site) · economia de R$ 245,00"
-    },
-    {
-      "id": "4529",
-      "item_id": "MLB66201277",
-      "title": "Perfume Masculino Year One Polo Club Parfum Verde Classico",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_955154-MLA108189092861_032026-O.webp",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "price": 75.0,
-      "original_price": 169.9,
-      "discount_pct": 56,
-      "savings_brl": 94.9,
-      "coupon": "DESCONTODOML22",
-      "deliveries_count": 7,
-      "deal_score": 116.5,
-      "affiliate_url": "https://meli.la/2t7wMQG",
-      "published_at": "2026-12-04T20:14:26.126165+00:00",
-      "highlight_badge": "DESCONTO AGRESSIVO",
-      "highlight_reason": "56% OFF (1.4x acima da média do site) · economia de R$ 94,90"
     }
   ],
   "offers": [
+    {
+      "id": "4799",
+      "item_id": "MLB80178135",
+      "title": "Jogo De Talheres 24 Peças Aço Inox Garfo Faca E Colheres Prateado",
+      "price": 26.53,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "MELIVIP18",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_714233-MLA118638200819_102026-O.webp",
+      "affiliate_url": "https://meli.la/1fKG1eU",
+      "published_at": "2026-12-05T13:04:09.739046+00:00"
+    },
+    {
+      "id": "4824",
+      "item_id": "SHP1802348245_50818435964",
+      "title": "Taça Boca Torta de Vidro 600ml 15x13cm para Sobremesas e Decoração",
+      "price": 42.9,
+      "original_price": 204.29,
+      "discount_pct": 79,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825al-mtjxjmzwk4jne3",
+      "affiliate_url": "https://s.shopee.com.br/AUw6smywI9",
+      "published_at": "2026-12-05T12:36:08.328608+00:00"
+    },
     {
       "id": "4816",
       "item_id": "MLB2107174292",
