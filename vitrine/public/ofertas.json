@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T23:52:08.074637+00:00",
+  "generated_at": "2026-12-05T00:23:38.463306+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 49,
+  "total": 46,
   "site_analysis": {
     "total_offers_analyzed": 910,
     "offers_with_discount": 850,
@@ -53,24 +53,24 @@
       "highlight_reason": "56% OFF (1.4x acima da média do site) · economia de R$ 94,90"
     },
     {
-      "id": "3076",
-      "item_id": "SHP313266396_9212416338",
-      "title": "Camisa Social Masculina Plus Size Manga Longa Camisa Masculina Social Tamanho Extra Grande Camiseta Social G1 G2 G3",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2llufoeb5wc6",
+      "id": "3170",
+      "item_id": "SHP1650547425_47252245470",
+      "title": "Sougayilang Novo Tipo 1.8M Vara De Pesca De Fibra De Carbono 2 Seções Fiação/Fundição Para Ao Ar Livre Arrasto Máximo 6-",
+      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mo3nv7hdt6o1dc",
       "store": "shopee",
       "store_label": "Shopee",
       "category": "other",
-      "price": 33.9,
-      "original_price": 96.86,
-      "discount_pct": 65,
-      "savings_brl": 62.96,
+      "price": 73.8,
+      "original_price": 180.0,
+      "discount_pct": 59,
+      "savings_brl": 106.2,
       "coupon": "",
-      "deliveries_count": 2,
-      "deal_score": 114.3,
-      "affiliate_url": "https://s.shopee.com.br/7Kz0ParZiX",
-      "published_at": "2026-12-03T00:13:36.016308+00:00",
+      "deliveries_count": 6,
+      "deal_score": 114.0,
+      "affiliate_url": "https://s.shopee.com.br/8VAxoei3F3",
+      "published_at": "2026-12-03T20:10:47.144807+00:00",
       "highlight_badge": "DESCONTO AGRESSIVO",
-      "highlight_reason": "65% OFF (1.6x acima da média do site) · economia de R$ 62,96"
+      "highlight_reason": "59% OFF (1.5x acima da média do site) · economia de R$ 106,20"
     }
   ],
   "offers": [
@@ -763,51 +763,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_603736-MLA118396697467_092026-O.webp",
       "affiliate_url": "https://meli.la/2DcX99b",
       "published_at": "2026-12-03T00:38:47.008585+00:00"
-    },
-    {
-      "id": "3281",
-      "item_id": "MLB80138896",
-      "title": "Teclado Magnético Gamer 60% 8000hz Rt0,01 Barra Rgb Titorion Preto Português Brasil",
-      "price": 331.55,
-      "original_price": 499.9,
-      "discount_pct": 34,
-      "coupon": "CASAINTELIGENTE",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_959593-MLA120625502926_112026-O.webp",
-      "affiliate_url": "https://meli.la/2XHEnE6",
-      "published_at": "2026-12-03T00:20:35.018762+00:00"
-    },
-    {
-      "id": "3076",
-      "item_id": "SHP313266396_9212416338",
-      "title": "Camisa Social Masculina Plus Size Manga Longa Camisa Masculina Social Tamanho Extra Grande Camiseta Social G1 G2 G3",
-      "price": 33.9,
-      "original_price": 96.86,
-      "discount_pct": 65,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2llufoeb5wc6",
-      "affiliate_url": "https://s.shopee.com.br/7Kz0ParZiX",
-      "published_at": "2026-12-03T00:13:36.016308+00:00"
-    },
-    {
-      "id": "3275",
-      "item_id": "MLB38053317",
-      "title": "Parafusadeira E Furadeira Impacto The Black Tools Tb-21pw 3/8 Cor Amarelo Frequência 50/60 Hz",
-      "price": 137.74,
-      "original_price": 249.9,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_629064-MLA114933297788_082026-O.webp",
-      "affiliate_url": "https://meli.la/1pS5AG2",
-      "published_at": "2026-12-02T23:58:08.167242+00:00"
     }
   ]
 }
