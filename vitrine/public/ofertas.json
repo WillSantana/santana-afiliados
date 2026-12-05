@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T11:59:32.735197+00:00",
+  "generated_at": "2026-12-05T12:00:04.674707+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 48,
+  "total": 49,
   "site_analysis": {
     "total_offers_analyzed": 914,
     "offers_with_discount": 854,
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "3974",
+      "item_id": "AMZNB0GQW7S1XS",
+      "title": "Apple iPhone 17 de 512 GB — Preto",
+      "price": 6754.5,
+      "original_price": 9499.0,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41HPi5vrxSL._AC_SL1000_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0GQW7S1XS?tag=santanaafilia-20",
+      "published_at": "2026-12-05T12:00:04.547766+00:00"
+    },
     {
       "id": "4809",
       "item_id": "SHP1134696498_23098645737",
