@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T10:36:44.965965+00:00",
+  "generated_at": "2026-12-06T11:14:49.768811+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 69,
+  "total": 70,
   "site_analysis": {
-    "total_offers_analyzed": 941,
-    "offers_with_discount": 879,
+    "total_offers_analyzed": 942,
+    "offers_with_discount": 880,
     "avg_discount_pct": 40.0,
     "max_discount_pct": 79,
-    "avg_savings_brl": 171.9
+    "avg_savings_brl": 171.71
   },
   "featured_deals": [
     {
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "5005",
+      "item_id": "MLB74177673",
+      "title": "Arandela De Parede Meia Cana Juta 20x25cm E27 Decorativa Juta",
+      "price": 134.87,
+      "original_price": 141.97,
+      "discount_pct": 5,
+      "coupon": "CORREAQUIML25",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_836094-MLA112369044210_062026-O.webp",
+      "affiliate_url": "https://meli.la/2u4HkE4",
+      "published_at": "2026-12-06T11:09:41.219083+00:00"
+    },
     {
       "id": "5142",
       "item_id": "SHP987393610_22797412872",
