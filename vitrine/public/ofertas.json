@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T20:16:13.446175+00:00",
+  "generated_at": "2026-12-06T20:18:22.953567+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 121,
+  "total": 120,
   "site_analysis": {
     "total_offers_analyzed": 1029,
     "offers_with_discount": 964,
@@ -74,21 +74,6 @@
     }
   ],
   "offers": [
-    {
-      "id": "5729",
-      "item_id": "AMZNB07FGYQCKM",
-      "title": "Secante para Lava-Louças Finish, 250ml",
-      "price": 29.69,
-      "original_price": 59.42,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71isXr-TNuL._AC_SL1500_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B07FGYQCKM?tag=santanaafilia-20",
-      "published_at": "2026-12-06T20:16:13.391819+00:00"
-    },
     {
       "id": "5690",
       "item_id": "MLB3972502773",
