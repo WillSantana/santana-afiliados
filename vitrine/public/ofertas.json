@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T19:15:38.423007+00:00",
+  "generated_at": "2026-12-06T19:46:56.087876+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1024,
-    "offers_with_discount": 959,
+    "total_offers_analyzed": 1027,
+    "offers_with_discount": 962,
     "avg_discount_pct": 40.5,
     "max_discount_pct": 79,
-    "avg_savings_brl": 173.86
+    "avg_savings_brl": 173.72
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "5684",
+      "item_id": "MLB84725571",
+      "title": "Memória RAM CryoStorm Core S3200 8GB DDR4 3200MHz CL19 Desktop Preto",
+      "price": 499.99,
+      "original_price": 788.46,
+      "discount_pct": 37,
+      "coupon": "PROMOTECH",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_685563-MLA120883122904_112026-O.webp",
+      "affiliate_url": "https://meli.la/1k7RwDE",
+      "published_at": "2026-12-06T19:38:22.247609+00:00"
+    },
+    {
+      "id": "5672",
+      "item_id": "SHP1485077747_23594541990",
+      "title": "Selfie Stick Tripé 1.8M/2M/1.7M, 4 Eixos 360° Rotação Anti-tremor+ Controle Bluetooth Sem Fio para Vlog",
+      "price": 54.99,
+      "original_price": 109.98,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk1x0wpsptz69d",
+      "affiliate_url": "https://s.shopee.com.br/8pnuxf8ynN",
+      "published_at": "2026-12-06T19:35:34.878324+00:00"
+    },
+    {
+      "id": "5644",
+      "item_id": "MLB18724964",
+      "title": "Hipercalórico Max Titanium Mass Titanium Leite Condensado 1.4kg",
+      "price": 57.9,
+      "original_price": 99.9,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_860521-MLA114219568213_072026-O.webp",
+      "affiliate_url": "https://meli.la/2qKcoSo",
+      "published_at": "2026-12-06T19:24:36.772108+00:00"
+    },
     {
       "id": "5648",
       "item_id": "SHP822952523_58256995392",
@@ -1828,51 +1873,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_830821-MLA114014141695_072026-O.webp",
       "affiliate_url": "https://meli.la/1mkynr9",
       "published_at": "2026-12-04T22:54:35.414263+00:00"
-    },
-    {
-      "id": "4586",
-      "item_id": "MLB4652915023",
-      "title": "Kit 5 Cesto Caixa Organizadora Gaveta Guarda Roupa Dobrável",
-      "price": 71.29,
-      "original_price": 149.99,
-      "discount_pct": 52,
-      "coupon": "PEGAESSA30",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_856808-MLB118049123160_102026-O-kit-5-cesto-caixa-organizadora-gaveta-guarda-roupa-dobravel.webp",
-      "affiliate_url": "https://meli.la/2KaDrc5",
-      "published_at": "2026-12-04T22:28:04.938027+00:00"
-    },
-    {
-      "id": "4580",
-      "item_id": "MLB81253735",
-      "title": "Travesseiro Cervical Japonês Borboleta NUVOM Ergonômico Ortopédico Espuma Viscoelástica 45D Memory Foam Anti-Ronco Alinha Pescoço e Coluna Dormir de Lado ou de Costas com Fronha Removível",
-      "price": 168.35,
-      "original_price": 259.0,
-      "discount_pct": 35,
-      "coupon": "SUPERPROMO15",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_996496-MLA119498722932_112026-O.webp",
-      "affiliate_url": "https://meli.la/216AGPg",
-      "published_at": "2026-12-04T22:20:27.728616+00:00"
-    },
-    {
-      "id": "4585",
-      "item_id": "MLB42834339",
-      "title": "Carrinho Organizador Multiuso 3 Prateleiras Com Rodinha Preto e Marrom",
-      "price": 297.9,
-      "original_price": 599.0,
-      "discount_pct": 50,
-      "coupon": "DESCONTODOML22",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_606700-MLA99502166568_112025-O.webp",
-      "affiliate_url": "https://meli.la/2ooucCK",
-      "published_at": "2026-12-04T20:36:10.208979+00:00"
     }
   ]
 }
