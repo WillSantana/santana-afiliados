@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T11:54:25.183683+00:00",
+  "generated_at": "2026-12-06T12:30:12.052506+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 75,
+  "total": 79,
   "site_analysis": {
-    "total_offers_analyzed": 948,
-    "offers_with_discount": 885,
+    "total_offers_analyzed": 953,
+    "offers_with_discount": 889,
     "avg_discount_pct": 40.1,
     "max_discount_pct": 79,
-    "avg_savings_brl": 173.75
+    "avg_savings_brl": 173.28
   },
   "featured_deals": [
     {
@@ -74,6 +74,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "5429",
+      "item_id": "SHP342086228_48662847587",
+      "title": "Panela De Pressão Elétrica 4L 900w Fast Cook Elgin Preta",
+      "price": 265.52,
+      "original_price": 402.3,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82595-mqyyw71ucrghe2",
+      "affiliate_url": "https://s.shopee.com.br/1qeA9WKQb9",
+      "published_at": "2026-12-06T12:22:43.406221+00:00"
+    },
+    {
+      "id": "5424",
+      "item_id": "MLB24076624",
+      "title": "Parafusadeira Furadeira The Black Tools TB12A 3/8 a Bateria Cor Amarelo Frequência 60Hz",
+      "price": 68.0,
+      "original_price": 119.9,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_648315-MLA113252989356_072026-O.webp",
+      "affiliate_url": "https://meli.la/1Lw7BJ8",
+      "published_at": "2026-12-06T12:18:19.695085+00:00"
+    },
+    {
+      "id": "5432",
+      "item_id": "SHP1060089524_22793052528",
+      "title": "10 Hastes Guarda Chuva Automático Sombrinha Grande Proteção Solar UV Reforçado Dobrável Envio Imediato colorido",
+      "price": 32.4,
+      "original_price": 49.85,
+      "discount_pct": 35,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lz7ufpjied1x3f",
+      "affiliate_url": "https://s.shopee.com.br/60Tj6JdZue",
+      "published_at": "2026-12-06T12:13:19.586482+00:00"
+    },
+    {
+      "id": "5433",
+      "item_id": "MLB1611698355",
+      "title": "Armário Sapateira Organizadora 3 Portas Safira",
+      "price": 179.9,
+      "original_price": 259.0,
+      "discount_pct": 31,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_821438-MLB120702550094_112026-O-armario-sapateira-organizadora-3-portas-safira.webp",
+      "affiliate_url": "https://meli.la/2uFrpdB",
+      "published_at": "2026-12-06T12:05:47.549875+00:00"
+    },
+    {
+      "id": "5430",
+      "item_id": "MLB4053448065",
+      "title": "Arandela 5 Vidros 40 Cm Alumínio Parede Externa Cor Preto",
+      "price": 103.0,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "ECONOMIZEI22",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_874092-MLB118004233781_092026-O-arandela-5-vidros-40-cm-aluminio-parede-externa-cor-preto.webp",
+      "affiliate_url": "https://meli.la/26dM6Kf",
+      "published_at": "2026-12-06T11:55:36.033501+00:00"
+    },
     {
       "id": "5418",
       "item_id": "SHP601116114_23593548812",
@@ -1183,21 +1258,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-mlrvy2ot3wg622",
       "affiliate_url": "https://s.shopee.com.br/6L6WK9hfM7",
       "published_at": "2026-12-04T12:41:33.515040+00:00"
-    },
-    {
-      "id": "2892",
-      "item_id": "SHP359168917_20999203046",
-      "title": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
-      "price": 145.99,
-      "original_price": 275.45,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lg-mralqrfevhfp9f",
-      "affiliate_url": "https://s.shopee.com.br/907HULc5Wy",
-      "published_at": "2026-12-04T12:17:28.860097+00:00"
     }
   ]
 }
