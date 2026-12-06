@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T19:46:56.087876+00:00",
+  "generated_at": "2026-12-06T20:12:49.230544+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 120,
+  "total": 121,
   "site_analysis": {
-    "total_offers_analyzed": 1027,
-    "offers_with_discount": 962,
+    "total_offers_analyzed": 1029,
+    "offers_with_discount": 964,
     "avg_discount_pct": 40.5,
     "max_discount_pct": 79,
-    "avg_savings_brl": 173.72
+    "avg_savings_brl": 173.5
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "5729",
+      "item_id": "AMZNB07FGYQCKM",
+      "title": "Secante para Lava-Louças Finish, 250ml",
+      "price": 29.69,
+      "original_price": 59.42,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71isXr-TNuL._AC_SL1500_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B07FGYQCKM?tag=santanaafilia-20",
+      "published_at": "2026-12-06T20:12:49.164302+00:00"
+    },
+    {
+      "id": "5690",
+      "item_id": "MLB3972502773",
+      "title": "Tenis Mormaii Urban Smash Original Skate Casual Masculino",
+      "price": 125.91,
+      "original_price": 199.9,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_939904-MLB100279374290_122025-O-tenis-mormaii-urban-smash-original-skate-casual-masculino.webp",
+      "affiliate_url": "https://meli.la/2AcUuPr",
+      "published_at": "2026-12-06T20:05:09.526421+00:00"
+    },
+    {
+      "id": "5697",
+      "item_id": "SHP1585429562_23198797635",
+      "title": "Kit de alicates de crimpagem + terminais de 1200 furos + alicates de decapagem de 0,25 a 10mm²",
+      "price": 69.99,
+      "original_price": 134.6,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-md9pxh6vacxt90",
+      "affiliate_url": "https://s.shopee.com.br/3B9YEPNOip",
+      "published_at": "2026-12-06T19:51:38.421861+00:00"
+    },
     {
       "id": "5684",
       "item_id": "MLB84725571",
@@ -1843,36 +1888,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_661199-MLB87389814510_072025-O-papel-de-parede-xadrez-aquarela-adesivo-rolo-10m-autocolante.webp",
       "affiliate_url": "https://meli.la/1t9tchA",
       "published_at": "2026-12-04T23:23:47.616195+00:00"
-    },
-    {
-      "id": "4573",
-      "item_id": "MLB81150109",
-      "title": "Hoverboard Skate Elétrico Roxo 6,5 Polegadas colorido",
-      "price": 567.09,
-      "original_price": 1069.99,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_835394-MLA118691336062_102026-O.webp",
-      "affiliate_url": "https://meli.la/24AapwK",
-      "published_at": "2026-12-04T23:05:03.862368+00:00"
-    },
-    {
-      "id": "4581",
-      "item_id": "MLB65568203",
-      "title": "Vittak Garrafa Térmica Inox 350ml Com Base De Silicone Escolar Esporte Cor Preta",
-      "price": 38.9,
-      "original_price": 59.9,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_830821-MLA114014141695_072026-O.webp",
-      "affiliate_url": "https://meli.la/1mkynr9",
-      "published_at": "2026-12-04T22:54:35.414263+00:00"
     }
   ]
 }
