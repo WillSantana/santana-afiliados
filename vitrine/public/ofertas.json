@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T12:30:12.052506+00:00",
+  "generated_at": "2026-12-06T13:04:55.746289+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 79,
+  "total": 83,
   "site_analysis": {
-    "total_offers_analyzed": 953,
-    "offers_with_discount": 889,
+    "total_offers_analyzed": 958,
+    "offers_with_discount": 894,
     "avg_discount_pct": 40.1,
     "max_discount_pct": 79,
-    "avg_savings_brl": 173.28
+    "avg_savings_brl": 172.86
   },
   "featured_deals": [
     {
@@ -74,6 +74,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "5456",
+      "item_id": "MLB79838323",
+      "title": "Travesseiro Cervical Pluma Negra Ortopédico de Viscoelástico, para Suporte e Conforto",
+      "price": 159.99,
+      "original_price": 399.99,
+      "discount_pct": 60,
+      "coupon": "OFERTAJA35",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_789721-MLA116654354806_092026-O.webp",
+      "affiliate_url": "https://meli.la/23wBt6W",
+      "published_at": "2026-12-06T12:58:09.711904+00:00"
+    },
+    {
+      "id": "5443",
+      "item_id": "SHP1178057475_19197670512",
+      "title": "Vestido para casamento convidada civil Feminino Longo Elegante de Festa Formatura Madrinha plus size",
+      "price": 32.99,
+      "original_price": 89.16,
+      "discount_pct": 63,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu4zgqvo0mlcae",
+      "affiliate_url": "https://s.shopee.com.br/qlczYdJkR",
+      "published_at": "2026-12-06T12:50:59.277472+00:00"
+    },
+    {
+      "id": "5444",
+      "item_id": "MLB28765604",
+      "title": "Parafusadeira e Furadeira de Impacto 3/8\" WAP K21 ID02 2000 mAh",
+      "price": 193.03,
+      "original_price": 260.0,
+      "discount_pct": 26,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_621555-MLA114663974288_082026-O.webp",
+      "affiliate_url": "https://meli.la/2KA9tnU",
+      "published_at": "2026-12-06T12:45:37.648621+00:00"
+    },
+    {
+      "id": "5435",
+      "item_id": "SHP367839228_58204081766",
+      "title": "Bota Coturno Feminino Adventure Tênis Cano Curto Preto Rosa do 33 ao 40",
+      "price": 49.0,
+      "original_price": 119.51,
+      "discount_pct": 59,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjsh654vjv9d46",
+      "affiliate_url": "https://s.shopee.com.br/30q7YeQxKd",
+      "published_at": "2026-12-06T12:37:23.689333+00:00"
+    },
+    {
+      "id": "5441",
+      "item_id": "MLB5894507284",
+      "title": "Garrafa Térmica Inox 500ml Para Bebida Fria E Quente",
+      "price": 32.71,
+      "original_price": 83.99,
+      "discount_pct": 61,
+      "coupon": "VALEAGORA15",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_725995-MLB97157421451_112025-O-garrafa-termica-inox-500ml-para-bebida-fria-e-quente.webp",
+      "affiliate_url": "https://meli.la/1nPbPXq",
+      "published_at": "2026-12-06T12:32:38.870659+00:00"
+    },
     {
       "id": "5429",
       "item_id": "SHP342086228_48662847587",
@@ -1243,21 +1318,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_810547-MLA109813610953_032026-O.webp",
       "affiliate_url": "https://meli.la/1YtU2H1",
       "published_at": "2026-12-04T13:17:19.976694+00:00"
-    },
-    {
-      "id": "2917",
-      "item_id": "SHP1195625127_51407167846",
-      "title": "Tapete Para Sala Lavável à Máquina 100% Algodão Grande",
-      "price": 169.16,
-      "original_price": 313.26,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-mlrvy2ot3wg622",
-      "affiliate_url": "https://s.shopee.com.br/6L6WK9hfM7",
-      "published_at": "2026-12-04T12:41:33.515040+00:00"
     }
   ]
 }
