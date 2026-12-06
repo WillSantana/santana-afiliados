@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T14:57:24.219503+00:00",
+  "generated_at": "2026-12-06T15:29:24.357034+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 97,
+  "total": 99,
   "site_analysis": {
-    "total_offers_analyzed": 978,
-    "offers_with_discount": 913,
+    "total_offers_analyzed": 981,
+    "offers_with_discount": 916,
     "avg_discount_pct": 40.2,
     "max_discount_pct": 79,
-    "avg_savings_brl": 174.28
+    "avg_savings_brl": 174.16
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "5536",
+      "item_id": "SHP1531248173_58260929980",
+      "title": "ANTUVI Digital Biometric Electronic Lock With Camera+Wi-Fi Tuya Fechadura Eletrônica 5 Modos Abertura",
+      "price": 399.0,
+      "original_price": 665.0,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ll-mp7s3lsdkuf726",
+      "affiliate_url": "https://s.shopee.com.br/3LSy7if2i2",
+      "published_at": "2026-12-06T15:09:26.340088+00:00"
+    },
+    {
+      "id": "5528",
+      "item_id": "MLB25263382",
+      "title": "Fone De Ouvido Bluetooth Bateria de Longa Duração Pro 4 Branco Conecta Rápido Com Case Carregador E Microfone Fast Plug",
+      "price": 26.49,
+      "original_price": 69.99,
+      "discount_pct": 62,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_858160-MLA122899437193_122026-O.webp",
+      "affiliate_url": "https://meli.la/1iUFNP4",
+      "published_at": "2026-12-06T15:00:45.423568+00:00"
+    },
+    {
+      "id": "5527",
+      "item_id": "MLB53666291",
+      "title": "Controle Gamesir T4 Nova Lite Sem Fio Para Pc Switch Android Ios Steam Hall Effect Cor Space Purple",
+      "price": 192.0,
+      "original_price": 299.0,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_628100-MLA99480320238_112025-O.webp",
+      "affiliate_url": "https://meli.la/22HBsYd",
+      "published_at": "2026-12-06T14:58:08.376828+00:00"
+    },
     {
       "id": "5519",
       "item_id": "SHP392787038_19655424787",
@@ -1513,21 +1558,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m1-mvxjoh64an7nd1",
       "affiliate_url": "https://s.shopee.com.br/6fjMvafxMC",
       "published_at": "2026-12-04T15:30:30.740219+00:00"
-    },
-    {
-      "id": "3180",
-      "item_id": "SHP1502833894_58200937937",
-      "title": "1:16 Carrinho Controle Remoto Carro De Escalada Liga de 4x4 Recarregável USB Anda Na Terra Jeep Off Road Rock Crawler",
-      "price": 139.99,
-      "original_price": 241.36,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhfx1d1vi03rae",
-      "affiliate_url": "https://s.shopee.com.br/AKcfGUHGPT",
-      "published_at": "2026-12-04T15:24:10.753082+00:00"
     }
   ]
 }
