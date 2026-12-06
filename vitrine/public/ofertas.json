@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T19:09:11.529081+00:00",
+  "generated_at": "2026-12-06T19:15:38.423007+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 121,
+  "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1023,
-    "offers_with_discount": 958,
+    "total_offers_analyzed": 1024,
+    "offers_with_discount": 959,
     "avg_discount_pct": 40.5,
     "max_discount_pct": 79,
-    "avg_savings_brl": 174.02
+    "avg_savings_brl": 173.86
   },
   "featured_deals": [
     {
@@ -75,19 +75,19 @@
   ],
   "offers": [
     {
-      "id": "5671",
-      "item_id": "AMZNB07NQ9PFKN",
-      "title": "Flash Limp - Mop Giratório Fit, Balde 8 litros - MOP5010 - ABS Cinza",
-      "price": 39.59,
-      "original_price": 139.88,
-      "discount_pct": 72,
+      "id": "5648",
+      "item_id": "SHP822952523_58256995392",
+      "title": "Kit 10-5 Calcinha Lisa  Confortável 100% Algodão Feminina Lingerie Mulher Dia a Dia Cores Lisas Cintura Alta",
+      "price": 24.99,
+      "original_price": 49.98,
+      "discount_pct": 50,
       "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
+      "store": "shopee",
+      "store_label": "Shopee",
       "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71z-3rqPaUL._AC_SL1500_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B07NQ9PFKN?tag=santanaafilia-20",
-      "published_at": "2026-12-06T19:09:11.467695+00:00"
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8261c-mlw1hkxgd24j29",
+      "affiliate_url": "https://s.shopee.com.br/2VtrO5Jy3j",
+      "published_at": "2026-12-06T19:11:11.510543+00:00"
     },
     {
       "id": "5638",
@@ -1873,21 +1873,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_606700-MLA99502166568_112025-O.webp",
       "affiliate_url": "https://meli.la/2ooucCK",
       "published_at": "2026-12-04T20:36:10.208979+00:00"
-    },
-    {
-      "id": "4584",
-      "item_id": "MLB26731939",
-      "title": "Aspirador Nasal Elétrico Para Bebês, Sugador De Nariz De Beb Cor Branco",
-      "price": 49.9,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "CORREAQUIML25",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_765334-MLA95239602317_102025-O.webp",
-      "affiliate_url": "https://meli.la/1TQ2Spf",
-      "published_at": "2026-12-04T20:27:34.637147+00:00"
     }
   ]
 }
