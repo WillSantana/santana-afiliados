@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T00:07:53.525818+00:00",
+  "generated_at": "2026-12-06T00:52:59.250390+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 72,
+  "total": 69,
   "site_analysis": {
     "total_offers_analyzed": 941,
     "offers_with_discount": 879,
@@ -1108,51 +1108,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rbnb-ln6u2olf5sooec",
       "affiliate_url": "https://s.shopee.com.br/20xX7YX8Au",
       "published_at": "2026-12-04T11:48:16.270049+00:00"
-    },
-    {
-      "id": "3308",
-      "item_id": "MLB64526284",
-      "title": "Fonte Gamer 750w Tt Tr2 S 80 Plus Atx 3.0 Pcie 5.1 Thermaltake",
-      "price": 411.75,
-      "original_price": 439.9,
-      "discount_pct": 6,
-      "coupon": "CASAINTELIGENTE",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_930117-MLA105226918917_012026-O.webp",
-      "affiliate_url": "https://meli.la/1gugjBa",
-      "published_at": "2026-12-04T00:36:28.321527+00:00"
-    },
-    {
-      "id": "2879",
-      "item_id": "SHP1577180835_22998902914",
-      "title": "Cadeira Gamer Ergonômica Reclinável Giratória Ajuste Altura Escritório DG-02 Apoio Pés",
-      "price": 399.95,
-      "original_price": 799.9,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mb-msxhku064phhd5",
-      "affiliate_url": "https://s.shopee.com.br/3B9TkpNuvl",
-      "published_at": "2026-12-04T00:28:53.486239+00:00"
-    },
-    {
-      "id": "3304",
-      "item_id": "SHP1235860733_22197669830",
-      "title": "Kit 3 pijamas baby dool sortidos SUEDE personagem",
-      "price": 42.99,
-      "original_price": 79.61,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rdwr-lxvke8nwa1dya6",
-      "affiliate_url": "https://s.shopee.com.br/8AY9dp8EbN",
-      "published_at": "2026-12-04T00:16:33.087782+00:00"
     }
   ]
 }
