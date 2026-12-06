@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T11:14:49.768811+00:00",
+  "generated_at": "2026-12-06T11:54:25.183683+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 70,
+  "total": 75,
   "site_analysis": {
-    "total_offers_analyzed": 942,
-    "offers_with_discount": 880,
-    "avg_discount_pct": 40.0,
+    "total_offers_analyzed": 948,
+    "offers_with_discount": 885,
+    "avg_discount_pct": 40.1,
     "max_discount_pct": 79,
-    "avg_savings_brl": 171.71
+    "avg_savings_brl": 173.75
   },
   "featured_deals": [
     {
@@ -70,10 +70,100 @@
       "affiliate_url": "https://s.shopee.com.br/7Kz5PCphZO",
       "published_at": "2026-12-05T16:54:16.593932+00:00",
       "highlight_badge": "MEGA ECONOMIA",
-      "highlight_reason": "70% OFF (1.8x acima da média do site) · economia de R$ 697,67"
+      "highlight_reason": "70% OFF (1.7x acima da média do site) · economia de R$ 697,67"
     }
   ],
   "offers": [
+    {
+      "id": "5418",
+      "item_id": "SHP601116114_23593548812",
+      "title": "Camisa Polo Masculina em Tecido Gelado Elastico",
+      "price": 37.0,
+      "original_price": 80.43,
+      "discount_pct": 54,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2wq8a1muswl2c",
+      "affiliate_url": "https://s.shopee.com.br/9V3bFKDPAY",
+      "published_at": "2026-12-06T11:49:44.726966+00:00"
+    },
+    {
+      "id": "5422",
+      "item_id": "MLB78379163",
+      "title": "Mouse Gamer Delux M800 Mini Sem Fio Paw3311 48g Vermelho",
+      "price": 164.45,
+      "original_price": 299.0,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_671883-MLA116752440799_082026-O.webp",
+      "affiliate_url": "https://meli.la/2wQkfwH",
+      "published_at": "2026-12-06T11:45:03.782630+00:00"
+    },
+    {
+      "id": "5417",
+      "item_id": "SHP834213091_22910602652",
+      "title": "Ômega 3 1450mg óleo de peixe - EPA + DHA 30 cáps",
+      "price": 22.41,
+      "original_price": 70.03,
+      "discount_pct": 68,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lv-mtckn7oc2oea9b",
+      "affiliate_url": "https://s.shopee.com.br/8pnuQrKzZn",
+      "published_at": "2026-12-06T11:37:01.976123+00:00"
+    },
+    {
+      "id": "5420",
+      "item_id": "MLB50865210",
+      "title": "Colônia Jequiti Deluxe Eclipse Masculino 90 ml",
+      "price": 77.99,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "APROVEITA22",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_672634-MLA119044972713_102026-O.webp",
+      "affiliate_url": "https://meli.la/1iVvGoe",
+      "published_at": "2026-12-06T11:26:53.613893+00:00"
+    },
+    {
+      "id": "4999",
+      "item_id": "SHP846940615_22899704249",
+      "title": "Conjunto Kimono Femenino Liso 2 Peças Kimono + Short Con Bolsos",
+      "price": 50.65,
+      "original_price": 79.14,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lx-mtcvspyqsjk126",
+      "affiliate_url": "https://s.shopee.com.br/9V3a4QZMXx",
+      "published_at": "2026-12-06T11:23:01.303642+00:00"
+    },
+    {
+      "id": "5416",
+      "item_id": "SHP1175743084_23394802969",
+      "title": "Robô Aspirador Inteligente com Mapeamento 110V Base Coletora Automática Varre Aspira e Passa Pano Wi-Fi IDALI LIFE",
+      "price": 1599.96,
+      "original_price": 3999.9,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lx-mpy42qs679xd68",
+      "affiliate_url": "https://s.shopee.com.br/11535h8CaF",
+      "published_at": "2026-12-06T11:18:09.110575+00:00"
+    },
     {
       "id": "5005",
       "item_id": "MLB74177673",
@@ -1108,21 +1198,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lg-mralqrfevhfp9f",
       "affiliate_url": "https://s.shopee.com.br/907HULc5Wy",
       "published_at": "2026-12-04T12:17:28.860097+00:00"
-    },
-    {
-      "id": "3117",
-      "item_id": "SHP869244099_20994510611",
-      "title": "111000 RPM POP Barbeadores P620 Aparador De Barba Masculino Elétrico Profissional Barbeador De Lâmina Dupla Máquina De Corte De Cabelo USB",
-      "price": 173.93,
-      "original_price": 347.86,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rbnb-ln6u2olf5sooec",
-      "affiliate_url": "https://s.shopee.com.br/20xX7YX8Au",
-      "published_at": "2026-12-04T11:48:16.270049+00:00"
     }
   ]
 }
