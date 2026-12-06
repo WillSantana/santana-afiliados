@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T18:12:28.937579+00:00",
+  "generated_at": "2026-12-06T18:42:55.069770+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1017,
-    "offers_with_discount": 952,
-    "avg_discount_pct": 40.4,
+    "total_offers_analyzed": 1021,
+    "offers_with_discount": 956,
+    "avg_discount_pct": 40.5,
     "max_discount_pct": 79,
-    "avg_savings_brl": 173.32
+    "avg_savings_brl": 174.09
   },
   "featured_deals": [
     {
@@ -75,19 +75,64 @@
   ],
   "offers": [
     {
-      "id": "5626",
-      "item_id": "AMZNB076151Z3M",
-      "title": "Ferro De Passar Roupas Black Decker Automático Seco 1200w",
-      "price": 85.4,
-      "original_price": 149.9,
-      "discount_pct": 43,
+      "id": "5631",
+      "item_id": "MLB50395312",
+      "title": "Quadriciclo Com Pedal Elétrico 6v Som E Farol Led Rosa Cor Rosa-pink Voltagem Do Carregador 127/220v",
+      "price": 331.41,
+      "original_price": 669.9,
+      "discount_pct": 51,
       "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
       "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71zTmXUCInL._AC_SL1500_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B076151Z3M?tag=santanaafilia-20",
-      "published_at": "2026-12-06T18:12:28.876489+00:00"
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_788885-MLA96080187328_102025-O.webp",
+      "affiliate_url": "https://meli.la/1LihErB",
+      "published_at": "2026-12-06T18:33:49.841748+00:00"
+    },
+    {
+      "id": "5613",
+      "item_id": "SHP1724970399_58215604888",
+      "title": "Aparador Buffet Madeira Maciça Portas de Vidro de Correr e 3 Gavetas Yesop - Multiuso para Sala e Cozinha Yesop",
+      "price": 599.0,
+      "original_price": 1302.17,
+      "discount_pct": 54,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8257s-mri60s6fxo984c",
+      "affiliate_url": "https://s.shopee.com.br/1153YiBzWg",
+      "published_at": "2026-12-06T18:29:46.202667+00:00"
+    },
+    {
+      "id": "5624",
+      "item_id": "MLB4004556439",
+      "title": "Bota Coturno Masculina Adventure Engenheiro Macia Segurança",
+      "price": 85.9,
+      "original_price": 134.9,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_786302-MLB83114058043_032025-O-bota-coturno-masculina-adventure-engenheiro-macia-seguranca.webp",
+      "affiliate_url": "https://meli.la/145UqWn",
+      "published_at": "2026-12-06T18:18:19.062756+00:00"
+    },
+    {
+      "id": "5627",
+      "item_id": "MLB42863681",
+      "title": "Mesa Escrivaninha Estilo Industrial Em L Com Prateleiras - Klm Store - Bronze/off White",
+      "price": 267.91,
+      "original_price": 608.9,
+      "discount_pct": 56,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_705884-MLA116647891469_082026-O.webp",
+      "affiliate_url": "https://meli.la/2ap2Ss3",
+      "published_at": "2026-12-06T18:14:16.084384+00:00"
     },
     {
       "id": "5609",
@@ -1828,51 +1873,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_973861-MLA110483829477_042026-O.webp",
       "affiliate_url": "https://meli.la/2u7Q6qG",
       "published_at": "2026-12-04T19:47:47.862327+00:00"
-    },
-    {
-      "id": "4526",
-      "item_id": "MLB79838320",
-      "title": "Travesseiro Cervical Pluma Negra Viscoelástico Ergonômico de Memória, Antiácaro e Lavável",
-      "price": 154.99,
-      "original_price": 399.99,
-      "discount_pct": 61,
-      "coupon": "SUPERPROMO35",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_612712-MLA116654009822_092026-O.webp",
-      "affiliate_url": "https://meli.la/2mNXLa3",
-      "published_at": "2026-12-04T19:20:26.719372+00:00"
-    },
-    {
-      "id": "3319",
-      "item_id": "SHP998773037_21798770237",
-      "title": "Caixa De Som Bluetooth Portátil Led Rgb 31BTL 33BTL Alto Falante Multimídia Fm P2 Usb 15w 30w",
-      "price": 45.99,
-      "original_price": 69.68,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mf-msftcvsvym8444",
-      "affiliate_url": "https://s.shopee.com.br/4B22915j2G",
-      "published_at": "2026-12-04T18:27:16.241586+00:00"
-    },
-    {
-      "id": "3361",
-      "item_id": "MLB19444510",
-      "title": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
-      "price": 699.0,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "CASAINTELIGENTE",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_823694-MLA115010793575_072026-O.webp",
-      "affiliate_url": "https://meli.la/1ktYMed",
-      "published_at": "2026-12-04T18:19:13.509189+00:00"
     }
   ]
 }
