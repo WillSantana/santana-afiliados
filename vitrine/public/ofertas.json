@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T20:49:56.632479+00:00",
+  "generated_at": "2026-12-06T21:20:48.768153+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1033,
-    "offers_with_discount": 968,
-    "avg_discount_pct": 40.5,
+    "total_offers_analyzed": 1035,
+    "offers_with_discount": 970,
+    "avg_discount_pct": 40.6,
     "max_discount_pct": 79,
-    "avg_savings_brl": 173.06
+    "avg_savings_brl": 172.9
   },
   "featured_deals": [
     {
@@ -30,7 +30,7 @@
       "affiliate_url": "https://s.shopee.com.br/AUw6smywI9",
       "published_at": "2026-12-05T12:36:08.328608+00:00",
       "highlight_badge": "OFERTA MAIS GRITANTE",
-      "highlight_reason": "79% OFF (2.0x acima da média do site) · economia de R$ 161,39"
+      "highlight_reason": "79% OFF (1.9x acima da média do site) · economia de R$ 161,39"
     },
     {
       "id": "4802",
@@ -74,6 +74,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "5752",
+      "item_id": "MLB51868499",
+      "title": "Mochila Tática Militar Grande Forte Impermeável 50 Litros Cor Preto Desenho do tecido Liso",
+      "price": 96.99,
+      "original_price": 199.98,
+      "discount_pct": 52,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_882347-MLA112760126008_062026-O.webp",
+      "affiliate_url": "https://meli.la/2yNyNXE",
+      "published_at": "2026-12-06T21:10:25.424836+00:00"
+    },
+    {
+      "id": "5746",
+      "item_id": "SHP1930975536_58269060504",
+      "title": "Banco de Energia 20000mAh 22.5W com 4 Cabos Embutidos e Lanterna",
+      "price": 59.99,
+      "original_price": 149.98,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ld-mtozq4rvwyyr61",
+      "affiliate_url": "https://s.shopee.com.br/4B25U2CJVK",
+      "published_at": "2026-12-06T20:57:29.254502+00:00"
+    },
     {
       "id": "5755",
       "item_id": "AMZNB0BZWZ2385",
@@ -1843,36 +1873,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_976758-MLB120790697144_112026-O.webp",
       "affiliate_url": "https://meli.la/2CdPRfE",
       "published_at": "2026-12-05T12:18:41.942016+00:00"
-    },
-    {
-      "id": "3974",
-      "item_id": "AMZNB0GQW7S1XS",
-      "title": "Apple iPhone 17 de 512 GB — Preto",
-      "price": 6754.5,
-      "original_price": 9499.0,
-      "discount_pct": 29,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "other",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41HPi5vrxSL._AC_SL1000_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B0GQW7S1XS?tag=santanaafilia-20",
-      "published_at": "2026-12-05T12:07:44.441898+00:00"
-    },
-    {
-      "id": "4809",
-      "item_id": "SHP1134696498_23098645737",
-      "title": "Calça Legging Feminina Tecido Grosso Suplex Cós Alto Lisa Empina Bumbum Preta e Cinza Trabalho e Casual",
-      "price": 29.89,
-      "original_price": 49.82,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ll-murzoii6rif4fc",
-      "affiliate_url": "https://s.shopee.com.br/1BORj7R5i8",
-      "published_at": "2026-12-05T11:49:27.760289+00:00"
     }
   ]
 }
