@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T20:18:38.481886+00:00",
+  "generated_at": "2026-12-06T20:44:17.458126+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 121,
   "site_analysis": {
-    "total_offers_analyzed": 1029,
-    "offers_with_discount": 964,
+    "total_offers_analyzed": 1032,
+    "offers_with_discount": 967,
     "avg_discount_pct": 40.5,
     "max_discount_pct": 79,
-    "avg_savings_brl": 173.5
+    "avg_savings_brl": 173.22
   },
   "featured_deals": [
     {
@@ -75,6 +75,51 @@
   ],
   "offers": [
     {
+      "id": "5755",
+      "item_id": "AMZNB0BZWZ2385",
+      "title": "Finish Detergente para Lava Louças em pó 700g",
+      "price": 39.6,
+      "original_price": 54.39,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61rDfENoVVL._AC_SL1200_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0BZWZ2385?tag=santanaafilia-20",
+      "published_at": "2026-12-06T20:44:17.404371+00:00"
+    },
+    {
+      "id": "5747",
+      "item_id": "MLB3658161881",
+      "title": "2x Renova Be Colágeno Hidrolisado Verisol Ácido Hialurônico",
+      "price": 152.98,
+      "original_price": 342.71,
+      "discount_pct": 55,
+      "coupon": "MELIVIP18",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_750497-MLA118641170499_102026-O-2x-renova-be-colageno-hidrolisado-verisol-acido-hialurnico.webp",
+      "affiliate_url": "https://meli.la/2AcgTqU",
+      "published_at": "2026-12-06T20:36:42.426542+00:00"
+    },
+    {
+      "id": "5702",
+      "item_id": "SHP1783831701_45467195635",
+      "title": "Kit 10 Calcinhas Fio Dental Duplo Efeito Levanta Bumbum Calcinha Confortável Modeladora de Bumbum",
+      "price": 41.99,
+      "original_price": 69.98,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258w-mscy24x993pkd2",
+      "affiliate_url": "https://s.shopee.com.br/AUw8zVPY8i",
+      "published_at": "2026-12-06T20:32:44.086454+00:00"
+    },
+    {
       "id": "5729",
       "item_id": "AMZNB07FGYQCKM",
       "title": "Secante para Lava-Louças Finish, 250ml",
@@ -87,7 +132,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71isXr-TNuL._AC_SL1500_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B07FGYQCKM?tag=santanaafilia-20",
-      "published_at": "2026-12-06T20:18:38.430303+00:00"
+      "published_at": "2026-12-06T20:19:20.121713+00:00"
     },
     {
       "id": "5690",
@@ -1843,51 +1888,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_607740-MLB112619741137_062026-O-estante-industrial-de-aco-4-prateleiras-para-livros-multiuso.webp",
       "affiliate_url": "https://meli.la/2nVGZhb",
       "published_at": "2026-12-05T11:42:01.660322+00:00"
-    },
-    {
-      "id": "4801",
-      "item_id": "SHP1177319319_58257139840",
-      "title": "Compressor de Ar Portátil 4 em 1 Sem Fio + Auxiliar de Partida + Power Bank + Lanterna LED Carro Moto",
-      "price": 178.99,
-      "original_price": 458.95,
-      "discount_pct": 61,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820le-mlz1bgcccop350",
-      "affiliate_url": "https://s.shopee.com.br/W8kuN6Ps0",
-      "published_at": "2026-12-05T11:32:18.346801+00:00"
-    },
-    {
-      "id": "4796",
-      "item_id": "MLB77220385",
-      "title": "Suplemento para Cabelos e Pele Gross Triade Turbo com Biotina e Vitaminas A, D e E Sabor Laranja",
-      "price": 41.02,
-      "original_price": 59.89,
-      "discount_pct": 32,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_939579-MLA114728049394_082026-O.webp",
-      "affiliate_url": "https://meli.la/2hzjdzo",
-      "published_at": "2026-12-05T11:15:17.955605+00:00"
-    },
-    {
-      "id": "4583",
-      "item_id": "MLB5491331036",
-      "title": "Papel De Parede Xadrez Aquarela Adesivo Rolo 10m Autocolante",
-      "price": 76.0,
-      "original_price": 161.76,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_661199-MLB87389814510_072025-O-papel-de-parede-xadrez-aquarela-adesivo-rolo-10m-autocolante.webp",
-      "affiliate_url": "https://meli.la/1t9tchA",
-      "published_at": "2026-12-04T23:23:47.616195+00:00"
     }
   ]
 }
