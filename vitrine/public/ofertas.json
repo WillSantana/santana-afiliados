@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T18:11:53.362494+00:00",
+  "generated_at": "2026-12-06T18:12:28.937579+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 119,
+  "total": 120,
   "site_analysis": {
     "total_offers_analyzed": 1017,
     "offers_with_discount": 952,
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "5626",
+      "item_id": "AMZNB076151Z3M",
+      "title": "Ferro De Passar Roupas Black Decker Automático Seco 1200w",
+      "price": 85.4,
+      "original_price": 149.9,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71zTmXUCInL._AC_SL1500_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B076151Z3M?tag=santanaafilia-20",
+      "published_at": "2026-12-06T18:12:28.876489+00:00"
+    },
     {
       "id": "5609",
       "item_id": "MLB51858893",
