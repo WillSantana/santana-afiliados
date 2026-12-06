@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T13:51:25.546679+00:00",
+  "generated_at": "2026-12-06T14:18:44.284718+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 91,
+  "total": 93,
   "site_analysis": {
-    "total_offers_analyzed": 968,
-    "offers_with_discount": 903,
-    "avg_discount_pct": 40.1,
+    "total_offers_analyzed": 971,
+    "offers_with_discount": 906,
+    "avg_discount_pct": 40.2,
     "max_discount_pct": 79,
-    "avg_savings_brl": 173.98
+    "avg_savings_brl": 175.03
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "5475",
+      "item_id": "SHP464586953_27586196980",
+      "title": "YESOP Máquina De Gelo Turbo Ice Premium 127V Portátil Inox 120W Cozinha Profissional Automático",
+      "price": 529.0,
+      "original_price": 1706.45,
+      "discount_pct": 69,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lu-mof0i7e0o16vc3",
+      "affiliate_url": "https://s.shopee.com.br/1gKk4ROsoZ",
+      "published_at": "2026-12-06T14:08:33.659396+00:00"
+    },
+    {
+      "id": "5469",
+      "item_id": "MLB5223830840",
+      "title": "Maquina Maquininha De Raspar Cortar Pelos Íntimos Do Homem",
+      "price": 111.16,
+      "original_price": 350.0,
+      "discount_pct": 68,
+      "coupon": "LEVEAGORA15",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_843145-MLB116917786486_092026-O-maquina-maquininha-de-raspar-cortar-pelos-intimos-do-homem.webp",
+      "affiliate_url": "https://meli.la/25ZmgAa",
+      "published_at": "2026-12-06T13:59:08.857882+00:00"
+    },
+    {
+      "id": "5449",
+      "item_id": "SHP1130000012_23994979982",
+      "title": "Shorts Jeans Feminino Cintura Alta 100% Algodão Barra Desfiada",
+      "price": 45.9,
+      "original_price": 99.78,
+      "discount_pct": 54,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m4-msnz1gtx3e9x18",
+      "affiliate_url": "https://s.shopee.com.br/9KkBBF60u9",
+      "published_at": "2026-12-06T13:56:05.471143+00:00"
+    },
     {
       "id": "5460",
       "item_id": "MLB47648222",
@@ -1423,21 +1468,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82598-mr9fgqn9qnt38d",
       "affiliate_url": "https://s.shopee.com.br/7fbu2V7hvr",
       "published_at": "2026-12-04T14:21:45.451000+00:00"
-    },
-    {
-      "id": "3113",
-      "item_id": "SHP798214037_21297578652",
-      "title": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
-      "price": 38.0,
-      "original_price": 59.38,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
-      "affiliate_url": "https://s.shopee.com.br/9zzolfSvpm",
-      "published_at": "2026-12-04T14:12:26.452280+00:00"
     }
   ]
 }
