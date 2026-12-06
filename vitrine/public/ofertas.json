@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T18:42:55.069770+00:00",
+  "generated_at": "2026-12-06T19:09:11.529081+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
-  "total": 120,
+  "total": 121,
   "site_analysis": {
-    "total_offers_analyzed": 1021,
-    "offers_with_discount": 956,
+    "total_offers_analyzed": 1023,
+    "offers_with_discount": 958,
     "avg_discount_pct": 40.5,
     "max_discount_pct": 79,
-    "avg_savings_brl": 174.09
+    "avg_savings_brl": 174.02
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "5671",
+      "item_id": "AMZNB07NQ9PFKN",
+      "title": "Flash Limp - Mop Giratório Fit, Balde 8 litros - MOP5010 - ABS Cinza",
+      "price": 39.59,
+      "original_price": 139.88,
+      "discount_pct": 72,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71z-3rqPaUL._AC_SL1500_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B07NQ9PFKN?tag=santanaafilia-20",
+      "published_at": "2026-12-06T19:09:11.467695+00:00"
+    },
+    {
+      "id": "5638",
+      "item_id": "MLB67778226",
+      "title": "Tênis Masculino Streettalk adidas",
+      "price": 229.06,
+      "original_price": 399.99,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_917658-MLA113775866358_072026-O.webp",
+      "affiliate_url": "https://meli.la/2PE64Sq",
+      "published_at": "2026-12-06T18:56:26.274507+00:00"
+    },
+    {
+      "id": "5632",
+      "item_id": "SHP331533821_56260449744",
+      "title": "Cozinha Infantil Grande Com Geladeira Completa 92 CM Sai Água de Verdade Fruteira Forno Fogão Rosa",
+      "price": 134.91,
+      "original_price": 240.91,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820md-moio6hr8l8uea9",
+      "affiliate_url": "https://s.shopee.com.br/4LLVXtyu0U",
+      "published_at": "2026-12-06T18:43:36.842822+00:00"
+    },
     {
       "id": "5631",
       "item_id": "MLB50395312",
@@ -1843,36 +1888,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_765334-MLA95239602317_102025-O.webp",
       "affiliate_url": "https://meli.la/1TQ2Spf",
       "published_at": "2026-12-04T20:27:34.637147+00:00"
-    },
-    {
-      "id": "4529",
-      "item_id": "MLB66201277",
-      "title": "Perfume Masculino Year One Polo Club Parfum Verde Classico",
-      "price": 75.0,
-      "original_price": 169.9,
-      "discount_pct": 56,
-      "coupon": "DESCONTODOML22",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_955154-MLA108189092861_032026-O.webp",
-      "affiliate_url": "https://meli.la/2t7wMQG",
-      "published_at": "2026-12-04T20:14:26.126165+00:00"
-    },
-    {
-      "id": "4530",
-      "item_id": "MLB68069768",
-      "title": "Mesa Dobrável Retrátil Tática de Aço para Camping e Pesca",
-      "price": 78.99,
-      "original_price": 159.9,
-      "discount_pct": 51,
-      "coupon": "PEGAESSA30",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_973861-MLA110483829477_042026-O.webp",
-      "affiliate_url": "https://meli.la/2u7Q6qG",
-      "published_at": "2026-12-04T19:47:47.862327+00:00"
     }
   ]
 }
