@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T00:25:32.775165+00:00",
+  "generated_at": "2026-12-07T00:56:14.126432+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1072,
-    "offers_with_discount": 1002,
+    "total_offers_analyzed": 1075,
+    "offers_with_discount": 1005,
     "avg_discount_pct": 40.7,
     "max_discount_pct": 79,
-    "avg_savings_brl": 175.26
+    "avg_savings_brl": 174.81
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "5872",
+      "item_id": "MLB4449957138",
+      "title": "Top Zíper Sutiã Esportivo Bojo Removível Academia Cross Fit",
+      "price": 42.63,
+      "original_price": 60.9,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_823993-MLB74562826217_022024-O-top-ziper-suti-esportivo-bojo-removivel-academia-cross-fit.webp",
+      "affiliate_url": "https://meli.la/2s8B48x",
+      "published_at": "2026-12-07T00:50:09.403960+00:00"
+    },
+    {
+      "id": "5857",
+      "item_id": "SHP382946557_13152507015",
+      "title": "Vestido Midi Caneladinho Rodado com Babado Moda Evangélica Casual Elegante",
+      "price": 50.4,
+      "original_price": 80.0,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-mv2328se4lj4f6",
+      "affiliate_url": "https://s.shopee.com.br/AAJIsp4OzV",
+      "published_at": "2026-12-07T00:28:17.747156+00:00"
+    },
+    {
+      "id": "5859",
+      "item_id": "SHP1204804957_58219067895",
+      "title": "Bolsa De Viagem Esportiva Alta Qualidade Grande Capacidade C/Alça Lateral ATP48",
+      "price": 43.99,
+      "original_price": 69.83,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lf-mtl4877pps774e",
+      "affiliate_url": "https://s.shopee.com.br/50bCjBIuJF",
+      "published_at": "2026-12-07T00:26:11.480483+00:00"
+    },
     {
       "id": "5854",
       "item_id": "SHP1862198137_58270708302",
@@ -1828,51 +1873,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_621555-MLA114663974288_082026-O.webp",
       "affiliate_url": "https://meli.la/2KA9tnU",
       "published_at": "2026-12-06T12:45:37.648621+00:00"
-    },
-    {
-      "id": "5435",
-      "item_id": "SHP367839228_58204081766",
-      "title": "Bota Coturno Feminino Adventure Tênis Cano Curto Preto Rosa do 33 ao 40",
-      "price": 49.0,
-      "original_price": 119.51,
-      "discount_pct": 59,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjsh654vjv9d46",
-      "affiliate_url": "https://s.shopee.com.br/30q7YeQxKd",
-      "published_at": "2026-12-06T12:37:23.689333+00:00"
-    },
-    {
-      "id": "5441",
-      "item_id": "MLB5894507284",
-      "title": "Garrafa Térmica Inox 500ml Para Bebida Fria E Quente",
-      "price": 32.71,
-      "original_price": 83.99,
-      "discount_pct": 61,
-      "coupon": "VALEAGORA15",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_725995-MLB97157421451_112025-O-garrafa-termica-inox-500ml-para-bebida-fria-e-quente.webp",
-      "affiliate_url": "https://meli.la/1nPbPXq",
-      "published_at": "2026-12-06T12:32:38.870659+00:00"
-    },
-    {
-      "id": "5429",
-      "item_id": "SHP342086228_48662847587",
-      "title": "Panela De Pressão Elétrica 4L 900w Fast Cook Elgin Preta",
-      "price": 265.52,
-      "original_price": 402.3,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82595-mqyyw71ucrghe2",
-      "affiliate_url": "https://s.shopee.com.br/1qeA9WKQb9",
-      "published_at": "2026-12-06T12:22:43.406221+00:00"
     }
   ]
 }
