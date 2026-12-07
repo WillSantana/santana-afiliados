@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T19:13:31.420256+00:00",
+  "generated_at": "2026-12-07T19:47:17.692485+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1128,
-    "offers_with_discount": 1052,
-    "avg_discount_pct": 41.0,
+    "total_offers_analyzed": 1129,
+    "offers_with_discount": 1053,
+    "avg_discount_pct": 40.9,
     "max_discount_pct": 86,
-    "avg_savings_brl": 173.28
+    "avg_savings_brl": 173.13
   },
   "featured_deals": [
     {
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "6272",
+      "item_id": "SHP1091265768_58203952934",
+      "title": "Kit 3, 5 e 10 Fitas Automotiva Polimento Reparo Crepe Funilaria 45mmx50m Pintura Profisional Oficina",
+      "price": 39.9,
+      "original_price": 53.2,
+      "discount_pct": 25,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820la-mudx180u0k5c1b",
+      "affiliate_url": "https://s.shopee.com.br/5VXUZbPBCB",
+      "published_at": "2026-12-07T19:21:58.696044+00:00"
+    },
     {
       "id": "6255",
       "item_id": "SHP882904544_22698950443",
@@ -1858,21 +1873,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhkgppoa25tu40",
       "affiliate_url": "https://s.shopee.com.br/1CWJxRJjD",
       "published_at": "2026-12-06T17:40:34.000591+00:00"
-    },
-    {
-      "id": "5608",
-      "item_id": "MLB74984788",
-      "title": "Almofada Lombar Ortopédica Ergonômica Cadeira Sofa Espuma Viscoelástica Premium",
-      "price": 78.99,
-      "original_price": 159.0,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_908618-MLA113134864262_072026-O.webp",
-      "affiliate_url": "https://meli.la/2KdN8tJ",
-      "published_at": "2026-12-06T17:35:50.815261+00:00"
     }
   ]
 }
