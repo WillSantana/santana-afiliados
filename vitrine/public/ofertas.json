@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T17:34:46.720196+00:00",
+  "generated_at": "2026-12-07T18:09:01.558646+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1123,
-    "offers_with_discount": 1047,
+    "total_offers_analyzed": 1126,
+    "offers_with_discount": 1050,
     "avg_discount_pct": 41.0,
     "max_discount_pct": 86,
-    "avg_savings_brl": 173.13
+    "avg_savings_brl": 172.8
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "6215",
+      "item_id": "SHP1235661835_21799573746",
+      "title": "Kit Colcha Cobre Leito Casal 03 Peças Dupla Face Boutis Microfibra Premium Toque Macio Para Cama Box",
+      "price": 59.99,
+      "original_price": 157.87,
+      "discount_pct": 62,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ld-mw1jhsoozvuo49",
+      "affiliate_url": "https://s.shopee.com.br/1W1LiyZyBD",
+      "published_at": "2026-12-07T18:00:41.569736+00:00"
+    },
+    {
+      "id": "6210",
+      "item_id": "SHP1530311463_58206022672",
+      "title": "Macaquinho Cinta Body Modelador Tomara Que Caia Sem Bojo Empina Bumbum",
+      "price": 41.99,
+      "original_price": 59.99,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkiapj8eueptc2",
+      "affiliate_url": "https://s.shopee.com.br/9V3dEyaUEL",
+      "published_at": "2026-12-07T17:47:45.518289+00:00"
+    },
+    {
+      "id": "6191",
+      "item_id": "SHP296036808_56109728126",
+      "title": "Calça Country Feminina Plus Size Modela o Corpo",
+      "price": 75.99,
+      "original_price": 124.57,
+      "discount_pct": 39,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m7-mnnj8o87708y38",
+      "affiliate_url": "https://s.shopee.com.br/AAJK1RMH1c",
+      "published_at": "2026-12-07T17:39:48.669537+00:00"
+    },
     {
       "id": "6180",
       "item_id": "SHP800864347_19897425032",
@@ -1828,51 +1873,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_832436-MLA117263230100_102026-O.webp",
       "affiliate_url": "https://meli.la/25zyxQo",
       "published_at": "2026-12-06T17:27:15.849821+00:00"
-    },
-    {
-      "id": "5586",
-      "item_id": "SHP333246733_21498997205",
-      "title": "Kit tapoer 10 potes ovais de plástico, pote cozinha, recipiente Livre de BPA,100% Atóxico, armazenador de alimento",
-      "price": 27.99,
-      "original_price": 59.55,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lmnhj8gqzchie1",
-      "affiliate_url": "https://s.shopee.com.br/1CWIrNqmM",
-      "published_at": "2026-12-06T17:22:13.883070+00:00"
-    },
-    {
-      "id": "5602",
-      "item_id": "MLB52484216",
-      "title": "Macrovip MVX32N16/8 Max Memória RAM DDR4 8GB 3200MHz CL16 Alto Desempenho para Desktop",
-      "price": 529.9,
-      "original_price": 804.39,
-      "discount_pct": 34,
-      "coupon": "PROMOTECH",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_956462-MLA115068463657_072026-O.webp",
-      "affiliate_url": "https://meli.la/29ipFND",
-      "published_at": "2026-12-06T17:19:52.843194+00:00"
-    },
-    {
-      "id": "5594",
-      "item_id": "SHP1558253504_58261454915",
-      "title": "Monitor Gamer Curvo 23.8 3000r 144hz 1ms Com Alto-falante Full Hd Hdmi",
-      "price": 629.0,
-      "original_price": 1397.78,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ls-moqnr393iux24d",
-      "affiliate_url": "https://s.shopee.com.br/3LSyGXZo6G",
-      "published_at": "2026-12-06T17:17:04.953090+00:00"
     }
   ]
 }
