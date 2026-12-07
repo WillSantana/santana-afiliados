@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T17:02:18.274679+00:00",
+  "generated_at": "2026-12-07T17:34:46.720196+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1120,
-    "offers_with_discount": 1044,
+    "total_offers_analyzed": 1123,
+    "offers_with_discount": 1047,
     "avg_discount_pct": 41.0,
     "max_discount_pct": 86,
-    "avg_savings_brl": 172.52
+    "avg_savings_brl": 173.13
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "6180",
+      "item_id": "SHP800864347_19897425032",
+      "title": "Sutia Nayane Rodrigues Tomara que Caia com Bojo e Aro Liso de Alta Sustentacao Push Up Confortavel",
+      "price": 62.97,
+      "original_price": 114.49,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lg-mpwag034oow174",
+      "affiliate_url": "https://s.shopee.com.br/7VIYpbcFty",
+      "published_at": "2026-12-07T17:26:13.573061+00:00"
+    },
+    {
+      "id": "6151",
+      "item_id": "SHP1009975506_22998047607",
+      "title": "Máquina de Lavar 14 Kg Philco Preto PLR14B 12 Programas de Lavagem",
+      "price": 1728.26,
+      "original_price": 2743.27,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rfh8-m30yjunizkvbd0",
+      "affiliate_url": "https://s.shopee.com.br/1BOVH0xfC8",
+      "published_at": "2026-12-07T17:11:21.865655+00:00"
+    },
+    {
+      "id": "6150",
+      "item_id": "SHP342086228_40830814218",
+      "title": "Aspirador De Pó Vertical 2 Em 1 Portátil Gaabor 650w",
+      "price": 128.69,
+      "original_price": 221.88,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m8-mo5vncqk1ssi68",
+      "affiliate_url": "https://s.shopee.com.br/9KkCzpFxYm",
+      "published_at": "2026-12-07T17:07:03.708578+00:00"
+    },
     {
       "id": "6140",
       "item_id": "SHP408653169_46360468172",
@@ -1828,51 +1873,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ls-moqnr393iux24d",
       "affiliate_url": "https://s.shopee.com.br/3LSyGXZo6G",
       "published_at": "2026-12-06T17:17:04.953090+00:00"
-    },
-    {
-      "id": "5595",
-      "item_id": "MLB16030232",
-      "title": "Aparador de Pelos Kemei KM-6776 Preto 3 em 1 Nariz e Barba Sem Fio",
-      "price": 55.99,
-      "original_price": 78.89,
-      "discount_pct": 29,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_754437-MLA99453200484_112025-O.webp",
-      "affiliate_url": "https://meli.la/2wXwEjF",
-      "published_at": "2026-12-06T17:13:22.295312+00:00"
-    },
-    {
-      "id": "5589",
-      "item_id": "SHP427106553_22391314510",
-      "title": "Máscara Btx Zero Forever Liss 1Kg",
-      "price": 89.9,
-      "original_price": 160.54,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m1-ml7wy1d5i8ee5f",
-      "affiliate_url": "https://s.shopee.com.br/8AYE0tzOl9",
-      "published_at": "2026-12-06T17:08:09.135284+00:00"
-    },
-    {
-      "id": "5580",
-      "item_id": "MLB40182325",
-      "title": "Whey Protein Concentrado 1kg Morango Dark Lab",
-      "price": 149.92,
-      "original_price": 349.9,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_927988-MLA99469885866_112025-O.webp",
-      "affiliate_url": "https://meli.la/2dAo6vY",
-      "published_at": "2026-12-06T17:05:48.773763+00:00"
     }
   ]
 }
