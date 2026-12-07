@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T14:42:55.481550+00:00",
+  "generated_at": "2026-12-07T15:15:10.669999+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1100,
-    "offers_with_discount": 1024,
+    "total_offers_analyzed": 1103,
+    "offers_with_discount": 1027,
     "avg_discount_pct": 40.8,
     "max_discount_pct": 79,
-    "avg_savings_brl": 173.89
+    "avg_savings_brl": 173.61
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "6080",
+      "item_id": "SHP1114645438_46500937846",
+      "title": "Smartwatch feminino BETTDOW: tela LCD de 1,27 polegadas, resistência à água IP68, caixa de liga metálica, modo esportivo",
+      "price": 239.99,
+      "original_price": 399.98,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgqblqq60zyc66",
+      "affiliate_url": "https://s.shopee.com.br/4LLWuZYRWs",
+      "published_at": "2026-12-07T15:11:38.571500+00:00"
+    },
+    {
+      "id": "6081",
+      "item_id": "SHP222975446_22394186914",
+      "title": "Balança Inteligente com Bioimpedância, App Integrado e Capacidade de até 180kg",
+      "price": 34.98,
+      "original_price": 74.43,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7ra3v-mbg5xql5j04le8",
+      "affiliate_url": "https://s.shopee.com.br/1LhvKqOmoU",
+      "published_at": "2026-12-07T15:06:45.505299+00:00"
+    },
+    {
+      "id": "6074",
+      "item_id": "SHP408653169_22816294190",
+      "title": "Mop Spray Com Reservatório Esfregão Vassoura Mágica",
+      "price": 39.99,
+      "original_price": 70.16,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820la-mvez7i0di6te6d",
+      "affiliate_url": "https://s.shopee.com.br/2qWj6SlLKE",
+      "published_at": "2026-12-07T14:52:02.871184+00:00"
+    },
     {
       "id": "6065",
       "item_id": "SHP1855095856_58262720205",
@@ -1828,51 +1873,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_699219-MLA118046889266_102026-O.webp",
       "affiliate_url": "https://meli.la/1mKs6EW",
       "published_at": "2026-12-06T15:43:34.138220+00:00"
-    },
-    {
-      "id": "5546",
-      "item_id": "SHP1267217458_58209567051",
-      "title": "GRANDE Mala De Viagem Rodinhas 360 Material Polipropileno Material Melhor Da Mala!",
-      "price": 189.9,
-      "original_price": 499.74,
-      "discount_pct": 62,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lf-mrav9vuc035z15",
-      "affiliate_url": "https://s.shopee.com.br/8pnuhg4W7m",
-      "published_at": "2026-12-06T15:36:55.667918+00:00"
-    },
-    {
-      "id": "5542",
-      "item_id": "MLB80074355",
-      "title": "Torneira Cozinha Gourmet Preta Flexível Bancada Base Plástico ABS 2 Jatos AQUATTRO",
-      "price": 41.93,
-      "original_price": 49.9,
-      "discount_pct": 16,
-      "coupon": "CORREAQUIML25",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_754079-MLA116904280882_092026-O.webp",
-      "affiliate_url": "https://meli.la/1yktzGk",
-      "published_at": "2026-12-06T15:31:52.891049+00:00"
-    },
-    {
-      "id": "5536",
-      "item_id": "SHP1531248173_58260929980",
-      "title": "ANTUVI Digital Biometric Electronic Lock With Camera+Wi-Fi Tuya Fechadura Eletrônica 5 Modos Abertura",
-      "price": 399.0,
-      "original_price": 665.0,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ll-mp7s3lsdkuf726",
-      "affiliate_url": "https://s.shopee.com.br/3LSy7if2i2",
-      "published_at": "2026-12-06T15:09:26.340088+00:00"
     }
   ]
 }
