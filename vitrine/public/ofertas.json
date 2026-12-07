@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T11:13:12.924386+00:00",
+  "generated_at": "2026-12-07T11:45:21.166369+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1077,
-    "offers_with_discount": 1007,
+    "total_offers_analyzed": 1081,
+    "offers_with_discount": 1011,
     "avg_discount_pct": 40.7,
     "max_discount_pct": 79,
-    "avg_savings_brl": 174.65
+    "avg_savings_brl": 174.58
   },
   "featured_deals": [
     {
@@ -33,26 +33,6 @@
       "highlight_reason": "79% OFF (1.9x acima da média do site) · economia de R$ 161,39"
     },
     {
-      "id": "4802",
-      "item_id": "MLB4643771409",
-      "title": "Estante Industrial De Aço 4 Prateleiras Para Livros Multiuso",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_607740-MLB112619741137_062026-O-estante-industrial-de-aco-4-prateleiras-para-livros-multiuso.webp",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "price": 191.68,
-      "original_price": 599.0,
-      "discount_pct": 68,
-      "savings_brl": 407.32,
-      "coupon": "APROVEITA22",
-      "deliveries_count": 16,
-      "deal_score": 142.7,
-      "affiliate_url": "https://meli.la/2nVGZhb",
-      "published_at": "2026-12-05T11:42:01.660322+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
-      "highlight_reason": "68% OFF (1.7x acima da média do site) · economia de R$ 407,32"
-    },
-    {
       "id": "4988",
       "item_id": "SHP1702440321_58265932785",
       "title": "JOYFOX Conjunto Mesa Dobrável + 4 Cadeiras Portátil para Camping e Lazer Outdoor Mesa de Acampamento",
@@ -71,9 +51,89 @@
       "published_at": "2026-12-05T16:54:16.593932+00:00",
       "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "70% OFF (1.7x acima da média do site) · economia de R$ 697,67"
+    },
+    {
+      "id": "5475",
+      "item_id": "SHP464586953_27586196980",
+      "title": "YESOP Máquina De Gelo Turbo Ice Premium 127V Portátil Inox 120W Cozinha Profissional Automático",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lu-mof0i7e0o16vc3",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "price": 529.0,
+      "original_price": 1706.45,
+      "discount_pct": 69,
+      "savings_brl": 1177.45,
+      "coupon": "",
+      "deliveries_count": 12,
+      "deal_score": 141.2,
+      "affiliate_url": "https://s.shopee.com.br/1gKk4ROsoZ",
+      "published_at": "2026-12-06T14:08:33.659396+00:00",
+      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_reason": "69% OFF (1.7x acima da média do site) · economia de R$ 1.177,45"
     }
   ],
   "offers": [
+    {
+      "id": "5941",
+      "item_id": "SHP1855095856_58219972030",
+      "title": "Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profunda e Anti-Frizz",
+      "price": 59.9,
+      "original_price": 115.19,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ly-mw64h30g6cchb9",
+      "affiliate_url": "https://s.shopee.com.br/3qPG4GTnH8",
+      "published_at": "2026-12-07T11:32:22.871364+00:00"
+    },
+    {
+      "id": "5938",
+      "item_id": "SHP1662989296_58200253216",
+      "title": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
+      "price": 30.9,
+      "original_price": 90.88,
+      "discount_pct": 66,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjve1j1ueww5a",
+      "affiliate_url": "https://s.shopee.com.br/qleUWTki9",
+      "published_at": "2026-12-07T11:22:40.943275+00:00"
+    },
+    {
+      "id": "5899",
+      "item_id": "MLB26868201",
+      "title": "Gabinete Gamer Liketec Cube Kirra Black RGB 4x Fan Vidro Temperado",
+      "price": 304.0,
+      "original_price": 329.9,
+      "discount_pct": 8,
+      "coupon": "PROMOTECH",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_925047-MLU71527557896_092023-O.webp",
+      "affiliate_url": "https://meli.la/1z9UR1Z",
+      "published_at": "2026-12-07T11:19:17.469180+00:00"
+    },
+    {
+      "id": "5931",
+      "item_id": "SHP1494297971_40823561069",
+      "title": "Smart TV LED 43\" Tronos FHD – Wi-Fi, Bluetooth e Experiência Inteligente - Android 12",
+      "price": 1399.9,
+      "original_price": 1891.76,
+      "discount_pct": 26,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ma-mqetuitau7lt7d",
+      "affiliate_url": "https://s.shopee.com.br/4fyN2mm5DM",
+      "published_at": "2026-12-07T11:13:39.952338+00:00"
+    },
     {
       "id": "5904",
       "item_id": "MLB3770821127",
@@ -1813,66 +1873,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7ratp-mb3zngw2pzkgec",
       "affiliate_url": "https://s.shopee.com.br/4B24zm0VoK",
       "published_at": "2026-12-06T13:21:01.142433+00:00"
-    },
-    {
-      "id": "5462",
-      "item_id": "MLB75693727",
-      "title": "Régua Extensão Elétrica 5 Tomadas 2 Usb 2 Usb-c 10a 20a 2m Filtro de Linha Preto",
-      "price": 47.96,
-      "original_price": 53.9,
-      "discount_pct": 11,
-      "coupon": "VALEAGORA30",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_925585-MLA113732687508_072026-O.webp",
-      "affiliate_url": "https://meli.la/2nCuiMv",
-      "published_at": "2026-12-06T13:16:03.359993+00:00"
-    },
-    {
-      "id": "5463",
-      "item_id": "SHP528261467_49108107903",
-      "title": "Kit 10 Pote Hermético Empilháveis Porta Mantimento Cozinha Organizador Rebirth",
-      "price": 79.4,
-      "original_price": 158.8,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l4-mmje77j1jpc068",
-      "affiliate_url": "https://s.shopee.com.br/8AYDkXZ5Kd",
-      "published_at": "2026-12-06T13:12:53.050609+00:00"
-    },
-    {
-      "id": "5455",
-      "item_id": "SHP1700238441_58206238144",
-      "title": "Esteira dobrável profissional com 12 níveis de velocidade, acompanha controle remoto.110V/220V",
-      "price": 579.99,
-      "original_price": 1812.47,
-      "discount_pct": 68,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825zn-mlf9lgsnad5091",
-      "affiliate_url": "https://s.shopee.com.br/AAJI7ZUQgE",
-      "published_at": "2026-12-06T13:07:33.400144+00:00"
-    },
-    {
-      "id": "5456",
-      "item_id": "MLB79838323",
-      "title": "Travesseiro Cervical Pluma Negra Ortopédico de Viscoelástico, para Suporte e Conforto",
-      "price": 159.99,
-      "original_price": 399.99,
-      "discount_pct": 60,
-      "coupon": "OFERTAJA35",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_789721-MLA116654354806_092026-O.webp",
-      "affiliate_url": "https://meli.la/23wBt6W",
-      "published_at": "2026-12-06T12:58:09.711904+00:00"
     }
   ]
 }
