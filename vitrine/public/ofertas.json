@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T00:56:14.126432+00:00",
+  "generated_at": "2026-12-07T01:26:54.765550+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1075,
-    "offers_with_discount": 1005,
+    "total_offers_analyzed": 1076,
+    "offers_with_discount": 1006,
     "avg_discount_pct": 40.7,
     "max_discount_pct": 79,
-    "avg_savings_brl": 174.81
+    "avg_savings_brl": 174.71
   },
   "featured_deals": [
     {
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "5878",
+      "item_id": "MLB27920475",
+      "title": "Perfume Árabe Sabah Al Ward Original 100ml, Feminino",
+      "price": 129.28,
+      "original_price": 198.9,
+      "discount_pct": 35,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_728948-MLA119742399166_112026-O.webp",
+      "affiliate_url": "https://meli.la/2F33oXM",
+      "published_at": "2026-12-07T01:07:02.256685+00:00"
+    },
     {
       "id": "5872",
       "item_id": "MLB4449957138",
@@ -1858,21 +1873,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu4zgqvo0mlcae",
       "affiliate_url": "https://s.shopee.com.br/qlczYdJkR",
       "published_at": "2026-12-06T12:50:59.277472+00:00"
-    },
-    {
-      "id": "5444",
-      "item_id": "MLB28765604",
-      "title": "Parafusadeira e Furadeira de Impacto 3/8\" WAP K21 ID02 2000 mAh",
-      "price": 193.03,
-      "original_price": 260.0,
-      "discount_pct": 26,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_621555-MLA114663974288_082026-O.webp",
-      "affiliate_url": "https://meli.la/2KA9tnU",
-      "published_at": "2026-12-06T12:45:37.648621+00:00"
     }
   ]
 }
