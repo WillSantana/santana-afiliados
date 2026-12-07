@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:34:50.472691+00:00",
+  "generated_at": "2026-12-07T21:54:03.304838+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,11 +8,11 @@
   ],
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1132,
-    "offers_with_discount": 1056,
+    "total_offers_analyzed": 1133,
+    "offers_with_discount": 1057,
     "avg_discount_pct": 40.9,
     "max_discount_pct": 86,
-    "avg_savings_brl": 172.82
+    "avg_savings_brl": 172.71
   },
   "featured_deals": [
     {
@@ -77,6 +77,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "6327",
+      "item_id": "SHP1239041434_18997669654",
+      "title": "Conjunto na Alfaiataria Calça  Pantalona + Colete Social Escritório Plus SIze",
+      "price": 79.9,
+      "original_price": 140.18,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6lnpjrx2x137",
+      "affiliate_url": "https://s.shopee.com.br/1W1LwNzCeS",
+      "published_at": "2026-12-07T21:44:48.735742+00:00"
+    },
     {
       "id": "6330",
       "item_id": "SHP1705738712_58253707397",
@@ -1861,21 +1876,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi2t7ziowxz684",
       "affiliate_url": "https://s.shopee.com.br/1qeAWB3Bqh",
       "published_at": "2026-12-06T17:52:48.647665+00:00"
-    },
-    {
-      "id": "5574",
-      "item_id": "SHP1543712029_53650142882",
-      "title": "Chave Multifuncional 48 Em 1 360º Jogo ferramentas chave Soquete Universal 48 peças 8-19mm Universal Profissional",
-      "price": 31.9,
-      "original_price": 79.75,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhiec2hkk9a9c6",
-      "affiliate_url": "https://s.shopee.com.br/3B9Y6SobyO",
-      "published_at": "2026-12-06T17:48:14.096985+00:00"
     }
   ]
 }
