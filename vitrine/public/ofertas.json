@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T20:18:47.558552+00:00",
+  "generated_at": "2026-12-07T21:03:44.737593+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1129,
-    "offers_with_discount": 1053,
+    "total_offers_analyzed": 1130,
+    "offers_with_discount": 1054,
     "avg_discount_pct": 40.9,
     "max_discount_pct": 86,
-    "avg_savings_brl": 173.13
+    "avg_savings_brl": 173.1
   },
   "featured_deals": [
     {
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "6288",
+      "item_id": "SHP1878792282_58222392879",
+      "title": "Perfume  Dalal Eau de Parfum 100ml Feminino | Perfume Árabe Elegante Doce Floral",
+      "price": 198.0,
+      "original_price": 341.38,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ld-mv5rc6hgdl366c",
+      "affiliate_url": "https://s.shopee.com.br/6fjS0CcSr0",
+      "published_at": "2026-12-07T20:36:50.984206+00:00"
+    },
     {
       "id": "6272",
       "item_id": "SHP1091265768_58203952934",
@@ -1858,21 +1873,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259w-mvj3ey0evqx366",
       "affiliate_url": "https://s.shopee.com.br/2gDHVCUbzo",
       "published_at": "2026-12-06T17:43:05.945608+00:00"
-    },
-    {
-      "id": "5605",
-      "item_id": "SHP916176093_22513729319",
-      "title": "Kit Com 2 Camisetas Camisa Térmica Proteção Uv Manga Comprida",
-      "price": 37.8,
-      "original_price": 60.0,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhkgppoa25tu40",
-      "affiliate_url": "https://s.shopee.com.br/1CWJxRJjD",
-      "published_at": "2026-12-06T17:40:34.000591+00:00"
     }
   ]
 }
