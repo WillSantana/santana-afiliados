@@ -1,15 +1,18 @@
 {
-  "generated_at": "2026-12-07T21:03:44.737593+00:00",
+  "generated_at": "2026-12-07T21:34:50.472691+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
+  "vip_invite_links": [
+    "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC"
+  ],
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1130,
-    "offers_with_discount": 1054,
+    "total_offers_analyzed": 1132,
+    "offers_with_discount": 1056,
     "avg_discount_pct": 40.9,
     "max_discount_pct": 86,
-    "avg_savings_brl": 173.1
+    "avg_savings_brl": 172.82
   },
   "featured_deals": [
     {
@@ -74,6 +77,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "6330",
+      "item_id": "SHP1705738712_58253707397",
+      "title": "B.TWO.B Pincel de Sobrancelha Super Efeito Natural à Prova de Manchas Crie Sobrancelhas Selvagens",
+      "price": 42.0,
+      "original_price": 70.0,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820me-mw9rt13lswe8d4",
+      "affiliate_url": "https://s.shopee.com.br/5qAL68jQ9P",
+      "published_at": "2026-12-07T21:11:04.085817+00:00"
+    },
+    {
+      "id": "6323",
+      "item_id": "SHP1765972632_58212886159",
+      "title": "Hair Wax Stick 75G Bastão De Cera Capilar Para Modelar + 3 Pentes Profissionais para Penteados",
+      "price": 24.76,
+      "original_price": 39.94,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lc-mpotpehj1h4y51",
+      "affiliate_url": "https://s.shopee.com.br/5VXUfO3M2Y",
+      "published_at": "2026-12-07T21:07:59.418387+00:00"
+    },
     {
       "id": "6288",
       "item_id": "SHP1878792282_58222392879",
@@ -1843,36 +1876,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhiec2hkk9a9c6",
       "affiliate_url": "https://s.shopee.com.br/3B9Y6SobyO",
       "published_at": "2026-12-06T17:48:14.096985+00:00"
-    },
-    {
-      "id": "5575",
-      "item_id": "SHP1074657572_19499850339",
-      "title": "kit Chuveiro Inox Quadrado 20x20 Preto Articulado com Acabamento para Banheiro, Piscina Área Externa",
-      "price": 87.9,
-      "original_price": 199.77,
-      "discount_pct": 56,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ll-ms4lkvxpse87dd",
-      "affiliate_url": "https://s.shopee.com.br/1qeAVqTLD2",
-      "published_at": "2026-12-06T17:45:49.794739+00:00"
-    },
-    {
-      "id": "5607",
-      "item_id": "SHP1938035960_55171668425",
-      "title": "Óculos unissex ciclismo esportes óculos de sol pesca viagem óculos de sol Anti-ultravioleta",
-      "price": 27.89,
-      "original_price": 55.78,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259w-mvj3ey0evqx366",
-      "affiliate_url": "https://s.shopee.com.br/2gDHVCUbzo",
-      "published_at": "2026-12-06T17:43:05.945608+00:00"
     }
   ]
 }
