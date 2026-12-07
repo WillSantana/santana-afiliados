@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T18:09:01.558646+00:00",
+  "generated_at": "2026-12-07T18:41:19.192016+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1126,
-    "offers_with_discount": 1050,
+    "total_offers_analyzed": 1127,
+    "offers_with_discount": 1051,
     "avg_discount_pct": 41.0,
     "max_discount_pct": 86,
-    "avg_savings_brl": 172.8
+    "avg_savings_brl": 172.66
   },
   "featured_deals": [
     {
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "6233",
+      "item_id": "SHP1917630066_53969240274",
+      "title": "Kit 3 Garrafas Vinhos Suaves Branco Tinto e Rosé ou Espumante Serra Gaúcha",
+      "price": 69.0,
+      "original_price": 98.57,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lh-mwapatxn1ji9f3",
+      "affiliate_url": "https://s.shopee.com.br/4qHniZ8WEx",
+      "published_at": "2026-12-07T18:23:11.961534+00:00"
+    },
     {
       "id": "6215",
       "item_id": "SHP1235661835_21799573746",
@@ -1858,21 +1873,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-22100-7b7tjvynfbivb7",
       "affiliate_url": "https://s.shopee.com.br/8pnupbdQuC",
       "published_at": "2026-12-06T17:33:14.541559+00:00"
-    },
-    {
-      "id": "5592",
-      "item_id": "MLB80271630",
-      "title": "Bicicleta Infantil Caloi Ceci Aro 20, Quadro Rebaixado, Cestinha, Freio V-Brake, Protetor de Corrente, Passeio e Lazer",
-      "price": 647.91,
-      "original_price": 899.0,
-      "discount_pct": 28,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_832436-MLA117263230100_102026-O.webp",
-      "affiliate_url": "https://meli.la/25zyxQo",
-      "published_at": "2026-12-06T17:27:15.849821+00:00"
     }
   ]
 }
