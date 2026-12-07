@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T10:42:21.886419+00:00",
+  "generated_at": "2026-12-07T11:13:12.924386+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1076,
-    "offers_with_discount": 1006,
+    "total_offers_analyzed": 1077,
+    "offers_with_discount": 1007,
     "avg_discount_pct": 40.7,
     "max_discount_pct": 79,
-    "avg_savings_brl": 174.71
+    "avg_savings_brl": 174.65
   },
   "featured_deals": [
     {
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "5904",
+      "item_id": "MLB3770821127",
+      "title": "Vestido De Alfaiataria Feminino Curto Elegante Sem Mangas",
+      "price": 57.6,
+      "original_price": 169.99,
+      "discount_pct": 66,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_777787-MLB119118385238_112026-O-vestido-de-alfaiataria-feminino-curto-elegante-sem-mangas.webp",
+      "affiliate_url": "https://meli.la/14zAUg5",
+      "published_at": "2026-12-07T11:06:27.161867+00:00"
+    },
     {
       "id": "5878",
       "item_id": "MLB27920475",
@@ -1858,21 +1873,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_789721-MLA116654354806_092026-O.webp",
       "affiliate_url": "https://meli.la/23wBt6W",
       "published_at": "2026-12-06T12:58:09.711904+00:00"
-    },
-    {
-      "id": "5443",
-      "item_id": "SHP1178057475_19197670512",
-      "title": "Vestido para casamento convidada civil Feminino Longo Elegante de Festa Formatura Madrinha plus size",
-      "price": 32.99,
-      "original_price": 89.16,
-      "discount_pct": 63,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu4zgqvo0mlcae",
-      "affiliate_url": "https://s.shopee.com.br/qlczYdJkR",
-      "published_at": "2026-12-06T12:50:59.277472+00:00"
     }
   ]
 }
