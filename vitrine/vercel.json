@@ -11,6 +11,7 @@
     }
   ],
   "rewrites": [
+    { "source": "/vip", "destination": "/api/vip" },
     { "source": "/oferta/:id", "destination": "/api/oferta?id=:id" },
     { "source": "/((?!api/|assets/|.*\\..*).*)", "destination": "/index.html" }
   ]

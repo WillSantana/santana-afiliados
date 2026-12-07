@@ -82,11 +82,26 @@ const STORES = [
   { key: 'tiktok', label: 'TikTok Shop' },
 ];
 
+const CATEGORIES = [
+  { key: 'all', slug: '', label: 'Todos os nichos', title: 'Garimpo de Ofertas — Promoções Verificadas' },
+  { key: 'home', slug: '/casa', label: 'Casa & Cozinha', title: 'Ofertas de Casa, Cozinha e Utilidades | Garimpo de Ofertas' },
+  { key: 'beauty', slug: '/beleza', label: 'Beleza & Skincare', title: 'Ofertas de Beleza, Skincare e Perfumes | Garimpo de Ofertas' },
+  { key: 'technology', slug: '/tech', label: 'Tech & Games', title: 'Ofertas de Tecnologia, Celulares e Games | Garimpo de Ofertas' },
+  { key: 'fashion', slug: '/moda', label: 'Moda', title: 'Ofertas de Moda e Calçados | Garimpo de Ofertas' },
+];
+
+function getCategoryFromLocation() {
+  const path = window.location.pathname.toLowerCase().replace(/\/+$/, '');
+  const found = CATEGORIES.find((c) => c.slug && c.slug === path);
+  return found ? found.key : 'all';
+}
+
 export default function App() {
   const [payload, setPayload] = useState({ offers: [], vip_group_name: 'GARIMPO DE OFERTAS', vip_invite_link: '' });
   const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState('');
   const [storeFilter, setStoreFilter] = useState('all');
+  const [categoryFilter, setCategoryFilter] = useState(getCategoryFromLocation);
   const [selectedId, setSelectedId] = useState(getOfferIdFromLocation);
   const [copied, setCopied] = useState(false);
   const [theme, setTheme] = useState(() => localStorage.getItem('vitrine_theme') || 'light');
@@ -97,10 +112,20 @@ export default function App() {
   }, [theme]);
 
   useEffect(() => {
-    const onPop = () => setSelectedId(getOfferIdFromLocation());
+    const onPop = () => {
+      setSelectedId(getOfferIdFromLocation());
+      setCategoryFilter(getCategoryFromLocation());
+    };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
   }, []);
+
+  useEffect(() => {
+    if (!selectedId) {
+      const cat = CATEGORIES.find((c) => c.key === categoryFilter) || CATEGORIES[0];
+      document.title = cat.title;
+    }
+  }, [categoryFilter, selectedId]);
 
   useEffect(() => {
     let active = true;
@@ -122,8 +147,17 @@ export default function App() {
 
   const selectedOffer = useMemo(() => {
     if (!selectedId) return null;
-    return (payload.offers || []).find((item) => String(item.id) === String(selectedId)) || null;
-  }, [payload.offers, selectedId]);
+    const all = [...(payload.offers || []), ...(payload.featured_deals || [])];
+    return all.find((item) => String(item.id) === String(selectedId)) || null;
+  }, [payload.offers, payload.featured_deals, selectedId]);
+
+  const featuredDeals = useMemo(() => {
+    const list = payload.featured_deals || [];
+    if (storeFilter === 'all') return list;
+    return list.filter((item) => item.store === storeFilter);
+  }, [payload.featured_deals, storeFilter]);
+
+  const siteAnalysis = payload.site_analysis || {};
 
   useEffect(() => {
     if (selectedOffer) updateMetaTags(selectedOffer);
@@ -141,10 +175,18 @@ export default function App() {
     const q = query.trim().toLowerCase();
     return (payload.offers || []).filter((offer) => {
       if (storeFilter !== 'all' && offer.store !== storeFilter) return false;
+      if (categoryFilter !== 'all' && (offer.category || 'other') !== categoryFilter) return false;
       if (q && !(offer.title || '').toLowerCase().includes(q)) return false;
       return true;
     });
-  }, [payload.offers, query, storeFilter]);
+  }, [payload.offers, query, storeFilter, categoryFilter]);
+
+  const selectCategory = (catKey) => {
+    setCategoryFilter(catKey);
+    setSelectedId('');
+    const cat = CATEGORIES.find((c) => c.key === catKey) || CATEGORIES[0];
+    window.history.pushState({}, '', cat.slug || '/');
+  };
 
   const openOffer = (id) => {
     setSelectedId(id);
@@ -155,6 +197,7 @@ export default function App() {
 
   const goHome = () => {
     setSelectedId('');
+    setCategoryFilter('all');
     document.title = 'Garimpo de Ofertas — Promoções Verificadas';
     window.history.pushState({}, '', '/');
   };
@@ -331,6 +374,31 @@ export default function App() {
           </div>
         ) : (
           <>
+            {/* Aviso de retenção quando o visitante abre uma oferta já expirada */}
+            {!loading && selectedId && !selectedOffer && (
+              <div className="vip-inline-card" style={{ marginBottom: '1.25rem' }}>
+                <div>
+                  <div style={{ fontSize: '0.92rem', fontWeight: 700, color: 'var(--text)' }}>
+                    Esta oferta já encerrou ou passou das últimas 48h
+                  </div>
+                  <div style={{ fontSize: '0.8rem', color: 'var(--muted)', marginTop: '0.2rem' }}>
+                    Confira abaixo outras promoções verificadas ativas agora ou entre no Grupo VIP para receber antes de esgotar.
+                  </div>
+                </div>
+                {payload.vip_invite_link && (
+                  <a
+                    href="/vip"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-offer"
+                    style={{ width: 'auto', padding: '0.6rem 1.1rem', marginTop: 0 }}
+                  >
+                    Entrar no Grupo VIP →
+                  </a>
+                )}
+              </div>
+            )}
+
             {/* Faixa de confiança limpa */}
             <div className="trust-strip">
               <div className="trust-item">
@@ -346,6 +414,79 @@ export default function App() {
                 <span>Ofertas verificadas nas últimas 48 horas</span>
               </div>
             </div>
+
+            {/* Destaque: Ofertas Mais Expressivas (Análise do Garimpo) */}
+            {!query.trim() && featuredDeals.length > 0 && (
+              <section className="featured-section">
+                <div className="featured-header">
+                  <div>
+                    <div className="featured-title-row">
+                      <span className="featured-pill">ANÁLISE DO GARIMPO</span>
+                      <h2 className="featured-title">Ofertas Mais Expressivas Agora</h2>
+                    </div>
+                    <p className="featured-sub">
+                      Selecionadas pelo maior desconto e economia real entre{' '}
+                      <strong>{siteAnalysis.total_offers_analyzed || payload.total || featuredDeals.length}</strong> ofertas que já passaram pelo site
+                      {siteAnalysis.avg_discount_pct > 0 ? ` (média do site: ${siteAnalysis.avg_discount_pct}% OFF)` : ''}.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="featured-grid">
+                  {featuredDeals.map((offer, idx) => {
+                    const savings = offer.savings_brl > 0
+                      ? offer.savings_brl
+                      : (offer.original_price && offer.original_price > offer.price ? offer.original_price - offer.price : 0);
+                    return (
+                      <article
+                        key={offer.id}
+                        className={`featured-card ${idx === 0 ? 'is-hero' : ''}`}
+                      >
+                        <div className="featured-card-top">
+                          <span className="featured-badge">
+                            {offer.highlight_badge || 'OFERTA DESTAQUE'}
+                          </span>
+                          <span className="featured-store">{offer.store_label}</span>
+                        </div>
+
+                        <div className="featured-card-main">
+                          <div className="featured-thumb">
+                            {offer.discount_pct > 0 && (
+                              <span className="featured-off">-{offer.discount_pct}%</span>
+                            )}
+                            {offer.thumbnail && <img src={offer.thumbnail} alt={offer.title} loading="lazy" />}
+                          </div>
+                          <div className="featured-info">
+                            <h3 className="featured-card-title">{offer.title}</h3>
+                            <div className="price-block">
+                              {offer.original_price && offer.original_price > offer.price && (
+                                <div className="price-old">De {formatBRL(offer.original_price)}</div>
+                              )}
+                              <div className="featured-price-now">{formatBRL(offer.price)}</div>
+                              {savings > 0 && (
+                                <div className="savings-tag">Economize {formatBRL(savings)}</div>
+                              )}
+                            </div>
+                          </div>
+                        </div>
+
+                        {offer.highlight_reason && (
+                          <div className="featured-reason">{offer.highlight_reason}</div>
+                        )}
+
+                        <button
+                          type="button"
+                          className="btn-offer"
+                          onClick={() => openOffer(offer.id)}
+                        >
+                          Ver Oferta Expressiva →
+                        </button>
+                      </article>
+                    );
+                  })}
+                </div>
+              </section>
+            )}
 
             {/* Busca + Filtros por Loja */}
             <div className="controls">
@@ -371,6 +512,20 @@ export default function App() {
                   </button>
                 ))}
               </div>
+            </div>
+
+            {/* Micro-Vitrines por Categoria */}
+            <div className="store-pills" style={{ marginBottom: '1.25rem' }}>
+              {CATEGORIES.map((cat) => (
+                <button
+                  key={cat.key}
+                  type="button"
+                  className={`store-pill ${categoryFilter === cat.key ? 'active' : ''}`}
+                  onClick={() => selectCategory(cat.key)}
+                >
+                  {cat.label}
+                </button>
+              ))}
             </div>
 
             {!filteredOffers.length ? (
