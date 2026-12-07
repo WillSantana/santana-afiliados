@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T11:45:21.166369+00:00",
+  "generated_at": "2026-12-07T12:30:47.226744+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1081,
-    "offers_with_discount": 1011,
+    "total_offers_analyzed": 1084,
+    "offers_with_discount": 1014,
     "avg_discount_pct": 40.7,
     "max_discount_pct": 79,
-    "avg_savings_brl": 174.58
+    "avg_savings_brl": 174.19
   },
   "featured_deals": [
     {
@@ -74,6 +74,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "5951",
+      "item_id": "MLB2628662708",
+      "title": "Sapatenis Tenis Casual Masculino Polo Vili",
+      "price": 75.9,
+      "original_price": 104.49,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_647368-MLB73221036659_122023-O-sapatenis-tenis-casual-masculino-polo-vili.webp",
+      "affiliate_url": "https://meli.la/2wJ1sQn",
+      "published_at": "2026-12-07T12:17:07.690837+00:00"
+    },
+    {
+      "id": "5945",
+      "item_id": "SHP651261747_23893167077",
+      "title": "Saia Longa Alfaiataria Evangélica Casual Básica Inverno Cintura Alta Rodada Godê do P ao GGG",
+      "price": 39.99,
+      "original_price": 70.16,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820md-mq7o5xvr6t4x1f",
+      "affiliate_url": "https://s.shopee.com.br/5AudgjRQz6",
+      "published_at": "2026-12-07T12:11:17.693584+00:00"
+    },
+    {
+      "id": "5929",
+      "item_id": "MLB4277255299",
+      "title": "Cabo Flexivel 1,5mm Rolo Com 100 Metros 750v Unipolar",
+      "price": 32.0,
+      "original_price": 94.9,
+      "discount_pct": 66,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_894263-MLB119219798943_102026-O-cabo-flexivel-15mm-rolo-com-100-metros-750v-unipolar.webp",
+      "affiliate_url": "https://meli.la/1VGNjpU",
+      "published_at": "2026-12-07T11:52:03.368777+00:00"
+    },
     {
       "id": "5941",
       "item_id": "SHP1855095856_58219972030",
@@ -1828,51 +1873,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5kdrubq70jp86",
       "affiliate_url": "https://s.shopee.com.br/9zzrxMQwrv",
       "published_at": "2026-12-06T13:31:42.434833+00:00"
-    },
-    {
-      "id": "5439",
-      "item_id": "MLB78872569",
-      "title": "Máquina Maquininha Dragão Acabamento Cortar Cabelo Aparador Barba Pelos Elétrica Sem Fio Recarregavel - Dourado 127/220v",
-      "price": 22.9,
-      "original_price": 34.9,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_952927-MLA115681613734_092026-O.webp",
-      "affiliate_url": "https://meli.la/15gQc7T",
-      "published_at": "2026-12-06T13:28:39.388824+00:00"
-    },
-    {
-      "id": "5431",
-      "item_id": "MLB27291667",
-      "title": "Ventilador Bvt400 Maxx Force 2 Em 1 150w Preto Britânia",
-      "price": 239.0,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "abaixo",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_957387-MLA95501959460_102025-O.webp",
-      "affiliate_url": "https://meli.la/1bg2amo",
-      "published_at": "2026-12-06T13:23:39.227314+00:00"
-    },
-    {
-      "id": "5457",
-      "item_id": "SHP1246438712_18999838651",
-      "title": "CARABINA PRESSÃO PCP G850 5,5MM QGK + VÁLVULA ENCHIMENTO QGK",
-      "price": 1763.79,
-      "original_price": 2713.52,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7ratp-mb3zngw2pzkgec",
-      "affiliate_url": "https://s.shopee.com.br/4B24zm0VoK",
-      "published_at": "2026-12-06T13:21:01.142433+00:00"
     }
   ]
 }
