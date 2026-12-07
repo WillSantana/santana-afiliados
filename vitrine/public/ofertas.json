@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T13:39:53.224241+00:00",
+  "generated_at": "2026-12-07T14:10:50.753766+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1094,
-    "offers_with_discount": 1020,
+    "total_offers_analyzed": 1098,
+    "offers_with_discount": 1024,
     "avg_discount_pct": 40.8,
     "max_discount_pct": 79,
-    "avg_savings_brl": 174.3
+    "avg_savings_brl": 174.02
   },
   "featured_deals": [
     {
@@ -74,6 +74,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "6049",
+      "item_id": "MLB2089074314",
+      "title": "Kit Mesa Dobrável Com Bancos Para Praia E Camping Portátil",
+      "price": 279.99,
+      "original_price": 386.0,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_625874-MLB110745504206_052026-O.webp",
+      "affiliate_url": "https://meli.la/2xELeV3",
+      "published_at": "2026-12-07T14:03:36.057051+00:00"
+    },
+    {
+      "id": "6050",
+      "item_id": "SHP1633658056_58266166128",
+      "title": "Buffet Aparador 70cm Industrial com 2 Portas Prateleira Multiuso para Cantinho do Café Sala Cozinha",
+      "price": 184.9,
+      "original_price": 401.96,
+      "discount_pct": 54,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82580-mrum2biy42km93",
+      "affiliate_url": "https://s.shopee.com.br/9KkCmnl5S0",
+      "published_at": "2026-12-07T13:57:30.018756+00:00"
+    },
+    {
+      "id": "6048",
+      "item_id": "SHP367839228_18300844552",
+      "title": "Kit 2 Pares Mocassim Sapato Masculino Sapatilha",
+      "price": 100.43,
+      "original_price": 149.9,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/171588eb34f62a7bc6b6beb6ed28c618",
+      "affiliate_url": "https://s.shopee.com.br/2BH2F3w7cs",
+      "published_at": "2026-12-07T13:49:40.189715+00:00"
+    },
+    {
+      "id": "6040",
+      "item_id": "SHP1236031003_23298431088",
+      "title": "Vestido Feminino Estampado Rodado Soltinho - Moda Evangélica Elegante Sofisticada",
+      "price": 52.0,
+      "original_price": 83.87,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l6-mm9iv66cu77ka3",
+      "affiliate_url": "https://s.shopee.com.br/70MHzOZvTH",
+      "published_at": "2026-12-07T13:41:43.342233+00:00"
+    },
     {
       "id": "5930",
       "item_id": "MLB33310052",
@@ -1813,66 +1873,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_628100-MLA99480320238_112025-O.webp",
       "affiliate_url": "https://meli.la/22HBsYd",
       "published_at": "2026-12-06T14:58:08.376828+00:00"
-    },
-    {
-      "id": "5519",
-      "item_id": "SHP392787038_19655424787",
-      "title": "Kit com 5 Calcinhas em Renda Fio Dental Sexy Lingerie Feminina Sensual Moda Intima",
-      "price": 29.99,
-      "original_price": 59.98,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-22100-kcds9rww5riv16",
-      "affiliate_url": "https://s.shopee.com.br/40ietpZiWS",
-      "published_at": "2026-12-06T14:53:20.991712+00:00"
-    },
-    {
-      "id": "5513",
-      "item_id": "MLB81564093",
-      "title": "Water Cooler Gamer GStorm Infinite HX500 240mm ARGB 290W Intel AMD AM4 AM5 LGA 1700 Preto",
-      "price": 249.9,
-      "original_price": 299.98,
-      "discount_pct": 17,
-      "coupon": "PROMOTECH",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_937136-MLA120871154033_112026-O.webp",
-      "affiliate_url": "https://meli.la/2usFYu4",
-      "published_at": "2026-12-06T14:48:44.048735+00:00"
-    },
-    {
-      "id": "5514",
-      "item_id": "SHP1162585947_58271298946",
-      "title": "Mini Desumidificador de Ar Komeco Air Life 110V-220V Antimofo 500ml",
-      "price": 329.79,
-      "original_price": 599.62,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-murgiqetm137a5",
-      "affiliate_url": "https://s.shopee.com.br/W8miooFLt",
-      "published_at": "2026-12-06T14:45:22.541896+00:00"
-    },
-    {
-      "id": "5520",
-      "item_id": "MLB66193488",
-      "title": "Kit 03 Peneiras Manual Coador 10-14-20cm Em Aço Inox Cozinha Resistente Boa Dica",
-      "price": 25.99,
-      "original_price": 49.9,
-      "discount_pct": 48,
-      "coupon": "MELIVIP18",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_920403-MLA107701341628_032026-O.webp",
-      "affiliate_url": "https://meli.la/1kuS7y3",
-      "published_at": "2026-12-06T14:40:16.654078+00:00"
     }
   ]
 }
