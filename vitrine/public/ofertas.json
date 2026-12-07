@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T18:41:19.192016+00:00",
+  "generated_at": "2026-12-07T19:13:31.420256+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1127,
-    "offers_with_discount": 1051,
+    "total_offers_analyzed": 1128,
+    "offers_with_discount": 1052,
     "avg_discount_pct": 41.0,
     "max_discount_pct": 86,
-    "avg_savings_brl": 172.66
+    "avg_savings_brl": 173.28
   },
   "featured_deals": [
     {
@@ -74,6 +74,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "6255",
+      "item_id": "SHP882904544_22698950443",
+      "title": "Sofá Retrátil e Reclinável 2,10m com Molas e Espuma D33 Thunder. Velusoft Cama inBox",
+      "price": 1193.37,
+      "original_price": 2022.66,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-824g2-mfe207nivnrcf7",
+      "affiliate_url": "https://s.shopee.com.br/4B26x8rrwk",
+      "published_at": "2026-12-07T18:49:13.845829+00:00"
+    },
     {
       "id": "6233",
       "item_id": "SHP1917630066_53969240274",
@@ -1858,21 +1873,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_908618-MLA113134864262_072026-O.webp",
       "affiliate_url": "https://meli.la/2KdN8tJ",
       "published_at": "2026-12-06T17:35:50.815261+00:00"
-    },
-    {
-      "id": "5572",
-      "item_id": "SHP338537405_9511754133",
-      "title": "Creatina Max Titanium 300g Pura",
-      "price": 41.0,
-      "original_price": 178.26,
-      "discount_pct": 77,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-22100-7b7tjvynfbivb7",
-      "affiliate_url": "https://s.shopee.com.br/8pnupbdQuC",
-      "published_at": "2026-12-06T17:33:14.541559+00:00"
     }
   ]
 }
