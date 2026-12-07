@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T15:15:10.669999+00:00",
+  "generated_at": "2026-12-07T15:49:24.282066+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1103,
-    "offers_with_discount": 1027,
-    "avg_discount_pct": 40.8,
+    "total_offers_analyzed": 1107,
+    "offers_with_discount": 1031,
+    "avg_discount_pct": 40.9,
     "max_discount_pct": 79,
-    "avg_savings_brl": 173.61
+    "avg_savings_brl": 173.5
   },
   "featured_deals": [
     {
@@ -74,6 +74,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "6100",
+      "item_id": "SHP987393610_23098440348",
+      "title": "K12 Mini Caixa de Som Bluetooth Portátil para Karaokê com 1 ou 2 Microfones Sem Fio",
+      "price": 33.99,
+      "original_price": 99.97,
+      "discount_pct": 66,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rff1-m96a3707agyh54",
+      "affiliate_url": "https://s.shopee.com.br/9zzthLbYeY",
+      "published_at": "2026-12-07T15:45:44.576108+00:00"
+    },
+    {
+      "id": "6096",
+      "item_id": "SHP367839228_17092385149",
+      "title": "Sandália Chinelo Masculino Em Couro Legítimo Anti Stress Anatômico Ortopédico",
+      "price": 49.99,
+      "original_price": 111.09,
+      "discount_pct": 55,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-23020-jiqtquf7y1mv5e",
+      "affiliate_url": "https://s.shopee.com.br/7Kz8W7GGCU",
+      "published_at": "2026-12-07T15:38:55.421695+00:00"
+    },
+    {
+      "id": "6097",
+      "item_id": "SHP582386382_21899179956",
+      "title": "Cadeira Eiffel Slim Giratória com Estofado Penteadeira Base Cromada Evolux",
+      "price": 223.88,
+      "original_price": 605.08,
+      "discount_pct": 63,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lz-mwbm0fbqq8lc03",
+      "affiliate_url": "https://s.shopee.com.br/3B9ZYG1luJ",
+      "published_at": "2026-12-07T15:36:19.007228+00:00"
+    },
+    {
+      "id": "6082",
+      "item_id": "SHP1314243679_20798199856",
+      "title": "Mixer Turbo 3 em 1 1000W Inox - Kian",
+      "price": 158.0,
+      "original_price": 235.82,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rasp-ma9xtjm5ws5h78",
+      "affiliate_url": "https://s.shopee.com.br/8KrfgTIolT",
+      "published_at": "2026-12-07T15:17:04.140533+00:00"
+    },
     {
       "id": "6080",
       "item_id": "SHP1114645438_46500937846",
@@ -1813,66 +1873,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
       "affiliate_url": "https://s.shopee.com.br/4fyLlZ3Bdg",
       "published_at": "2026-12-06T15:58:53.451185+00:00"
-    },
-    {
-      "id": "5548",
-      "item_id": "SHP338130568_50458581915",
-      "title": "Sapato Feminino Scarpin Social Slingback Bico Fino Salto Fino Baixo Fivelas Leve Confortável",
-      "price": 69.9,
-      "original_price": 99.86,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m8-mrbw0w2c09hi97",
-      "affiliate_url": "https://s.shopee.com.br/6fjQ90bF5f",
-      "published_at": "2026-12-06T15:53:27.858308+00:00"
-    },
-    {
-      "id": "5549",
-      "item_id": "MLB68446475",
-      "title": "Aparador De Pelos Enssu Sem Fio, Para Corpo, Barba e Cabelo, Com Lâmina Cerâmica",
-      "price": 97.88,
-      "original_price": 190.0,
-      "discount_pct": 48,
-      "coupon": "OFERTAJA15",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_833743-MLA111004289419_042026-O.webp",
-      "affiliate_url": "https://meli.la/2rhAABp",
-      "published_at": "2026-12-06T15:51:01.580494+00:00"
-    },
-    {
-      "id": "5526",
-      "item_id": "SHP675280062_12081376172",
-      "title": "Panela De Pressão Elétrica Inox - 4 Litros - Multifuncional Digital - In Brasil",
-      "price": 289.9,
-      "original_price": 452.97,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lk-mw7pvpv85cshc3",
-      "affiliate_url": "https://s.shopee.com.br/7AfggUFmoE",
-      "published_at": "2026-12-06T15:46:03.563985+00:00"
-    },
-    {
-      "id": "5538",
-      "item_id": "MLB65600099",
-      "title": "Kit Travesseiro Bebê Anti Sufocante com Fronha e Almofada Anatômica para Plagiocefalia",
-      "price": 34.99,
-      "original_price": 69.99,
-      "discount_pct": 50,
-      "coupon": "MELIVIP18",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_699219-MLA118046889266_102026-O.webp",
-      "affiliate_url": "https://meli.la/1mKs6EW",
-      "published_at": "2026-12-06T15:43:34.138220+00:00"
     }
   ]
 }
