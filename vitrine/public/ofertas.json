@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:53:40.184866+00:00",
+  "generated_at": "2026-12-08T20:33:10.686299+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,11 +8,11 @@
   ],
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1166,
-    "offers_with_discount": 1090,
-    "avg_discount_pct": 41.1,
+    "total_offers_analyzed": 1168,
+    "offers_with_discount": 1092,
+    "avg_discount_pct": 41.2,
     "max_discount_pct": 86,
-    "avg_savings_brl": 174.31
+    "avg_savings_brl": 174.1
   },
   "featured_deals": [
     {
@@ -77,6 +77,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "6588",
+      "item_id": "SHP332041912_23898307178",
+      "title": "Kit 3/5/10 Saco a Vácuo + Bomba Elétrica 110v 220v Organização de Roupas Mala Viagem Guarda Roupas",
+      "price": 48.9,
+      "original_price": 143.82,
+      "discount_pct": 66,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7arb9ffklsaff",
+      "affiliate_url": "https://s.shopee.com.br/4Vez20K3vQ",
+      "published_at": "2026-12-08T20:18:05.855440+00:00"
+    },
+    {
+      "id": "6574",
+      "item_id": "MLB53854040",
+      "title": "2 Fronha Travesseiro Avulsa 50x70 Toque Aveludado Percal Flex 200 Fios Poliéster Premium cor Branco Liso",
+      "price": 23.17,
+      "original_price": 49.8,
+      "discount_pct": 53,
+      "coupon": "ECONOMIACOMMELI",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_634576-MLA113158897289_062026-O.webp",
+      "affiliate_url": "https://meli.la/1G7nPL3",
+      "published_at": "2026-12-08T20:01:24.959384+00:00"
+    },
     {
       "id": "6559",
       "item_id": "SHP1635030612_23594671583",
@@ -1846,36 +1876,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_927559-MLA99450788218_112025-O.webp",
       "affiliate_url": "https://meli.la/2kGPN8N",
       "published_at": "2026-12-06T23:29:44.330894+00:00"
-    },
-    {
-      "id": "5829",
-      "item_id": "SHP424773647_58257712601",
-      "title": "Short Bermuda Infantil Juvenil Tactel Menino Praia Com Bolso  Premium Escola Lazer",
-      "price": 46.55,
-      "original_price": 119.36,
-      "discount_pct": 61,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mg-mt4aj74z0cuc2e",
-      "affiliate_url": "https://s.shopee.com.br/1W1KUhncAe",
-      "published_at": "2026-12-06T23:27:16.478766+00:00"
-    },
-    {
-      "id": "5827",
-      "item_id": "MLB4232439313",
-      "title": "Tênis Everlast Climber Crossfit Lpo Pro 3 Masculino",
-      "price": 195.99,
-      "original_price": 399.99,
-      "discount_pct": 51,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_851424-MLB122937719599_122026-O-tnis-everlast-climber-crossfit-lpo-pro-3-masculino.webp",
-      "affiliate_url": "https://meli.la/2iYMDLY",
-      "published_at": "2026-12-06T23:25:13.037543+00:00"
     }
   ]
 }
