@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:02:44.851080+00:00",
+  "generated_at": "2026-12-08T18:59:27.182962+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,11 +8,11 @@
   ],
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1162,
-    "offers_with_discount": 1086,
+    "total_offers_analyzed": 1163,
+    "offers_with_discount": 1087,
     "avg_discount_pct": 41.1,
     "max_discount_pct": 86,
-    "avg_savings_brl": 174.38
+    "avg_savings_brl": 174.35
   },
   "featured_deals": [
     {
@@ -77,6 +77,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "6282",
+      "item_id": "SHP1096311735_55605640393",
+      "title": "Kit 5 Camisa Gola Polo Masculina Tecido Premium 100% Algodão Conforto Estilo",
+      "price": 159.9,
+      "original_price": 301.7,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258q-msq17qo31yip67",
+      "affiliate_url": "https://s.shopee.com.br/7KzAFwU14M",
+      "published_at": "2026-12-08T18:35:47.355070+00:00"
+    },
     {
       "id": "6286",
       "item_id": "SHP1545872929_22394896507",
@@ -1861,21 +1876,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzwiccdcn1jp29",
       "affiliate_url": "https://s.shopee.com.br/9pgSOubNMK",
       "published_at": "2026-12-06T23:11:26.567575+00:00"
-    },
-    {
-      "id": "5807",
-      "item_id": "MLB27410652",
-      "title": "Jogo De Frigideiras Francesas 3 Peças 14 18 24cm Preto Nacional",
-      "price": 54.9,
-      "original_price": 74.9,
-      "discount_pct": 27,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_849164-MLA105311154948_012026-O.webp",
-      "affiliate_url": "https://meli.la/2y7a4AS",
-      "published_at": "2026-12-06T23:09:02.937296+00:00"
     }
   ]
 }
