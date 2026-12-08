@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:59:27.182962+00:00",
+  "generated_at": "2026-12-08T19:53:40.184866+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,11 +8,11 @@
   ],
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1163,
-    "offers_with_discount": 1087,
+    "total_offers_analyzed": 1166,
+    "offers_with_discount": 1090,
     "avg_discount_pct": 41.1,
     "max_discount_pct": 86,
-    "avg_savings_brl": 174.35
+    "avg_savings_brl": 174.31
   },
   "featured_deals": [
     {
@@ -77,6 +77,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "6559",
+      "item_id": "SHP1635030612_23594671583",
+      "title": "Escova de limpeza ajustável para janelas, banheiros e cozinhas - Ferramentas recarregáveis 9 em 1",
+      "price": 69.99,
+      "original_price": 134.6,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgyubugturk507",
+      "affiliate_url": "https://s.shopee.com.br/7Afk9cUmvi",
+      "published_at": "2026-12-08T19:36:53.249368+00:00"
+    },
+    {
+      "id": "6572",
+      "item_id": "MLB5577318302",
+      "title": "Creme Para Os Olhos Anti-rugas Com Retinol, Remove Bolsas",
+      "price": 26.79,
+      "original_price": 39.99,
+      "discount_pct": 33,
+      "coupon": "CUPOMRELAMPAGO",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_735562-MLB120372764118_112026-O-creme-para-os-olhos-anti-rugas-com-retinol-remove-bolsas.webp",
+      "affiliate_url": "https://meli.la/2MstE8E",
+      "published_at": "2026-12-08T19:32:20.067599+00:00"
+    },
+    {
+      "id": "6549",
+      "item_id": "MLB23999810",
+      "title": "Fritadeira Sem Óleo Air Fryer 4l Mondial 1500W AFN-40-BFT",
+      "price": 309.96,
+      "original_price": 716.9,
+      "discount_pct": 57,
+      "coupon": "PROMOMELI",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_866262-MLA99776946004_122025-O.webp",
+      "affiliate_url": "https://meli.la/1Et2pxE",
+      "published_at": "2026-12-08T19:03:00.999832+00:00"
+    },
     {
       "id": "6282",
       "item_id": "SHP1096311735_55605640393",
@@ -1831,51 +1876,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_851424-MLB122937719599_122026-O-tnis-everlast-climber-crossfit-lpo-pro-3-masculino.webp",
       "affiliate_url": "https://meli.la/2iYMDLY",
       "published_at": "2026-12-06T23:25:13.037543+00:00"
-    },
-    {
-      "id": "5819",
-      "item_id": "SHP1496667000_55056171904",
-      "title": "Impressora Térmica 80mm Wifi Usb Com Guilhotina Compacta Biv Preta Wifi 127/220v",
-      "price": 387.99,
-      "original_price": 587.86,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825zm-mknvo0t5txj9d2",
-      "affiliate_url": "https://s.shopee.com.br/2qWi4Uqe5g",
-      "published_at": "2026-12-06T23:22:52.957127+00:00"
-    },
-    {
-      "id": "5806",
-      "item_id": "MLB5244757038",
-      "title": "Jogo De Mantimentos Mickey C/5 Peças",
-      "price": 24.79,
-      "original_price": 35.0,
-      "discount_pct": 29,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_624724-MLB110219456217_042026-O-jogo-de-mantimentos-mickey-c5-pecas.webp",
-      "affiliate_url": "https://meli.la/2JoUJDd",
-      "published_at": "2026-12-06T23:13:47.083923+00:00"
-    },
-    {
-      "id": "5802",
-      "item_id": "SHP435900175_19499383887",
-      "title": "Creme Hidratante Facial Neutrogena Face Care Intensive Matte 3 em 1 100g",
-      "price": 39.9,
-      "original_price": 59.55,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzwiccdcn1jp29",
-      "affiliate_url": "https://s.shopee.com.br/9pgSOubNMK",
-      "published_at": "2026-12-06T23:11:26.567575+00:00"
     }
   ]
 }
