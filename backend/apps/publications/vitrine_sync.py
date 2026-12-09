@@ -100,12 +100,32 @@ def build_vitrine_offers_payload(max_age_hours=48, limit=120, extra_offer=None):
     if vip_single and vip_single not in vip_links:
         vip_links.insert(0, vip_single)
 
+    meta_pixel_id = (getattr(settings, 'AFFILIATE_BOT_META_PIXEL_ID', '') or '').strip()
+    if not meta_pixel_id.isdigit():
+        meta_pixel_id = ''
+
+    low_ticket_offer = None
+    low_ticket_enabled = bool(getattr(settings, 'AFFILIATE_BOT_LOW_TICKET_ENABLED', False))
+    low_ticket_title = (getattr(settings, 'AFFILIATE_BOT_LOW_TICKET_TITLE', '') or '').strip()
+    low_ticket_url = (getattr(settings, 'AFFILIATE_BOT_LOW_TICKET_URL', '') or '').strip()
+    if low_ticket_enabled and low_ticket_title and low_ticket_url:
+        low_ticket_offer = {
+            'badge': (getattr(settings, 'AFFILIATE_BOT_LOW_TICKET_BADGE', 'GUIA PRÁTICO') or 'GUIA PRÁTICO').strip(),
+            'title': low_ticket_title,
+            'description': (getattr(settings, 'AFFILIATE_BOT_LOW_TICKET_DESCRIPTION', '') or '').strip(),
+            'price': (getattr(settings, 'AFFILIATE_BOT_LOW_TICKET_PRICE', '') or '').strip(),
+            'url': low_ticket_url,
+            'cta': (getattr(settings, 'AFFILIATE_BOT_LOW_TICKET_CTA', 'Quero acessar agora →') or 'Quero acessar agora →').strip(),
+        }
+
     return {
         'generated_at': timezone.now().isoformat(),
         'max_age_hours': max_age_hours,
         'vip_group_name': getattr(settings, 'AFFILIATE_BOT_VIP_GROUP_NAME', 'Garimpo de Ofertas'),
         'vip_invite_link': vip_links[0] if vip_links else '',
         'vip_invite_links': vip_links,
+        'meta_pixel_id': meta_pixel_id,
+        'low_ticket_offer': low_ticket_offer,
         'total': len(items),
         'site_analysis': site_analysis,
         'featured_deals': featured_deals,

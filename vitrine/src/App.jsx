@@ -121,6 +121,41 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    const pixelId = String(payload.meta_pixel_id || '').trim();
+    if (!/^\d{5,20}$/.test(pixelId)) return;
+    if (window.__santanaMetaPixelLoaded === pixelId) return;
+    window.__santanaMetaPixelLoaded = pixelId;
+    if (!window.fbq) {
+      /* eslint-disable */
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      /* eslint-enable */
+    }
+    try {
+      window.fbq('init', pixelId);
+      window.fbq('track', 'PageView');
+    } catch {
+      // ignora bloqueadores de script
+    }
+  }, [payload.meta_pixel_id]);
+
+  const trackMetaEvent = (eventName, params = {}) => {
+    try {
+      if (typeof window.fbq === 'function') {
+        window.fbq('track', eventName, params);
+      }
+    } catch {
+      // ignora bloqueadores
+    }
+  };
+
+  useEffect(() => {
     if (!selectedId) {
       const cat = CATEGORIES.find((c) => c.key === categoryFilter) || CATEGORIES[0];
       document.title = cat.title;
@@ -362,6 +397,7 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="btn-offer"
                   style={{ width: 'auto', padding: '0.6rem 1.1rem', marginTop: 0 }}
+                  onClick={() => trackMetaEvent('Lead', { content_name: payload.vip_group_name || 'GARIMPO DE OFERTAS' })}
                 >
                   Entrar no Grupo VIP →
                 </a>
@@ -570,6 +606,32 @@ export default function App() {
                   );
                 })}
               </div>
+            )}
+
+            {payload.low_ticket_offer && payload.low_ticket_offer.title && payload.low_ticket_offer.url && (
+              <section className="low-ticket-card" aria-label="Material recomendado">
+                <div className="low-ticket-content">
+                  <span className="low-ticket-badge">{payload.low_ticket_offer.badge || 'GUIA PRÁTICO'}</span>
+                  <h3 className="low-ticket-title">{payload.low_ticket_offer.title}</h3>
+                  {payload.low_ticket_offer.description && (
+                    <p className="low-ticket-desc">{payload.low_ticket_offer.description}</p>
+                  )}
+                </div>
+                <div className="low-ticket-action">
+                  {payload.low_ticket_offer.price && (
+                    <div className="low-ticket-price">{payload.low_ticket_offer.price}</div>
+                  )}
+                  <a
+                    href={payload.low_ticket_offer.url}
+                    target="_blank"
+                    rel="nofollow sponsored noopener noreferrer"
+                    className="btn-low-ticket"
+                    onClick={() => trackMetaEvent('InitiateCheckout', { content_name: payload.low_ticket_offer.title })}
+                  >
+                    {payload.low_ticket_offer.cta || 'Quero acessar agora →'}
+                  </a>
+                </div>
+              </section>
             )}
 
             <p className="disclosure">

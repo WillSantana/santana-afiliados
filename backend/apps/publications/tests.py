@@ -1254,3 +1254,30 @@ class IncomingOfferPersistenceTests(TestCase):
         )
         invalid_resp = PublicationViewSet.as_view({'put': 'whatsapp_groups'})(invalid_req)
         self.assertEqual(invalid_resp.status_code, 400)
+
+    @override_settings(
+        AFFILIATE_BOT_META_PIXEL_ID='123456789012345',
+        AFFILIATE_BOT_LOW_TICKET_ENABLED=True,
+        AFFILIATE_BOT_LOW_TICKET_BADGE='GUIA PRÁTICO',
+        AFFILIATE_BOT_LOW_TICKET_TITLE='Guia Casa Organizada & AirFryer',
+        AFFILIATE_BOT_LOW_TICKET_DESCRIPTION='30 receitas e truques de economia doméstica.',
+        AFFILIATE_BOT_LOW_TICKET_PRICE='R$ 19,90 no PIX',
+        AFFILIATE_BOT_LOW_TICKET_URL='https://pay.kiwify.com.br/exemplo',
+        AFFILIATE_BOT_LOW_TICKET_CTA='Quero acessar agora →',
+    )
+    def test_vitrine_phase3_pixel_and_low_ticket_payload(self):
+        from apps.publications.vitrine_sync import build_vitrine_offers_payload
+
+        payload = build_vitrine_offers_payload(max_age_hours=48)
+        self.assertEqual(payload['meta_pixel_id'], '123456789012345')
+        self.assertIsNotNone(payload['low_ticket_offer'])
+        self.assertEqual(payload['low_ticket_offer']['title'], 'Guia Casa Organizada & AirFryer')
+        self.assertEqual(payload['low_ticket_offer']['url'], 'https://pay.kiwify.com.br/exemplo')
+
+        with override_settings(
+            AFFILIATE_BOT_META_PIXEL_ID='invalid-xss<script>',
+            AFFILIATE_BOT_LOW_TICKET_ENABLED=False,
+        ):
+            payload_off = build_vitrine_offers_payload(max_age_hours=48)
+            self.assertEqual(payload_off['meta_pixel_id'], '')
+            self.assertIsNone(payload_off['low_ticket_offer'])
