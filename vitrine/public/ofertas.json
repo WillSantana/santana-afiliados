@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:03:37.177111+00:00",
+  "generated_at": "2026-12-09T22:36:03.131784+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "",
   "low_ticket_offer": null,
-  "total": 98,
+  "total": 96,
   "site_analysis": {
-    "total_offers_analyzed": 1232,
-    "offers_with_discount": 1156,
-    "avg_discount_pct": 41.4,
+    "total_offers_analyzed": 1235,
+    "offers_with_discount": 1158,
+    "avg_discount_pct": 41.5,
     "max_discount_pct": 86,
-    "avg_savings_brl": 174.22
+    "avg_savings_brl": 174.0
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "6916",
+      "item_id": "MLB80112290",
+      "title": "Prancha de Cabelo Braha Chapinha Titanium Bivolt, com Placas de Nano Cerâmica e Display Digital",
+      "price": 39.99,
+      "original_price": 68.0,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_789211-MLA118520015891_092026-O.webp",
+      "affiliate_url": "https://meli.la/29qoy1Y",
+      "published_at": "2026-12-09T22:32:01.518304+00:00"
+    },
+    {
+      "id": "6915",
+      "item_id": "SHP1930141978_58220453291",
+      "title": "Console Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online - NT000054NSW",
+      "price": 1699.0,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "PEGAOSWITCH",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259m-muaxxiam3chx4c",
+      "affiliate_url": "https://s.shopee.com.br/5fqy6Dw3CX",
+      "published_at": "2026-12-09T22:20:49.588162+00:00"
+    },
+    {
+      "id": "6932",
+      "item_id": "SHP1420388291_58203644606",
+      "title": "Capa de Couro PU Multiuso para  13-16 Polegadas com Suporte para Escritório e Estudo",
+      "price": 40.29,
+      "original_price": 100.72,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjoydpnjx1c270",
+      "affiliate_url": "https://s.shopee.com.br/7pvSjPmCQU",
+      "published_at": "2026-12-09T22:07:07.424573+00:00"
+    },
     {
       "id": "6923",
       "item_id": "MLB70003187",
@@ -1473,81 +1518,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_972224-MLB117261866908_102026-O-tnis-masculino-fresh-foam-arishi-v4-esportivo-new-balance.webp",
       "affiliate_url": "https://meli.la/2izLjAA",
       "published_at": "2026-12-07T22:40:44.814944+00:00"
-    },
-    {
-      "id": "6320",
-      "item_id": "SHP1197167339_19499201854",
-      "title": "Conjunto fitness short e top com bojo removivel suplex premium academia treino corrida feminino",
-      "price": 64.99,
-      "original_price": 99.98,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsagsonoasro0e",
-      "affiliate_url": "https://s.shopee.com.br/AUwAkCzyEV",
-      "published_at": "2026-12-07T22:30:50.370824+00:00"
-    },
-    {
-      "id": "6458",
-      "item_id": "SHP1212157552_21497661696",
-      "title": "Domino De Osso Preto Profissional - Pedras Grandes - Mazzal",
-      "price": 29.88,
-      "original_price": 39.84,
-      "discount_pct": 25,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2wh8322ha11b5",
-      "affiliate_url": "https://s.shopee.com.br/5AueOA00J7",
-      "published_at": "2026-12-07T22:27:55.700432+00:00"
-    },
-    {
-      "id": "6321",
-      "item_id": "SHP333166136_7461353668",
-      "title": "Boneca Bebê Reborn 100% Silicone Realista + Itens Bolsa Maternidade",
-      "price": 99.9,
-      "original_price": 149.1,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg3zxvukuy2o66",
-      "affiliate_url": "https://s.shopee.com.br/30q9nlEDZC",
-      "published_at": "2026-12-07T22:24:22.534039+00:00"
-    },
-    {
-      "id": "6329",
-      "item_id": "SHP943292360_41469492188",
-      "title": "Azeite de Oliva Extra Virgem 500ml - Andorinha",
-      "price": 25.69,
-      "original_price": 50.37,
-      "discount_pct": 49,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-met0xhofur5vde",
-      "affiliate_url": "https://s.shopee.com.br/W8ooxFmqo",
-      "published_at": "2026-12-07T22:18:19.643096+00:00"
-    },
-    {
-      "id": "6335",
-      "item_id": "SHP1449334205_23494961552",
-      "title": "Kit Sandalia Infantil Menina com Bolsa de Coração",
-      "price": 39.9,
-      "original_price": 90.68,
-      "discount_pct": 56,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-823ri-mogzkslsa51q84",
-      "affiliate_url": "https://s.shopee.com.br/5qAL9Zydtb",
-      "published_at": "2026-12-07T22:15:07.004177+00:00"
     }
   ]
 }
