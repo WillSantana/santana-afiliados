@@ -22,6 +22,7 @@ from apps.publications.affiliate_watcher import (
     record_new_offers,
     record_startup_baseline,
     release_process_lock,
+    reset_overflow_pending_queue,
     select_next_pending_offer,
     wait_for_publish_window,
 )
@@ -119,8 +120,8 @@ class Command(BaseCommand):
             raise CommandError('--prepare-only não pode ser usado junto com --send.')
         if options['prepare_only'] and not options['once']:
             raise CommandError('--prepare-only exige --once para limitar a operação a uma oferta.')
-        if not 1 <= daily_limit <= 100:
-            raise CommandError('AFFILIATE_BOT_DAILY_LIMIT deve estar entre 1 e 100.')
+        if not 1 <= daily_limit <= 500:
+            raise CommandError('AFFILIATE_BOT_DAILY_LIMIT deve estar entre 1 e 500.')
         if poll_interval < 3:
             raise CommandError('AFFILIATE_BOT_POLL_INTERVAL_SECONDS deve ser no mínimo 3.')
 
@@ -325,6 +326,56 @@ class Command(BaseCommand):
                             self.stdout.write(
                                 self.style.WARNING(f'Aviso ao ler membros do grupo VIP: {m_exc}')
                             )
+                        try:
+                            if 'shopee' in get_enabled_stores():
+                                from apps.publications.shopee_provider import enqueue_shopee_high_commission_offers
+                                extra_items = enqueue_shopee_high_commission_offers(max_new=5)
+                                if extra_items:
+                                    self.stdout.write(
+                                        self.style.SUCCESS(
+                                            f'Shopee Comissão Extra (API): {len(extra_items)} oferta(s) de alta comissão adicionada(s) à fila.'
+                                        )
+                                    )
+                        except Exception as s_exc:
+                            self.stdout.write(
+                                self.style.WARNING(f'Aviso no garimpo Shopee Comissão Extra: {s_exc}')
+                            )
+                        try:
+                            from pathlib import Path
+                            from django.conf import settings as dj_settings
+                            from django.utils import timezone as dj_tz
+                            today_key = dj_tz.localdate().isoformat()
+                            pins_flag = Path(dj_settings.BASE_DIR) / 'media' / 'pins' / today_key / 'pins_manifest.json'
+                            if not pins_flag.exists():
+                                from apps.publications.pinterest_publisher import (
+                                    export_daily_social_pins,
+                                    has_pinterest_api_credentials,
+                                )
+                                pin_res = export_daily_social_pins(
+                                    limit=6,
+                                    include_stories=True,
+                                    publish_api=has_pinterest_api_credentials(),
+                                )
+                                if pin_res.get('generated'):
+                                    self.stdout.write(
+                                        self.style.SUCCESS(
+                                            f'Criativos diários (Pinterest/Stories): {pin_res["generated"]} oferta(s) em {pin_res["output_dir"]}.'
+                                        )
+                                    )
+                            videos_flag = Path(dj_settings.BASE_DIR) / 'media' / 'videos' / today_key / 'videos_manifest.json'
+                            if not videos_flag.exists():
+                                from apps.publications.video_generator import export_daily_short_videos
+                                vid_res = export_daily_short_videos(limit=3)
+                                if vid_res.get('generated'):
+                                    self.stdout.write(
+                                        self.style.SUCCESS(
+                                            f'Vídeos curtos diários (TikTok/Reels/Shorts): {vid_res["generated"]} MP4(s) em {vid_res["output_dir"]}.'
+                                        )
+                                    )
+                        except Exception as m_exc:
+                            self.stdout.write(
+                                self.style.WARNING(f'Aviso na exportação diária de Pins/Vídeos: {m_exc}')
+                            )
                         last_clicks_sync_ts = time.monotonic()
                     except Exception as exc:
                         last_clicks_sync_ts = time.monotonic()
@@ -400,6 +451,11 @@ class Command(BaseCommand):
                             if options['send']
                             else (IncomingOfferStatus.PENDING,)
                         )
+                        cleared_pending = reset_overflow_pending_queue()
+                        if cleared_pending:
+                            self.stdout.write(
+                                f'Fila pendente passou de 50 links: {cleared_pending} links antigos zerados para priorizar ofertas novas.'
+                            )
                         pending = select_next_pending_offer(
                             IncomingAffiliateOffer.objects.filter(
                                 source_group__in=sources_to_query,

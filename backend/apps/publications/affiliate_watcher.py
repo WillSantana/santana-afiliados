@@ -78,7 +78,16 @@ class GroupAdminOnlySkip(Exception):
     """Grupo trancado para administradores: pular envio sem registrar falha."""
 
 
+class GroupOpenSkip(AffiliateAutomationError):
+    """Grupo não pôde ser aberto ou confirmado no WhatsApp Web: pular para o próximo."""
+
+
+class WhatsAppNotReadyError(AffiliateAutomationError):
+    """WhatsApp Web não está pronto (busca/lista de conversas indisponível): pausar lote sem falhar grupos."""
+
+
 _ADMIN_ONLY_SKIP_UNTIL = {}
+_UNREACHABLE_GROUP_SKIP_UNTIL = {}
 
 
 def extract_mercadolivre_links(text):
@@ -402,22 +411,33 @@ def close_automation_tab(browser, tab_handle=None, fallback_tab=None, handles_be
             logger.debug('Não foi possível retornar para a aba principal %s.', fallback_tab, exc_info=True)
 
 
+def _strip_whatsapp_emojis(text):
+    if not text or not isinstance(text, str):
+        return ''
+    # Remove sequências keycap (ex.: 2️⃣ = '2' + U+FE0F + U+20E3) inteiras antes de
+    # remover combinadores, evitando sobrar o dígito isolado.
+    cleaned = re.sub(r'[0-9#*]\ufe0f?\u20e3', '', text)
+    cleaned = re.sub(r'[\u200d\u200e\u200f\u202a-\u202e\u20e3\ufe0f]+', '', cleaned)
+    # Remove emojis fora do BMP e blocos de símbolos/emojis dentro do BMP
+    # (ex.: ⚡ U+26A1, ⭐, ✅, ✈) que o WhatsApp Web renderiza como <img> no cabeçalho.
+    cleaned = ''.join(ch for ch in cleaned if ord(ch) <= 0xFFFF)
+    cleaned = re.sub(r'[\u2190-\u21ff\u2300-\u23ff\u2600-\u27bf\u2b00-\u2bff]+', ' ', cleaned)
+    return cleaned
+
+
 def _normalize_group_name(name):
     if not name or not isinstance(name, str):
         return ''
-    cleaned = re.sub(r'[\u200e\u200f\u202a-\u202e\ufe0f]+', '', name)
-    # Remove emojis/símbolos fora do BMP (no cabeçalho do WhatsApp Web eles são
-    # renderizados como <img> e não aparecem no innerText).
-    cleaned = ''.join(ch for ch in cleaned if ord(ch) <= 0xFFFF)
+    cleaned = _strip_whatsapp_emojis(name)
     # Remove acentos para tolerar pequenas variações (ex.: "promoçoes" vs "Promoções")
     cleaned = ''.join(
         ch for ch in unicodedata.normalize('NFKD', cleaned)
         if not unicodedata.combining(ch)
     )
-    # Normaliza espaços em torno de símbolos (&, -, /, |, _) e remove @ inicial
+    # Normaliza espaços em torno de símbolos (&, -, /, |, _, (, )) e remove @ inicial
     cleaned = cleaned.replace('_', ' ')
     cleaned = re.sub(r'^@+\s*', '', cleaned)
-    cleaned = re.sub(r'\s*([&/\-|])\s*', r' \1 ', cleaned)
+    cleaned = re.sub(r'\s*([&/\-|()])\s*', r' \1 ', cleaned)
     cleaned = re.sub(r'\s+', ' ', cleaned).strip().lower()
     return cleaned
 
@@ -524,12 +544,33 @@ def open_whatsapp_group(browser, group_name, timeout=30):
                 except Exception:
                     pass
 
+    # Se a janela/aba do Chrome estiver minimizada ou em segundo plano (document.hidden),
+    # o WhatsApp Web congela a lista virtualizada e a busca. Acorda a aba via CDP antes de buscar.
+    try:
+        if browser.execute_script('return Boolean(document.hidden);'):
+            try:
+                win_info = browser.execute_cdp_cmd('Browser.getWindowForTarget', {})
+                if win_info and win_info.get('bounds', {}).get('windowState') == 'minimized':
+                    browser.execute_cdp_cmd(
+                        'Browser.setWindowBounds',
+                        {'windowId': win_info['windowId'], 'bounds': {'windowState': 'normal'}},
+                    )
+            except Exception:
+                pass
+            try:
+                browser.execute_cdp_cmd('Page.bringToFront', {})
+            except Exception:
+                pass
+            time.sleep(0.35)
+    except Exception:
+        pass
+
     # Se já está no grupo desejado, não precisa reabrir
     if _is_group_match(_current_group_name(browser), group_name):
         return
 
     # 1. Tentar encontrar diretamente na lista visível sem precisar buscar
-    for element in browser.find_elements(By.CSS_SELECTOR, '#pane-side span[title]'):
+    for element in browser.find_elements(By.CSS_SELECTOR, '#pane-side [role="listitem"] span[title], #pane-side [role="row"] span[title]'):
         try:
             title = element.get_attribute('title') or ''
             if _is_group_match(title, group_name):
@@ -539,8 +580,8 @@ def open_whatsapp_group(browser, group_name, timeout=30):
         except WebDriverException:
             continue
 
-    # 2. Rolar a lista lateral (#pane-side) antes de usar a busca — é mais rápido
-    # e não depende do filtro reativo da caixa de busca em segundo plano.
+    # 2. Rolar a lista lateral (#pane-side) com passo adaptativo (nunca maior que 75% da altura
+    # visível) lendo apenas os títulos dos chats em 1 chamada JS por passo (rápido e sem pular grupos).
     pane = None
     for sel in ('#pane-side', '[data-testid="chat-list"]'):
         found = browser.find_elements(By.CSS_SELECTOR, sel)
@@ -549,33 +590,71 @@ def open_whatsapp_group(browser, group_name, timeout=30):
             break
 
     if pane is not None:
+        # Ativa filtro "Grupos" quando disponível para reduzir drasticamente o tamanho da lista
         try:
-            browser.execute_script('arguments[0].scrollTop = 0', pane)
-            time.sleep(0.2)
+            browser.execute_script("""
+                const gSpan = document.querySelector('#side span[title="Grupos"], #side span[title="Groups"]');
+                if (gSpan) {
+                    const btn = gSpan.closest('button') || gSpan;
+                    if (btn.getAttribute('aria-pressed') !== 'true' && btn.getAttribute('aria-selected') !== 'true') {
+                        btn.click();
+                    }
+                }
+            """)
+            time.sleep(0.4)
         except WebDriverException:
             pass
+
+        try:
+            metrics = browser.execute_script(
+                'const p = arguments[0]; p.scrollTop = 0; return {h: p.clientHeight || 300, sh: p.scrollHeight || 0};',
+                pane,
+            ) or {}
+            time.sleep(0.2)
+        except WebDriverException:
+            metrics = {}
+
+        step = max(150, int((metrics.get('h') or 300) * 0.75))
+        max_rounds = min(90, max(35, int(((metrics.get('sh') or 12000) / step) + 8)))
         last_scroll = -1
-        for _ in range(30):
-            for element in browser.find_elements(By.CSS_SELECTOR, '#pane-side span[title]'):
-                try:
-                    title = element.get_attribute('title') or ''
-                    if _is_group_match(title, group_name):
-                        click_group_result(element)
-                        if _is_group_match(_current_group_name(browser), group_name):
-                            return
-                except WebDriverException:
-                    continue
+        for _ in range(max_rounds):
+            try:
+                visible_titles = browser.execute_script("""
+                    const rows = document.querySelectorAll('#pane-side [role="listitem"], #pane-side [role="row"]');
+                    const out = [];
+                    for (const r of rows) {
+                        const sp = r.querySelector('span[title]');
+                        if (sp) out.push(sp.getAttribute('title') || '');
+                    }
+                    return out;
+                """) or []
+            except WebDriverException:
+                break
+
+            matched_title = next((t for t in visible_titles if _is_group_match(t, group_name)), None)
+            if matched_title:
+                for element in browser.find_elements(By.CSS_SELECTOR, '#pane-side [role="listitem"] span[title], #pane-side [role="row"] span[title]'):
+                    try:
+                        if (element.get_attribute('title') or '') == matched_title:
+                            click_group_result(element)
+                            if _is_group_match(_current_group_name(browser), group_name):
+                                return
+                            break
+                    except WebDriverException:
+                        continue
+
             try:
                 current_scroll = browser.execute_script(
-                    'const p = arguments[0]; p.scrollTop += 600; return p.scrollTop;',
+                    'const p = arguments[0]; p.scrollTop += arguments[1]; return p.scrollTop;',
                     pane,
+                    step,
                 )
             except WebDriverException:
                 break
             if current_scroll == last_scroll:
                 break
             last_scroll = current_scroll
-            time.sleep(0.2)
+            time.sleep(0.08)
 
     # 3. Fallback: usar a busca do WhatsApp caso o grupo esteja muito abaixo na lista
     search_selectors = (
@@ -637,10 +716,11 @@ def open_whatsapp_group(browser, group_name, timeout=30):
                 continue
         return False
 
-    # Remove caracteres fora do plano BMP apenas na digitação da busca do ChromeDriver
-    full_query = ''.join(ch for ch in group_name if ord(ch) <= 0xFFFF).strip() or group_name
+    # Remove emojis/símbolos na digitação da busca para encontrar grupos como "⚡FLASH DIVULGA⚡" e "@VENDAS_E_ROLOS😇2️⃣"
+    full_query = _strip_whatsapp_emojis(group_name).strip() or group_name
     full_query = re.sub(r'\s+', ' ', full_query)
     clean_query = re.sub(r'^@+\s*', '', full_query).replace('_', ' ').split('(', 1)[0].strip()
+    clean_query = re.sub(r'\s+', ' ', clean_query)
     words = clean_query.split()
     short_query = ' '.join(words[:2]) if len(words) >= 3 else ''
     queries = list(dict.fromkeys(
@@ -651,7 +731,7 @@ def open_whatsapp_group(browser, group_name, timeout=30):
         clear_search_box()
         search = find_search_input()
         if not search:
-            raise AffiliateAutomationError(
+            raise WhatsAppNotReadyError(
                 'Não encontrei a busca de conversas do WhatsApp Web. A interface pode ter mudado.'
             )
 
@@ -683,7 +763,7 @@ def open_whatsapp_group(browser, group_name, timeout=30):
             clear_search_box()
 
     selected_group = _current_group_name(browser) or 'nenhum grupo identificado'
-    raise AffiliateAutomationError(
+    raise GroupOpenSkip(
         f'Não consegui abrir e confirmar o grupo “{group_name}”. '
         f'Grupo atual no WhatsApp: “{selected_group}”.'
     )
@@ -846,6 +926,34 @@ def prune_old_offer_records(retention_days=180):
         received_at__lt=cutoff,
     ).delete()
     return deleted
+
+
+def reset_overflow_pending_queue(max_pending=None):
+    """
+    Se a fila de links pendentes ultrapassar `max_pending` (padrão: 50),
+    zera a fila marcando os pendentes antigos como SKIPPED para evitar
+    publicar promoções expiradas.
+    """
+    if max_pending is None:
+        max_pending = max(1, int(getattr(settings, 'AFFILIATE_BOT_MAX_PENDING_QUEUE', 50)))
+
+    pending_qs = IncomingAffiliateOffer.objects.filter(status=IncomingOfferStatus.PENDING)
+    pending_count = pending_qs.count()
+    if pending_count <= max_pending:
+        return 0
+
+    now = timezone.now()
+    reason = (
+        f'Fila pendente zerada automaticamente ({pending_count} > {max_pending} links) '
+        'para evitar promoções antigas ou expiradas.'
+    )
+    updated = pending_qs.update(
+        status=IncomingOfferStatus.SKIPPED,
+        error_message=reason,
+        processed_at=now,
+    )
+    logger.info('Fila pendente zerada: %s links antigos marcados como skipped (limite: %s).', updated, max_pending)
+    return updated
 
 
 def mark_stale_processing_as_uncertain(stale_after_minutes=10):
@@ -1334,19 +1442,56 @@ def _offer_queue_priority(offer):
     return score
 
 
+def get_current_publish_window_bounds(now=None, raw_windows=None):
+    """
+    Retorna metadados da janela de publicação ativa (início, fim, índice, total de janelas e limite)
+    para balanceamento igualitário entre lojas em cada horário de pico.
+    """
+    windows = parse_publish_windows(raw_windows)
+    if not windows:
+        return None
+    local_now = timezone.localtime(now or timezone.now())
+    active_index = None
+    for idx, (hour, minute, _limit) in enumerate(windows):
+        start_dt = local_now.replace(hour=hour, minute=minute, second=0, microsecond=0)
+        if local_now >= start_dt:
+            active_index = idx
+    if active_index is None:
+        return None
+    hour, minute, limit = windows[active_index]
+    window_start = local_now.replace(hour=hour, minute=minute, second=0, microsecond=0)
+    if active_index + 1 < len(windows):
+        next_h, next_m, _ = windows[active_index + 1]
+        window_end = local_now.replace(hour=next_h, minute=next_m, second=0, microsecond=0)
+    else:
+        window_end = (window_start + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+    return {
+        'index': active_index,
+        'total_windows': len(windows),
+        'window_start': window_start,
+        'window_end': window_end,
+        'window_limit': limit,
+    }
+
+
 def select_next_pending_offer(queryset):
     """
-    Seleciona a próxima oferta da fila equilibrando a quantidade entre lojas
-    (priorizando a loja com menos envios hoje) e, dentro dela, maiores descontos e cupons.
+    Seleciona a próxima oferta da fila com equilíbrio estrito por loja:
+    1. Busca candidatas separadamente em cada loja habilitada (evita que uma loja com
+       centenas de links antigos monopolize a janela [:50]).
+    2. Aplica trava RÍGIDA na cota diária por loja (ex.: 15/dia — nunca ultrapassa).
+    3. Balanceia dentro de cada janela de pico (ex.: 3 ML + 3 Amazon + 3 Shopee por janela),
+       priorizando sempre a loja com menos envios na janela atual e no dia.
     """
+    import math
     from django.db.models import Count
 
-    candidates = list(queryset.select_related('product').order_by('received_at', 'id')[:50])
-    if not candidates:
+    enabled_stores = list(get_enabled_stores())
+    if not enabled_stores:
         return None
 
     today = timezone.localdate()
-    store_counts_rows = (
+    today_rows = (
         IncomingAffiliateOffer.objects.filter(
             status__in=(IncomingOfferStatus.PUBLISHED, IncomingOfferStatus.UNCERTAIN),
             published_at__date=today,
@@ -1354,26 +1499,69 @@ def select_next_pending_offer(queryset):
         .values('store')
         .annotate(total=Count('id'))
     )
-    store_today_counts = {row['store']: row['total'] for row in store_counts_rows}
+    store_today_counts = {row['store']: row['total'] for row in today_rows}
     store_quotas = parse_store_daily_quotas()
 
-    def _quota_exceeded_rank(item):
-        s_key = item.store or STORE_MERCADOLIVRE
-        quota = store_quotas.get(s_key)
-        if quota is None:
-            return 0
-        return 1 if store_today_counts.get(s_key, 0) >= quota else 0
-
-    candidates.sort(
-        key=lambda item: (
-            _quota_exceeded_rank(item),
-            store_today_counts.get(item.store or STORE_MERCADOLIVRE, 0),
-            -_offer_queue_priority(item),
-            item.received_at,
-            item.id,
+    window_bounds = get_current_publish_window_bounds()
+    store_window_counts = {}
+    if window_bounds:
+        win_rows = (
+            IncomingAffiliateOffer.objects.filter(
+                status__in=(IncomingOfferStatus.PUBLISHED, IncomingOfferStatus.UNCERTAIN),
+                published_at__gte=window_bounds['window_start'],
+                published_at__lt=window_bounds['window_end'],
+            )
+            .values('store')
+            .annotate(total=Count('id'))
         )
-    )
-    return candidates[0]
+        store_window_counts = {row['store']: row['total'] for row in win_rows}
+
+    per_store_candidates = []
+    for s_key in enabled_stores:
+        daily_quota = store_quotas.get(s_key)
+        sent_today = store_today_counts.get(s_key, 0)
+        # Trava rígida: nunca ultrapassa a cota diária configurada para a loja
+        if daily_quota is not None and sent_today >= daily_quota:
+            continue
+
+        # Cota proporcional por janela de pico (ex.: 15/dia em 5 janelas = 3 por janela,
+        # acumulável caso janelas anteriores não tenham completado a cota).
+        sent_in_window = store_window_counts.get(s_key, 0)
+        window_capped = 0
+        if window_bounds and daily_quota is not None:
+            per_window_target = max(1, math.ceil(daily_quota / max(1, window_bounds['total_windows'])))
+            cumulative_target = min(daily_quota, per_window_target * (window_bounds['index'] + 1))
+            if sent_today >= cumulative_target:
+                window_capped = 1
+
+        store_items = list(
+            queryset.filter(store=s_key)
+            .select_related('product')
+            .order_by('-received_at', '-id')[:25]
+        )
+        if not store_items:
+            continue
+
+        store_items.sort(
+            key=lambda item: (-_offer_queue_priority(item), -item.id)
+        )
+        best_for_store = store_items[0]
+        per_store_candidates.append((
+            window_capped,
+            sent_in_window,
+            sent_today,
+            -_offer_queue_priority(best_for_store),
+            best_for_store,
+        ))
+
+    if not per_store_candidates:
+        return None
+
+    # Se alguma loja ainda está abaixo da cota proporcional da janela atual, só escolhe entre elas
+    under_window_cap = [c for c in per_store_candidates if c[0] == 0]
+    pool = under_window_cap if under_window_cap else per_store_candidates
+    pool.sort(key=lambda entry: (entry[0], entry[1], entry[2], entry[3]))
+    return pool[0][4]
 
 
 def _extract_meli_short_links(text):
@@ -1922,6 +2110,8 @@ def _publish_offer_to_group(browser, whatsapp_tab, target_group, message, affili
             'você não pode enviar mensagens',
             'voce nao pode enviar mensagens',
             "you can't send messages",
+            'use seu celular principal',
+            'use your primary phone',
         )):
             raise GroupAdminOnlySkip(
                 f'Grupo “{target_group}” está trancado para administradores; envio pulado.'
@@ -2040,6 +2230,9 @@ def select_balanced_target_groups(target_groups, store=None, max_lead=None):
         skip_until = _ADMIN_ONLY_SKIP_UNTIL.get(group_name, 0.0)
         if skip_until > now_mono:
             continue
+        unreachable_until = _UNREACHABLE_GROUP_SKIP_UNTIL.get(group_name, 0.0)
+        if unreachable_until > now_mono:
+            continue
         eligible.append(item)
 
     if len(eligible) <= 1:
@@ -2047,7 +2240,7 @@ def select_balanced_target_groups(target_groups, store=None, max_lead=None):
 
     today = timezone.localdate()
     now = timezone.now()
-    cooldown_minutes = max(5, int(getattr(settings, 'AFFILIATE_BOT_GROUP_COOLDOWN_MINUTES', 60)))
+    cooldown_minutes = max(5, int(getattr(settings, 'AFFILIATE_BOT_GROUP_COOLDOWN_MINUTES', 15)))
     cooldown_threshold = max(2, int(getattr(settings, 'AFFILIATE_BOT_GROUP_COOLDOWN_FAILURES', 3)))
     cooldown_cutoff = now - timedelta(minutes=cooldown_minutes)
 
@@ -2130,15 +2323,17 @@ def select_balanced_target_groups(target_groups, store=None, max_lead=None):
         if g_name not in last_status_by_group:
             last_status_by_group[g_name] = g_status
 
-    # Rotação dinâmica anti-abandono:
-    # 1º quem recebeu MENOS hoje -> 2º quem está há MAIS TEMPO sem receber (nunca recebeu vai primeiro)
-    # -> 3º embaralhamento aleatório no empate (em vez de ordem alfabética fixa).
+    # Rotação dinâmica anti-abandono (usando a mesma tabela PublicationDelivery do painel "Posts por Grupo"):
+    # 1º quem recebeu MENOS hoje -> 2º quem tem MENOS publicações no total histórico (grupos zerados primeiro)
+    # -> 3º quem está há MAIS TEMPO sem receber (nunca recebeu vai primeiro)
+    # -> 4º embaralhamento aleatório no empate (em vez de ordem alfabética fixa).
     from datetime import datetime
     min_dt = timezone.make_aware(datetime(2000, 1, 1)) if timezone.is_aware(now) else datetime(2000, 1, 1)
     ranked = sorted(
         eligible,
         key=lambda item: (
             today_counts.get(item['name'] if isinstance(item, dict) else item, 0),
+            total_counts.get(item['name'] if isinstance(item, dict) else item, 0),
             last_sent_map.get(item['name'] if isinstance(item, dict) else item) or min_dt,
             random.random(),
         ),
@@ -2226,31 +2421,27 @@ def sync_vip_group_members_count(browser, whatsapp_tab):
             open_whatsapp_group(browser, group_obj.name)
             time.sleep(1.0)
 
-        # Clica no título/avatar do cabeçalho da conversa para abrir os Dados do Grupo
+        # Clica especificamente no botão "Dados do grupo" (ou Group info) no cabeçalho da conversa
         browser.execute_script(
             """
             const header = document.querySelector('#main header');
             if (!header) return false;
-            const clickable =
-                header.querySelector('[data-testid="conversation-info-header-chat-title"]') ||
-                header.querySelector('h2') ||
-                header.querySelector('span[title]') ||
-                header.querySelector('img') ||
-                header.querySelector('[role="button"]') ||
-                header;
-            clickable.click();
-            return true;
+            const btns = Array.from(header.querySelectorAll('button, [role="button"]'));
+            const infoBtn = btns.find(el =>
+                /dados do grupo|group info/i.test(
+                    (el.getAttribute('aria-label') || '') + ' ' + (el.getAttribute('title') || '')
+                )
+            ) || btns[0];
+            if (infoBtn) {
+                infoBtn.click();
+                return true;
+            }
+            return false;
             """
         )
         time.sleep(2.0)
 
-        raw_text = browser.execute_script(
-            """
-            const panels = Array.from(document.querySelectorAll('section, aside, [data-testid="chat-info-drawer"], #main, #app'));
-            const texts = panels.map(el => (el.innerText || '')).filter(Boolean);
-            return texts.join('\\n');
-            """
-        ) or ''
+        raw_text = browser.execute_script("return (document.body.innerText || '');") or ''
 
         # Fecha o painel de informações do grupo clicando no X do drawer (evita ESC cego que fecha o chat)
         try:
@@ -2261,41 +2452,119 @@ def sync_vip_group_members_count(browser, whatsapp_tab):
                 if (rightBtn) (rightBtn.closest('button, [role="button"]') || rightBtn).click();
                 """
             )
-            time.sleep(0.3)
+            time.sleep(0.4)
         except Exception:
             pass
 
         match = re.search(
-            r'(\d[\d\.\,]*)\s*(?:membros?|participantes?|members?|participants?)',
+            r'grupo\s*[·•\-]\s*(\d[\d\.\,]*)\s*(?:membros?|participantes?)',
             raw_text,
             flags=re.IGNORECASE,
         ) or re.search(
-            r'(?:grupo|group)\s*[·•\-]\s*(\d[\d\.\,]*)',
+            r'(?m)^\s*(\d[\d\.\,]*)\s*(?:membros?|participantes?|members?|participants?)\s*$',
+            raw_text,
+            flags=re.IGNORECASE,
+        ) or re.search(
+            r'(\d[\d\.\,]*)\s*(?:membros?|participantes?|members?|participants?)',
             raw_text,
             flags=re.IGNORECASE,
         )
-        if not match:
-            return None
 
-        count_digits = re.sub(r'[^\d]', '', match.group(1))
-        if not count_digits:
-            return None
-        members_count = int(count_digits)
+        members_count = None
+        if match:
+            count_digits = re.sub(r'[^\d]', '', match.group(1))
+            if count_digits:
+                members_count = int(count_digits)
+                today = timezone.localdate()
+                update_fields = ['members_count', 'members_updated_at', 'updated_at']
+                group_obj.members_count = members_count
+                group_obj.members_updated_at = timezone.now()
+                if group_obj.members_day_start_date != today or group_obj.members_day_start_count is None:
+                    group_obj.members_day_start_date = today
+                    group_obj.members_day_start_count = members_count
+                    update_fields.extend(['members_day_start_date', 'members_day_start_count'])
+                group_obj.save(update_fields=update_fields)
+                logger.info('Membros do grupo VIP “%s” sincronizados: %s', group_obj.name, members_count)
 
-        today = timezone.localdate()
-        update_fields = ['members_count', 'members_updated_at', 'updated_at']
-        group_obj.members_count = members_count
-        group_obj.members_updated_at = timezone.now()
-        if group_obj.members_day_start_date != today or group_obj.members_day_start_count is None:
-            group_obj.members_day_start_date = today
-            group_obj.members_day_start_count = members_count
-            update_fields.extend(['members_day_start_date', 'members_day_start_count'])
-        group_obj.save(update_fields=update_fields)
-        logger.info('Membros do grupo VIP “%s” sincronizados: %s', group_obj.name, members_count)
+        # Também lê os eventos de entrada/saída visíveis no chat do grupo VIP
+        try:
+            import hashlib
+            from .models import VipGroupMemberEvent, VipGroupMemberEventType
+
+            chat_lines = browser.execute_script(
+                """
+                const main = document.querySelector('#main');
+                if (!main) return [];
+                return (main.innerText || '').split('\\n').map(s => s.trim()).filter(Boolean);
+                """
+            ) or []
+
+            last_offer_context = ''
+            occurrence_counter = {}
+            for idx, line in enumerate(chat_lines):
+                low = line.lower()
+                # Captura título de oferta recente para dar contexto a eventuais saídas logo após
+                if any(marker in low for marker in ('oportunidade —', 'menor preço —', 'achado do dia', 'cupom liberado', 'oferta verificada')):
+                    if idx + 1 < len(chat_lines) and len(chat_lines[idx + 1]) > 8:
+                        last_offer_context = chat_lines[idx + 1][:65]
+                    continue
+
+                ev_type = None
+                reason = ''
+                if 'entrou usando um link de convite' in low or 'joined using this group' in low or 'joined using an invite link' in low:
+                    ev_type = VipGroupMemberEventType.JOINED
+                    reason = 'Entrou via link de convite'
+                elif 'foi adicionado' in low or 'adicionou' in low or 'was added' in low:
+                    ev_type = VipGroupMemberEventType.JOINED
+                    reason = 'Adicionado ao grupo'
+                elif re.match(r'^saiu\.?$', low) or low.endswith(' saiu.') or low.endswith(' saiu') or re.match(r'^left\.?$', low):
+                    ev_type = VipGroupMemberEventType.LEFT
+                    reason = (
+                        f'Saiu voluntariamente (após oferta: {last_offer_context})'
+                        if last_offer_context
+                        else 'Saiu voluntariamente (sem motivo informado pelo WhatsApp)'
+                    )
+                elif 'foi removido' in low or 'removeu' in low or 'was removed' in low:
+                    ev_type = VipGroupMemberEventType.REMOVED
+                    reason = 'Removido por administrador'
+
+                if not ev_type:
+                    continue
+
+                raw_member = (chat_lines[idx - 1] if idx > 0 else '').strip()
+                # Limpa caracteres invisíveis (\u202f, \u200e, etc.)
+                member_label = re.sub(r'[\u200e\u200f\u202a-\u202e\u202f]+', ' ', raw_member).strip()
+                if not member_label or len(member_label) > 80 or 'http' in member_label.lower():
+                    member_label = 'Participante'
+
+                sig_base = f'{group_obj.name}|{ev_type}|{member_label}'
+                occ = occurrence_counter.get(sig_base, 0) + 1
+                occurrence_counter[sig_base] = occ
+                ev_key = hashlib.md5(f'{sig_base}|{occ}'.encode('utf-8')).hexdigest()
+
+                VipGroupMemberEvent.objects.get_or_create(
+                    event_key=ev_key,
+                    defaults={
+                        'group_name': group_obj.name,
+                        'member_label': member_label,
+                        'event_type': ev_type,
+                        'reason': reason[:255],
+                    },
+                )
+        except Exception:
+            logger.debug('Falha ao registrar eventos de entrada/saída do grupo VIP.', exc_info=True)
+
         return members_count
     except Exception:
         logger.warning('Não foi possível ler o número de membros do grupo VIP.', exc_info=True)
         return None
+
+
+def _is_vip_target_group(item, vip_group_name=''):
+    if isinstance(item, dict) and item.get('is_vip'):
+        return True
+    group_name = item['name'] if isinstance(item, dict) else item
+    return _is_group_match(group_name, vip_group_name) if vip_group_name else False
 
 
 def build_vip_invite_post_message(invite_link, is_vip_group=False):
@@ -2370,7 +2639,7 @@ def send_scheduled_vip_invite_posts(browser, whatsapp_tab):
         group_name = item['name'] if isinstance(item, dict) else item
         if is_blocked_send_group(group_name):
             continue
-        is_vip = _is_group_match(group_name, vip_group_name) if vip_group_name else False
+        is_vip = _is_vip_target_group(item, vip_group_name)
         if is_vip and not is_vip_invite_day:
             continue
 
@@ -2380,6 +2649,8 @@ def send_scheduled_vip_invite_posts(browser, whatsapp_tab):
 
         # Respeita grupos trancados em memória
         if time.monotonic() < _ADMIN_ONLY_SKIP_UNTIL.get(group_name, 0):
+            continue
+        if time.monotonic() < _UNREACHABLE_GROUP_SKIP_UNTIL.get(group_name, 0):
             continue
 
         caption = build_vip_invite_post_message(vip_invite_link, is_vip_group=is_vip)
@@ -2398,6 +2669,12 @@ def send_scheduled_vip_invite_posts(browser, whatsapp_tab):
             time.sleep(random.uniform(3.0, 6.5))
         except GroupAdminOnlySkip:
             _ADMIN_ONLY_SKIP_UNTIL[group_name] = time.monotonic() + 3600
+        except GroupOpenSkip as skip_exc:
+            _UNREACHABLE_GROUP_SKIP_UNTIL[group_name] = time.monotonic() + 1800
+            logger.warning('Convite VIP pulado para “%s”: %s', group_name, skip_exc)
+        except WhatsAppNotReadyError as not_ready_exc:
+            logger.warning('WhatsApp Web indisponível ao enviar convite VIP: %s', not_ready_exc)
+            break
         except Exception:
             logger.warning('Não foi possível enviar post de convite VIP para “%s”.', group_name, exc_info=True)
 
@@ -2422,12 +2699,21 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
         raise AffiliateAutomationError('Nenhum grupo de destino configurado para publicação.')
 
     offer_store = None
+    offer_category = ''
     if inbox is not None and getattr(inbox, 'store', None):
         offer_store = inbox.store
     elif publication is not None and getattr(publication, 'product', None):
         offer_store = getattr(publication.product, 'store', None)
+    if publication is not None and getattr(publication, 'product', None):
+        offer_category = (getattr(publication.product, 'category', '') or '').strip().lower()
 
-    priority_groups, overflow_groups = select_balanced_target_groups(target_groups, store=offer_store)
+    from .group_config import filter_groups_for_category
+    eligible_target_groups = filter_groups_for_category(target_groups, offer_category)
+    if not eligible_target_groups:
+        logger.info('Nenhum grupo de destino compatível com a categoria “%s”.', offer_category or 'geral')
+        return []
+
+    priority_groups, overflow_groups = select_balanced_target_groups(eligible_target_groups, store=offer_store)
     deliveries_result = []
     deferred_by_schedule = [0]
 
@@ -2478,7 +2764,7 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                 vip_daily_limit = max(1, int(getattr(settings, 'AFFILIATE_BOT_VIP_DAILY_LIMIT', 12)))
                 bait_min_discount = float(getattr(settings, 'AFFILIATE_BOT_BAIT_MIN_DISCOUNT_PCT', 40))
                 bait_max_per_group = max(1, int(getattr(settings, 'AFFILIATE_BOT_BAIT_MAX_PER_GROUP_DAY', 3)))
-                is_vip_group = _is_group_match(group_name, vip_group_name) if vip_group_name else False
+                is_vip_group = _is_vip_target_group(item, vip_group_name)
 
                 today_date = timezone.localdate()
                 open_group_daily_limit = max(1, int(getattr(settings, 'AFFILIATE_BOT_OPEN_GROUP_DAILY_LIMIT', 12)))
@@ -2638,6 +2924,7 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                 deliveries_result.append({'group': group_name, 'success': True})
                 batch_success += 1
                 _ADMIN_ONLY_SKIP_UNTIL.pop(group_name, None)
+                _UNREACHABLE_GROUP_SKIP_UNTIL.pop(group_name, None)
                 if is_vip_group:
                     try:
                         sync_vip_group_members_count(browser, whatsapp_tab)
@@ -2645,13 +2932,50 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                         pass
                 time.sleep(random.uniform(3.0, 7.5))
             except GroupAdminOnlySkip as skip_exc:
+                if not is_vip_group:
+                    try:
+                        from .models import WhatsAppGroup
+                        deleted_cnt, _ = WhatsAppGroup.objects.filter(name=group_name).delete()
+                        if deleted_cnt:
+                            logger.warning(
+                                'Grupo “%s” removido automaticamente da lista por estar trancado/sem permissão de envio: %s',
+                                group_name,
+                                skip_exc,
+                            )
+                    except Exception:
+                        logger.warning('Falha ao remover grupo trancado “%s” do banco.', group_name, exc_info=True)
                 cooldown_sec = max(
                     300,
                     int(getattr(settings, 'AFFILIATE_BOT_GROUP_COOLDOWN_MINUTES', 60)) * 60,
                 )
                 _ADMIN_ONLY_SKIP_UNTIL[group_name] = time.monotonic() + cooldown_sec
-                logger.info('%s (pausa de %s min sem registrar erro).', skip_exc, cooldown_sec // 60)
+                deferred_by_schedule[0] += 1
+                logger.info('%s (removido da lista sem registrar erro).', skip_exc)
                 continue
+            except GroupOpenSkip as open_skip_exc:
+                # Tenta 1 vez por dia: se o grupo não abrir/responder (ex.: suspenso),
+                # ignora pelo restante do dia sem removê-lo da lista.
+                local_now = timezone.localtime(timezone.now())
+                next_midnight = (local_now + timedelta(days=1)).replace(
+                    hour=0, minute=0, second=0, microsecond=0
+                )
+                cooldown_sec = max(300, int((next_midnight - local_now).total_seconds()))
+                _UNREACHABLE_GROUP_SKIP_UNTIL[group_name] = time.monotonic() + cooldown_sec
+                deferred_by_schedule[0] += 1
+                logger.warning(
+                    'Grupo “%s” não pôde ser aberto/confirmado; ignorado pelo restante do dia (próxima tentativa amanhã): %s',
+                    group_name,
+                    open_skip_exc,
+                )
+                continue
+            except WhatsAppNotReadyError as not_ready_exc:
+                logger.warning(
+                    'WhatsApp Web indisponível durante o lote (%s); abortando tentativas restantes sem registrar falhas por grupo.',
+                    not_ready_exc,
+                )
+                raise OfferDeferredForNextWindow(
+                    'WhatsApp Web temporariamente indisponível; oferta mantida na fila para próxima tentativa.'
+                ) from not_ready_exc
             except Exception as exc:
                 logger.exception('Falha ao enviar oferta para o grupo “%s”.', group_name)
                 if publication:
@@ -2681,6 +3005,21 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                 os.remove(card_image_path)
             except Exception:
                 pass
+
+    # Disparo paralelo/padronizado para os grupos do Telegram (Telethon), quando configurado
+    try:
+        from .telegram_dispatcher import dispatch_offer_to_telegram
+        tg_results = dispatch_offer_to_telegram(
+            message=message,
+            affiliate_url=affiliate_url,
+            offer_store=offer_store,
+            inbox=inbox,
+            publication=publication,
+        )
+        if tg_results:
+            deliveries_result.extend(tg_results)
+    except Exception:
+        logger.warning('Falha não-bloqueante ao disparar para o Telegram.', exc_info=True)
 
     if not deliveries_result:
         if deferred_by_schedule[0] > 0:
@@ -2832,9 +3171,42 @@ def build_bait_offer_message(details, coupon, affiliate_url, invite_link=''):
     return '\n'.join(lines)
 
 
-def build_incoming_offer_message(details, coupon, affiliate_url, original_message=''):
+def _infer_product_category(title):
+    """Classifica automaticamente o produto para priorização de comissão e futuras micro-vitrines."""
+    text = (title or '').lower()
+    if any(k in text for k in (
+        'perfume', 'hidratante', 'shampoo', 'condicionador', 'sérum', 'serum', 'protetor solar',
+        'creme ', 'maquiagem', 'batom', 'base ', 'rímel', 'rimel', 'skincare', 'sabonete',
+        'desodorante', 'escova secadora', 'chapinha', 'secador de cabelo', 'barbeador', 'depilador',
+    )):
+        return 'beauty'
+    if any(k in text for k in (
+        'air fryer', 'airfryer', 'fritadeira', 'panela', 'cafeteira', 'liquidificador', 'aspirador',
+        'robô aspirador', 'micro-ondas', 'microondas', 'ventilador', 'umidificador', 'ferro de passar',
+        'lençol', 'lencol', 'edredom', 'toalha', 'travesseiro', 'organizador', 'lâmpada', 'lampada',
+        'tomada inteligente', 'alexa', 'echo dot', 'garrafa térmica', 'copo térmico', 'stanley',
+        'faqueiro', 'jogo de panelas', 'cozinha', 'churrasqueira', 'furadeira', 'parafusadeira',
+    )):
+        return 'home'
+    if any(k in text for k in (
+        'smartphone', 'celular', 'iphone', 'samsung galaxy', 'xiaomi', 'redmi', 'notebook',
+        'tablet', 'monitor', 'teclado', 'mouse', 'headset', 'fone ', 'airpods', 'smartwatch',
+        'tv ', 'smart tv', 'ssd', 'memória ram', 'placa de vídeo', 'playstation', 'xbox', 'nintendo',
+        'caixa de som', 'jbl', 'carregador', 'power bank', 'roteador', 'câmera', 'camera',
+    )):
+        return 'technology'
+    if any(k in text for k in (
+        'tênis', 'tenis', 'camiseta', 'camisa', 'calça', 'calca', 'jaqueta', 'moletom',
+        'bermuda', 'chinelo', 'sandália', 'sandalia', 'bota ', 'sapato', 'mochila', 'bolsa ',
+        'relógio', 'relogio', 'óculos', 'oculos', 'cueca', 'meia ', 'vestido',
+    )):
+        return 'fashion'
+    return 'other'
+
+
+def build_incoming_offer_message(details, coupon, affiliate_url, original_message='', is_historical_low=False):
     """
-    Módulo 2 (Gerador de Copy de Alta Conversão — Regra dos 3 Segundos).
+    Módulo 2 (Gerador de Copy de Alta Conversão — Regra dos 3 Segundos + Rotação Anti-Spam).
     """
     price_val = float(details['price'])
     price = f'{price_val:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
@@ -2849,14 +3221,33 @@ def build_incoming_offer_message(details, coupon, affiliate_url, original_messag
         discount_pct = round(((original_float - price_val) / original_float) * 100)
 
     store_suffix = get_store_headline_suffix(details.get('store', STORE_MERCADOLIVRE))
-    if discount_pct >= 45:
-        headline = f'🚨 *MENOR PREÇO — {discount_pct}% OFF {store_suffix}*'
+    if is_historical_low and discount_pct > 0:
+        headline = random.choice([
+            f'📉 *MENOR PREÇO HISTÓRICO — {discount_pct}% OFF {store_suffix}*',
+            f'🚨 *QUEDA REAL DETECTADA — {discount_pct}% OFF {store_suffix}*',
+        ])
+    elif discount_pct >= 45:
+        headline = random.choice([
+            f'🚨 *MENOR PREÇO — {discount_pct}% OFF {store_suffix}*',
+            f'💥 *DESCONTÃO DE {discount_pct}% OFF {store_suffix}*',
+            f'🔥 *BAIXOU MUITO — {discount_pct}% OFF {store_suffix}*',
+        ])
     elif discount_pct >= 25:
-        headline = f'🔥 *OPORTUNIDADE — {discount_pct}% OFF {store_suffix}*'
+        headline = random.choice([
+            f'🔥 *OPORTUNIDADE — {discount_pct}% OFF {store_suffix}*',
+            f'⚡ *ACHADO DO DIA — {discount_pct}% OFF {store_suffix}*',
+            f'🏷️ *PREÇO BOM AGORA — {discount_pct}% OFF {store_suffix}*',
+        ])
     elif coupon:
-        headline = f'🎟️ *CUPOM LIBERADO {store_suffix}*'
+        headline = random.choice([
+            f'🎟️ *CUPOM LIBERADO {store_suffix}*',
+            f'🏷️ *CUPOM ATIVO AGORA {store_suffix}*',
+        ])
     else:
-        headline = f'🔥 *OFERTA VERIFICADA {store_suffix}*'
+        headline = random.choice([
+            f'🔥 *OFERTA VERIFICADA {store_suffix}*',
+            f'⚡ *GARIMPO DO DIA {store_suffix}*',
+        ])
 
     short_title = _shorten_offer_title(details.get('title', ''))
     lines = [
@@ -2881,19 +3272,21 @@ def build_incoming_offer_message(details, coupon, affiliate_url, original_messag
     if conditions:
         lines.append(' · '.join(conditions))
 
-    lines.append(f'👉 {affiliate_url}')
+    cta_prefix = random.choice(['👉', '🛒', '🔗', '⚡'])
+    lines.append(f'{cta_prefix} {affiliate_url}')
     return '\n'.join(lines)
 
 
 def _store_product_and_publication(inbox, details, affiliate_url):
     with transaction.atomic():
         store = details.get('store', STORE_MERCADOLIVRE)
+        inferred_category = _infer_product_category(details.get('title', ''))
         product = ProductOffer.objects.filter(item_id=details['item_id']).first()
         if product is None:
             product = ProductOffer(
                 item_id=details['item_id'],
                 store=store,
-                category='other',
+                category=inferred_category,
                 title=details['title'],
                 price=details['price'],
                 original_price=details.get('original_price'),
@@ -2905,6 +3298,8 @@ def _store_product_and_publication(inbox, details, affiliate_url):
         else:
             product.store = store
             product.title = details['title']
+            if product.category == 'other' and inferred_category != 'other':
+                product.category = inferred_category
             product.price = details['price']
             product.original_price = details.get('original_price')
             product.product_url = details['product_url']
@@ -2915,6 +3310,14 @@ def _store_product_and_publication(inbox, details, affiliate_url):
         product.status = ProductStatus.APPROVED
         product.calculate_score()
         product.save()
+
+        is_historical_low = False
+        try:
+            product.record_price_snapshot()
+            insight = product.get_price_history_insight(days=30)
+            is_historical_low = bool(insight.get('is_historical_low'))
+        except Exception:
+            logger.warning('Falha ao gravar/consultar PriceHistory do produto %s.', product.item_id, exc_info=True)
 
         try:
             from apps.affiliates.models import AffiliateLink
@@ -2934,6 +3337,7 @@ def _store_product_and_publication(inbox, details, affiliate_url):
             inbox.coupon,
             affiliate_url,
             original_message=inbox.original_message,
+            is_historical_low=is_historical_low,
         )
         publication = inbox.publication or product.publications.first()
         if publication is None:

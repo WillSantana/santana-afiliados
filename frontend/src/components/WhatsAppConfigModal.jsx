@@ -7,11 +7,22 @@ const withUiKey = (group) => ({
   ...group,
   _uiKey: group._uiKey || (group.id != null ? `server-${group.id}` : `local-${++nextLocalGroupKey}`),
 });
-const toApiGroup = ({ name, jid, role, send_authorized }) => ({
+const CATEGORY_FILTER_OPTIONS = [
+  { value: '', label: 'Todas as categorias' },
+  { value: 'home', label: 'Casa & Utilidades' },
+  { value: 'beauty', label: 'Beleza & Skincare' },
+  { value: 'technology', label: 'Tecnologia & Games' },
+  { value: 'fashion', label: 'Moda' },
+  { value: 'other', label: 'Outros' },
+];
+
+const toApiGroup = ({ name, jid, role, send_authorized, is_vip, category_filter }) => ({
   name: name.trim(),
   jid: jid?.trim() || null,
   role,
   send_authorized: Boolean(send_authorized),
+  is_vip: role === 'source' ? false : Boolean(is_vip),
+  category_filter: role === 'source' ? '' : (category_filter || ''),
 });
 
 export default function WhatsAppConfigModal({
@@ -26,6 +37,8 @@ export default function WhatsAppConfigModal({
   const [newGroupName, setNewGroupName] = useState('');
   const [newGroupId, setNewGroupId] = useState('');
   const [newGroupRole, setNewGroupRole] = useState('destination');
+  const [newGroupIsVip, setNewGroupIsVip] = useState(false);
+  const [newGroupCategory, setNewGroupCategory] = useState('');
   const [showAddForm, setShowAddForm] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');
@@ -76,13 +89,22 @@ export default function WhatsAppConfigModal({
     }
     const updated = [
       ...groupList,
-      withUiKey({ name, jid: jid || null, role: newGroupRole, send_authorized: false }),
+      withUiKey({
+        name,
+        jid: jid || null,
+        role: newGroupRole,
+        send_authorized: false,
+        is_vip: newGroupRole === 'source' ? false : Boolean(newGroupIsVip),
+        category_filter: newGroupRole === 'source' ? '' : newGroupCategory,
+      }),
     ];
     setGroupList(updated);
     setHasChanges(true);
     setError('');
     setNewGroupName('');
     setNewGroupId('');
+    setNewGroupIsVip(false);
+    setNewGroupCategory('');
     setShowAddForm(false);
   };
 
@@ -99,7 +121,13 @@ export default function WhatsAppConfigModal({
   const handleChangeRole = (group, role) => {
     const updated = groupList.map((item) => (
       groupKey(item) === groupKey(group)
-        ? { ...item, role, send_authorized: role === 'source' ? false : Boolean(item.send_authorized) }
+        ? {
+            ...item,
+            role,
+            send_authorized: role === 'source' ? false : Boolean(item.send_authorized),
+            is_vip: role === 'source' ? false : Boolean(item.is_vip),
+            category_filter: role === 'source' ? '' : (item.category_filter || ''),
+          }
         : item
     ));
     setGroupList(updated);
@@ -139,7 +167,7 @@ export default function WhatsAppConfigModal({
       <div
         className="modal-content modern-card"
         onClick={(event) => event.stopPropagation()}
-        style={{ maxWidth: '620px', maxHeight: '90vh', overflowY: 'auto' }}
+        style={{ maxWidth: '780px', maxHeight: '90vh', overflowY: 'auto' }}
       >
         <div className="modal-header">
           <div className="modal-title-wrap">
@@ -218,6 +246,30 @@ export default function WhatsAppConfigModal({
                     <option value="both">Origem e destino</option>
                   </select>
                 </label>
+                {newGroupRole !== 'source' && (
+                  <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center', marginBottom: '0.75rem', flexWrap: 'wrap' }}>
+                    <label style={{ flex: 1, minWidth: '180px', fontSize: '0.8rem', fontWeight: 600 }}>
+                      Micro-vertical (categoria)
+                      <select
+                        className="modern-input"
+                        value={newGroupCategory}
+                        onChange={(event) => setNewGroupCategory(event.target.value)}
+                      >
+                        {CATEGORY_FILTER_OPTIONS.map((opt) => (
+                          <option key={opt.value} value={opt.value}>{opt.label}</option>
+                        ))}
+                      </select>
+                    </label>
+                    <label style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.8rem', fontWeight: 600, marginTop: '1rem', cursor: 'pointer' }}>
+                      <input
+                        type="checkbox"
+                        checked={newGroupIsVip}
+                        onChange={(event) => setNewGroupIsVip(event.target.checked)}
+                      />
+                      Grupo VIP próprio
+                    </label>
+                  </div>
+                )}
                 <button type="submit" className="btn-primary" disabled={saving}>
                   <Icon name="check" size={14} />
                   {saving ? 'Salvando...' : 'Salvar grupo'}
@@ -276,19 +328,52 @@ export default function WhatsAppConfigModal({
                       <option value="both">Origem e destino</option>
                     </select>
                     {(group.role === 'destination' || group.role === 'both') && (
-                      <button
-                        type="button"
-                        className={group.send_authorized ? 'btn-action' : 'btn-action btn-reject'}
-                        disabled={saving}
-                        onClick={() => handleToggleAuthorized(group)}
-                        title={
-                          group.send_authorized
-                            ? 'Envio autorizado (clique para bloquear)'
-                            : 'Envio bloqueado até sua autorização (clique para autorizar)'
-                        }
-                      >
-                        {group.send_authorized ? 'Autorizado' : 'Bloqueado'}
-                      </button>
+                      <>
+                        <select
+                          aria-label={`Categoria do grupo ${group.name}`}
+                          className="modern-input"
+                          value={group.category_filter || ''}
+                          disabled={saving}
+                          onChange={(event) => handleUpdateGroup(group, { category_filter: event.target.value })}
+                          style={{ width: '145px', padding: '0.35rem', fontSize: '0.78rem' }}
+                          title="Filtrar ofertas por micro-vertical (categoria)"
+                        >
+                          {CATEGORY_FILTER_OPTIONS.map((opt) => (
+                            <option key={opt.value} value={opt.value}>{opt.label}</option>
+                          ))}
+                        </select>
+                        <button
+                          type="button"
+                          className="btn-action"
+                          style={
+                            group.is_vip
+                              ? { background: '#fef3c7', color: '#92400e', borderColor: '#f59e0b', fontWeight: 700 }
+                              : undefined
+                          }
+                          disabled={saving}
+                          onClick={() => handleUpdateGroup(group, { is_vip: !group.is_vip })}
+                          title={
+                            group.is_vip
+                              ? 'Grupo VIP próprio (clique para desmarcar)'
+                              : 'Marcar como Grupo VIP próprio (usa limites VIP e sem rodapé de isca)'
+                          }
+                        >
+                          {group.is_vip ? '★ VIP' : 'VIP'}
+                        </button>
+                        <button
+                          type="button"
+                          className={group.send_authorized ? 'btn-action' : 'btn-action btn-reject'}
+                          disabled={saving}
+                          onClick={() => handleToggleAuthorized(group)}
+                          title={
+                            group.send_authorized
+                              ? 'Envio autorizado (clique para bloquear)'
+                              : 'Envio bloqueado até sua autorização (clique para autorizar)'
+                          }
+                        >
+                          {group.send_authorized ? 'Autorizado' : 'Bloqueado'}
+                        </button>
+                      </>
                     )}
                     {group.role === 'destination' && group.jid && !isActive && (
                       <button

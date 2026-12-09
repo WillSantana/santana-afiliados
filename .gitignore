@@ -63,3 +63,8 @@ docker/data/
 
 # PostgreSQL portátil local (binários, dados e logs)
 pgsql/
+
+# Sessões locais do Telegram (Telethon)
+*.session
+*.session-journal
+.telegram_sessions/

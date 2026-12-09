@@ -59,16 +59,15 @@ def _serialize_vitrine_offer(offer):
 
 
 def build_vitrine_offers_payload(max_age_hours=48, limit=120, extra_offer=None):
+    from .monthly_stats import compute_site_offer_analysis, select_standout_offers
+
     cutoff = timezone.now() - timedelta(hours=max_age_hours)
-    qs = (
-        IncomingAffiliateOffer.objects.filter(
-            status=IncomingOfferStatus.PUBLISHED,
-            published_at__gte=cutoff,
-            product__isnull=False,
-        )
-        .select_related('product')
-        .order_by('-published_at', '-id')[:limit]
+    base_qs = IncomingAffiliateOffer.objects.filter(
+        status=IncomingOfferStatus.PUBLISHED,
+        published_at__gte=cutoff,
+        product__isnull=False,
     )
+    qs = base_qs.select_related('product').order_by('-published_at', '-id')[:limit]
 
     items = []
     seen_item_ids = set()
@@ -88,14 +87,50 @@ def build_vitrine_offers_payload(max_age_hours=48, limit=120, extra_offer=None):
         if serialized:
             items.append(serialized)
 
+    site_analysis = compute_site_offer_analysis()
+    featured_deals = select_standout_offers(
+        base_qs,
+        site_analysis=site_analysis,
+        limit=3,
+    )
+
+    vip_single = (getattr(settings, 'AFFILIATE_BOT_VIP_INVITE_LINK', '') or '').strip()
+    vip_multi_raw = (getattr(settings, 'AFFILIATE_BOT_VIP_INVITE_LINKS', '') or '').strip()
+    vip_links = [u.strip() for u in vip_multi_raw.split('|') if u.strip()]
+    if vip_single and vip_single not in vip_links:
+        vip_links.insert(0, vip_single)
+
     return {
         'generated_at': timezone.now().isoformat(),
         'max_age_hours': max_age_hours,
         'vip_group_name': getattr(settings, 'AFFILIATE_BOT_VIP_GROUP_NAME', 'Garimpo de Ofertas'),
-        'vip_invite_link': getattr(settings, 'AFFILIATE_BOT_VIP_INVITE_LINK', ''),
+        'vip_invite_link': vip_links[0] if vip_links else '',
+        'vip_invite_links': vip_links,
         'total': len(items),
+        'site_analysis': site_analysis,
+        'featured_deals': featured_deals,
         'offers': items,
     }
+
+
+def _write_vitrine_sitemap(payload, target_dir):
+    base_url = (getattr(settings, 'AFFILIATE_BOT_VITRINE_BASE_URL', '') or '').strip().rstrip('/')
+    if not base_url:
+        return
+    static_paths = ['/', '/casa', '/beleza', '/tech', '/moda']
+    urls = [f'{base_url}{p}' if p != '/' else f'{base_url}/' for p in static_paths]
+    for offer in payload.get('offers') or []:
+        oid = str(offer.get('id') or '').strip()
+        if oid:
+            urls.append(f'{base_url}/oferta/{oid}')
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for u in urls:
+        lines.append(f'  <url><loc>{u}</loc></url>')
+    lines.append('</urlset>')
+    (target_dir / 'sitemap.xml').write_text('\n'.join(lines) + '\n', encoding='utf-8')
 
 
 def export_vitrine_json(max_age_hours=48, extra_offer=None):
@@ -107,6 +142,7 @@ def export_vitrine_json(max_age_hours=48, extra_offer=None):
             json.dumps(payload, ensure_ascii=False, indent=2),
             encoding='utf-8',
         )
+        _write_vitrine_sitemap(payload, target.parent)
     except Exception:
         logger.warning('Falha ao gravar vitrine/public/ofertas.json.', exc_info=True)
     return payload

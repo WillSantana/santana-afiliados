@@ -1192,3 +1192,65 @@ class IncomingOfferPersistenceTests(TestCase):
         vitrine_payload = build_vitrine_offers_payload(max_age_hours=48)
         self.assertGreaterEqual(vitrine_payload['total'], 1)
         self.assertEqual(vitrine_payload['offers'][0]['item_id'], 'AMZNB09DEDUP1')
+
+    def test_vip_micro_vertical_category_routing_and_api_persistence(self):
+        from apps.publications.affiliate_watcher import _is_vip_target_group
+        from apps.publications.group_config import get_destination_groups
+
+        payload = {
+            'groups': [
+                {'name': 'Grupo Geral', 'jid': '111@g.us', 'role': 'destination', 'send_authorized': True},
+                {
+                    'name': 'VIP Casa & Utilidades',
+                    'jid': '222@g.us',
+                    'role': 'destination',
+                    'send_authorized': True,
+                    'is_vip': True,
+                    'category_filter': 'home',
+                },
+                {
+                    'name': 'VIP Beleza & Skincare',
+                    'jid': '333@g.us',
+                    'role': 'destination',
+                    'send_authorized': True,
+                    'is_vip': True,
+                    'category_filter': 'beauty',
+                },
+            ],
+        }
+        request = APIRequestFactory().put('/api/publications/whatsapp-groups/', payload, format='json')
+        response = PublicationViewSet.as_view({'put': 'whatsapp_groups'})(request)
+        self.assertEqual(response.status_code, 200)
+
+        home_targets = [g['name'] for g in get_destination_groups(category='home')]
+        beauty_targets = [g['name'] for g in get_destination_groups(category='beauty')]
+        tech_targets = [g['name'] for g in get_destination_groups(category='technology')]
+
+        self.assertEqual(home_targets, ['Grupo Geral', 'VIP Casa & Utilidades'])
+        self.assertEqual(beauty_targets, ['Grupo Geral', 'VIP Beleza & Skincare'])
+        self.assertEqual(tech_targets, ['Grupo Geral'])
+
+        casa_group = next(g for g in get_destination_groups() if g['name'] == 'VIP Casa & Utilidades')
+        geral_group = next(g for g in get_destination_groups() if g['name'] == 'Grupo Geral')
+        self.assertTrue(_is_vip_target_group(casa_group, 'Garimpo de Ofertas'))
+        self.assertFalse(_is_vip_target_group(geral_group, 'Garimpo de Ofertas'))
+        self.assertTrue(_is_vip_target_group({'name': 'Garimpo de Ofertas', 'is_vip': False}, 'Garimpo de Ofertas'))
+
+        invalid_req = APIRequestFactory().put(
+            '/api/publications/whatsapp-groups/',
+            {
+                'groups': [
+                    {
+                        'name': 'VIP Invalido',
+                        'jid': '444@g.us',
+                        'role': 'destination',
+                        'send_authorized': True,
+                        'is_vip': True,
+                        'category_filter': 'categoria_inexistente',
+                    }
+                ]
+            },
+            format='json',
+        )
+        invalid_resp = PublicationViewSet.as_view({'put': 'whatsapp_groups'})(invalid_req)
+        self.assertEqual(invalid_resp.status_code, 400)

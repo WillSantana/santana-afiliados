@@ -28,6 +28,9 @@ start "Chrome - Santana WhatsApp Monitor" "%CHROME%" ^
     --remote-debugging-port=9222 ^
     --user-data-dir="%PROFILE%" ^
     --profile-directory=Default ^
+    --disable-background-timer-throttling ^
+    --disable-backgrounding-occluded-windows ^
+    --disable-renderer-backgrounding ^
     https://web.whatsapp.com/
 
 timeout /t 3 /nobreak >nul

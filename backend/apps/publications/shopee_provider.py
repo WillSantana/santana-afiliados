@@ -485,3 +485,94 @@ def validate_shopee_affiliate_link(browser, affiliate_url, expected_item_id):
     if not SHOPEE_SHORT_LINK_RE.match(affiliate_url):
         raise AffiliateAutomationError('O link da Shopee não está no formato curto oficial de afiliado (s.shopee.com.br / shope.ee).')
     return True
+
+
+def enqueue_shopee_high_commission_offers(
+    max_new=5,
+    min_commission_rate=0.10,
+    min_discount_pct=25,
+    min_rating=4.6,
+    min_price=25.0,
+    max_price=400.0,
+    min_sales=100,
+):
+    """
+    Garimpo proativo via Shopee Open API GraphQL (Comissão Extra >= 10%).
+    Consulta produtos de alta conversão/comissão e injeta na fila IncomingAffiliateOffer
+    como PENDING sem depender de grupos-fonte nem de Selenium.
+    """
+    if not has_shopee_open_api_credentials():
+        return []
+
+    from django.utils import timezone
+    from .affiliate_watcher import is_recently_published_product
+    from .models import IncomingAffiliateOffer, IncomingOfferStatus
+
+    query = (
+        '{ productOfferV2(listType: 2, sortType: 5, limit: 35) {'
+        '  nodes { itemId shopId productName priceMin priceDiscountRate commissionRate ratingStar sales productLink offerLink }'
+        ' } }'
+    )
+    data = _call_shopee_graphql(query)
+    nodes = ((data.get('productOfferV2') or {}).get('nodes')) or []
+    if not nodes:
+        return []
+
+    enqueued = []
+    for node in nodes:
+        if len(enqueued) >= max_new:
+            break
+        try:
+            shop_id = node.get('shopId')
+            prod_id = node.get('itemId')
+            title = (node.get('productName') or '').strip()
+            if not shop_id or not prod_id or not title:
+                continue
+
+            comm_rate = float(node.get('commissionRate') or 0)
+            discount_pct = float(node.get('priceDiscountRate') or 0)
+            rating = float(str(node.get('ratingStar') or 0).replace(',', '.'))
+            sales = int(node.get('sales') or 0)
+            price = float(str(node.get('priceMin') or 0).replace(',', '.'))
+
+            if comm_rate < min_commission_rate:
+                continue
+            if discount_pct < min_discount_pct:
+                continue
+            if rating < min_rating or sales < min_sales:
+                continue
+            if not (min_price <= price <= max_price):
+                continue
+
+            item_id = f'SHP{shop_id}_{prod_id}'
+            product_url = f'https://shopee.com.br/product/{shop_id}/{prod_id}'
+
+            if IncomingAffiliateOffer.objects.filter(source_link=product_url).exists():
+                continue
+            recently_pub, _ = is_recently_published_product(item_id, title=title)
+            if recently_pub:
+                continue
+
+            comm_pct = round(comm_rate * 100, 1)
+            offer = IncomingAffiliateOffer.objects.create(
+                source_link=product_url,
+                source_group='Shopee Comissão Extra (API)',
+                store=STORE_SHOPEE,
+                original_message=f'[Comissão Extra {comm_pct}% | {sales} vendas | {rating:.1f}★] {title}',
+                status=IncomingOfferStatus.PENDING,
+                received_at=timezone.now(),
+            )
+            enqueued.append({
+                'id': offer.id,
+                'title': title,
+                'price': price,
+                'discount_pct': int(discount_pct),
+                'commission_pct': comm_pct,
+            })
+        except Exception:
+            logger.debug('Ignorando item Shopee Comissão Extra por erro de parsing.', exc_info=True)
+            continue
+
+    if enqueued:
+        logger.info('Shopee Comissão Extra (API): %s nova(s) oferta(s) adicionada(s) à fila.', len(enqueued))
+    return enqueued

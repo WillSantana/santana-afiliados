@@ -160,9 +160,32 @@ class PublicationViewSet(viewsets.ModelViewSet):
 
     @action(detail=False, methods=['get'], url_path='dashboard')
     def dashboard(self, request):
+        from .monthly_stats import (
+            compute_site_offer_analysis,
+            get_current_month_bounds,
+            select_standout_offers,
+            sync_monthly_delivery_summaries,
+        )
+
+        from .telegram_dispatcher import (
+            format_telegram_group_label,
+            get_telegram_target_groups,
+            is_telegram_configured,
+            is_telegram_session_ready,
+        )
+
         groups = get_whatsapp_groups()
         source_groups = get_source_group_names(groups)
         dest_groups = [g['name'] for g in get_destination_groups(groups)]
+        telegram_raw_groups = get_telegram_target_groups()
+        telegram_dest_labels = [
+            format_telegram_group_label(name) for name in telegram_raw_groups
+        ]
+        all_dest_groups = list(dict.fromkeys(dest_groups + telegram_dest_labels))
+
+        month_bounds = get_current_month_bounds()
+        month_start = month_bounds['month_start']
+        monthly_history = sync_monthly_delivery_summaries()
 
         all_offers = IncomingAffiliateOffer.objects.exclude(
             Q(error_message__icontains='social')
@@ -170,29 +193,34 @@ class PublicationViewSet(viewsets.ModelViewSet):
         ).exclude(
             source_link__icontains='/social/'
         )
-        total_offers = all_offers.count()
-        counts = Counter(all_offers.values_list('status', flat=True))
+        month_offers = all_offers.filter(received_at__gte=month_start)
+        total_offers = month_offers.count()
+        counts = Counter(month_offers.values_list('status', flat=True))
+        live_pending_offers = all_offers.filter(status=IncomingOfferStatus.PENDING).count()
 
-        total_deliveries = PublicationDelivery.objects.count()
-        deliveries_success = PublicationDelivery.objects.filter(status=PublicationDeliveryStatus.SUCCESS).count()
-        deliveries_failed = PublicationDelivery.objects.filter(status=PublicationDeliveryStatus.FAILED).count()
-        deliveries_uncertain = PublicationDelivery.objects.filter(status=PublicationDeliveryStatus.UNCERTAIN).count()
+        month_deliveries = PublicationDelivery.objects.filter(sent_at__gte=month_start)
+        total_deliveries = month_deliveries.count()
+        deliveries_success = month_deliveries.filter(status=PublicationDeliveryStatus.SUCCESS).count()
+        deliveries_failed = month_deliveries.filter(status=PublicationDeliveryStatus.FAILED).count()
+        deliveries_uncertain = month_deliveries.filter(status=PublicationDeliveryStatus.UNCERTAIN).count()
 
         incoming_affiliate_urls = set(
-            all_offers.exclude(affiliate_url='').values_list('affiliate_url', flat=True)
+            month_offers.exclude(affiliate_url='').values_list('affiliate_url', flat=True)
         )
         product_affiliate_urls = set(
-            ProductOffer.objects.exclude(affiliate_url='').values_list('affiliate_url', flat=True)
+            ProductOffer.objects.filter(discovered_at__gte=month_start)
+            .exclude(affiliate_url='')
+            .values_list('affiliate_url', flat=True)
         )
         affiliates_count = len(incoming_affiliate_urls | product_affiliate_urls)
         today = timezone.localdate()
-        today_sent = PublicationDelivery.objects.filter(
+        today_sent = month_deliveries.filter(
             status=PublicationDeliveryStatus.SUCCESS,
             sent_at__date=today,
         ).count()
 
         group_stats_rows = (
-            PublicationDelivery.objects.values('target_group_name')
+            month_deliveries.values('target_group_name')
             .annotate(
                 total_success=Count('id', filter=Q(status=PublicationDeliveryStatus.SUCCESS)),
                 today_success=Count(
@@ -203,10 +231,12 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 last_sent_at=Max('sent_at', filter=Q(status=PublicationDeliveryStatus.SUCCESS)),
             )
         )
-        dest_group_set = set(dest_groups)
+        dest_group_set = set(all_dest_groups)
+        telegram_label_set = set(telegram_dest_labels)
         stats_by_name = {
             row['target_group_name']: {
                 'group_name': row['target_group_name'],
+                'channel': 'telegram' if row['target_group_name'] in telegram_label_set or str(row['target_group_name']).startswith('[Telegram]') else 'whatsapp',
                 'today_success': row['today_success'],
                 'total_success': row['total_success'],
                 'total_failed': row['total_failed'],
@@ -215,11 +245,12 @@ class PublicationViewSet(viewsets.ModelViewSet):
             for row in group_stats_rows
             if row['target_group_name'] and row['target_group_name'] in dest_group_set
         }
-        for dest_name in dest_groups:
+        for dest_name in all_dest_groups:
             stats_by_name.setdefault(
                 dest_name,
                 {
                     'group_name': dest_name,
+                    'channel': 'telegram' if dest_name in telegram_label_set else 'whatsapp',
                     'today_success': 0,
                     'total_success': 0,
                     'total_failed': 0,
@@ -230,6 +261,30 @@ class PublicationViewSet(viewsets.ModelViewSet):
             stats_by_name.values(),
             key=lambda item: (-item['total_success'], -item['today_success'], item['group_name'].casefold()),
         )
+
+        telegram_deliveries_month = month_deliveries.filter(
+            Q(tracking_channel='telegram_grupo') | Q(target_group_name__startswith='[Telegram]')
+        )
+        telegram_sent_today = telegram_deliveries_month.filter(
+            status=PublicationDeliveryStatus.SUCCESS,
+            sent_at__date=today,
+        ).count()
+        telegram_sent_month = telegram_deliveries_month.filter(
+            status=PublicationDeliveryStatus.SUCCESS,
+        ).count()
+        telegram_failed_month = telegram_deliveries_month.filter(
+            status=PublicationDeliveryStatus.FAILED,
+        ).count()
+        telegram_status = {
+            'enabled': bool(getattr(settings, 'TELEGRAM_ENABLED', True)),
+            'configured': is_telegram_configured(),
+            'session_ready': is_telegram_session_ready(),
+            'groups_count': len(telegram_raw_groups),
+            'daily_limit_per_group': int(getattr(settings, 'TELEGRAM_GROUP_DAILY_LIMIT', 15)),
+            'sent_today': telegram_sent_today,
+            'sent_month': telegram_sent_month,
+            'failed_month': telegram_failed_month,
+        }
 
         from datetime import timedelta
         from .affiliate_watcher import (
@@ -258,17 +313,17 @@ class PublicationViewSet(viewsets.ModelViewSet):
         total_clicks_all = 0
         total_orders_all = 0
         for store_key in (STORE_MERCADOLIVRE, STORE_AMAZON, STORE_SHOPEE, STORE_TIKTOK):
-            store_offers = all_offers.filter(store=store_key)
+            store_offers = month_offers.filter(store=store_key)
             store_counts = Counter(store_offers.values_list('status', flat=True))
             store_incoming_aff = set(
                 store_offers.exclude(affiliate_url='').values_list('affiliate_url', flat=True)
             )
             store_product_aff = set(
-                ProductOffer.objects.filter(store=store_key)
+                ProductOffer.objects.filter(store=store_key, discovered_at__gte=month_start)
                 .exclude(affiliate_url='')
                 .values_list('affiliate_url', flat=True)
             )
-            store_deliveries_qs = PublicationDelivery.objects.filter(
+            store_deliveries_qs = month_deliveries.filter(
                 Q(incoming_offer__store=store_key)
                 | Q(incoming_offer__isnull=True, publication__product__store=store_key)
             )
@@ -286,7 +341,7 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 'label': get_store_display_name(store_key),
                 'enabled': store_key in enabled_stores,
                 'offers_found': store_offers.count(),
-                'pending_offers': store_counts.get(IncomingOfferStatus.PENDING, 0),
+                'pending_offers': all_offers.filter(store=store_key, status=IncomingOfferStatus.PENDING).count(),
                 'published_offers': store_counts.get(IncomingOfferStatus.PUBLISHED, 0),
                 'offers_published_today': store_offers_today,
                 'skipped_offers': store_counts.get(IncomingOfferStatus.SKIPPED, 0),
@@ -298,6 +353,9 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 'deliveries_total': store_deliveries_qs.filter(
                     status=PublicationDeliveryStatus.SUCCESS,
                 ).count(),
+                'deliveries_failed': store_deliveries_qs.filter(
+                    status=PublicationDeliveryStatus.FAILED,
+                ).count(),
                 'clicks_month': clicks_val,
                 'orders_month': orders_val,
                 'clicks_synced_at': (
@@ -308,6 +366,17 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 'clicks_error': click_row.sync_error if click_row else '',
                 'daily_quota': store_quotas.get(store_key),
             })
+
+        site_analysis = compute_site_offer_analysis()
+        month_published_qs = all_offers.filter(
+            status=IncomingOfferStatus.PUBLISHED,
+            published_at__gte=month_start,
+        )
+        standout_offers = select_standout_offers(
+            month_published_qs,
+            site_analysis=site_analysis,
+            limit=4,
+        )
 
         since_24h = timezone.now() - timedelta(hours=24)
         top_24h_qs = (
@@ -364,21 +433,45 @@ class PublicationViewSet(viewsets.ModelViewSet):
             sent_at__date=today,
         ).count()
 
+        from .models import VipGroupMemberEvent, VipGroupMemberEventType
+
         vip_group_obj = WhatsAppGroup.objects.filter(name__iexact=vip_group_name).first() if vip_group_name else None
         vip_members_count = vip_group_obj.members_count if vip_group_obj else None
-        vip_members_joined_today = None
-        if (
-            vip_group_obj
-            and vip_group_obj.members_count is not None
-            and vip_group_obj.members_day_start_count is not None
-            and vip_group_obj.members_day_start_date == today
-        ):
-            vip_members_joined_today = max(0, vip_group_obj.members_count - vip_group_obj.members_day_start_count)
+        vip_events_qs = VipGroupMemberEvent.objects.filter(detected_at__gte=month_start)
+        vip_total_joins = vip_events_qs.filter(event_type=VipGroupMemberEventType.JOINED).count()
+        vip_total_leaves = vip_events_qs.filter(
+            event_type__in=(VipGroupMemberEventType.LEFT, VipGroupMemberEventType.REMOVED)
+        ).count()
+        vip_members_joined_today = vip_events_qs.filter(
+            event_type=VipGroupMemberEventType.JOINED,
+            detected_at__date=today,
+        ).count()
+        vip_members_left_today = vip_events_qs.filter(
+            event_type__in=(VipGroupMemberEventType.LEFT, VipGroupMemberEventType.REMOVED),
+            detected_at__date=today,
+        ).count()
+        vip_member_events = [
+            {
+                'id': ev.id,
+                'member_label': ev.member_label,
+                'event_type': ev.event_type,
+                'event_label': ev.get_event_type_display(),
+                'reason': ev.reason,
+                'detected_at': ev.detected_at.isoformat(),
+            }
+            for ev in vip_events_qs[:20]
+        ]
 
-        recent_deliveries = PublicationDelivery.objects.select_related('publication__product').order_by('-sent_at')[:20]
-        recent_offers = all_offers.select_related('product').order_by('-received_at')[:15]
+        recent_deliveries = month_deliveries.select_related('publication__product').order_by('-sent_at')[:20]
+        recent_offers = month_offers.select_related('product').order_by('-received_at')[:15]
 
         return Response({
+            'current_month': {
+                'year': month_bounds['year'],
+                'month': month_bounds['month'],
+                'label': month_bounds['label'],
+                'month_name': month_bounds['month_name'],
+            },
             'bot_status': {
                 'running': self._is_bot_running(),
                 'chrome_connected': self._is_chrome_connected(),
@@ -386,6 +479,7 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 'today_sent': today_sent,
                 'offers_published_today': offers_published_today_total,
             },
+            'telegram_status': telegram_status,
             'window_status': window_status,
             'clicks_summary': {
                 'total_clicks': total_clicks_all,
@@ -399,6 +493,9 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 'vip_group_name': vip_group_name,
                 'vip_members_count': vip_members_count,
                 'vip_members_joined_today': vip_members_joined_today,
+                'vip_members_left_today': vip_members_left_today,
+                'vip_total_joins': vip_total_joins,
+                'vip_total_leaves': vip_total_leaves,
                 'vip_members_updated_at': (
                     vip_group_obj.members_updated_at.isoformat()
                     if vip_group_obj and vip_group_obj.members_updated_at
@@ -406,9 +503,10 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 ),
                 'vitrine_url': getattr(settings, 'AFFILIATE_BOT_VITRINE_BASE_URL', ''),
             },
+            'vip_member_events': vip_member_events,
             'metrics': {
                 'total_offers': total_offers,
-                'pending_offers': counts.get(IncomingOfferStatus.PENDING, 0),
+                'pending_offers': live_pending_offers,
                 'published_offers': counts.get(IncomingOfferStatus.PUBLISHED, 0),
                 'failed_offers': counts.get(IncomingOfferStatus.FAILED, 0),
                 'ignored_offers': counts.get(IncomingOfferStatus.IGNORED, 0),
@@ -418,6 +516,9 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 'deliveries_failed': deliveries_failed,
                 'deliveries_uncertain': deliveries_uncertain,
             },
+            'monthly_history': monthly_history,
+            'site_analysis': site_analysis,
+            'standout_offers': standout_offers,
             'store_metrics': store_metrics,
             'top_offers_24h': top_offers_24h,
             'groups': {
@@ -596,11 +697,29 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 if role in (WhatsAppGroupRole.DESTINATION, WhatsAppGroupRole.BOTH)
                 else False
             )
+            is_vip = (
+                bool(item.get('is_vip', False))
+                if role in (WhatsAppGroupRole.DESTINATION, WhatsAppGroupRole.BOTH)
+                else False
+            )
+            raw_cat = item.get('category_filter', '')
+            category_filter = raw_cat.strip().lower() if isinstance(raw_cat, str) else ''
+            if role == WhatsAppGroupRole.SOURCE:
+                category_filter = ''
+            elif category_filter:
+                from apps.catalog.models import CategoryChoices
+                if category_filter not in CategoryChoices.values:
+                    return Response(
+                        {'error': f'Categoria inválida “{category_filter}” para o grupo “{name}”.'},
+                        status=status.HTTP_400_BAD_REQUEST,
+                    )
             normalized.append({
                 'name': name,
                 'jid': jid or None,
                 'role': role,
                 'send_authorized': send_authorized,
+                'is_vip': is_vip,
+                'category_filter': category_filter,
             })
 
         with transaction.atomic():

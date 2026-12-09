@@ -68,7 +68,9 @@ export default function DashboardPage({ onNavigateTab }) {
     return () => clearInterval(timer);
   }, [loadDashboard]);
 
+  const currentMonth = data?.current_month || {};
   const botStatus = data?.bot_status || {};
+  const telegramStatus = data?.telegram_status || {};
   const windowStatus = data?.window_status || {};
   const clicksSummary = data?.clicks_summary || {};
   const funnelSummary = data?.funnel_summary || {};
@@ -76,8 +78,13 @@ export default function DashboardPage({ onNavigateTab }) {
   const groups = data?.groups || {};
   const storeMetrics = data?.store_metrics || [];
   const topOffers24h = data?.top_offers_24h || [];
+  const standoutOffers = data?.standout_offers || [];
+  const siteAnalysis = data?.site_analysis || {};
+  const monthlyHistory = data?.monthly_history || [];
   const postsByGroup = data?.posts_by_group || [];
+  const vipMemberEvents = data?.vip_member_events || [];
   const maxGroupPosts = Math.max(1, ...postsByGroup.map((item) => item.total_success || 0));
+  const hasTiktokHistory = monthlyHistory.some((row) => (row.sent_tiktok || 0) > 0);
 
   const dailyLimit = botStatus.daily_limit || 100;
   const offersToday = botStatus.offers_published_today ?? 0;
@@ -107,9 +114,22 @@ export default function DashboardPage({ onNavigateTab }) {
               }} />
               {isOnline ? 'Monitor ativo' : 'Monitor offline'}
             </span>
+            {currentMonth.label && (
+              <span style={{
+                fontSize: '0.72rem',
+                fontWeight: 700,
+                padding: '0.2rem 0.6rem',
+                borderRadius: '999px',
+                background: '#eff6ff',
+                color: '#1d4ed8',
+                border: '1px solid #bfdbfe',
+              }}>
+                Mês vigente: {currentMonth.label}
+              </span>
+            )}
           </div>
           <p style={{ fontSize: '0.82rem', color: '#64748b', margin: '0.25rem 0 0 0', textTransform: 'capitalize' }}>
-            {formatTodayDate()}
+            {formatTodayDate()} · Dados zerados automaticamente a cada mês
           </p>
         </div>
 
@@ -160,9 +180,14 @@ export default function DashboardPage({ onNavigateTab }) {
           </div>
           <div className="dash-kpi-sub">
             {funnelSummary.vip_members_count != null
-              ? (funnelSummary.vip_members_joined_today > 0
-                  ? `+${funnelSummary.vip_members_joined_today} entraram hoje`
-                  : (funnelSummary.vip_group_name || 'Garimpo de Ofertas'))
+              ? (
+                  <span>
+                    <strong style={{ color: '#059669' }}>+{funnelSummary.vip_total_joins ?? 0}</strong> entraram ·{' '}
+                    <strong style={{ color: (funnelSummary.vip_total_leaves ?? 0) > 0 ? '#dc2626' : '#64748b' }}>
+                      -{funnelSummary.vip_total_leaves ?? 0}
+                    </strong> saíram
+                  </span>
+                )
               : 'Aguardando leitura do WhatsApp'}
           </div>
         </div>
@@ -179,8 +204,9 @@ export default function DashboardPage({ onNavigateTab }) {
         >
           <div className="dash-kpi-label">Disparos Hoje</div>
           <div className="dash-kpi-value">{botStatus.today_sent ?? 0}</div>
-          <div className="dash-kpi-sub" style={{ color: '#059669', fontWeight: 500 }}>
-            Ver histórico de envios →
+          <div className="dash-kpi-sub" style={{ color: '#475569', fontWeight: 500 }}>
+            {Math.max(0, (botStatus.today_sent ?? 0) - (telegramStatus.sent_today ?? 0))} WhatsApp ·{' '}
+            <strong style={{ color: '#0284c7' }}>{telegramStatus.sent_today ?? 0} Telegram</strong>
           </div>
         </div>
 
@@ -196,6 +222,171 @@ export default function DashboardPage({ onNavigateTab }) {
           <div className="dash-kpi-sub">{metrics.pending_offers || 0} oferta(s) na fila agora</div>
         </div>
       </div>
+
+      {/* Destaque: Ofertas Mais Gritantes do Mês */}
+      {standoutOffers.length > 0 && (
+        <div
+          className="ripply-card"
+          style={{
+            marginBottom: '1rem',
+            background: 'linear-gradient(135deg, #fffbeb 0%, #ffffff 55%, #ecfdf5 100%)',
+            border: '1px solid #fde68a',
+          }}
+        >
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.85rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+            <div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+                <h2 style={{ margin: 0, fontSize: '0.98rem', fontWeight: 800, color: '#0f172a' }}>
+                  Ofertas Mais Gritantes · {currentMonth.label || 'Mês Vigente'}
+                </h2>
+                <span style={{
+                  fontSize: '0.68rem',
+                  fontWeight: 700,
+                  padding: '0.16rem 0.5rem',
+                  borderRadius: '999px',
+                  background: '#dc2626',
+                  color: '#ffffff',
+                }}>
+                  ANÁLISE DO GARIMPO
+                </span>
+              </div>
+              <span style={{ fontSize: '0.75rem', color: '#475569' }}>
+                Destaques com maior desconto e economia real entre {siteAnalysis.total_offers_analyzed || 0} ofertas analisadas no site
+                {siteAnalysis.avg_discount_pct > 0 ? ` (média do site: ${siteAnalysis.avg_discount_pct}% OFF)` : ''}
+              </span>
+            </div>
+            {funnelSummary.vitrine_url && (
+              <a
+                href={funnelSummary.vitrine_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ fontSize: '0.78rem', fontWeight: 700, color: '#047857' }}
+              >
+                Abrir página do Garimpo →
+              </a>
+            )}
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: '0.8rem' }}>
+            {standoutOffers.map((offer, idx) => {
+              const st = STORE_STYLES[offer.store] || STORE_STYLES.mercadolivre;
+              const isHero = idx === 0;
+              return (
+                <div
+                  key={offer.id}
+                  style={{
+                    background: '#ffffff',
+                    borderRadius: '12px',
+                    border: isHero ? '1.5px solid #f59e0b' : '1px solid #e2e8f0',
+                    padding: '0.85rem',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '0.55rem',
+                    boxShadow: isHero ? '0 6px 18px rgba(245, 158, 11, 0.12)' : '0 1px 2px rgba(15, 23, 42, 0.04)',
+                  }}
+                >
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.4rem' }}>
+                    <span style={{
+                      fontSize: '0.65rem',
+                      fontWeight: 800,
+                      padding: '0.16rem 0.48rem',
+                      borderRadius: '6px',
+                      background: isHero ? '#fef3c7' : '#f1f5f9',
+                      color: isHero ? '#b45309' : '#334155',
+                      letterSpacing: '0.02em',
+                    }}>
+                      {offer.highlight_badge || 'DESTAQUE'}
+                    </span>
+                    <span style={{
+                      fontSize: '0.68rem',
+                      fontWeight: 700,
+                      padding: '0.14rem 0.45rem',
+                      borderRadius: '5px',
+                      background: st.bg,
+                      color: st.fg,
+                    }}>
+                      {offer.store_label}
+                    </span>
+                  </div>
+
+                  <div style={{ display: 'flex', gap: '0.65rem', alignItems: 'center' }}>
+                    {offer.thumbnail ? (
+                      <img
+                        src={offer.thumbnail}
+                        alt=""
+                        style={{ width: '54px', height: '54px', borderRadius: '8px', objectFit: 'contain', background: '#ffffff', border: '1px solid #e2e8f0', padding: '2px', flexShrink: 0 }}
+                      />
+                    ) : (
+                      <div style={{ width: '54px', height: '54px', borderRadius: '8px', background: '#f1f5f9', flexShrink: 0 }} />
+                    )}
+                    <div style={{ minWidth: 0, flex: 1 }}>
+                      <div style={{
+                        fontSize: '0.82rem',
+                        fontWeight: 700,
+                        color: '#0f172a',
+                        display: '-webkit-box',
+                        WebkitLineClamp: 2,
+                        WebkitBoxOrient: 'vertical',
+                        overflow: 'hidden',
+                        lineHeight: 1.3,
+                      }}>
+                        {offer.title}
+                      </div>
+                      <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.4rem', marginTop: '0.28rem', flexWrap: 'wrap', fontVariantNumeric: 'tabular-nums' }}>
+                        <span style={{ fontSize: '1.05rem', fontWeight: 800, color: '#0f172a' }}>
+                          {formatBRL(offer.price)}
+                        </span>
+                        {offer.original_price && offer.original_price > offer.price && (
+                          <span style={{ fontSize: '0.73rem', color: '#94a3b8', textDecoration: 'line-through' }}>
+                            {formatBRL(offer.original_price)}
+                          </span>
+                        )}
+                        {offer.discount_pct > 0 && (
+                          <span style={{
+                            fontSize: '0.72rem',
+                            fontWeight: 800,
+                            color: '#ffffff',
+                            background: '#dc2626',
+                            padding: '0.06rem 0.36rem',
+                            borderRadius: '4px',
+                          }}>
+                            -{offer.discount_pct}%
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+
+                  <div style={{
+                    fontSize: '0.73rem',
+                    fontWeight: 600,
+                    color: '#047857',
+                    background: '#ecfdf5',
+                    padding: '0.35rem 0.55rem',
+                    borderRadius: '8px',
+                  }}>
+                    {offer.highlight_reason}
+                  </div>
+
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 'auto', fontSize: '0.72rem', color: '#64748b' }}>
+                    <span>{offer.deliveries_count} envio(s)</span>
+                    {offer.affiliate_url && (
+                      <a
+                        href={offer.affiliate_url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ fontWeight: 700, color: '#0f172a' }}
+                      >
+                        Abrir link →
+                      </a>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
 
       {/* Meio: Canais & Lojas + Cotas & Funil */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 380px), 1fr))', gap: '1rem', marginBottom: '1rem' }}>
@@ -241,6 +432,51 @@ export default function DashboardPage({ onNavigateTab }) {
               <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', fontSize: '0.74rem', fontWeight: 600, color: isOnline ? '#059669' : '#dc2626' }}>
                 <span style={{ width: '6px', height: '6px', borderRadius: '999px', background: isOnline ? '#10b981' : '#ef4444' }} />
                 {isOnline ? 'Online' : 'Offline'}
+              </span>
+            </div>
+
+            {/* Telegram (Telethon) */}
+            <div className="dash-list-row">
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                <span style={{
+                  width: '32px',
+                  height: '32px',
+                  borderRadius: '8px',
+                  background: '#e0f2fe',
+                  color: '#0284c7',
+                  fontSize: '0.7rem',
+                  fontWeight: 800,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  flexShrink: 0,
+                }}>
+                  TG
+                </span>
+                <div>
+                  <div style={{ fontSize: '0.85rem', fontWeight: 600, color: '#0f172a' }}>Telegram (Telethon)</div>
+                  <div style={{ fontSize: '0.74rem', color: '#64748b', fontVariantNumeric: 'tabular-nums' }}>
+                    {telegramStatus.sent_today ?? 0} envios hoje · {telegramStatus.sent_month ?? 0} no mês · {telegramStatus.groups_count ?? 0} grupos
+                  </div>
+                </div>
+              </div>
+              <span style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.35rem',
+                fontSize: '0.74rem',
+                fontWeight: 600,
+                color: telegramStatus.session_ready ? '#0284c7' : '#d97706',
+              }}>
+                <span style={{
+                  width: '6px',
+                  height: '6px',
+                  borderRadius: '999px',
+                  background: telegramStatus.session_ready ? '#0ea5e9' : '#f59e0b',
+                }} />
+                {telegramStatus.session_ready
+                  ? 'Conectado'
+                  : (telegramStatus.configured ? 'Fazer login' : 'Falta API Hash')}
               </span>
             </div>
 
@@ -373,11 +609,11 @@ export default function DashboardPage({ onNavigateTab }) {
                 <span className="dash-mini-stat-value">{funnelSummary.bait_sent_today ?? 0}</span>
               </div>
               <div className="dash-mini-stat">
-                <span className="dash-mini-stat-label">Entregas totais</span>
+                <span className="dash-mini-stat-label">Entregas no mês</span>
                 <span className="dash-mini-stat-value" style={{ color: '#059669' }}>{metrics.deliveries_success || 0}</span>
               </div>
               <div className="dash-mini-stat">
-                <span className="dash-mini-stat-label">Falhas acumuladas</span>
+                <span className="dash-mini-stat-label">Falhas no mês</span>
                 <span className="dash-mini-stat-value" style={{ color: (metrics.deliveries_failed || 0) > 0 ? '#dc2626' : '#64748b' }}>
                   {metrics.deliveries_failed || 0}
                 </span>
@@ -458,7 +694,7 @@ export default function DashboardPage({ onNavigateTab }) {
                 Posts por Grupo
               </h2>
               <span style={{ fontSize: '0.74rem', color: '#64748b' }}>
-                Distribuição hoje e acumulado
+                Distribuição hoje e em {currentMonth.label || 'mês vigente'}
               </span>
             </div>
             <button
@@ -486,10 +722,27 @@ export default function DashboardPage({ onNavigateTab }) {
                 <tbody>
                   {postsByGroup.map((row) => {
                     const barWidth = Math.round(((row.total_success || 0) / maxGroupPosts) * 100);
+                    const isTg = row.channel === 'telegram' || String(row.group_name || '').startsWith('[Telegram]');
+                    const displayName = isTg ? String(row.group_name || '').replace(/^\[Telegram\]\s*/i, '') : row.group_name;
                     return (
                       <tr key={row.group_name}>
-                        <td style={{ fontWeight: 600, color: '#0f172a', maxWidth: '185px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                          {row.group_name}
+                        <td style={{ fontWeight: 600, color: '#0f172a', maxWidth: '215px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                          {isTg && (
+                            <span style={{
+                              display: 'inline-block',
+                              marginRight: '0.4rem',
+                              padding: '0.06rem 0.36rem',
+                              borderRadius: '4px',
+                              fontSize: '0.64rem',
+                              fontWeight: 800,
+                              background: '#e0f2fe',
+                              color: '#0284c7',
+                              verticalAlign: 'middle',
+                            }}>
+                              TG
+                            </span>
+                          )}
+                          {displayName}
                         </td>
                         <td style={{ textAlign: 'center', fontWeight: 600, color: row.today_success > 0 ? '#047857' : '#94a3b8' }}>
                           {row.today_success}
@@ -513,6 +766,156 @@ export default function DashboardPage({ onNavigateTab }) {
             </div>
           )}
         </div>
+      </div>
+
+      {/* Histórico Mensal de Links Enviados e Falhas */}
+      <div className="ripply-card" style={{ marginBottom: '1rem' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.8rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+          <div>
+            <h2 style={{ margin: 0, fontSize: '0.95rem', fontWeight: 700, color: '#0f172a' }}>
+              Links Enviados e Falhas por Mês
+            </h2>
+            <span style={{ fontSize: '0.74rem', color: '#64748b' }}>
+              Histórico salvo mês a mês por loja (os contadores do painel zeram automaticamente todo dia 1)
+            </span>
+          </div>
+          <span style={{ fontSize: '0.74rem', fontWeight: 600, color: '#475569' }}>
+            {monthlyHistory.length} mês(es) registrado(s)
+          </span>
+        </div>
+
+        {!monthlyHistory.length ? (
+          <p style={{ color: '#64748b', fontSize: '0.82rem', margin: 0 }}>
+            Nenhum histórico mensal registrado ainda.
+          </p>
+        ) : (
+          <div style={{ overflowX: 'auto' }}>
+            <table className="dash-table">
+              <thead>
+                <tr style={{ textAlign: 'left' }}>
+                  <th>Mês</th>
+                  <th style={{ textAlign: 'center' }}>Mercado Livre</th>
+                  <th style={{ textAlign: 'center' }}>Amazon</th>
+                  <th style={{ textAlign: 'center' }}>Shopee</th>
+                  {hasTiktokHistory && <th style={{ textAlign: 'center' }}>TikTok</th>}
+                  <th style={{ textAlign: 'center' }}>Total Enviados</th>
+                  <th style={{ textAlign: 'center' }}>Envios Falhados</th>
+                  <th style={{ textAlign: 'center' }}>Links Falhados</th>
+                </tr>
+              </thead>
+              <tbody>
+                {monthlyHistory.map((row) => (
+                  <tr key={`${row.year}-${row.month}`} style={row.is_current ? { background: '#f8fafc' } : undefined}>
+                    <td style={{ fontWeight: 700, color: '#0f172a', whiteSpace: 'nowrap' }}>
+                      {row.month_label}
+                      {row.is_current && (
+                        <span style={{
+                          marginLeft: '0.45rem',
+                          fontSize: '0.65rem',
+                          fontWeight: 700,
+                          padding: '0.1rem 0.42rem',
+                          borderRadius: '999px',
+                          background: '#eff6ff',
+                          color: '#1d4ed8',
+                        }}>
+                          Vigente
+                        </span>
+                      )}
+                    </td>
+                    <td style={{ textAlign: 'center', fontWeight: 600, color: '#854d0e', fontVariantNumeric: 'tabular-nums' }}>
+                      {row.sent_mercadolivre}
+                    </td>
+                    <td style={{ textAlign: 'center', fontWeight: 600, color: '#c2410c', fontVariantNumeric: 'tabular-nums' }}>
+                      {row.sent_amazon}
+                    </td>
+                    <td style={{ textAlign: 'center', fontWeight: 600, color: '#be123c', fontVariantNumeric: 'tabular-nums' }}>
+                      {row.sent_shopee}
+                    </td>
+                    {hasTiktokHistory && (
+                      <td style={{ textAlign: 'center', fontWeight: 600, color: '#334155', fontVariantNumeric: 'tabular-nums' }}>
+                        {row.sent_tiktok}
+                      </td>
+                    )}
+                    <td style={{ textAlign: 'center', fontWeight: 800, color: '#047857', fontVariantNumeric: 'tabular-nums' }}>
+                      {row.sent_total}
+                    </td>
+                    <td style={{ textAlign: 'center', fontWeight: 700, color: row.failed_deliveries > 0 ? '#dc2626' : '#94a3b8', fontVariantNumeric: 'tabular-nums' }}>
+                      {row.failed_deliveries}
+                    </td>
+                    <td style={{ textAlign: 'center', fontWeight: 700, color: row.failed_offers > 0 ? '#b91c1c' : '#94a3b8', fontVariantNumeric: 'tabular-nums' }}>
+                      {row.failed_offers}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </div>
+
+      {/* Movimentação do Grupo VIP (Entradas e Saídas + Motivo) */}
+      <div className="ripply-card" style={{ marginBottom: '1rem' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.8rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+          <div>
+            <h2 style={{ margin: 0, fontSize: '0.95rem', fontWeight: 700, color: '#0f172a' }}>
+              Entradas e Saídas · {funnelSummary.vip_group_name || 'Garimpo de Ofertas'}
+            </h2>
+            <span style={{ fontSize: '0.74rem', color: '#64748b' }}>
+              Quem entrou pelo link de convite, quem saiu e o contexto detectado no WhatsApp
+            </span>
+          </div>
+          <span style={{ fontSize: '0.75rem', fontWeight: 600, color: '#475569', fontVariantNumeric: 'tabular-nums' }}>
+            Total atual: <strong style={{ color: '#047857' }}>{funnelSummary.vip_members_count ?? '—'}</strong> ·{' '}
+            <span style={{ color: '#059669' }}>+{funnelSummary.vip_total_joins ?? 0}</span> /{' '}
+            <span style={{ color: '#dc2626' }}>-{funnelSummary.vip_total_leaves ?? 0}</span>
+          </span>
+        </div>
+
+        {!vipMemberEvents.length ? (
+          <p style={{ color: '#64748b', fontSize: '0.82rem', margin: 0 }}>
+            Nenhuma entrada ou saída registrada ainda. A leitura acontece automaticamente a cada ciclo.
+          </p>
+        ) : (
+          <div style={{ overflowX: 'auto' }}>
+            <table className="dash-table">
+              <thead>
+                <tr style={{ textAlign: 'left' }}>
+                  <th>Pessoa / Número</th>
+                  <th style={{ width: '95px' }}>Evento</th>
+                  <th>Motivo / Origem</th>
+                </tr>
+              </thead>
+              <tbody>
+                {vipMemberEvents.map((ev) => {
+                  const isJoin = ev.event_type === 'joined';
+                  return (
+                    <tr key={ev.id}>
+                      <td style={{ fontWeight: 600, color: '#0f172a', whiteSpace: 'nowrap' }}>
+                        {ev.member_label}
+                      </td>
+                      <td>
+                        <span style={{
+                          display: 'inline-block',
+                          padding: '0.14rem 0.5rem',
+                          borderRadius: '999px',
+                          fontSize: '0.71rem',
+                          fontWeight: 700,
+                          background: isJoin ? '#ecfdf5' : '#fef2f2',
+                          color: isJoin ? '#047857' : '#dc2626',
+                        }}>
+                          {ev.event_label}
+                        </span>
+                      </td>
+                      <td style={{ color: '#475569', fontSize: '0.79rem' }}>
+                        {ev.reason || '—'}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        )}
       </div>
 
       {/* Grupos Autorizados (Expansível) */}

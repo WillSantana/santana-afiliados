@@ -250,6 +250,12 @@ class ProductOffer(models.Model):
         if self.thumbnail and len(self.title) > 10:
             calculated_score += 10
 
+        # 7. Bônus por categoria de maior comissão média (Beleza 12-16%, Casa/Utilidades 8-12%)
+        if self.category == CategoryChoices.BEAUTY:
+            calculated_score += 8
+        elif self.category == CategoryChoices.HOME:
+            calculated_score += 5
+
         self.score = min(calculated_score, 100)
 
         # Atualiza a classificação textual conforme faixas da Seção 3.3
@@ -282,3 +288,92 @@ class ProductOffer(models.Model):
         self.affiliate_url = affiliate_url
         self.calculate_score()
         self.save(update_fields=['affiliate_url', 'score', 'classification', 'updated_at'])
+
+    def record_price_snapshot(self):
+        """
+        Registra o preço atual em PriceHistory quando o preço muda ou após 6h sem registro,
+        construindo histórico próprio para detectar descontos reais e menor preço histórico.
+        """
+        if not self.pk or self.price is None:
+            return None
+        from datetime import timedelta
+        last = self.price_history.order_by('-recorded_at', '-id').first()
+        now = timezone.now()
+        if last and last.price == self.price and (now - last.recorded_at) < timedelta(hours=6):
+            return last
+        return PriceHistory.objects.create(
+            product=self,
+            price=self.price,
+            original_price=self.original_price,
+            recorded_at=now,
+        )
+
+    def get_price_history_insight(self, days=30):
+        """
+        Analisa os últimos N dias de PriceHistory do produto.
+        Retorna dict com is_historical_low, min_price, median_price e samples.
+        """
+        from datetime import timedelta
+        cutoff = timezone.now() - timedelta(days=days)
+        prices = [
+            float(p) for p in self.price_history.filter(recorded_at__gte=cutoff).values_list('price', flat=True)
+        ]
+        if len(prices) < 2 or self.price is None:
+            return {'samples': len(prices), 'is_historical_low': False, 'min_price': None, 'median_price': None}
+        prices_sorted = sorted(prices)
+        mid = len(prices_sorted) // 2
+        median = (
+            prices_sorted[mid]
+            if len(prices_sorted) % 2 == 1
+            else (prices_sorted[mid - 1] + prices_sorted[mid]) / 2.0
+        )
+        current = float(self.price)
+        min_p = prices_sorted[0]
+        is_low = current <= min_p and current <= (median * 0.92)
+        return {
+            'samples': len(prices),
+            'is_historical_low': is_low,
+            'min_price': round(min_p, 2),
+            'median_price': round(median, 2),
+        }
+
+
+class PriceHistory(models.Model):
+    """
+    Histórico próprio de preços por ProductOffer para validar quedas reais
+    e evitar falsos descontos ("metade do dobro").
+    """
+    product = models.ForeignKey(
+        ProductOffer,
+        on_delete=models.CASCADE,
+        related_name='price_history',
+        verbose_name='Produto',
+    )
+    price = models.DecimalField(
+        max_digits=10,
+        decimal_places=2,
+        verbose_name='Preço observado',
+    )
+    original_price = models.DecimalField(
+        max_digits=10,
+        decimal_places=2,
+        null=True,
+        blank=True,
+        verbose_name='Preço riscado informado',
+    )
+    recorded_at = models.DateTimeField(
+        default=timezone.now,
+        db_index=True,
+        verbose_name='Data da leitura',
+    )
+
+    class Meta:
+        verbose_name = 'Histórico de Preço'
+        verbose_name_plural = 'Histórico de Preços'
+        ordering = ['-recorded_at', '-id']
+        indexes = [
+            models.Index(fields=['product', 'recorded_at']),
+        ]
+
+    def __str__(self):
+        return f'{self.product.item_id} - R$ {self.price} ({self.recorded_at:%d/%m %H:%M})'

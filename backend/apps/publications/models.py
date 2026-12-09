@@ -59,6 +59,16 @@ class WhatsAppGroup(models.Model):
         default=False,
         verbose_name='Envio autorizado',
     )
+    is_vip = models.BooleanField(
+        default=False,
+        verbose_name='Grupo VIP próprio',
+    )
+    category_filter = models.CharField(
+        max_length=32,
+        blank=True,
+        default='',
+        verbose_name='Filtro de categoria (micro-vertical)',
+    )
     members_count = models.PositiveIntegerField(
         null=True,
         blank=True,
@@ -331,4 +341,61 @@ class StoreClickStats(models.Model):
 
     def __str__(self):
         return f'{self.store}: {self.clicks_month} cliques'
+
+
+class VipGroupMemberEventType(models.TextChoices):
+    JOINED = 'joined', 'Entrou'
+    LEFT = 'left', 'Saiu'
+    REMOVED = 'removed', 'Removido'
+
+
+class VipGroupMemberEvent(models.Model):
+    """
+    Registro de entradas e saídas no grupo VIP (ex.: GARIMPO DE OFERTAS),
+    incluindo origem/motivo detectado no WhatsApp Web.
+    """
+    group_name = models.CharField(max_length=128, db_index=True)
+    member_label = models.CharField(max_length=160, verbose_name='Membro / Número')
+    event_type = models.CharField(
+        max_length=16,
+        choices=VipGroupMemberEventType.choices,
+        db_index=True,
+    )
+    reason = models.CharField(max_length=255, blank=True, verbose_name='Motivo / Origem')
+    event_key = models.CharField(max_length=128, unique=True)
+    detected_at = models.DateTimeField(default=timezone.now, db_index=True)
+
+    class Meta:
+        verbose_name = 'Evento de membro do grupo VIP'
+        verbose_name_plural = 'Eventos de membros do grupo VIP'
+        ordering = ['-detected_at', '-id']
+
+    def __str__(self):
+        return f'{self.member_label} ({self.get_event_type_display()}) - {self.reason}'
+
+
+class MonthlyDeliverySummary(models.Model):
+    """
+    Histórico mensal consolidado de links enviados por loja e links/envios que falharam.
+    Permite zerar os contadores do dashboard a cada novo mês mantendo o histórico salvo.
+    """
+    year = models.PositiveSmallIntegerField(verbose_name='Ano')
+    month = models.PositiveSmallIntegerField(verbose_name='Mês')
+    sent_total = models.PositiveIntegerField(default=0, verbose_name='Total de envios com sucesso')
+    sent_mercadolivre = models.PositiveIntegerField(default=0, verbose_name='Envios Mercado Livre')
+    sent_amazon = models.PositiveIntegerField(default=0, verbose_name='Envios Amazon')
+    sent_shopee = models.PositiveIntegerField(default=0, verbose_name='Envios Shopee')
+    sent_tiktok = models.PositiveIntegerField(default=0, verbose_name='Envios TikTok')
+    failed_deliveries = models.PositiveIntegerField(default=0, verbose_name='Envios que falharam')
+    failed_offers = models.PositiveIntegerField(default=0, verbose_name='Links que falharam')
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        verbose_name = 'Resumo mensal de envios'
+        verbose_name_plural = 'Resumos mensais de envios'
+        unique_together = ('year', 'month')
+        ordering = ['-year', '-month']
+
+    def __str__(self):
+        return f'{self.month:02d}/{self.year}: {self.sent_total} enviados, {self.failed_deliveries} falhas'
 
