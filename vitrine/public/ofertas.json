@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:46:39.666656+00:00",
+  "generated_at": "2026-12-09T21:12:21.359933+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 95,
   "site_analysis": {
-    "total_offers_analyzed": 1225,
-    "offers_with_discount": 1149,
+    "total_offers_analyzed": 1226,
+    "offers_with_discount": 1150,
     "avg_discount_pct": 41.4,
     "max_discount_pct": 86,
-    "avg_savings_brl": 174.38
+    "avg_savings_brl": 174.3
   },
   "featured_deals": [
     {
@@ -58,27 +58,57 @@
       "highlight_reason": "65% OFF (1.6x acima da média do site) · economia de R$ 934,48"
     },
     {
-      "id": "6712",
-      "item_id": "MLB22035925",
-      "title": "Jogo Atomic Heart Ps5 Midia Fisica",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_760083-MLA99948449613_112025-O.webp",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
+      "id": "6764",
+      "item_id": "SHP1007722569_22894519217",
+      "title": "Kit de Calcinhas Fio Duplo Levanta Bumbum Fio Dental Confortável Forro em Algodão Sensual",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-824h7-mfo5xv07vitmdc",
+      "store": "shopee",
+      "store_label": "Shopee",
       "category": "other",
-      "price": 169.99,
-      "original_price": 544.27,
-      "discount_pct": 69,
-      "savings_brl": 374.28,
+      "price": 29.99,
+      "original_price": 115.35,
+      "discount_pct": 74,
+      "savings_brl": 85.36,
       "coupon": "",
-      "deliveries_count": 5,
-      "deal_score": 133.5,
-      "affiliate_url": "https://meli.la/1vM3yQS",
-      "published_at": "2026-12-08T23:50:37.376786+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
-      "highlight_reason": "69% OFF (1.7x acima da média do site) · economia de R$ 374,28"
+      "deliveries_count": 12,
+      "deal_score": 135.8,
+      "affiliate_url": "https://s.shopee.com.br/3qPIZVzwqV",
+      "published_at": "2026-12-09T21:09:54.577657+00:00",
+      "highlight_badge": "DESCONTO AGRESSIVO",
+      "highlight_reason": "74% OFF (1.8x acima da média do site) · economia de R$ 85,36"
     }
   ],
   "offers": [
+    {
+      "id": "6899",
+      "item_id": "AMZNB0DXFTDS8V",
+      "title": "Philco Aspirador Robô 3 em 1 Com MOP PAS23 Preto Bivolt Anticolisão",
+      "price": 306.73,
+      "original_price": 699.9,
+      "discount_pct": 56,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "home",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/510MInJ+DlL._AC_SL1000_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0DXFTDS8V?tag=santanaafilia-20",
+      "published_at": "2026-12-09T21:12:21.316658+00:00"
+    },
+    {
+      "id": "6764",
+      "item_id": "SHP1007722569_22894519217",
+      "title": "Kit de Calcinhas Fio Duplo Levanta Bumbum Fio Dental Confortável Forro em Algodão Sensual",
+      "price": 29.99,
+      "original_price": 115.35,
+      "discount_pct": 74,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-824h7-mfo5xv07vitmdc",
+      "affiliate_url": "https://s.shopee.com.br/3qPIZVzwqV",
+      "published_at": "2026-12-09T21:09:54.577657+00:00"
+    },
     {
       "id": "6755",
       "item_id": "MLB26204405",
@@ -1473,36 +1503,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6lnpjrx2x137",
       "affiliate_url": "https://s.shopee.com.br/1W1LwNzCeS",
       "published_at": "2026-12-07T21:44:48.735742+00:00"
-    },
-    {
-      "id": "6330",
-      "item_id": "SHP1705738712_58253707397",
-      "title": "B.TWO.B Pincel de Sobrancelha Super Efeito Natural à Prova de Manchas Crie Sobrancelhas Selvagens",
-      "price": 42.0,
-      "original_price": 70.0,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820me-mw9rt13lswe8d4",
-      "affiliate_url": "https://s.shopee.com.br/5qAL68jQ9P",
-      "published_at": "2026-12-07T21:11:04.085817+00:00"
-    },
-    {
-      "id": "6323",
-      "item_id": "SHP1765972632_58212886159",
-      "title": "Hair Wax Stick 75G Bastão De Cera Capilar Para Modelar + 3 Pentes Profissionais para Penteados",
-      "price": 24.76,
-      "original_price": 39.94,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lc-mpotpehj1h4y51",
-      "affiliate_url": "https://s.shopee.com.br/5VXUfO3M2Y",
-      "published_at": "2026-12-07T21:07:59.418387+00:00"
     }
   ]
 }
