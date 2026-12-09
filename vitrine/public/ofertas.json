@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:12:21.359933+00:00",
+  "generated_at": "2026-12-09T21:20:34.235451+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 95,
   "site_analysis": {
-    "total_offers_analyzed": 1226,
-    "offers_with_discount": 1150,
+    "total_offers_analyzed": 1227,
+    "offers_with_discount": 1151,
     "avg_discount_pct": 41.4,
     "max_discount_pct": 86,
-    "avg_savings_brl": 174.3
+    "avg_savings_brl": 174.49
   },
   "featured_deals": [
     {
@@ -92,7 +92,7 @@
       "category": "home",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/510MInJ+DlL._AC_SL1000_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B0DXFTDS8V?tag=santanaafilia-20",
-      "published_at": "2026-12-09T21:12:21.316658+00:00"
+      "published_at": "2026-12-09T21:16:55.554465+00:00"
     },
     {
       "id": "6764",
