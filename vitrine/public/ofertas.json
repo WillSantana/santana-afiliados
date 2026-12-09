@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:20:34.235451+00:00",
+  "generated_at": "2026-12-09T22:03:37.177111+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "",
   "low_ticket_offer": null,
-  "total": 95,
+  "total": 98,
   "site_analysis": {
-    "total_offers_analyzed": 1227,
-    "offers_with_discount": 1151,
+    "total_offers_analyzed": 1232,
+    "offers_with_discount": 1156,
     "avg_discount_pct": 41.4,
     "max_discount_pct": 86,
-    "avg_savings_brl": 174.49
+    "avg_savings_brl": 174.22
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "6923",
+      "item_id": "MLB70003187",
+      "title": "Kit 4 Cortina Metalizada Festa Fita Decoração Painel Franja Verde",
+      "price": 21.9,
+      "original_price": 26.9,
+      "discount_pct": 19,
+      "coupon": "HORADABRINCADEIRA",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_636804-MLA110937759774_052026-O.webp",
+      "affiliate_url": "https://meli.la/29wP9Yk",
+      "published_at": "2026-12-09T21:53:12.459733+00:00"
+    },
+    {
+      "id": "6921",
+      "item_id": "SHP604536600_22998050261",
+      "title": "Linha Amend Essencial - Leave-in Seca Frizz - Máscara Acidificante 250ml",
+      "price": 33.91,
+      "original_price": 54.69,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-meh8kgxxju2oa7",
+      "affiliate_url": "https://s.shopee.com.br/6L6evTiDEh",
+      "published_at": "2026-12-09T21:49:49.926759+00:00"
+    },
+    {
+      "id": "6924",
+      "item_id": "MLB75756647",
+      "title": "Kit Mini Geladeira Mini Minis Com + 2 Cápsulas Surpresa! Rosa Tedy Cc",
+      "price": 63.76,
+      "original_price": 137.99,
+      "discount_pct": 54,
+      "coupon": "HORADABRINCADEIRA",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_947052-MLA115160920790_082026-O.webp",
+      "affiliate_url": "https://meli.la/253R32G",
+      "published_at": "2026-12-09T21:46:29.050005+00:00"
+    },
+    {
+      "id": "6918",
+      "item_id": "SHP1054705007_22292120239",
+      "title": "Vestido Longo Social Festa  Varias Forma de Usar Multiuso Madrinha Casamento Batizado",
+      "price": 53.4,
+      "original_price": 178.0,
+      "discount_pct": 70,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lb-ms344wom9jba15",
+      "affiliate_url": "https://s.shopee.com.br/4qHr7TF20W",
+      "published_at": "2026-12-09T21:30:53.018696+00:00"
+    },
+    {
+      "id": "6922",
+      "item_id": "MLB47469219",
+      "title": "Robô Aspirador De Pó Asp 018 3 Em 1 C/ Controle Amvox Cor Preto",
+      "price": 179.9,
+      "original_price": 515.9,
+      "discount_pct": 65,
+      "coupon": "PROMOMELI",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_697218-MLA99946931173_112025-O.webp",
+      "affiliate_url": "https://meli.la/2pgWs73",
+      "published_at": "2026-12-09T21:28:14.786288+00:00"
+    },
     {
       "id": "6899",
       "item_id": "AMZNB0DXFTDS8V",
@@ -1473,36 +1548,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-823ri-mogzkslsa51q84",
       "affiliate_url": "https://s.shopee.com.br/5qAL9Zydtb",
       "published_at": "2026-12-07T22:15:07.004177+00:00"
-    },
-    {
-      "id": "6341",
-      "item_id": "SHP371135946_23098361237",
-      "title": "Frigideira Elétrica Antiaderente de Cozinha Portátil 220V e 110V Grill Panela Elétrica Chapa Grill",
-      "price": 95.0,
-      "original_price": 190.0,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7xq20iw6ui9d1",
-      "affiliate_url": "https://s.shopee.com.br/4qHnwplTM9",
-      "published_at": "2026-12-07T21:58:00.017527+00:00"
-    },
-    {
-      "id": "6327",
-      "item_id": "SHP1239041434_18997669654",
-      "title": "Conjunto na Alfaiataria Calça  Pantalona + Colete Social Escritório Plus SIze",
-      "price": 79.9,
-      "original_price": 140.18,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6lnpjrx2x137",
-      "affiliate_url": "https://s.shopee.com.br/1W1LwNzCeS",
-      "published_at": "2026-12-07T21:44:48.735742+00:00"
     }
   ]
 }
