@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:44:09.538825+00:00",
+  "generated_at": "2026-12-09T01:15:06.278083+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,11 +8,11 @@
   ],
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1221,
-    "offers_with_discount": 1145,
+    "total_offers_analyzed": 1225,
+    "offers_with_discount": 1149,
     "avg_discount_pct": 41.4,
     "max_discount_pct": 86,
-    "avg_savings_brl": 174.2
+    "avg_savings_brl": 174.38
   },
   "featured_deals": [
     {
@@ -77,6 +77,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "6755",
+      "item_id": "MLB26204405",
+      "title": "Escrivaninha Gamer TGT Barrier de 140 cm Preta",
+      "price": 569.99,
+      "original_price": 1312.93,
+      "discount_pct": 57,
+      "coupon": "CANTONOVO",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_701258-MLA114212599785_072026-O.webp",
+      "affiliate_url": "https://meli.la/2dS6e6K",
+      "published_at": "2026-12-09T00:59:40.831325+00:00"
+    },
+    {
+      "id": "6749",
+      "item_id": "SHP1855095856_22595034874",
+      "title": "Shampoo Gloss, Limpeza Profunda e Combate a Porosidade, com Ácido Glicólico, Glycolic Gloss L'Oréal Paris Elseve, 400ml",
+      "price": 26.9,
+      "original_price": 36.35,
+      "discount_pct": 26,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820me-mpmmgt0rzfggb3",
+      "affiliate_url": "https://s.shopee.com.br/6q2u84M2qe",
+      "published_at": "2026-12-09T00:52:49.596894+00:00"
+    },
+    {
+      "id": "6754",
+      "item_id": "MLB57800344",
+      "title": "Sanduicheira Inox Multiuso Oster Preto/inox",
+      "price": 126.55,
+      "original_price": 239.9,
+      "discount_pct": 47,
+      "coupon": "PROMOMELI",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_797276-MLA93762755649_092025-O.webp",
+      "affiliate_url": "https://meli.la/2ebSmpJ",
+      "published_at": "2026-12-09T00:49:20.424801+00:00"
+    },
+    {
+      "id": "6732",
+      "item_id": "SHP1338070754_55056058601",
+      "title": "Bolsa Tote Loop Godaily Feminina Transversal Notebook Faculdade Trabalho Alça Removível Leve",
+      "price": 109.9,
+      "original_price": 199.82,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820md-mlqh0kgiwkxs4a",
+      "affiliate_url": "https://s.shopee.com.br/5qAMvcAGYl",
+      "published_at": "2026-12-09T00:46:32.010366+00:00"
+    },
     {
       "id": "6738",
       "item_id": "MLB58623212",
@@ -1816,66 +1876,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134201-23020-jiqtquf7y1mv5e",
       "affiliate_url": "https://s.shopee.com.br/7Kz8W7GGCU",
       "published_at": "2026-12-07T15:38:55.421695+00:00"
-    },
-    {
-      "id": "6097",
-      "item_id": "SHP582386382_21899179956",
-      "title": "Cadeira Eiffel Slim Giratória com Estofado Penteadeira Base Cromada Evolux",
-      "price": 223.88,
-      "original_price": 605.08,
-      "discount_pct": 63,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lz-mwbm0fbqq8lc03",
-      "affiliate_url": "https://s.shopee.com.br/3B9ZYG1luJ",
-      "published_at": "2026-12-07T15:36:19.007228+00:00"
-    },
-    {
-      "id": "6082",
-      "item_id": "SHP1314243679_20798199856",
-      "title": "Mixer Turbo 3 em 1 1000W Inox - Kian",
-      "price": 158.0,
-      "original_price": 235.82,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rasp-ma9xtjm5ws5h78",
-      "affiliate_url": "https://s.shopee.com.br/8KrfgTIolT",
-      "published_at": "2026-12-07T15:17:04.140533+00:00"
-    },
-    {
-      "id": "6080",
-      "item_id": "SHP1114645438_46500937846",
-      "title": "Smartwatch feminino BETTDOW: tela LCD de 1,27 polegadas, resistência à água IP68, caixa de liga metálica, modo esportivo",
-      "price": 239.99,
-      "original_price": 399.98,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgqblqq60zyc66",
-      "affiliate_url": "https://s.shopee.com.br/4LLWuZYRWs",
-      "published_at": "2026-12-07T15:11:38.571500+00:00"
-    },
-    {
-      "id": "6081",
-      "item_id": "SHP222975446_22394186914",
-      "title": "Balança Inteligente com Bioimpedância, App Integrado e Capacidade de até 180kg",
-      "price": 34.98,
-      "original_price": 74.43,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7ra3v-mbg5xql5j04le8",
-      "affiliate_url": "https://s.shopee.com.br/1LhvKqOmoU",
-      "published_at": "2026-12-07T15:06:45.505299+00:00"
     }
   ]
 }
