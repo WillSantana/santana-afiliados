@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:36:03.131784+00:00",
+  "generated_at": "2026-12-09T23:11:03.952523+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "",
   "low_ticket_offer": null,
-  "total": 96,
+  "total": 92,
   "site_analysis": {
-    "total_offers_analyzed": 1235,
-    "offers_with_discount": 1158,
+    "total_offers_analyzed": 1237,
+    "offers_with_discount": 1160,
     "avg_discount_pct": 41.5,
     "max_discount_pct": 86,
-    "avg_savings_brl": 174.0
+    "avg_savings_brl": 173.77
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "6955",
+      "item_id": "MLB3394821555",
+      "title": "Kit 2 Short Masculino Bermuda Praia Casual Mauricinho",
+      "price": 54.03,
+      "original_price": 85.7,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_808741-MLB115662521829_082026-O-kit-2-short-masculino-bermuda-praia-casual-mauricinho.webp",
+      "affiliate_url": "https://meli.la/2kLNR4N",
+      "published_at": "2026-12-09T22:51:37.091972+00:00"
+    },
+    {
+      "id": "6753",
+      "item_id": "SHP666555913_23997071013",
+      "title": "Cinta Reboque 4x4 10ton X 5 Mts Dupla Costura + 2 Manilhas  Desatolamento Carro Jeep Caminhão Guincho Guincheiro",
+      "price": 72.9,
+      "original_price": 121.5,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcuzgrzf23291f",
+      "affiliate_url": "https://s.shopee.com.br/3qPIYnw4Cr",
+      "published_at": "2026-12-09T22:48:16.096039+00:00"
+    },
     {
       "id": "6916",
       "item_id": "MLB80112290",
@@ -1428,96 +1458,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l9-mqsopdt5il1ed6",
       "affiliate_url": "https://s.shopee.com.br/9zzuBBbnK3",
       "published_at": "2026-12-07T23:17:15.753833+00:00"
-    },
-    {
-      "id": "6469",
-      "item_id": "MLB1971552076",
-      "title": "Havaianas Top Branca Original Em Promoção",
-      "price": 30.5,
-      "original_price": 64.99,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_832301-MLB117752975512_102026-O-havaianas-top-branca-original-em-promoco.webp",
-      "affiliate_url": "https://meli.la/2BUiTsW",
-      "published_at": "2026-12-07T22:55:35.623462+00:00"
-    },
-    {
-      "id": "6319",
-      "item_id": "SHP305865563_9355255471",
-      "title": "Kit 3 Peças Colcha Cobre Leito Porta Travesseiro Casal Dupla Face Liso 100% Poliéster",
-      "price": 69.9,
-      "original_price": 109.22,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-7r98o-lr50p19ephhd20",
-      "affiliate_url": "https://s.shopee.com.br/3VmQPXUZTi",
-      "published_at": "2026-12-07T22:52:57.299850+00:00"
-    },
-    {
-      "id": "6471",
-      "item_id": "MLB40182325",
-      "title": "Whey Protein Concentrado 1kg Morango Dark Lab",
-      "price": 136.9,
-      "original_price": 349.9,
-      "discount_pct": 61,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_927988-MLA99469885866_112025-O.webp",
-      "affiliate_url": "https://meli.la/2dAo6vY",
-      "published_at": "2026-12-07T22:49:48.539149+00:00"
-    },
-    {
-      "id": "6468",
-      "item_id": "SHP1033215079_22297595588",
-      "title": "Mini Máquina Costura Portátil Com Pedal Elétrica Costureira Bivolt 110V/220V",
-      "price": 58.99,
-      "original_price": 163.86,
-      "discount_pct": 64,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rd6s-lwew2z39uizh7a",
-      "affiliate_url": "https://s.shopee.com.br/9pgTy4AdqV",
-      "published_at": "2026-12-07T22:46:19.886143+00:00"
-    },
-    {
-      "id": "6478",
-      "item_id": "MLB16030232",
-      "title": "Aparador de Pelos Kemei KM-6776 Preto 3 em 1 Nariz e Barba Sem Fio",
-      "price": 55.99,
-      "original_price": 78.89,
-      "discount_pct": 29,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_754437-MLA99453200484_112025-O.webp",
-      "affiliate_url": "https://meli.la/2wXwEjF",
-      "published_at": "2026-12-07T22:43:46.316667+00:00"
-    },
-    {
-      "id": "6467",
-      "item_id": "MLB5286176802",
-      "title": "Tênis Masculino Fresh Foam Arishi V4 Esportivo New Balance",
-      "price": 299.99,
-      "original_price": 714.28,
-      "discount_pct": 58,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "fashion",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_972224-MLB117261866908_102026-O-tnis-masculino-fresh-foam-arishi-v4-esportivo-new-balance.webp",
-      "affiliate_url": "https://meli.la/2izLjAA",
-      "published_at": "2026-12-07T22:40:44.814944+00:00"
     }
   ]
 }
