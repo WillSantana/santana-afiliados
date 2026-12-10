@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:25:11.816610+00:00",
+  "generated_at": "2026-12-10T20:56:55.315425+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1349,
-    "offers_with_discount": 1267,
+    "total_offers_analyzed": 1351,
+    "offers_with_discount": 1268,
     "avg_discount_pct": 41.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 172.55
+    "avg_savings_brl": 173.27
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "7521",
+      "item_id": "MLB66427543",
+      "title": "Kit Capilar Karssellé Profissional Collagen Maca Power",
+      "price": 54.13,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "SUPERPROMO35",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_947300-MLA108504918627_032026-O.webp",
+      "affiliate_url": "https://meli.la/1iP4eFJ",
+      "published_at": "2026-12-10T20:28:37.514780+00:00"
+    },
+    {
+      "id": "7501",
+      "item_id": "SHP1832068582_58273296466",
+      "title": "Bicicleta Eletrica Dobravel TOP-A 400W ,Bateria de Litio 48V 6Ah, Ate 25 km/h eFreios a Disco",
+      "price": 2199.0,
+      "original_price": 3282.09,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l9-mv3bei58fo5e55",
+      "affiliate_url": "https://s.shopee.com.br/9V3iCWkrLm",
+      "published_at": "2026-12-10T20:26:06.528123+00:00"
+    },
     {
       "id": "7489",
       "item_id": "MLB29553039",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_636804-MLA110937759774_052026-O.webp",
       "affiliate_url": "https://meli.la/29wP9Yk",
       "published_at": "2026-12-09T21:53:12.459733+00:00"
-    },
-    {
-      "id": "6921",
-      "item_id": "SHP604536600_22998050261",
-      "title": "Linha Amend Essencial - Leave-in Seca Frizz - Máscara Acidificante 250ml",
-      "price": 33.91,
-      "original_price": 54.69,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-meh8kgxxju2oa7",
-      "affiliate_url": "https://s.shopee.com.br/6L6evTiDEh",
-      "published_at": "2026-12-09T21:49:49.926759+00:00"
-    },
-    {
-      "id": "6924",
-      "item_id": "MLB75756647",
-      "title": "Kit Mini Geladeira Mini Minis Com + 2 Cápsulas Surpresa! Rosa Tedy Cc",
-      "price": 63.76,
-      "original_price": 137.99,
-      "discount_pct": 54,
-      "coupon": "HORADABRINCADEIRA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_947052-MLA115160920790_082026-O.webp",
-      "affiliate_url": "https://meli.la/253R32G",
-      "published_at": "2026-12-09T21:46:29.050005+00:00"
     }
   ]
 }
