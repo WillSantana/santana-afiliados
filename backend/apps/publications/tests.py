@@ -1281,3 +1281,24 @@ class IncomingOfferPersistenceTests(TestCase):
             payload_off = build_vitrine_offers_payload(max_age_hours=48)
             self.assertEqual(payload_off['meta_pixel_id'], '')
             self.assertIsNone(payload_off['low_ticket_offer'])
+
+    def test_channel_mode_scale_shielding(self):
+        from apps.publications.group_config import get_destination_groups
+
+        sample = [
+            {'name': 'Garimpo de Ofertas', 'role': 'destination', 'send_authorized': True, 'is_vip': True, 'category_filter': ''},
+            {'name': 'VIP Casa', 'role': 'destination', 'send_authorized': True, 'is_vip': True, 'category_filter': 'home'},
+            {'name': 'Grupo Aberto SP', 'role': 'both', 'send_authorized': True, 'is_vip': False, 'category_filter': ''},
+        ]
+        self.assertEqual(
+            [g['name'] for g in get_destination_groups(sample, channel_mode='all')],
+            ['Garimpo de Ofertas', 'VIP Casa', 'Grupo Aberto SP'],
+        )
+        self.assertEqual(
+            [g['name'] for g in get_destination_groups(sample, channel_mode='vip-only')],
+            ['Garimpo de Ofertas', 'VIP Casa'],
+        )
+        self.assertEqual(
+            [g['name'] for g in get_destination_groups(sample, channel_mode='open-only')],
+            ['Grupo Aberto SP'],
+        )

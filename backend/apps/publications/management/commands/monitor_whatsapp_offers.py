@@ -92,10 +92,36 @@ class Command(BaseCommand):
                 'descobertos (exceto o grupo de origem da oferta). Requer --send.'
             ),
         )
+        parser.add_argument(
+            '--channel-mode',
+            choices=['all', 'vip-only', 'open-only'],
+            default='all',
+            help=(
+                'Blindagem de Escala (Fase 3): limita os envios a "vip-only" (chip exclusivo VIP), '
+                '"open-only" (chip separado de grupos abertos) ou "all" (padrão).'
+            ),
+        )
+        parser.add_argument(
+            '--chrome-address',
+            type=str,
+            default='',
+            help='Sobrescreve AFFILIATE_BOT_CHROME_DEBUGGER_ADDRESS nesta execução (ex.: 127.0.0.1:9223).',
+        )
 
     def handle(self, *args, **options):
         all_groups_mode = options.get('all_groups', False)
         send_all_groups_mode = options.get('send_all_groups', False)
+        channel_mode = options.get('channel_mode', 'all') or 'all'
+        chrome_address_override = (options.get('chrome_address') or '').strip()
+        if chrome_address_override:
+            settings.AFFILIATE_BOT_CHROME_DEBUGGER_ADDRESS = chrome_address_override
+            self.stdout.write(
+                self.style.NOTICE(f'Chrome dedicado sobrescrito para: {chrome_address_override}')
+            )
+        if channel_mode != 'all':
+            self.stdout.write(
+                self.style.NOTICE(f'Modo de canal ativo (Blindagem de Escala): {channel_mode}')
+            )
 
         groups = get_whatsapp_groups()
         source_groups = get_source_group_names(groups)
@@ -106,7 +132,7 @@ class Command(BaseCommand):
                 )
             source_groups = [options['source_group']]
         target_groups = [
-            group['name'] for group in get_destination_groups(groups)
+            group['name'] for group in get_destination_groups(groups, channel_mode=channel_mode)
         ]
         daily_limit = getattr(settings, 'AFFILIATE_BOT_DAILY_LIMIT', 20)
         poll_interval = getattr(settings, 'AFFILIATE_BOT_POLL_INTERVAL_SECONDS', 10)
@@ -485,7 +511,10 @@ class Command(BaseCommand):
                             ]
                         else:
                             configured_groups = get_whatsapp_groups()
-                            target_groups = get_destination_groups(configured_groups)
+                            target_groups = get_destination_groups(
+                                configured_groups,
+                                channel_mode=channel_mode,
+                            )
                         if options['send'] and not target_groups:
                             raise CommandError(
                                 'Nenhum grupo de destino está configurado; envio interrompido.'

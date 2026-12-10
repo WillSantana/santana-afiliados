@@ -77,13 +77,43 @@ def filter_groups_for_category(groups, category=None):
     return result
 
 
-def get_destination_groups(groups=None, category=None):
+def filter_groups_by_channel_mode(groups, channel_mode='all'):
+    """
+    Filtra grupos de destino para Blindagem de Escala (Fase 3):
+    - 'all': todos os destinos (comportamento padrão)
+    - 'vip-only': apenas grupos VIP próprios (chip dedicado para tráfego pago)
+    - 'open-only': apenas grupos abertos (chip separado para captação orgânica)
+    """
+    mode = (channel_mode or 'all').strip().lower()
+    if mode not in ('vip-only', 'open-only'):
+        return list(groups)
+
+    vip_name = (getattr(settings, 'AFFILIATE_BOT_VIP_GROUP_NAME', 'Garimpo de Ofertas') or '').strip().casefold()
+    result = []
+    for group in groups:
+        if isinstance(group, dict):
+            name = (group.get('name') or '').strip().casefold()
+            is_vip = bool(group.get('is_vip')) or (bool(vip_name) and name == vip_name)
+        else:
+            name = str(group or '').strip().casefold()
+            is_vip = bool(vip_name) and name == vip_name
+
+        if mode == 'vip-only' and is_vip:
+            result.append(group)
+        elif mode == 'open-only' and not is_vip:
+            result.append(group)
+    return result
+
+
+def get_destination_groups(groups=None, category=None, channel_mode='all'):
     groups = groups if groups is not None else get_whatsapp_groups()
     destinations = [
         group for group in groups
         if group['role'] in (WhatsAppGroupRole.DESTINATION, WhatsAppGroupRole.BOTH)
         and group.get('send_authorized', False)
     ]
+    if channel_mode and channel_mode != 'all':
+        destinations = filter_groups_by_channel_mode(destinations, channel_mode)
     if category is not None:
         return filter_groups_for_category(destinations, category)
     return destinations
