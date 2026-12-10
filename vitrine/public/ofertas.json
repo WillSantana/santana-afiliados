@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:48:10.807406+00:00",
+  "generated_at": "2026-12-10T13:19:45.094620+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "",
   "low_ticket_offer": null,
-  "total": 102,
+  "total": 104,
   "site_analysis": {
-    "total_offers_analyzed": 1265,
-    "offers_with_discount": 1187,
+    "total_offers_analyzed": 1267,
+    "offers_with_discount": 1188,
     "avg_discount_pct": 41.5,
     "max_discount_pct": 86,
-    "avg_savings_brl": 173.84
+    "avg_savings_brl": 173.78
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "7254",
+      "item_id": "SHP835611110_19399584111",
+      "title": "Patins Roller Inline Meninos Azul 2026 Novo Ajustável + Kit Proteção Promoção",
+      "price": 133.0,
+      "original_price": 237.5,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4rmlik1a4ld5b",
+      "affiliate_url": "https://s.shopee.com.br/3VmUZTtl7h",
+      "published_at": "2026-12-10T13:09:12.217788+00:00"
+    },
+    {
+      "id": "7237",
+      "item_id": "MLB19683124",
+      "title": "Plafon Led Luminaria Embutir Painel Teto 18w Avant",
+      "price": 115.15,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "MAISOFERTAS20",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_824494-MLA99584284366_122025-O.webp",
+      "affiliate_url": "https://meli.la/2X1NCrz",
+      "published_at": "2026-12-10T13:06:54.029063+00:00"
+    },
     {
       "id": "7235",
       "item_id": "SHP361729924_14457632597",
