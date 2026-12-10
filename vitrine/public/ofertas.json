@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:26:24.640636+00:00",
+  "generated_at": "2026-12-10T01:05:44.254327+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "",
   "low_ticket_offer": null,
-  "total": 84,
+  "total": 90,
   "site_analysis": {
-    "total_offers_analyzed": 1247,
-    "offers_with_discount": 1170,
+    "total_offers_analyzed": 1253,
+    "offers_with_discount": 1176,
     "avg_discount_pct": 41.4,
     "max_discount_pct": 86,
-    "avg_savings_brl": 173.38
+    "avg_savings_brl": 173.66
   },
   "featured_deals": [
     {
@@ -79,6 +79,96 @@
     }
   ],
   "offers": [
+    {
+      "id": "7017",
+      "item_id": "SHP463386636_23892855108",
+      "title": "Kit Festa Descartável Papel 60 Unidades Com Prato E Copo Para 30 Pessoas Temático Silver Festas",
+      "price": 59.65,
+      "original_price": 102.84,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m8-mogt146mcetie2",
+      "affiliate_url": "https://s.shopee.com.br/40ikM5FzJQ",
+      "published_at": "2026-12-10T00:56:37.225611+00:00"
+    },
+    {
+      "id": "7012",
+      "item_id": "MLB22207852",
+      "title": "Máscara Clareadora Facial Lakma 10g",
+      "price": 49.0,
+      "original_price": 85.0,
+      "discount_pct": 42,
+      "coupon": "DESCONTODEHOJE",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_814092-MLU74829199426_032024-O.webp",
+      "affiliate_url": "https://meli.la/1Yct8z5",
+      "published_at": "2026-12-10T00:53:42.647552+00:00"
+    },
+    {
+      "id": "7025",
+      "item_id": "SHP562281331_21197688618",
+      "title": "Kit com 130 Bichinho Virtual Original Egg 168 Bichos Em 1 Nostálgico Pet Virtual",
+      "price": 1070.99,
+      "original_price": 1508.44,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvj5bz8xmra8a3",
+      "affiliate_url": "https://s.shopee.com.br/7KzCJMXVWz",
+      "published_at": "2026-12-10T00:44:15.438423+00:00"
+    },
+    {
+      "id": "6997",
+      "item_id": "MLB62645299",
+      "title": "Mesa de Atividades Infantil 2 em 1 com Cadeira Orelhinha para Blocos de Montar e Desenhar Rosa",
+      "price": 128.15,
+      "original_price": 259.9,
+      "discount_pct": 51,
+      "coupon": "HORADABRINCADEIRA",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_978153-MLA99845859027_112025-O.webp",
+      "affiliate_url": "https://meli.la/1YBzgrf",
+      "published_at": "2026-12-10T00:41:49.503902+00:00"
+    },
+    {
+      "id": "7009",
+      "item_id": "SHP952014476_22799528775",
+      "title": "Conjunto Sala de Jantar 4 Cadeiras Biamar Carraro Nogal Rosê",
+      "price": 1554.33,
+      "original_price": 2220.47,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m0-mr1wp3cxxwjoaf",
+      "affiliate_url": "https://s.shopee.com.br/AUwE4F0spy",
+      "published_at": "2026-12-10T00:30:38.787652+00:00"
+    },
+    {
+      "id": "7008",
+      "item_id": "SHP853376161_23594044166",
+      "title": "Vibrador Luxo Feminino Rosa Sugador de Clitóris e Estimulador de Ponto G Vai e Vem Recarregável Sex Shop",
+      "price": 54.11,
+      "original_price": 108.22,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma8h2a209aih3d",
+      "affiliate_url": "https://s.shopee.com.br/qliYH7Kjb",
+      "published_at": "2026-12-10T00:28:10.903331+00:00"
+    },
     {
       "id": "7002",
       "item_id": "MLB78755883",
