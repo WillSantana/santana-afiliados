@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:28:46.496008+00:00",
+  "generated_at": "2026-12-10T12:13:30.713061+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "",
   "low_ticket_offer": null,
-  "total": 95,
+  "total": 98,
   "site_analysis": {
-    "total_offers_analyzed": 1258,
-    "offers_with_discount": 1180,
+    "total_offers_analyzed": 1261,
+    "offers_with_discount": 1183,
     "avg_discount_pct": 41.5,
     "max_discount_pct": 86,
-    "avg_savings_brl": 174.21
+    "avg_savings_brl": 174.14
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "7206",
+      "item_id": "MLB51139997",
+      "title": "Fogareiro Portátil Usd Camping Acendimento Automático Com Maleta",
+      "price": 78.99,
+      "original_price": 159.9,
+      "discount_pct": 51,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_699644-MLA96171099609_102025-O.webp",
+      "affiliate_url": "https://meli.la/1UmCRRS",
+      "published_at": "2026-12-10T11:59:33.731916+00:00"
+    },
+    {
+      "id": "7198",
+      "item_id": "MLB73212051",
+      "title": "Boneca Reborn Bebê Realista Vinil Siliconado Récem-nascida",
+      "price": 72.59,
+      "original_price": 219.8,
+      "discount_pct": 67,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_707116-MLA116059439054_092026-O.webp",
+      "affiliate_url": "https://meli.la/23FTYch",
+      "published_at": "2026-12-10T11:36:35.915332+00:00"
+    },
+    {
+      "id": "7200",
+      "item_id": "MLB70053518",
+      "title": "Mop 2 Águas Premium Separação Água Limpa E Suja Cabo 1,6 Mts Verde Com Laranja",
+      "price": 189.99,
+      "original_price": 399.9,
+      "discount_pct": 52,
+      "coupon": "MELIPROMOJA",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_806782-MLA111955986663_052026-O.webp",
+      "affiliate_url": "https://meli.la/2s6NhkR",
+      "published_at": "2026-12-10T11:32:44.259473+00:00"
+    },
     {
       "id": "7190",
       "item_id": "SHP1541348350_19098205730",
