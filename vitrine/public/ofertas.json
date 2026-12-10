@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:36:04.940178+00:00",
+  "generated_at": "2026-12-10T23:12:02.766148+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1351,
-    "offers_with_discount": 1268,
+    "total_offers_analyzed": 1354,
+    "offers_with_discount": 1271,
     "avg_discount_pct": 41.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 173.27
+    "avg_savings_brl": 172.96
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "7558",
+      "item_id": "MLB15200666",
+      "title": "Suporte Articulado de Mesa ELG F80N para Monitor",
+      "price": 140.99,
+      "original_price": 250.9,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_760778-MLA121600951632_122026-O.webp",
+      "affiliate_url": "https://meli.la/22QLFho",
+      "published_at": "2026-12-10T23:02:14.702025+00:00"
+    },
+    {
+      "id": "7557",
+      "item_id": "MLB63961516",
+      "title": "2 Conector Plug Tomada Fonte Mangueira Led Cob Tensão De Operação Bivolt",
+      "price": 31.33,
+      "original_price": 49.08,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_693516-MLA104012122765_012026-O.webp",
+      "affiliate_url": "https://meli.la/1BEBRWY",
+      "published_at": "2026-12-10T22:57:58.330594+00:00"
+    },
+    {
+      "id": "7556",
+      "item_id": "SHP1593208796_58223482915",
+      "title": "Kit Masculino Relógio Quartzo + Corrente + Pulseira Prata Dourado Azul Presente Namorado Pai Luxo",
+      "price": 27.9,
+      "original_price": 48.95,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820la-mvq1j9ireaki54",
+      "affiliate_url": "https://s.shopee.com.br/7KzDmb0tTS",
+      "published_at": "2026-12-10T22:52:38.887724+00:00"
+    },
     {
       "id": "7521",
       "item_id": "MLB66427543",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_789211-MLA118520015891_092026-O.webp",
       "affiliate_url": "https://meli.la/29qoy1Y",
       "published_at": "2026-12-09T22:32:01.518304+00:00"
-    },
-    {
-      "id": "6915",
-      "item_id": "SHP1930141978_58220453291",
-      "title": "Console Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online - NT000054NSW",
-      "price": 1699.0,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "PEGAOSWITCH",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259m-muaxxiam3chx4c",
-      "affiliate_url": "https://s.shopee.com.br/5fqy6Dw3CX",
-      "published_at": "2026-12-09T22:20:49.588162+00:00"
-    },
-    {
-      "id": "6932",
-      "item_id": "SHP1420388291_58203644606",
-      "title": "Capa de Couro PU Multiuso para  13-16 Polegadas com Suporte para Escritório e Estudo",
-      "price": 40.29,
-      "original_price": 100.72,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjoydpnjx1c270",
-      "affiliate_url": "https://s.shopee.com.br/7pvSjPmCQU",
-      "published_at": "2026-12-09T22:07:07.424573+00:00"
-    },
-    {
-      "id": "6923",
-      "item_id": "MLB70003187",
-      "title": "Kit 4 Cortina Metalizada Festa Fita Decoração Painel Franja Verde",
-      "price": 21.9,
-      "original_price": 26.9,
-      "discount_pct": 19,
-      "coupon": "HORADABRINCADEIRA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_636804-MLA110937759774_052026-O.webp",
-      "affiliate_url": "https://meli.la/29wP9Yk",
-      "published_at": "2026-12-09T21:53:12.459733+00:00"
     }
   ]
 }
