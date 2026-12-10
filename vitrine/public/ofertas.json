@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:12:02.766148+00:00",
+  "generated_at": "2026-12-10T23:44:45.007739+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1354,
-    "offers_with_discount": 1271,
+    "total_offers_analyzed": 1355,
+    "offers_with_discount": 1272,
     "avg_discount_pct": 41.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 172.96
+    "avg_savings_brl": 172.86
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "7560",
+      "item_id": "MLB72043079",
+      "title": "Aparelho Medidor de Pressão Arterial Aferidor Monitor Digital Uso Doméstico Automático Residencial Pressão De Braço Braçadeira Pulso Manguito Ajustável Memória Leitura Adultos Crianças Portátil Nixzen",
+      "price": 39.9,
+      "original_price": 79.9,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_751463-MLA115785632275_082026-O.webp",
+      "affiliate_url": "https://meli.la/1pQh1Xh",
+      "published_at": "2026-12-10T23:13:16.952919+00:00"
+    },
     {
       "id": "7558",
       "item_id": "MLB15200666",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcuzgrzf23291f",
       "affiliate_url": "https://s.shopee.com.br/3qPIYnw4Cr",
       "published_at": "2026-12-09T22:48:16.096039+00:00"
-    },
-    {
-      "id": "6916",
-      "item_id": "MLB80112290",
-      "title": "Prancha de Cabelo Braha Chapinha Titanium Bivolt, com Placas de Nano Cerâmica e Display Digital",
-      "price": 39.99,
-      "original_price": 68.0,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_789211-MLA118520015891_092026-O.webp",
-      "affiliate_url": "https://meli.la/29qoy1Y",
-      "published_at": "2026-12-09T22:32:01.518304+00:00"
     }
   ]
 }
