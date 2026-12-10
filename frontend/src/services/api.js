@@ -84,6 +84,11 @@ export const api = {
   }),
   getIncomingOffers: () => request('/publications/incoming-offers/'),
   syncAffiliateClicks: () => request('/publications/sync-clicks/', { method: 'POST' }),
+  publishYouTubeShorts: (payload = {}) => request('/publications/publish-youtube-shorts/', {
+    method: 'POST',
+    body: JSON.stringify(payload),
+  }),
+  exportSocialAssets: () => request('/publications/export-social-assets/', { method: 'POST' }),
   getDashboard: () => request('/publications/dashboard/'),
   getDeliveries: (params = {}) => {
     const query = new URLSearchParams(params).toString();

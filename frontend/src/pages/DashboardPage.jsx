@@ -38,6 +38,9 @@ export default function DashboardPage({ onNavigateTab }) {
   const [data, setData] = useState(null);
   const [error, setError] = useState('');
   const [syncingClicks, setSyncingClicks] = useState(false);
+  const [publishingShorts, setPublishingShorts] = useState(false);
+  const [exportingAssets, setExportingAssets] = useState(false);
+  const [channelFeedback, setChannelFeedback] = useState('');
 
   const loadDashboard = useCallback(async () => {
     try {
@@ -62,6 +65,44 @@ export default function DashboardPage({ onNavigateTab }) {
     }
   };
 
+  const handlePublishShorts = async () => {
+    setPublishingShorts(true);
+    setChannelFeedback('');
+    setError('');
+    try {
+      const res = await api.publishYouTubeShorts();
+      if (res.uploaded > 0) {
+        setChannelFeedback(`YouTube Shorts: ${res.uploaded} vídeo(s) publicado(s) agora!`);
+      } else if (res.reason === 'daily_limit_reached') {
+        setChannelFeedback('YouTube Shorts: limite diário já atingido hoje.');
+      } else if (res.reason === 'not_configured') {
+        setChannelFeedback('YouTube Shorts ainda não conectado.');
+      } else {
+        setChannelFeedback('Nenhum novo Short pendente para publicar hoje.');
+      }
+      await loadDashboard();
+    } catch (err) {
+      setError(err.message || 'Falha ao publicar YouTube Shorts');
+    } finally {
+      setPublishingShorts(false);
+    }
+  };
+
+  const handleExportAssets = async () => {
+    setExportingAssets(true);
+    setChannelFeedback('');
+    setError('');
+    try {
+      const res = await api.exportSocialAssets();
+      setChannelFeedback(`Criativos gerados: ${res.pins_generated || 0} Pins e ${res.videos_generated || 0} Vídeos MP4.`);
+      await loadDashboard();
+    } catch (err) {
+      setError(err.message || 'Falha ao gerar Pins e Vídeos');
+    } finally {
+      setExportingAssets(false);
+    }
+  };
+
   useEffect(() => {
     loadDashboard();
     const timer = setInterval(loadDashboard, 8000);
@@ -82,6 +123,11 @@ export default function DashboardPage({ onNavigateTab }) {
   const siteAnalysis = data?.site_analysis || {};
   const monthlyHistory = data?.monthly_history || [];
   const postsByGroup = data?.posts_by_group || [];
+  const growthChannels = data?.growth_channels || {};
+  const ytShorts = growthChannels.youtube_shorts || {};
+  const pinterest = growthChannels.pinterest || {};
+  const vipVerticals = growthChannels.vip_micro_verticals || {};
+  const phase3 = growthChannels.phase3 || {};
   const vipMemberEvents = data?.vip_member_events || [];
   const maxGroupPosts = Math.max(1, ...postsByGroup.map((item) => item.total_success || 0));
   const hasTiktokHistory = monthlyHistory.some((row) => (row.sent_tiktok || 0) > 0);
@@ -916,6 +962,168 @@ export default function DashboardPage({ onNavigateTab }) {
             </table>
           </div>
         )}
+      </div>
+
+      {/* Central de Canais & Escala (Fases 2 e 3) */}
+      <div className="ripply-card" style={{ marginBottom: '1rem' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.85rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+          <div>
+            <h2 style={{ margin: 0, fontSize: '0.96rem', fontWeight: 800, color: '#0f172a' }}>
+              Central de Canais & Escala (Fases 2 e 3)
+            </h2>
+            <div style={{ fontSize: '0.75rem', color: '#64748b', marginTop: '0.15rem' }}>
+              Controle em tempo real do YouTube Shorts, Pinterest API v5, Micro-verticais VIP, Meta Pixel (/vip) e Low Ticket (D+1)
+            </div>
+          </div>
+          <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+            <button
+              type="button"
+              className="btn-secondary"
+              style={{ fontSize: '0.76rem', padding: '0.4rem 0.75rem' }}
+              disabled={exportingAssets}
+              onClick={handleExportAssets}
+            >
+              {exportingAssets ? 'Gerando...' : 'Gerar Pins & Vídeos'}
+            </button>
+            <button
+              type="button"
+              className="btn-primary"
+              style={{ fontSize: '0.76rem', padding: '0.4rem 0.85rem' }}
+              disabled={publishingShorts || !ytShorts.connected}
+              onClick={handlePublishShorts}
+              title={ytShorts.connected ? 'Subir próximos Shorts gerados hoje para o YouTube' : 'Conecte o YouTube primeiro'}
+            >
+              {publishingShorts ? 'Publicando...' : 'Publicar Shorts agora'}
+            </button>
+          </div>
+        </div>
+
+        {channelFeedback && (
+          <div style={{ padding: '0.55rem 0.85rem', marginBottom: '0.85rem', background: '#ecfdf5', color: '#065f46', border: '1px solid #a7f3d0', borderRadius: '8px', fontSize: '0.79rem', fontWeight: 600 }}>
+            {channelFeedback}
+          </div>
+        )}
+
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 230px), 1fr))', gap: '0.85rem' }}>
+          {/* Card 1: YouTube Shorts */}
+          <div style={{ border: '1px solid #e2e8f0', borderRadius: '12px', padding: '0.9rem', background: '#ffffff' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.45rem' }}>
+              <strong style={{ fontSize: '0.85rem', color: '#0f172a' }}>YouTube Shorts (API v3)</strong>
+              <span style={{
+                fontSize: '0.68rem', fontWeight: 700, padding: '0.15rem 0.5rem', borderRadius: '999px',
+                background: ytShorts.connected ? '#ecfdf5' : '#fef2f2',
+                color: ytShorts.connected ? '#047857' : '#b91c1c',
+              }}>
+                {ytShorts.connected ? 'Conectado' : 'Desconectado'}
+              </span>
+            </div>
+            <div style={{ fontSize: '0.78rem', color: '#475569', lineHeight: 1.5 }}>
+              <div>Vídeos gerados hoje: <strong>{ytShorts.videos_today ?? 0}</strong></div>
+              <div>Enviados hoje: <strong>{ytShorts.uploaded_today ?? 0} / {ytShorts.daily_limit ?? 3}</strong></div>
+            </div>
+            {(ytShorts.recent_uploads || []).length > 0 && (
+              <div style={{ marginTop: '0.55rem', display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
+                {ytShorts.recent_uploads.map((up) => (
+                  <a
+                    key={up.youtube_video_id}
+                    href={up.youtube_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ fontSize: '0.73rem', color: '#dc2626', fontWeight: 600, textDecoration: 'none' }}
+                  >
+                    ▶ [{up.store}] -{up.discount_pct}% · {up.youtube_video_id}
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {/* Card 2: Pinterest API v5 */}
+          <div style={{ border: '1px solid #e2e8f0', borderRadius: '12px', padding: '0.9rem', background: '#ffffff' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.45rem' }}>
+              <strong style={{ fontSize: '0.85rem', color: '#0f172a' }}>Pinterest (API v5)</strong>
+              <span style={{
+                fontSize: '0.68rem', fontWeight: 700, padding: '0.15rem 0.5rem', borderRadius: '999px',
+                background: pinterest.connected ? '#ecfdf5' : '#fffbeb',
+                color: pinterest.connected ? '#047857' : '#b45309',
+              }}>
+                {pinterest.connected ? 'API Ativa' : 'Aguardando Trial'}
+              </span>
+            </div>
+            <div style={{ fontSize: '0.78rem', color: '#475569', lineHeight: 1.5 }}>
+              <div>Pins 1000×1500 gerados hoje: <strong>{pinterest.pins_today ?? 0}</strong></div>
+              <div>Pasta (Board): <strong>{pinterest.board_id || 'A configurar após aprovação'}</strong></div>
+            </div>
+          </div>
+
+          {/* Card 3: Micro-verticais VIP */}
+          <div style={{ border: '1px solid #e2e8f0', borderRadius: '12px', padding: '0.9rem', background: '#ffffff' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.45rem' }}>
+              <strong style={{ fontSize: '0.85rem', color: '#0f172a' }}>Micro-verticais VIP</strong>
+              <span style={{
+                fontSize: '0.68rem', fontWeight: 700, padding: '0.15rem 0.5rem', borderRadius: '999px',
+                background: '#eff6ff', color: '#1d4ed8',
+              }}>
+                {vipVerticals.total_vip_groups ?? 0} VIP · {vipVerticals.segmented_groups ?? 0} nicho(s)
+              </span>
+            </div>
+            <div style={{ fontSize: '0.76rem', color: '#475569', display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
+              {(vipVerticals.groups || []).length > 0 ? (
+                vipVerticals.groups.map((vg) => (
+                  <div key={vg.name} style={{ display: 'flex', justifyContent: 'space-between', gap: '0.4rem' }}>
+                    <span style={{ fontWeight: 600, color: '#0f172a', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                      {vg.is_vip ? '★ ' : ''}{vg.name}
+                    </span>
+                    <span style={{ color: '#64748b', flexShrink: 0 }}>
+                      {vg.category_filter || 'todas'}
+                    </span>
+                  </div>
+                ))
+              ) : (
+                <span>Nenhum grupo VIP configurado</span>
+              )}
+            </div>
+            <button
+              type="button"
+              className="btn-text-action"
+              style={{ marginTop: '0.5rem', padding: 0, fontSize: '0.75rem' }}
+              onClick={() => onNavigateTab && onNavigateTab('automation')}
+            >
+              Gerenciar grupos e categorias →
+            </button>
+          </div>
+
+          {/* Card 4: Fase 3 (Meta Pixel & Low Ticket) */}
+          <div style={{ border: '1px solid #e2e8f0', borderRadius: '12px', padding: '0.9rem', background: '#ffffff' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.45rem' }}>
+              <strong style={{ fontSize: '0.85rem', color: '#0f172a' }}>Fase 3 · Pixel & Low Ticket</strong>
+              <span style={{
+                fontSize: '0.68rem', fontWeight: 700, padding: '0.15rem 0.5rem', borderRadius: '999px',
+                background: phase3.meta_pixel_active ? '#ecfdf5' : '#f1f5f9',
+                color: phase3.meta_pixel_active ? '#047857' : '#475569',
+              }}>
+                {phase3.meta_pixel_active ? 'Pixel Ativo' : 'Pixel Pendente'}
+              </span>
+            </div>
+            <div style={{ fontSize: '0.77rem', color: '#475569', lineHeight: 1.55 }}>
+              <div>Meta Pixel: <strong>{phase3.meta_pixel_id || 'Aguardando ID'}</strong></div>
+              <div>
+                Low Ticket (D+1):{' '}
+                <strong>{phase3.low_ticket_enabled && phase3.low_ticket_title ? `${phase3.low_ticket_title} (${phase3.low_ticket_price || 'ativo'})` : 'Desativado'}</strong>
+              </div>
+            </div>
+            {phase3.vip_preview_url && (
+              <a
+                href={phase3.vip_preview_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ display: 'inline-block', marginTop: '0.5rem', fontSize: '0.75rem', color: '#0284c7', fontWeight: 600, textDecoration: 'none' }}
+              >
+                Abrir landing /vip (preview) →
+              </a>
+            )}
+          </div>
+        </div>
       </div>
 
       {/* Grupos Autorizados (Expansível) */}

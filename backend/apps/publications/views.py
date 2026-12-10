@@ -465,6 +465,90 @@ class PublicationViewSet(viewsets.ModelViewSet):
         recent_deliveries = month_deliveries.select_related('publication__product').order_by('-sent_at')[:20]
         recent_offers = month_offers.select_related('product').order_by('-received_at')[:15]
 
+        # Central de Canais & Escala (Fases 2 e 3)
+        import json as _json
+        from pathlib import Path as _Path
+        from .pinterest_publisher import has_pinterest_api_credentials
+        from .youtube_publisher import has_youtube_credentials, is_youtube_shorts_enabled
+
+        today_key = timezone.localdate().isoformat()
+        videos_manifest_path = _Path(settings.BASE_DIR) / 'media' / 'videos' / today_key / 'videos_manifest.json'
+        pins_manifest_path = _Path(settings.BASE_DIR) / 'media' / 'pins' / today_key / 'pins_manifest.json'
+
+        videos_items = []
+        if videos_manifest_path.exists():
+            try:
+                videos_items = _json.loads(videos_manifest_path.read_text(encoding='utf-8')) or []
+            except Exception:
+                videos_items = []
+
+        pins_items = []
+        if pins_manifest_path.exists():
+            try:
+                pins_items = _json.loads(pins_manifest_path.read_text(encoding='utf-8')) or []
+            except Exception:
+                pins_items = []
+
+        yt_recent_uploads = [
+            {
+                'offer_id': item.get('offer_id', ''),
+                'store': item.get('store', ''),
+                'discount_pct': item.get('discount_pct', 0),
+                'youtube_video_id': item.get('youtube_video_id', ''),
+                'youtube_url': item.get('youtube_url', ''),
+                'youtube_uploaded_at': item.get('youtube_uploaded_at', ''),
+            }
+            for item in videos_items
+            if item.get('youtube_video_id')
+        ]
+
+        vip_vertical_groups = [
+            {
+                'name': g.get('name', ''),
+                'category_filter': g.get('category_filter', ''),
+                'is_vip': bool(g.get('is_vip')),
+                'send_authorized': bool(g.get('send_authorized')),
+            }
+            for g in groups
+            if g.get('is_vip') or g.get('category_filter')
+        ]
+
+        vitrine_base = (getattr(settings, 'AFFILIATE_BOT_VITRINE_BASE_URL', '') or '').strip().rstrip('/')
+        meta_pixel_id = (getattr(settings, 'AFFILIATE_BOT_META_PIXEL_ID', '') or '').strip()
+        if not meta_pixel_id.isdigit():
+            meta_pixel_id = ''
+
+        growth_channels = {
+            'youtube_shorts': {
+                'connected': has_youtube_credentials(),
+                'enabled': is_youtube_shorts_enabled(),
+                'daily_limit': int(getattr(settings, 'YOUTUBE_SHORTS_DAILY_LIMIT', 3)),
+                'videos_today': len(videos_items),
+                'uploaded_today': len(yt_recent_uploads),
+                'recent_uploads': yt_recent_uploads,
+            },
+            'pinterest': {
+                'connected': has_pinterest_api_credentials(),
+                'pins_today': len(pins_items),
+                'board_id': (getattr(settings, 'PINTEREST_BOARD_ID', '') or '').strip(),
+            },
+            'vip_micro_verticals': {
+                'total_vip_groups': sum(1 for g in groups if g.get('is_vip')),
+                'segmented_groups': sum(1 for g in groups if g.get('category_filter')),
+                'groups': vip_vertical_groups,
+            },
+            'phase3': {
+                'meta_pixel_id': meta_pixel_id,
+                'meta_pixel_active': bool(meta_pixel_id),
+                'vip_landing_url': f'{vitrine_base}/vip' if vitrine_base else '',
+                'vip_preview_url': f'{vitrine_base}/vip?preview=1' if vitrine_base else '',
+                'low_ticket_enabled': bool(getattr(settings, 'AFFILIATE_BOT_LOW_TICKET_ENABLED', False)),
+                'low_ticket_title': (getattr(settings, 'AFFILIATE_BOT_LOW_TICKET_TITLE', '') or '').strip(),
+                'low_ticket_price': (getattr(settings, 'AFFILIATE_BOT_LOW_TICKET_PRICE', '') or '').strip(),
+                'low_ticket_url': (getattr(settings, 'AFFILIATE_BOT_LOW_TICKET_URL', '') or '').strip(),
+            },
+        }
+
         return Response({
             'current_month': {
                 'year': month_bounds['year'],
@@ -526,6 +610,7 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 'destinations': dest_groups,
             },
             'posts_by_group': posts_by_group,
+            'growth_channels': growth_channels,
             'recent_deliveries': PublicationDeliverySerializer(recent_deliveries, many=True).data,
             'recent_offers': IncomingAffiliateOfferSerializer(recent_offers, many=True).data,
         })
@@ -543,6 +628,54 @@ class PublicationViewSet(viewsets.ModelViewSet):
         try:
             results = sync_official_click_stats()
             return Response({'ok': True, 'results': results})
+        except Exception as exc:
+            return Response(
+                {'ok': False, 'error': str(exc)},
+                status=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            )
+
+    @action(detail=False, methods=['post'], url_path='publish-youtube-shorts')
+    def publish_youtube_shorts_action(self, request):
+        from pathlib import Path
+        from .video_generator import export_daily_short_videos
+        from .youtube_publisher import publish_daily_shorts
+
+        try:
+            today_key = timezone.localdate().isoformat()
+            manifest_path = Path(settings.BASE_DIR) / 'media' / 'videos' / today_key / 'videos_manifest.json'
+            if not manifest_path.exists():
+                export_daily_short_videos(limit=3)
+            limit = request.data.get('limit') if isinstance(request.data, dict) else None
+            privacy = request.data.get('privacy') if isinstance(request.data, dict) else None
+            result = publish_daily_shorts(
+                date_key=today_key,
+                limit=int(limit) if limit else None,
+                privacy_status=privacy,
+            )
+            return Response({'ok': True, **result})
+        except Exception as exc:
+            return Response(
+                {'ok': False, 'error': str(exc)},
+                status=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            )
+
+    @action(detail=False, methods=['post'], url_path='export-social-assets')
+    def export_social_assets_action(self, request):
+        from .pinterest_publisher import export_daily_social_pins, has_pinterest_api_credentials
+        from .video_generator import export_daily_short_videos
+
+        try:
+            pins_res = export_daily_social_pins(
+                limit=6,
+                include_stories=True,
+                publish_api=has_pinterest_api_credentials(),
+            )
+            videos_res = export_daily_short_videos(limit=3)
+            return Response({
+                'ok': True,
+                'pins_generated': pins_res.get('generated', 0),
+                'videos_generated': videos_res.get('generated', 0),
+            })
         except Exception as exc:
             return Response(
                 {'ok': False, 'error': str(exc)},
