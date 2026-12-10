@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:48:49.498190+00:00",
+  "generated_at": "2026-12-10T00:26:24.640636+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "",
   "low_ticket_offer": null,
-  "total": 81,
+  "total": 84,
   "site_analysis": {
-    "total_offers_analyzed": 1241,
-    "offers_with_discount": 1164,
+    "total_offers_analyzed": 1247,
+    "offers_with_discount": 1170,
     "avg_discount_pct": 41.4,
     "max_discount_pct": 86,
-    "avg_savings_brl": 173.49
+    "avg_savings_brl": 173.38
   },
   "featured_deals": [
     {
@@ -79,6 +79,96 @@
     }
   ],
   "offers": [
+    {
+      "id": "7002",
+      "item_id": "MLB78755883",
+      "title": "Tapete Splash Sprinkler Pad 250cm Infantil, Piscina de Água para Criança, Brinquedo de Verão para Exterior Cokunst Arco‑íris",
+      "price": 75.98,
+      "original_price": 129.99,
+      "discount_pct": 42,
+      "coupon": "HORADABRINCADEIRA",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_936038-MLA115559608558_082026-O.webp",
+      "affiliate_url": "https://meli.la/1TjhQPU",
+      "published_at": "2026-12-10T00:16:33.773628+00:00"
+    },
+    {
+      "id": "6998",
+      "item_id": "MLB21283759",
+      "title": "Cadeira de Descanso Musical Urso Polar Até 18kgs cor cinza e branco Maxi Baby",
+      "price": 168.22,
+      "original_price": 399.0,
+      "discount_pct": 58,
+      "coupon": "HORADABRINCADEIRA",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_963416-MLA96135271509_102025-O.webp",
+      "affiliate_url": "https://meli.la/2fxNRzN",
+      "published_at": "2026-12-10T00:13:44.649258+00:00"
+    },
+    {
+      "id": "6991",
+      "item_id": "SHP1343318906_47921292258",
+      "title": "The Legend of Zelda: Ocarina of Time – Nintendo Switch 2 (Foil/Especial)",
+      "price": 397.9,
+      "original_price": 641.77,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lf-mub94t0i18n5c2",
+      "affiliate_url": "https://s.shopee.com.br/8fUZrBNOhW",
+      "published_at": "2026-12-10T00:10:30.106872+00:00"
+    },
+    {
+      "id": "6992",
+      "item_id": "MLB15345937",
+      "title": "Fone De Ouvido Headset Gamer Havit H2002d P3 Para PS3/PS4/PS5/XBOX/PC Cor Preto",
+      "price": 225.99,
+      "original_price": 329.0,
+      "discount_pct": 31,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_759854-MLA99487952684_112025-O.webp",
+      "affiliate_url": "https://meli.la/2UpxPkD",
+      "published_at": "2026-12-10T00:03:32.451337+00:00"
+    },
+    {
+      "id": "6988",
+      "item_id": "SHP325008325_25745811858",
+      "title": "Jogo de Panelas Legacy Antiaderente Revestimento Cerâmico 5 Peças Tampa de Vidro",
+      "price": 319.6,
+      "original_price": 523.93,
+      "discount_pct": 39,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2p13dpzuvbd9",
+      "affiliate_url": "https://s.shopee.com.br/gSIJzmqyv",
+      "published_at": "2026-12-09T23:59:03.683654+00:00"
+    },
+    {
+      "id": "6984",
+      "item_id": "MLB74537690",
+      "title": "Water Cooler Kalkan Aura Lite 360mm Argb Preto",
+      "price": 242.57,
+      "original_price": 327.8,
+      "discount_pct": 26,
+      "coupon": "AQUITEMPROMO",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_850643-MLA112555421466_062026-O.webp",
+      "affiliate_url": "https://meli.la/24dCP8a",
+      "published_at": "2026-12-09T23:50:15.818390+00:00"
+    },
     {
       "id": "6973",
       "item_id": "MLB53250495",
@@ -618,21 +708,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lv-mtsgptlqfnr784",
       "affiliate_url": "https://s.shopee.com.br/3B9bgtb1l3",
       "published_at": "2026-12-08T23:47:05.816674+00:00"
-    },
-    {
-      "id": "6718",
-      "item_id": "MLB74537690",
-      "title": "Water Cooler Kalkan Aura Lite 360mm Argb Preto",
-      "price": 230.44,
-      "original_price": 327.8,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_850643-MLA112555421466_062026-O.webp",
-      "affiliate_url": "https://meli.la/24dCP8a",
-      "published_at": "2026-12-08T23:44:47.998440+00:00"
     },
     {
       "id": "6709",
@@ -1263,36 +1338,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258q-msq17qo31yip67",
       "affiliate_url": "https://s.shopee.com.br/7KzAFwU14M",
       "published_at": "2026-12-08T18:35:47.355070+00:00"
-    },
-    {
-      "id": "6286",
-      "item_id": "SHP1545872929_22394896507",
-      "title": "Fabricante De Iogurte Compacto , Máquina De Fazer Grego , Faça Você Mesmo , Caseiro Para Casa , Orgânico , Queijo , Plug",
-      "price": 59.87,
-      "original_price": 99.78,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825zn-mlkoyv8t4hsfc5",
-      "affiliate_url": "https://s.shopee.com.br/9fN3qG8dXd",
-      "published_at": "2026-12-07T23:51:24.281770+00:00"
-    },
-    {
-      "id": "6290",
-      "item_id": "SHP1841803535_58218193493",
-      "title": "bikini feminino assa delta forrado possui bojo calcinha hot peint forrada moda praia e piscina",
-      "price": 36.3,
-      "original_price": 66.0,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lr-mtisiv9h5se890",
-      "affiliate_url": "https://s.shopee.com.br/AAJKR25UKE",
-      "published_at": "2026-12-07T23:49:16.545679+00:00"
     }
   ]
 }
