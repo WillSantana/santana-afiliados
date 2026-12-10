@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:51:16.684936+00:00",
+  "generated_at": "2026-12-10T16:33:46.637246+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 116,
+  "total": 119,
   "site_analysis": {
-    "total_offers_analyzed": 1279,
-    "offers_with_discount": 1199,
+    "total_offers_analyzed": 1283,
+    "offers_with_discount": 1203,
     "avg_discount_pct": 41.6,
     "max_discount_pct": 86,
-    "avg_savings_brl": 173.04
+    "avg_savings_brl": 172.88
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "7270",
+      "item_id": "MLB46134020",
+      "title": "Suikoden I & Ii Hd Remaster Day One Edition Ps5 Midia Fisica",
+      "price": 199.97,
+      "original_price": 437.37,
+      "discount_pct": 54,
+      "coupon": "OFFHOJE",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_822552-MLA100012604967_122025-O.webp",
+      "affiliate_url": "https://meli.la/1XYeM7b",
+      "published_at": "2026-12-10T16:22:00.595446+00:00"
+    },
+    {
+      "id": "7365",
+      "item_id": "SHP448670448_58211424394",
+      "title": "Kit 3 Bolsas Necessaires Washbag Transparente À Prova d’água",
+      "price": 23.98,
+      "original_price": 49.96,
+      "discount_pct": 52,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-mruiirfj7dol14",
+      "affiliate_url": "https://s.shopee.com.br/8VBAiFNs9G",
+      "published_at": "2026-12-10T16:07:40.160735+00:00"
+    },
+    {
+      "id": "7362",
+      "item_id": "SHP1460040589_19699603282",
+      "title": "Conjunto de facas de aço inoxidável 5 peças Tesouras profissionais para cozinhas profissionais",
+      "price": 59.89,
+      "original_price": 149.72,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ls-mlep4qrlgp3955",
+      "affiliate_url": "https://s.shopee.com.br/1159mFiTZw",
+      "published_at": "2026-12-10T15:55:29.014773+00:00"
+    },
+    {
+      "id": "7341",
+      "item_id": "MLB50456732",
+      "title": "Kit 21 Organizador Multiuso Modular Gavetas Acrilico Rebirth",
+      "price": 64.01,
+      "original_price": 209.9,
+      "discount_pct": 70,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_994423-MLA84887845660_052025-O.webp",
+      "affiliate_url": "https://meli.la/2szuhtN",
+      "published_at": "2026-12-10T15:52:23.840241+00:00"
+    },
     {
       "id": "7351",
       "item_id": "SHP1526679420_23598459975",
@@ -1803,21 +1863,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_866262-MLA99776946004_122025-O.webp",
       "affiliate_url": "https://meli.la/1Et2pxE",
       "published_at": "2026-12-08T19:03:00.999832+00:00"
-    },
-    {
-      "id": "6282",
-      "item_id": "SHP1096311735_55605640393",
-      "title": "Kit 5 Camisa Gola Polo Masculina Tecido Premium 100% Algodão Conforto Estilo",
-      "price": 159.9,
-      "original_price": 301.7,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258q-msq17qo31yip67",
-      "affiliate_url": "https://s.shopee.com.br/7KzAFwU14M",
-      "published_at": "2026-12-08T18:35:47.355070+00:00"
     }
   ]
 }
