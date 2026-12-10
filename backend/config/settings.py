@@ -203,6 +203,13 @@ AFFILIATE_BOT_LOW_TICKET_PRICE = os.getenv('AFFILIATE_BOT_LOW_TICKET_PRICE', '')
 AFFILIATE_BOT_LOW_TICKET_URL = os.getenv('AFFILIATE_BOT_LOW_TICKET_URL', '').strip()
 AFFILIATE_BOT_LOW_TICKET_CTA = os.getenv('AFFILIATE_BOT_LOW_TICKET_CTA', 'Quero acessar agora →').strip()
 
+# YouTube Shorts automático (YouTube Data API v3 - OAuth 2.0)
+YOUTUBE_SHORTS_ENABLED = os.getenv('YOUTUBE_SHORTS_ENABLED', 'True').lower() in ('true', '1', 'yes', 'on')
+YOUTUBE_SHORTS_DAILY_LIMIT = int(os.getenv('YOUTUBE_SHORTS_DAILY_LIMIT', '3'))
+YOUTUBE_SHORTS_PRIVACY = os.getenv('YOUTUBE_SHORTS_PRIVACY', 'public').strip() or 'public'
+YOUTUBE_CLIENT_SECRET_PATH = os.getenv('YOUTUBE_CLIENT_SECRET_PATH', '').strip()
+YOUTUBE_TOKEN_PATH = os.getenv('YOUTUBE_TOKEN_PATH', '').strip()
+
 # Integração Telegram (Telethon - API oficial MTProto)
 TELEGRAM_ENABLED = os.getenv('TELEGRAM_ENABLED', 'True').lower() in ('true', '1', 'yes', 'on')
 TELEGRAM_API_ID = os.getenv('TELEGRAM_API_ID', '').strip()

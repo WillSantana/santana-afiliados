@@ -372,6 +372,19 @@ class Command(BaseCommand):
                                             f'Vídeos curtos diários (TikTok/Reels/Shorts): {vid_res["generated"]} MP4(s) em {vid_res["output_dir"]}.'
                                         )
                                     )
+                            if videos_flag.exists():
+                                from apps.publications.youtube_publisher import (
+                                    is_youtube_shorts_enabled,
+                                    publish_daily_shorts,
+                                )
+                                if is_youtube_shorts_enabled():
+                                    yt_res = publish_daily_shorts(date_key=today_key)
+                                    if yt_res.get('uploaded'):
+                                        self.stdout.write(
+                                            self.style.SUCCESS(
+                                                f'YouTube Shorts: {yt_res["uploaded"]} vídeo(s) publicado(s) automaticamente.'
+                                            )
+                                        )
                         except Exception as m_exc:
                             self.stdout.write(
                                 self.style.WARNING(f'Aviso na exportação diária de Pins/Vídeos: {m_exc}')

@@ -68,3 +68,7 @@ pgsql/
 *.session
 *.session-journal
 .telegram_sessions/
+
+# Credenciais locais OAuth YouTube
+client_secret.json
+.youtube_token.json
