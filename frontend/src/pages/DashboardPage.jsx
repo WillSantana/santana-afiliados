@@ -41,6 +41,16 @@ export default function DashboardPage({ onNavigateTab }) {
   const [publishingShorts, setPublishingShorts] = useState(false);
   const [exportingAssets, setExportingAssets] = useState(false);
   const [channelFeedback, setChannelFeedback] = useState('');
+  const [revenueMonthKey, setRevenueMonthKey] = useState('');
+  const [revenueForm, setRevenueForm] = useState({
+    revenue_shopee: '',
+    revenue_mercadolivre: '',
+    revenue_amazon: '',
+    revenue_tiktok: '',
+    revenue_other: '',
+  });
+  const [savingRevenue, setSavingRevenue] = useState(false);
+  const [revenueFeedback, setRevenueFeedback] = useState('');
   const [activeSection, setActiveSection] = useState(
     () => sessionStorage.getItem('dash_active_section') || 'overview'
   );
@@ -130,6 +140,65 @@ export default function DashboardPage({ onNavigateTab }) {
   const standoutOffers = data?.standout_offers || [];
   const siteAnalysis = data?.site_analysis || {};
   const monthlyHistory = data?.monthly_history || [];
+  const currentMonthRevenue = monthlyHistory.find((r) => r.is_current)?.revenue_total ?? 0;
+  const totalRevenueAllMonths = monthlyHistory.reduce((acc, r) => acc + (Number(r.revenue_total) || 0), 0);
+  const revenueChartRows = [...monthlyHistory].slice(0, 6).reverse();
+  const maxRevenueBar = Math.max(1, ...revenueChartRows.map((r) => Number(r.revenue_total) || 0));
+
+  useEffect(() => {
+    if (!monthlyHistory.length) return;
+    const targetRow = monthlyHistory.find((r) => `${r.year}-${r.month}` === revenueMonthKey)
+      || monthlyHistory.find((r) => r.is_current)
+      || monthlyHistory[0];
+    if (!targetRow) return;
+    const key = `${targetRow.year}-${targetRow.month}`;
+    if (key !== revenueMonthKey) {
+      setRevenueMonthKey(key);
+      setRevenueForm({
+        revenue_shopee: targetRow.revenue_shopee ? String(targetRow.revenue_shopee) : '',
+        revenue_mercadolivre: targetRow.revenue_mercadolivre ? String(targetRow.revenue_mercadolivre) : '',
+        revenue_amazon: targetRow.revenue_amazon ? String(targetRow.revenue_amazon) : '',
+        revenue_tiktok: targetRow.revenue_tiktok ? String(targetRow.revenue_tiktok) : '',
+        revenue_other: targetRow.revenue_other ? String(targetRow.revenue_other) : '',
+      });
+    }
+  }, [monthlyHistory, revenueMonthKey]);
+
+  const handleSelectRevenueMonth = (key) => {
+    setRevenueMonthKey(key);
+    setRevenueFeedback('');
+    const row = monthlyHistory.find((r) => `${r.year}-${r.month}` === key);
+    if (row) {
+      setRevenueForm({
+        revenue_shopee: row.revenue_shopee ? String(row.revenue_shopee) : '',
+        revenue_mercadolivre: row.revenue_mercadolivre ? String(row.revenue_mercadolivre) : '',
+        revenue_amazon: row.revenue_amazon ? String(row.revenue_amazon) : '',
+        revenue_tiktok: row.revenue_tiktok ? String(row.revenue_tiktok) : '',
+        revenue_other: row.revenue_other ? String(row.revenue_other) : '',
+      });
+    }
+  };
+
+  const handleSaveRevenue = async (e) => {
+    e.preventDefault();
+    const [yr, mo] = (revenueMonthKey || '').split('-').map(Number);
+    setSavingRevenue(true);
+    setRevenueFeedback('');
+    setError('');
+    try {
+      const res = await api.saveMonthlyRevenue({
+        year: yr || currentMonth.year,
+        month: mo || currentMonth.month,
+        ...revenueForm,
+      });
+      setRevenueFeedback(`Comissões de ${res.month_label} salvas: ${formatBRL(res.revenue_total)}`);
+      await loadDashboard();
+    } catch (err) {
+      setError(err.message || 'Falha ao salvar comissões do mês');
+    } finally {
+      setSavingRevenue(false);
+    }
+  };
   const postsByGroup = data?.posts_by_group || [];
   const growthChannels = data?.growth_channels || {};
   const ytShorts = growthChannels.youtube_shorts || {};
@@ -283,10 +352,11 @@ export default function DashboardPage({ onNavigateTab }) {
           style={{ '--kpi-accent': '#7c3aed' }}
           onClick={() => handleSelectSection('history')}
         >
-          <div className="dash-kpi-label">Cliques & Pedidos</div>
+          <div className="dash-kpi-label">Cliques & Comissões</div>
           <div className="dash-kpi-value">{clicksSummary.total_clicks ?? 0}</div>
           <div className="dash-kpi-sub">
-            <strong>{clicksSummary.total_orders ?? 0}</strong> pedidos · {(clicksSummary.clicks_per_delivery ?? 0).toFixed(2)} cliq/disparo
+            <strong>{clicksSummary.total_orders ?? 0}</strong> pedidos ·{' '}
+            <strong style={{ color: '#047857' }}>{formatBRL(currentMonthRevenue)}</strong> mês
           </div>
         </div>
 
@@ -877,9 +947,135 @@ export default function DashboardPage({ onNavigateTab }) {
         </div>
       )}
 
-      {/* ================= ABA 4 (cont.): HISTÓRICO MENSAL ================= */}
+      {/* ================= ABA 4 (cont.): COMISSÕES & HISTÓRICO MENSAL ================= */}
       {activeSection === 'history' && (
         <div className="dash-section-panel" style={{ marginTop: '1rem' }}>
+      {/* Controle de Comissões Mensais (R$) + Gráfico */}
+      <div className="ripply-card">
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.9rem', flexWrap: 'wrap', gap: '0.6rem' }}>
+          <div>
+            <h2 style={{ margin: 0, fontSize: '0.96rem', fontWeight: 800, color: '#0f172a' }}>
+              Comissões & Evolução Mensal (R$)
+            </h2>
+            <span style={{ fontSize: '0.75rem', color: '#64748b' }}>
+              Registre aqui os valores vistos na Shopee, Mercado Livre, Amazon e TikTok para acompanhar seu faturamento mês a mês
+            </span>
+          </div>
+          <div style={{ textAlign: 'right' }}>
+            <div style={{ fontSize: '0.69rem', fontWeight: 700, color: '#64748b', textTransform: 'uppercase' }}>
+              Total Acumulado
+            </div>
+            <div style={{ fontSize: '1.15rem', fontWeight: 800, color: '#047857', fontVariantNumeric: 'tabular-nums' }}>
+              {formatBRL(totalRevenueAllMonths)}
+            </div>
+          </div>
+        </div>
+
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '1.15rem', alignItems: 'start' }}>
+          {/* Formulário rápido por mês */}
+          <form onSubmit={handleSaveRevenue} style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '0.95rem' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem', gap: '0.5rem', flexWrap: 'wrap' }}>
+              <label style={{ fontSize: '0.76rem', fontWeight: 700, color: '#334155' }}>
+                Mês de referência:
+              </label>
+              <select
+                className="modern-input"
+                value={revenueMonthKey}
+                onChange={(e) => handleSelectRevenueMonth(e.target.value)}
+                style={{ width: 'auto', minWidth: '150px', padding: '0.32rem 0.6rem', fontSize: '0.8rem' }}
+              >
+                {monthlyHistory.map((row) => (
+                  <option key={`${row.year}-${row.month}`} value={`${row.year}-${row.month}`}>
+                    {row.month_label}{row.is_current ? ' (Vigente)' : ''}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(120px, 1fr))', gap: '0.55rem', marginBottom: '0.75rem' }}>
+              {[
+                { key: 'revenue_shopee', label: 'Shopee (R$)' },
+                { key: 'revenue_mercadolivre', label: 'Mercado Livre (R$)' },
+                { key: 'revenue_amazon', label: 'Amazon (R$)' },
+                { key: 'revenue_tiktok', label: 'TikTok (R$)' },
+                { key: 'revenue_other', label: 'Outros / Low Ticket' },
+              ].map((field) => (
+                <label key={field.key} style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem', fontSize: '0.72rem', fontWeight: 600, color: '#475569' }}>
+                  {field.label}
+                  <input
+                    type="text"
+                    inputMode="decimal"
+                    placeholder="0,00"
+                    className="modern-input"
+                    value={revenueForm[field.key]}
+                    onChange={(e) => setRevenueForm((prev) => ({ ...prev, [field.key]: e.target.value }))}
+                    style={{ padding: '0.38rem 0.55rem', fontSize: '0.82rem' }}
+                  />
+                </label>
+              ))}
+            </div>
+
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+              <button
+                type="submit"
+                className="ripply-btn-dark"
+                disabled={savingRevenue}
+                style={{ fontSize: '0.78rem', padding: '0.45rem 0.9rem' }}
+              >
+                {savingRevenue ? 'Salvando...' : 'Salvar comissões do mês'}
+              </button>
+              {revenueFeedback && (
+                <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#047857' }}>
+                  {revenueFeedback}
+                </span>
+              )}
+            </div>
+          </form>
+
+          {/* Gráfico visual de colunas mês a mês */}
+          <div style={{ background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '0.95rem' }}>
+            <div style={{ fontSize: '0.76rem', fontWeight: 700, color: '#334155', marginBottom: '0.75rem' }}>
+              Evolução do Faturamento (últimos meses)
+            </div>
+            {!revenueChartRows.length ? (
+              <p style={{ fontSize: '0.8rem', color: '#64748b', margin: 0 }}>Sem dados mensais ainda.</p>
+            ) : (
+              <div style={{ display: 'flex', alignItems: 'flex-end', gap: '0.65rem', height: '150px', paddingTop: '0.75rem' }}>
+                {revenueChartRows.map((row) => {
+                  const val = Number(row.revenue_total) || 0;
+                  const heightPct = val > 0 ? Math.max(12, Math.round((val / maxRevenueBar) * 100)) : 4;
+                  return (
+                    <div
+                      key={`bar-${row.year}-${row.month}`}
+                      style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.3rem', height: '100%', justifyContent: 'flex-end' }}
+                    >
+                      <span style={{ fontSize: '0.7rem', fontWeight: 700, color: val > 0 ? '#047857' : '#94a3b8', fontVariantNumeric: 'tabular-nums' }}>
+                        {val > 0 ? formatBRL(val) : 'R$ 0'}
+                      </span>
+                      <div
+                        style={{
+                          width: '100%',
+                          maxWidth: '48px',
+                          height: `${heightPct}%`,
+                          borderRadius: '8px 8px 3px 3px',
+                          background: row.is_current
+                            ? 'linear-gradient(180deg, #10b981 0%, #047857 100%)'
+                            : 'linear-gradient(180deg, #93c5fd 0%, #3b82f6 100%)',
+                          transition: 'height 0.3s ease',
+                        }}
+                      />
+                      <span style={{ fontSize: '0.69rem', fontWeight: row.is_current ? 700 : 500, color: '#475569', whiteSpace: 'nowrap' }}>
+                        {row.month_label.slice(0, 3)}/{String(row.year).slice(-2)}
+                      </span>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+
       {/* Histórico Mensal de Links Enviados e Falhas */}
       <div className="ripply-card" style={{ marginBottom: '1rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.8rem', flexWrap: 'wrap', gap: '0.5rem' }}>
@@ -913,6 +1109,7 @@ export default function DashboardPage({ onNavigateTab }) {
                   <th style={{ textAlign: 'center' }}>Total Enviados</th>
                   <th style={{ textAlign: 'center' }}>Envios Falhados</th>
                   <th style={{ textAlign: 'center' }}>Links Falhados</th>
+                  <th style={{ textAlign: 'right' }}>Comissão (R$)</th>
                 </tr>
               </thead>
               <tbody>
@@ -956,6 +1153,9 @@ export default function DashboardPage({ onNavigateTab }) {
                     </td>
                     <td style={{ textAlign: 'center', fontWeight: 700, color: row.failed_offers > 0 ? '#b91c1c' : '#94a3b8', fontVariantNumeric: 'tabular-nums' }}>
                       {row.failed_offers}
+                    </td>
+                    <td style={{ textAlign: 'right', fontWeight: 800, color: (row.revenue_total || 0) > 0 ? '#047857' : '#94a3b8', fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap' }}>
+                      {formatBRL(row.revenue_total || 0)}
                     </td>
                   </tr>
                 ))}

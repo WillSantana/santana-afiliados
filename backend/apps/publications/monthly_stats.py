@@ -151,6 +151,12 @@ def sync_monthly_delivery_summaries():
             'sent_tiktok': item.sent_tiktok,
             'failed_deliveries': item.failed_deliveries,
             'failed_offers': item.failed_offers,
+            'revenue_mercadolivre': float(item.revenue_mercadolivre or 0),
+            'revenue_amazon': float(item.revenue_amazon or 0),
+            'revenue_shopee': float(item.revenue_shopee or 0),
+            'revenue_tiktok': float(item.revenue_tiktok or 0),
+            'revenue_other': float(item.revenue_other or 0),
+            'revenue_total': float(item.revenue_total or 0),
             'updated_at': item.updated_at.isoformat() if item.updated_at else None,
         })
     return result

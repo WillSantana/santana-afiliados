@@ -388,7 +388,32 @@ class MonthlyDeliverySummary(models.Model):
     sent_tiktok = models.PositiveIntegerField(default=0, verbose_name='Envios TikTok')
     failed_deliveries = models.PositiveIntegerField(default=0, verbose_name='Envios que falharam')
     failed_offers = models.PositiveIntegerField(default=0, verbose_name='Links que falharam')
+    revenue_mercadolivre = models.DecimalField(
+        max_digits=10, decimal_places=2, default=0, verbose_name='Comissão Mercado Livre (R$)'
+    )
+    revenue_amazon = models.DecimalField(
+        max_digits=10, decimal_places=2, default=0, verbose_name='Comissão Amazon (R$)'
+    )
+    revenue_shopee = models.DecimalField(
+        max_digits=10, decimal_places=2, default=0, verbose_name='Comissão Shopee (R$)'
+    )
+    revenue_tiktok = models.DecimalField(
+        max_digits=10, decimal_places=2, default=0, verbose_name='Comissão TikTok (R$)'
+    )
+    revenue_other = models.DecimalField(
+        max_digits=10, decimal_places=2, default=0, verbose_name='Outras comissões / Low Ticket (R$)'
+    )
     updated_at = models.DateTimeField(auto_now=True)
+
+    @property
+    def revenue_total(self):
+        return (
+            (self.revenue_mercadolivre or 0)
+            + (self.revenue_amazon or 0)
+            + (self.revenue_shopee or 0)
+            + (self.revenue_tiktok or 0)
+            + (self.revenue_other or 0)
+        )
 
     class Meta:
         verbose_name = 'Resumo mensal de envios'

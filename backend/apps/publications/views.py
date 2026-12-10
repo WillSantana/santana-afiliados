@@ -682,6 +682,72 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 status=status.HTTP_500_INTERNAL_SERVER_ERROR,
             )
 
+    @action(detail=False, methods=['post'], url_path='monthly-revenue')
+    def monthly_revenue_action(self, request):
+        from decimal import Decimal, InvalidOperation
+        from .models import MonthlyDeliverySummary
+        from .monthly_stats import format_month_label, get_current_month_bounds
+
+        data = request.data if isinstance(request.data, dict) else {}
+        bounds = get_current_month_bounds()
+        try:
+            year = int(data.get('year') or bounds['year'])
+            month = int(data.get('month') or bounds['month'])
+            if not (2020 <= year <= 2100 and 1 <= month <= 12):
+                raise ValueError('Mês ou ano fora do intervalo válido.')
+        except (TypeError, ValueError):
+            return Response({'error': 'Informe um mês e ano válidos.'}, status=status.HTTP_400_BAD_REQUEST)
+
+        fields = (
+            'revenue_mercadolivre',
+            'revenue_amazon',
+            'revenue_shopee',
+            'revenue_tiktok',
+            'revenue_other',
+        )
+        parsed = {}
+        for field in fields:
+            raw = data.get(field, 0)
+            if raw in (None, ''):
+                parsed[field] = Decimal('0.00')
+                continue
+            try:
+                normalized = str(raw).strip().replace('R$', '').replace(' ', '')
+                if ',' in normalized and '.' in normalized:
+                    normalized = normalized.replace('.', '').replace(',', '.')
+                elif ',' in normalized:
+                    normalized = normalized.replace(',', '.')
+                val = Decimal(normalized).quantize(Decimal('0.01'))
+                if val < 0:
+                    return Response(
+                        {'error': 'Os valores de comissão não podem ser negativos.'},
+                        status=status.HTTP_400_BAD_REQUEST,
+                    )
+                parsed[field] = val
+            except (InvalidOperation, ValueError):
+                return Response(
+                    {'error': f'Valor inválido em {field}.'},
+                    status=status.HTTP_400_BAD_REQUEST,
+                )
+
+        summary, _ = MonthlyDeliverySummary.objects.update_or_create(
+            year=year,
+            month=month,
+            defaults=parsed,
+        )
+        return Response({
+            'ok': True,
+            'year': summary.year,
+            'month': summary.month,
+            'month_label': format_month_label(summary.year, summary.month),
+            'revenue_mercadolivre': float(summary.revenue_mercadolivre or 0),
+            'revenue_amazon': float(summary.revenue_amazon or 0),
+            'revenue_shopee': float(summary.revenue_shopee or 0),
+            'revenue_tiktok': float(summary.revenue_tiktok or 0),
+            'revenue_other': float(summary.revenue_other or 0),
+            'revenue_total': float(summary.revenue_total or 0),
+        })
+
     @action(detail=False, methods=['get'], url_path='deliveries')
     def deliveries(self, request):
         queryset = PublicationDelivery.objects.select_related('publication__product', 'incoming_offer').order_by('-sent_at')

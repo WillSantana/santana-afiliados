@@ -89,6 +89,10 @@ export const api = {
     body: JSON.stringify(payload),
   }),
   exportSocialAssets: () => request('/publications/export-social-assets/', { method: 'POST' }),
+  saveMonthlyRevenue: (payload) => request('/publications/monthly-revenue/', {
+    method: 'POST',
+    body: JSON.stringify(payload),
+  }),
   getDashboard: () => request('/publications/dashboard/'),
   getDeliveries: (params = {}) => {
     const query = new URLSearchParams(params).toString();

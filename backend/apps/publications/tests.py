@@ -1302,3 +1302,30 @@ class IncomingOfferPersistenceTests(TestCase):
             [g['name'] for g in get_destination_groups(sample, channel_mode='open-only')],
             ['Grupo Aberto SP'],
         )
+
+    def test_monthly_revenue_endpoint_persists_and_totals(self):
+        req = APIRequestFactory().post(
+            '/api/publications/monthly-revenue/',
+            {
+                'year': 2026,
+                'month': 12,
+                'revenue_shopee': '145,50',
+                'revenue_mercadolivre': '89.20',
+                'revenue_amazon': '42,30',
+                'revenue_tiktok': '0',
+                'revenue_other': '19,90',
+            },
+            format='json',
+        )
+        resp = PublicationViewSet.as_view({'post': 'monthly_revenue_action'})(req)
+        self.assertEqual(resp.status_code, 200)
+        self.assertTrue(resp.data['ok'])
+        self.assertAlmostEqual(resp.data['revenue_total'], 296.90, places=2)
+
+        bad_req = APIRequestFactory().post(
+            '/api/publications/monthly-revenue/',
+            {'year': 2026, 'month': 12, 'revenue_shopee': '-10'},
+            format='json',
+        )
+        bad_resp = PublicationViewSet.as_view({'post': 'monthly_revenue_action'})(bad_req)
+        self.assertEqual(bad_resp.status_code, 400)
