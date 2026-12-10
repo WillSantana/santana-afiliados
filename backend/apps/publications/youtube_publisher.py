@@ -58,7 +58,7 @@ def _load_youtube_credentials():
     return creds
 
 
-def authorize_youtube_oauth(port=0):
+def authorize_youtube_oauth(port=8765):
     """
     Executa o fluxo OAuth Desktop uma única vez, salva `.youtube_token.json`
     e retorna os dados básicos do canal autenticado.
@@ -73,7 +73,13 @@ def authorize_youtube_oauth(port=0):
         )
 
     flow = InstalledAppFlow.from_client_secrets_file(str(secret_path), YOUTUBE_SCOPES)
-    creds = flow.run_local_server(port=port, prompt='consent')
+    creds = flow.run_local_server(
+        port=port,
+        prompt='consent',
+        authorization_prompt_message='AUTH_URL: {url}',
+        success_message='YouTube autorizado com sucesso! Pode fechar esta aba.',
+        open_browser=True,
+    )
 
     token_path = get_youtube_token_path()
     token_path.write_text(creds.to_json(), encoding='utf-8')
