@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:56:17.424726+00:00",
+  "generated_at": "2026-12-10T11:28:46.496008+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "",
   "low_ticket_offer": null,
-  "total": 90,
+  "total": 95,
   "site_analysis": {
-    "total_offers_analyzed": 1253,
-    "offers_with_discount": 1176,
-    "avg_discount_pct": 41.4,
+    "total_offers_analyzed": 1258,
+    "offers_with_discount": 1180,
+    "avg_discount_pct": 41.5,
     "max_discount_pct": 86,
-    "avg_savings_brl": 173.66
+    "avg_savings_brl": 174.21
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "7190",
+      "item_id": "SHP1541348350_19098205730",
+      "title": "Gaabor Aspirador de pó portátil 2 em 1 com fio e haste de pressão sucção forte de 16000Pa dust off GVCW-M15A",
+      "price": 189.0,
+      "original_price": 356.6,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc1qxfiwwjvrbd",
+      "affiliate_url": "https://s.shopee.com.br/7pvTc1RECG",
+      "published_at": "2026-12-10T11:21:43.156660+00:00"
+    },
+    {
+      "id": "7189",
+      "item_id": "SHP425326129_22492675357",
+      "title": "Novo Guarda Chuva Automático Alta Resistência a Chuvas e Vento Forte Com Proteção UV",
+      "price": 26.99,
+      "original_price": 59.98,
+      "discount_pct": 55,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-md27szddhb8ye6",
+      "affiliate_url": "https://s.shopee.com.br/2LaX3f5pSs",
+      "published_at": "2026-12-10T11:18:48.751481+00:00"
+    },
+    {
+      "id": "7188",
+      "item_id": "SHP1512108548_23698384152",
+      "title": "Bicicleta Bike Ergometrica Spinning Academia Fitness Profissional 120kg",
+      "price": 489.99,
+      "original_price": 1580.61,
+      "discount_pct": 69,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8dq90menppta0",
+      "affiliate_url": "https://s.shopee.com.br/4B2BErtx50",
+      "published_at": "2026-12-10T11:15:07.963959+00:00"
+    },
+    {
+      "id": "7186",
+      "item_id": "SHP566429879_18698048499",
+      "title": "Tênis Feminino Casual Social Tradicional Básico Liso Confortável Envio Imediato Macio e Confortável",
+      "price": 49.8,
+      "original_price": 99.6,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lt-mw7kk3ee1hc1ff",
+      "affiliate_url": "https://s.shopee.com.br/AUwEm3pbkO",
+      "published_at": "2026-12-10T11:09:14.337466+00:00"
+    },
+    {
+      "id": "7011",
+      "item_id": "MLB35276826",
+      "title": "Sanduicheira Grill 2 Em 1 Kian Preta Elétrica 750w Cor Preto,Seu Mixto Quente Ultra Rápido, e Outros Petiscos",
+      "price": 129.0,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "PROMOMELI",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_811189-MLA117367368715_092026-O.webp",
+      "affiliate_url": "https://meli.la/1cdMYBX",
+      "published_at": "2026-12-10T11:06:15.511849+00:00"
+    },
     {
       "id": "7017",
       "item_id": "SHP463386636_23892855108",
