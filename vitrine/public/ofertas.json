@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:16:13.601199+00:00",
+  "generated_at": "2026-12-10T15:51:16.684936+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 114,
+  "total": 116,
   "site_analysis": {
-    "total_offers_analyzed": 1277,
-    "offers_with_discount": 1197,
+    "total_offers_analyzed": 1279,
+    "offers_with_discount": 1199,
     "avg_discount_pct": 41.6,
     "max_discount_pct": 86,
-    "avg_savings_brl": 173.22
+    "avg_savings_brl": 173.04
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "7351",
+      "item_id": "SHP1526679420_23598459975",
+      "title": "Roupão Atoalhado Infantil Menina Menino Poncho Saída de Banho Toalha para Criança",
+      "price": 31.99,
+      "original_price": 61.52,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m6-mw1nc1w41beq2d",
+      "affiliate_url": "https://s.shopee.com.br/LpSxJNuCO",
+      "published_at": "2026-12-10T15:29:55.148086+00:00"
+    },
+    {
+      "id": "7316",
+      "item_id": "MLB4254136265",
+      "title": "Kit 2 Arandela Led 8w Cabeceira Leitura Articulada Usbc",
+      "price": 279.35,
+      "original_price": 383.99,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_734141-MLB109852324384_042026-O-kit-2-arandela-led-8w-cabeceira-leitura-articulada-usbc.webp",
+      "affiliate_url": "https://meli.la/2E8g31w",
+      "published_at": "2026-12-10T15:27:24.760701+00:00"
+    },
     {
       "id": "7303",
       "item_id": "SHP1127030290_23598683017",
