@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-10T13:19:45.094620+00:00",
+  "generated_at": "2026-12-10T13:53:41.649127+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
   "vip_invite_links": [
     "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC"
   ],
-  "meta_pixel_id": "",
+  "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 104,
+  "total": 106,
   "site_analysis": {
-    "total_offers_analyzed": 1267,
-    "offers_with_discount": 1188,
+    "total_offers_analyzed": 1269,
+    "offers_with_discount": 1190,
     "avg_discount_pct": 41.5,
     "max_discount_pct": 86,
-    "avg_savings_brl": 173.78
+    "avg_savings_brl": 173.69
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "7197",
+      "item_id": "MLB2112585827",
+      "title": "Boneca Bebê Reborn Diva Cacheada Negra 46cm Envio Imediato",
+      "price": 119.9,
+      "original_price": 239.8,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_841795-MLB117719464470_102026-O.webp",
+      "affiliate_url": "https://meli.la/1uKEwtN",
+      "published_at": "2026-12-10T13:23:08.070642+00:00"
+    },
+    {
+      "id": "7253",
+      "item_id": "MLB82702895",
+      "title": "Árvore De Natal Pinheiro Canadense Luxo 2,40m 2000 Galhos Tradicional Verde Imperial Premium Grande Cheia Eplanetatech",
+      "price": 306.35,
+      "original_price": 429.8,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_729524-MLA120420236898_112026-O.webp",
+      "affiliate_url": "https://meli.la/2gkPBFd",
+      "published_at": "2026-12-10T13:20:37.700965+00:00"
+    },
     {
       "id": "7254",
       "item_id": "SHP835611110_19399584111",
