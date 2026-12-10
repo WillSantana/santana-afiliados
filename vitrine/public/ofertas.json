@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:40:04.726732+00:00",
+  "generated_at": "2026-12-10T15:16:13.601199+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,15 +8,35 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 111,
+  "total": 114,
   "site_analysis": {
-    "total_offers_analyzed": 1274,
-    "offers_with_discount": 1194,
-    "avg_discount_pct": 41.5,
+    "total_offers_analyzed": 1277,
+    "offers_with_discount": 1197,
+    "avg_discount_pct": 41.6,
     "max_discount_pct": 86,
-    "avg_savings_brl": 173.33
+    "avg_savings_brl": 173.22
   },
   "featured_deals": [
+    {
+      "id": "7303",
+      "item_id": "SHP1127030290_23598683017",
+      "title": "Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler APENAS 110V Jimmystore",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7ra3j-mblwmvx5pq1o34",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "price": 41.99,
+      "original_price": 299.93,
+      "discount_pct": 86,
+      "savings_brl": 257.94,
+      "coupon": "",
+      "deliveries_count": 1,
+      "deal_score": 149.5,
+      "affiliate_url": "https://s.shopee.com.br/BW2isl3wB",
+      "published_at": "2026-12-10T15:10:14.070612+00:00",
+      "highlight_badge": "OFERTA MAIS GRITANTE",
+      "highlight_reason": "86% OFF (2.1x acima da média do site) · economia de R$ 257,94"
+    },
     {
       "id": "6693",
       "item_id": "MLB23566572",
@@ -34,7 +54,7 @@
       "deal_score": 135.8,
       "affiliate_url": "https://meli.la/1xXca9k",
       "published_at": "2026-12-08T22:45:39.911014+00:00",
-      "highlight_badge": "OFERTA MAIS GRITANTE",
+      "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "65% OFF (1.6x acima da média do site) · economia de R$ 934,48"
     },
     {
@@ -56,29 +76,54 @@
       "published_at": "2026-12-09T21:09:54.577657+00:00",
       "highlight_badge": "DESCONTO AGRESSIVO",
       "highlight_reason": "74% OFF (1.8x acima da média do site) · economia de R$ 85,36"
-    },
-    {
-      "id": "6712",
-      "item_id": "MLB22035925",
-      "title": "Jogo Atomic Heart Ps5 Midia Fisica",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_760083-MLA99948449613_112025-O.webp",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "price": 169.99,
-      "original_price": 544.27,
-      "discount_pct": 69,
-      "savings_brl": 374.28,
-      "coupon": "",
-      "deliveries_count": 5,
-      "deal_score": 133.5,
-      "affiliate_url": "https://meli.la/1vM3yQS",
-      "published_at": "2026-12-08T23:50:37.376786+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
-      "highlight_reason": "69% OFF (1.7x acima da média do site) · economia de R$ 374,28"
     }
   ],
   "offers": [
+    {
+      "id": "7303",
+      "item_id": "SHP1127030290_23598683017",
+      "title": "Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler APENAS 110V Jimmystore",
+      "price": 41.99,
+      "original_price": 299.93,
+      "discount_pct": 86,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7ra3j-mblwmvx5pq1o34",
+      "affiliate_url": "https://s.shopee.com.br/BW2isl3wB",
+      "published_at": "2026-12-10T15:10:14.070612+00:00"
+    },
+    {
+      "id": "7323",
+      "item_id": "SHP385362299_46718685825",
+      "title": "Kit Mochila Infantil Escolar de Carrinho com Lancheira Térmica e Estojo Menina e Menino",
+      "price": 169.97,
+      "original_price": 249.96,
+      "discount_pct": 32,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820la-mw982p848uf791",
+      "affiliate_url": "https://s.shopee.com.br/5qAPSKIvfy",
+      "published_at": "2026-12-10T14:56:21.793429+00:00"
+    },
+    {
+      "id": "7304",
+      "item_id": "SHP747680766_22393485784",
+      "title": "Jogo De Frigideira Rotoprint Antiaderente 3 Peças",
+      "price": 53.9,
+      "original_price": 99.81,
+      "discount_pct": 46,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7reqe-m8hum901ty1z01",
+      "affiliate_url": "https://s.shopee.com.br/9fN80QNMBK",
+      "published_at": "2026-12-10T14:42:20.531715+00:00"
+    },
     {
       "id": "7305",
       "item_id": "SHP1451743836_20998028416",
