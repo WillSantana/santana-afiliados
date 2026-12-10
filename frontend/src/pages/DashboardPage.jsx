@@ -41,6 +41,14 @@ export default function DashboardPage({ onNavigateTab }) {
   const [publishingShorts, setPublishingShorts] = useState(false);
   const [exportingAssets, setExportingAssets] = useState(false);
   const [channelFeedback, setChannelFeedback] = useState('');
+  const [activeSection, setActiveSection] = useState(
+    () => sessionStorage.getItem('dash_active_section') || 'overview'
+  );
+
+  const handleSelectSection = (sectionId) => {
+    setActiveSection(sectionId);
+    sessionStorage.setItem('dash_active_section', sectionId);
+  };
 
   const loadDashboard = useCallback(async () => {
     try {
@@ -141,6 +149,20 @@ export default function DashboardPage({ onNavigateTab }) {
   const vipPct = Math.min(100, Math.round((vipSentToday / Math.max(1, vipLimit)) * 100));
 
   const isOnline = Boolean(botStatus.running && botStatus.chrome_connected);
+  const activeGrowthCount = [
+    ytShorts.connected,
+    pinterest.connected,
+    phase3.meta_pixel_active,
+    phase3.low_ticket_enabled && Boolean(phase3.low_ticket_title),
+  ].filter(Boolean).length;
+  const totalConfiguredGroups = (groups.sources || []).length + (groups.destinations || []).length;
+
+  const dashboardSections = [
+    { id: 'overview', label: 'Resumo' },
+    { id: 'channels', label: 'Canais & Escala', badge: `${activeGrowthCount}/4` },
+    { id: 'vip', label: 'VIP & Grupos', badge: totalConfiguredGroups || null },
+    { id: 'history', label: 'Ofertas & Histórico', badge: topOffers24h.length || null },
+  ];
 
   return (
     <div style={{ paddingBottom: '2.5rem' }}>
@@ -217,10 +239,14 @@ export default function DashboardPage({ onNavigateTab }) {
         </div>
       )}
 
-      {/* 5 KPIs Principais em cards individuais */}
-      <div className="dash-kpi-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(175px, 1fr))' }}>
-        <div className="dash-kpi-card">
-          <div className="dash-kpi-label">Inscritos · Grupo VIP</div>
+      {/* 4 KPIs Executivos sempre visíveis */}
+      <div className="dash-kpi-grid-4">
+        <div
+          className="dash-kpi-card dash-kpi-accent is-clickable"
+          style={{ '--kpi-accent': '#10b981' }}
+          onClick={() => handleSelectSection('vip')}
+        >
+          <div className="dash-kpi-label">Grupo VIP · Inscritos</div>
           <div className="dash-kpi-value" style={{ color: '#047857' }}>
             {funnelSummary.vip_members_count ?? '—'}
           </div>
@@ -238,37 +264,65 @@ export default function DashboardPage({ onNavigateTab }) {
           </div>
         </div>
 
-        <div className="dash-kpi-card">
-          <div className="dash-kpi-label">Cliques Oficiais</div>
-          <div className="dash-kpi-value">{clicksSummary.total_clicks ?? 0}</div>
-          <div className="dash-kpi-sub">Total sincronizado nas lojas</div>
-        </div>
-
         <div
-          className="dash-kpi-card is-clickable"
+          className="dash-kpi-card dash-kpi-accent is-clickable"
+          style={{ '--kpi-accent': '#2563eb' }}
           onClick={() => onNavigateTab && onNavigateTab('publications')}
         >
           <div className="dash-kpi-label">Disparos Hoje</div>
           <div className="dash-kpi-value">{botStatus.today_sent ?? 0}</div>
           <div className="dash-kpi-sub" style={{ color: '#475569', fontWeight: 500 }}>
             {Math.max(0, (botStatus.today_sent ?? 0) - (telegramStatus.sent_today ?? 0))} WhatsApp ·{' '}
-            <strong style={{ color: '#0284c7' }}>{telegramStatus.sent_today ?? 0} Telegram</strong>
+            <strong style={{ color: '#0284c7' }}>{telegramStatus.sent_today ?? 0} TG</strong> ·{' '}
+            <strong style={{ color: '#dc2626' }}>{ytShorts.uploaded_today ?? 0} YT</strong>
           </div>
         </div>
 
-        <div className="dash-kpi-card">
-          <div className="dash-kpi-label">Pedidos Oficiais</div>
-          <div className="dash-kpi-value">{clicksSummary.total_orders ?? 0}</div>
-          <div className="dash-kpi-sub">{metrics.affiliates_generated || 0} links afiliados gerados</div>
+        <div
+          className="dash-kpi-card dash-kpi-accent is-clickable"
+          style={{ '--kpi-accent': '#7c3aed' }}
+          onClick={() => handleSelectSection('history')}
+        >
+          <div className="dash-kpi-label">Cliques & Pedidos</div>
+          <div className="dash-kpi-value">{clicksSummary.total_clicks ?? 0}</div>
+          <div className="dash-kpi-sub">
+            <strong>{clicksSummary.total_orders ?? 0}</strong> pedidos · {(clicksSummary.clicks_per_delivery ?? 0).toFixed(2)} cliq/disparo
+          </div>
         </div>
 
-        <div className="dash-kpi-card">
-          <div className="dash-kpi-label">Cliques / Disparo</div>
-          <div className="dash-kpi-value">{(clicksSummary.clicks_per_delivery ?? 0).toFixed(2)}</div>
-          <div className="dash-kpi-sub">{metrics.pending_offers || 0} oferta(s) na fila agora</div>
+        <div
+          className="dash-kpi-card dash-kpi-accent is-clickable"
+          style={{ '--kpi-accent': '#f59e0b' }}
+          onClick={() => handleSelectSection('channels')}
+        >
+          <div className="dash-kpi-label">Canais & Fila</div>
+          <div className="dash-kpi-value">{activeGrowthCount}/4</div>
+          <div className="dash-kpi-sub">
+            {metrics.pending_offers || 0} na fila · {ytShorts.connected ? 'YT OK' : 'YT off'} · {phase3.meta_pixel_active ? 'Pixel OK' : 'Pixel off'}
+          </div>
         </div>
       </div>
 
+      {/* Barra Segmentada do Dashboard */}
+      <nav className="dash-segment-bar" aria-label="Seções do Dashboard">
+        {dashboardSections.map((sec) => (
+          <button
+            key={sec.id}
+            type="button"
+            className={`dash-segment-btn ${activeSection === sec.id ? 'is-active' : ''}`}
+            onClick={() => handleSelectSection(sec.id)}
+          >
+            <span>{sec.label}</span>
+            {sec.badge != null && (
+              <span className="dash-segment-badge">{sec.badge}</span>
+            )}
+          </button>
+        ))}
+      </nav>
+
+      {/* ================= ABA 1: RESUMO ================= */}
+      {activeSection === 'overview' && (
+        <div className="dash-section-panel">
       {/* Destaque: Ofertas Mais Gritantes do Mês */}
       {standoutOffers.length > 0 && (
         <div
@@ -668,9 +722,12 @@ export default function DashboardPage({ onNavigateTab }) {
           </div>
         </div>
       </div>
+        </div>
+      )}
 
-      {/* Base: Top Ofertas · últimas 24h + Posts por Grupo */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 380px), 1fr))', gap: '1rem', marginBottom: '1rem' }}>
+      {/* ================= ABA 4: OFERTAS & HISTÓRICO ================= */}
+      {activeSection === 'history' && (
+        <div className="dash-section-panel">
         {/* Top Ofertas 24h */}
         <div className="ripply-card">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.8rem' }}>
@@ -731,7 +788,12 @@ export default function DashboardPage({ onNavigateTab }) {
             </div>
           )}
         </div>
+        </div>
+      )}
 
+      {/* ================= ABA 3: VIP & GRUPOS (Posts por Grupo) ================= */}
+      {activeSection === 'vip' && (
+        <div className="dash-section-panel">
         {/* Posts por Grupo */}
         <div className="ripply-card">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.8rem' }}>
@@ -812,8 +874,12 @@ export default function DashboardPage({ onNavigateTab }) {
             </div>
           )}
         </div>
-      </div>
+        </div>
+      )}
 
+      {/* ================= ABA 4 (cont.): HISTÓRICO MENSAL ================= */}
+      {activeSection === 'history' && (
+        <div className="dash-section-panel" style={{ marginTop: '1rem' }}>
       {/* Histórico Mensal de Links Enviados e Falhas */}
       <div className="ripply-card" style={{ marginBottom: '1rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.8rem', flexWrap: 'wrap', gap: '0.5rem' }}>
@@ -898,7 +964,12 @@ export default function DashboardPage({ onNavigateTab }) {
           </div>
         )}
       </div>
+        </div>
+      )}
 
+      {/* ================= ABA 3 (cont.): MOVIMENTAÇÃO VIP ================= */}
+      {activeSection === 'vip' && (
+        <div className="dash-section-panel" style={{ marginTop: '1rem' }}>
       {/* Movimentação do Grupo VIP (Entradas e Saídas + Motivo) */}
       <div className="ripply-card" style={{ marginBottom: '1rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.8rem', flexWrap: 'wrap', gap: '0.5rem' }}>
@@ -963,7 +1034,12 @@ export default function DashboardPage({ onNavigateTab }) {
           </div>
         )}
       </div>
+        </div>
+      )}
 
+      {/* ================= ABA 2: CANAIS & ESCALA ================= */}
+      {activeSection === 'channels' && (
+        <div className="dash-section-panel">
       {/* Central de Canais & Escala (Fases 2 e 3) */}
       <div className="ripply-card" style={{ marginBottom: '1rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.85rem', flexWrap: 'wrap', gap: '0.5rem' }}>
@@ -1125,7 +1201,12 @@ export default function DashboardPage({ onNavigateTab }) {
           </div>
         </div>
       </div>
+        </div>
+      )}
 
+      {/* ================= ABA 3 (cont.): GRUPOS AUTORIZADOS ================= */}
+      {activeSection === 'vip' && (
+        <div className="dash-section-panel" style={{ marginTop: '1rem' }}>
       {/* Grupos Autorizados (Expansível) */}
       <div className="ripply-card">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem', flexWrap: 'wrap', gap: '0.5rem' }}>
@@ -1151,6 +1232,8 @@ export default function DashboardPage({ onNavigateTab }) {
           />
         </div>
       </div>
+        </div>
+      )}
     </div>
   );
 }
