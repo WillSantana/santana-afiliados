@@ -3,6 +3,8 @@ URL configuration for Santana Afiliados Bot.
 Especificação V1.2 - Seção 14
 """
 
+from django.conf import settings
+from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import path, include
 from rest_framework_simplejwt.views import (
@@ -36,3 +38,6 @@ urlpatterns = [
     # Gestão de Afiliados
     path('api/affiliates/', include('apps.affiliates.urls')),
 ]
+
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

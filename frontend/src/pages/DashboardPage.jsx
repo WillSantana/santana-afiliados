@@ -40,6 +40,8 @@ export default function DashboardPage({ onNavigateTab }) {
   const [syncingClicks, setSyncingClicks] = useState(false);
   const [publishingShorts, setPublishingShorts] = useState(false);
   const [exportingAssets, setExportingAssets] = useState(false);
+  const [exportingStories, setExportingStories] = useState(false);
+  const [copiedStoryId, setCopiedStoryId] = useState('');
   const [channelFeedback, setChannelFeedback] = useState('');
   const [revenueMonthKey, setRevenueMonthKey] = useState('');
   const [revenueForm, setRevenueForm] = useState({
@@ -118,6 +120,32 @@ export default function DashboardPage({ onNavigateTab }) {
       setError(err.message || 'Falha ao gerar Pins e Vídeos');
     } finally {
       setExportingAssets(false);
+    }
+  };
+
+  const handleExportStories = async () => {
+    setExportingStories(true);
+    setChannelFeedback('');
+    setError('');
+    try {
+      const res = await api.exportWhatsAppStories(6);
+      setChannelFeedback(`Stories WhatsApp prontos: ${res.generated || 0} imagem(ns) 1080×1920 geradas!`);
+      await loadDashboard();
+    } catch (err) {
+      setError(err.message || 'Falha ao gerar Stories do WhatsApp');
+    } finally {
+      setExportingStories(false);
+    }
+  };
+
+  const handleCopyStoryLink = async (story) => {
+    if (!story?.link) return;
+    try {
+      await navigator.clipboard.writeText(story.link);
+      setCopiedStoryId(story.offer_id || story.filename);
+      setTimeout(() => setCopiedStoryId(''), 2000);
+    } catch {
+      window.prompt('Copie o link da oferta:', story.link);
     }
   };
 
@@ -203,6 +231,7 @@ export default function DashboardPage({ onNavigateTab }) {
   const growthChannels = data?.growth_channels || {};
   const ytShorts = growthChannels.youtube_shorts || {};
   const pinterest = growthChannels.pinterest || {};
+  const waStories = growthChannels.whatsapp_stories || {};
   const vipVerticals = growthChannels.vip_micro_verticals || {};
   const phase3 = growthChannels.phase3 || {};
   const vipMemberEvents = data?.vip_member_events || [];
@@ -1400,6 +1429,91 @@ export default function DashboardPage({ onNavigateTab }) {
             )}
           </div>
         </div>
+      </div>
+
+      {/* Stories para Status / Grupo do WhatsApp (1080x1920) */}
+      <div className="ripply-card">
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.9rem', flexWrap: 'wrap', gap: '0.6rem' }}>
+          <div>
+            <h2 style={{ margin: 0, fontSize: '0.96rem', fontWeight: 800, color: '#0f172a' }}>
+              Stories para Status do WhatsApp (1080×1920)
+            </h2>
+            <div style={{ fontSize: '0.75rem', color: '#64748b', marginTop: '0.15rem' }}>
+              Arte pronta no estilo "Olha esse achadinho:" — baixe pelo celular, copie o link e poste no Status do Grupo VIP
+            </div>
+          </div>
+          <button
+            type="button"
+            className="ripply-btn-dark"
+            style={{ fontSize: '0.76rem', padding: '0.42rem 0.85rem' }}
+            disabled={exportingStories}
+            onClick={handleExportStories}
+          >
+            {exportingStories ? 'Gerando Stories...' : 'Gerar Stories agora'}
+          </button>
+        </div>
+
+        {!(waStories.items || []).length ? (
+          <p style={{ margin: 0, fontSize: '0.82rem', color: '#64748b' }}>
+            Nenhum Story gerado hoje ainda. Clique em <strong>Gerar Stories agora</strong> para criar as artes das melhores ofertas.
+          </p>
+        ) : (
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(170px, 1fr))', gap: '0.9rem' }}>
+            {(waStories.items || []).map((st) => {
+              const storyKey = st.offer_id || st.filename;
+              const isCopied = copiedStoryId === storyKey;
+              return (
+                <div
+                  key={storyKey}
+                  style={{
+                    border: '1px solid #e2e8f0',
+                    borderRadius: '12px',
+                    overflow: 'hidden',
+                    background: '#ffffff',
+                    display: 'flex',
+                    flexDirection: 'column',
+                  }}
+                >
+                  <a href={st.image_url} target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#0f172a' }}>
+                    <img
+                      src={st.image_url}
+                      alt={st.title}
+                      loading="lazy"
+                      style={{ width: '100%', aspectRatio: '9 / 16', objectFit: 'cover', display: 'block' }}
+                    />
+                  </a>
+                  <div style={{ padding: '0.6rem', display: 'flex', flexDirection: 'column', gap: '0.35rem', flex: 1 }}>
+                    <div style={{ fontSize: '0.73rem', fontWeight: 700, color: '#0f172a', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+                      {st.title}
+                    </div>
+                    <div style={{ fontSize: '0.72rem', color: '#047857', fontWeight: 700, display: 'flex', justifyContent: 'space-between' }}>
+                      <span>{formatBRL(st.price)}</span>
+                      {st.discount_pct > 0 && <span>-{st.discount_pct}%</span>}
+                    </div>
+                    <div style={{ display: 'flex', gap: '0.35rem', marginTop: 'auto', paddingTop: '0.25rem' }}>
+                      <a
+                        href={st.image_url}
+                        download={st.filename}
+                        className="ripply-btn-dark"
+                        style={{ flex: 1, justifyContent: 'center', fontSize: '0.7rem', padding: '0.36rem 0.45rem', textDecoration: 'none' }}
+                      >
+                        Baixar
+                      </a>
+                      <button
+                        type="button"
+                        className="ripply-btn-outline"
+                        style={{ flex: 1, justifyContent: 'center', fontSize: '0.7rem', padding: '0.36rem 0.45rem' }}
+                        onClick={() => handleCopyStoryLink(st)}
+                      >
+                        {isCopied ? 'Copiado!' : 'Link'}
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
       </div>
         </div>
       )}

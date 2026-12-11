@@ -388,6 +388,16 @@ class Command(BaseCommand):
                                             f'Criativos diários (Pinterest/Stories): {pin_res["generated"]} oferta(s) em {pin_res["output_dir"]}.'
                                         )
                                     )
+                            stories_flag = Path(dj_settings.BASE_DIR) / 'media' / 'stories' / today_key / 'stories_manifest.json'
+                            if not stories_flag.exists():
+                                from apps.publications.card_generator import export_daily_whatsapp_stories
+                                st_res = export_daily_whatsapp_stories(limit=6)
+                                if st_res.get('generated'):
+                                    self.stdout.write(
+                                        self.style.SUCCESS(
+                                            f'Stories WhatsApp (1080x1920): {st_res["generated"]} imagem(ns) gerada(s) em {st_res["output_dir"]}.'
+                                        )
+                                    )
                             videos_flag = Path(dj_settings.BASE_DIR) / 'media' / 'videos' / today_key / 'videos_manifest.json'
                             if not videos_flag.exists():
                                 from apps.publications.video_generator import export_daily_short_videos

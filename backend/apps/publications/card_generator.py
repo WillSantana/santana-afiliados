@@ -345,3 +345,327 @@ def generate_vertical_pin_image(
     except Exception:
         logger.warning('Falha ao renderizar Pin vertical da oferta.', exc_info=True)
         return None
+
+
+def _draw_dashed_rounded_rect(draw, box, radius, outline_color, width=3, dash_len=10, gap_len=7):
+    """Desenha contorno tracejado elegante em torno de uma pílula (usado no selo de cupom)."""
+    import math
+
+    x0, y0, x1, y1 = box
+    r = min(radius, (x1 - x0) // 2, (y1 - y0) // 2)
+    pts = []
+
+    def add_line(ax, ay, bx, by):
+        dist = math.hypot(bx - ax, by - ay)
+        steps = max(2, int(dist / 2))
+        for i in range(steps):
+            t = i / steps
+            pts.append((ax + (bx - ax) * t, ay + (by - ay) * t))
+
+    def add_arc(cx, cy, start_deg, end_deg):
+        arc_len = abs(end_deg - start_deg) * math.pi / 180.0 * r
+        steps = max(6, int(arc_len / 2))
+        for i in range(steps):
+            ang = math.radians(start_deg + (end_deg - start_deg) * (i / steps))
+            pts.append((cx + math.cos(ang) * r, cy + math.sin(ang) * r))
+
+    add_line(x0 + r, y0, x1 - r, y0)
+    add_arc(x1 - r, y0 + r, -90, 0)
+    add_line(x1, y0 + r, x1, y1 - r)
+    add_arc(x1 - r, y1 - r, 0, 90)
+    add_line(x1 - r, y1, x0 + r, y1)
+    add_arc(x0 + r, y1 - r, 90, 180)
+    add_line(x0, y1 - r, x0, y0 + r)
+    add_arc(x0 + r, y0 + r, 180, 270)
+
+    cycle = dash_len + gap_len
+    acc = 0.0
+    for i in range(len(pts)):
+        p1 = pts[i]
+        p2 = pts[(i + 1) % len(pts)]
+        seg = math.hypot(p2[0] - p1[0], p2[1] - p1[1])
+        if (acc % cycle) < dash_len:
+            draw.line([p1, p2], fill=outline_color, width=width)
+        acc += seg
+
+
+def generate_whatsapp_status_story(
+    title,
+    price,
+    original_price=None,
+    coupon='',
+    thumbnail_url='',
+    headline='Olha esse achadinho:',
+    output_dir=None,
+    filename_prefix='story',
+):
+    """
+    Gera Story vertical 1080x1920 PNG no estilo Status/Stories do WhatsApp:
+    - Fundo desfocado com as cores da própria foto do produto + escurecimento suave
+    - Título superior "Olha esse achadinho:"
+    - Card central quadrado arredondado com borda branca
+    - Preço riscado ("de R$ ...") + preço destaque ("por R$ ...")
+    - Pílula tracejada de cupom (quando houver)
+    - Botão branco "VER OFERTA ↓" apontando para o link clicável na legenda do Status
+    """
+    try:
+        from PIL import Image, ImageDraw, ImageFilter, ImageOps
+    except ImportError:
+        logger.warning('Pillow não instalado; pulando geração de Story WhatsApp.')
+        return None
+
+    try:
+        raw_bytes = _download_image_bytes(thumbnail_url)
+        if not raw_bytes:
+            return None
+        prod_raw = Image.open(io.BytesIO(raw_bytes)).convert('RGBA')
+    except Exception:
+        logger.warning('Não foi possível baixar thumbnail para o Story WhatsApp: %s', thumbnail_url)
+        return None
+
+    try:
+        W, H = 1080, 1920
+
+        # 1. Fundo desfocado usando a própria imagem do produto
+        prod_rgb_full = Image.new('RGB', prod_raw.size, (45, 45, 50))
+        prod_rgb_full.paste(prod_raw, mask=prod_raw.split()[3])
+        bg = ImageOps.fit(prod_rgb_full, (W, H), method=Image.Resampling.LANCZOS)
+        bg = bg.filter(ImageFilter.GaussianBlur(radius=64)).convert('RGBA')
+
+        # Camada escura suave para garantir contraste perfeito do texto branco
+        overlay = Image.new('RGBA', (W, H), (16, 16, 20, 128))
+        canvas = Image.alpha_composite(bg, overlay)
+        draw = ImageDraw.Draw(canvas)
+
+        font_headline = _load_font(54, bold=True)
+        font_old = _load_font(42, bold=False)
+        font_now = _load_font(86, bold=True)
+        font_coupon = _load_font(34, bold=True)
+        font_cta = _load_font(42, bold=True)
+
+        # 2. Título superior "Olha esse achadinho:"
+        head_text = str(headline or 'Olha esse achadinho:').strip()
+        hb = draw.textbbox((0, 0), head_text, font=font_headline)
+        hw = hb[2] - hb[0]
+        hx = (W - hw) // 2
+        hy = 345
+        draw.text((hx + 2, hy + 3), head_text, font=font_headline, fill=(0, 0, 0, 110))
+        draw.text((hx, hy), head_text, font=font_headline, fill=(255, 255, 255, 255))
+
+        # 3. Card central quadrado arredondado com borda branca
+        card_size = 610
+        card_radius = 48
+        border_w = 10
+        cx = (W - card_size) // 2
+        cy = 445
+
+        # Sombra suave atrás do card
+        shadow_layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        sdraw = ImageDraw.Draw(shadow_layer)
+        sdraw.rounded_rectangle(
+            [cx - 4, cy + 12, cx + card_size + 4, cy + card_size + 22],
+            radius=card_radius + 4,
+            fill=(0, 0, 0, 85),
+        )
+        shadow_layer = shadow_layer.filter(ImageFilter.GaussianBlur(radius=22))
+        canvas = Image.alpha_composite(canvas, shadow_layer)
+        draw = ImageDraw.Draw(canvas)
+
+        # Conteúdo interno branco + foto do produto encaixada sem corte brusco
+        inner_size = card_size - border_w * 2
+        inner_box = Image.new('RGB', (inner_size, inner_size), (255, 255, 255))
+        fitted = prod_raw.copy()
+        fitted.thumbnail((inner_size - 28, inner_size - 28), Image.Resampling.LANCZOS)
+        fx = (inner_size - fitted.width) // 2
+        fy = (inner_size - fitted.height) // 2
+        inner_box.paste(fitted, (fx, fy), mask=fitted.split()[3])
+
+        # Máscara arredondada
+        mask = Image.new('L', (inner_size, inner_size), 0)
+        ImageDraw.Draw(mask).rounded_rectangle(
+            [0, 0, inner_size, inner_size],
+            radius=max(12, card_radius - border_w),
+            fill=255,
+        )
+
+        # Moldura branca externa
+        draw.rounded_rectangle(
+            [cx, cy, cx + card_size, cy + card_size],
+            radius=card_radius,
+            fill=(255, 255, 255, 255),
+        )
+        canvas.paste(inner_box.convert('RGBA'), (cx + border_w, cy + border_w), mask=mask)
+        draw = ImageDraw.Draw(canvas)
+
+        # 4. Preço riscado + Preço atual grande
+        price_val = float(price)
+        orig_val = float(original_price) if original_price else None
+        cursor_y = cy + card_size + 34
+
+        if orig_val and orig_val > price_val:
+            old_text = f'de {_format_brl(orig_val)}'
+            ob = draw.textbbox((0, 0), old_text, font=font_old)
+            ow = ob[2] - ob[0]
+            ox = (W - ow) // 2
+            draw.text((ox, cursor_y), old_text, font=font_old, fill=(235, 238, 244, 235))
+            ob_abs = draw.textbbox((ox, cursor_y), old_text, font=font_old)
+            strike_y = (ob_abs[1] + ob_abs[3]) // 2 + 2
+            draw.line(
+                [(ob_abs[0] - 6, strike_y), (ob_abs[2] + 6, strike_y)],
+                fill=(235, 238, 244, 235),
+                width=4,
+            )
+            cursor_y += 52
+        else:
+            cursor_y += 14
+
+        now_text = f'por {_format_brl(price_val)}'
+        nb = draw.textbbox((0, 0), now_text, font=font_now)
+        nw = nb[2] - nb[0]
+        nx = (W - nw) // 2
+        draw.text((nx + 2, cursor_y + 3), now_text, font=font_now, fill=(0, 0, 0, 115))
+        draw.text((nx, cursor_y), now_text, font=font_now, fill=(255, 255, 255, 255))
+        cursor_y += (nb[3] - nb[1]) + 34
+
+        # 5. Pílula tracejada de cupom (opcional)
+        clean_coupon = str(coupon or '').strip()
+        if clean_coupon:
+            cp_text = f'cupom {clean_coupon[:22]}'
+            cb = draw.textbbox((0, 0), cp_text, font=font_coupon)
+            cw = (cb[2] - cb[0]) + 76
+            ch = (cb[3] - cb[1]) + 34
+            cpx = (W - cw) // 2
+            draw.rounded_rectangle(
+                [cpx, cursor_y, cpx + cw, cursor_y + ch],
+                radius=ch // 2,
+                fill=(255, 255, 255, 32),
+            )
+            _draw_dashed_rounded_rect(
+                draw,
+                (cpx, cursor_y, cpx + cw, cursor_y + ch),
+                radius=ch // 2,
+                outline_color=(255, 255, 255, 225),
+                width=3,
+            )
+            draw.text(
+                (cpx + 38, cursor_y + 14),
+                cp_text,
+                font=font_coupon,
+                fill=(255, 255, 255, 255),
+            )
+            cursor_y += ch + 30
+        else:
+            cursor_y += 14
+
+        # 6. Botão branco arredondado "VER OFERTA ↓"
+        btn_w, btn_h = 500, 102
+        bx = (W - btn_w) // 2
+        by = cursor_y
+        draw.rounded_rectangle(
+            [bx, by, bx + btn_w, by + btn_h],
+            radius=btn_h // 2,
+            fill=(255, 255, 255, 255),
+        )
+        cta_label = 'VER OFERTA'
+        tb = draw.textbbox((0, 0), cta_label, font=font_cta)
+        tw = tb[2] - tb[0]
+        th = tb[3] - tb[1]
+        arrow_space = 48
+        total_inner_w = tw + arrow_space
+        tx = bx + (btn_w - total_inner_w) // 2
+        ty = by + (btn_h - th) // 2 - 4
+        cta_blue = (37, 118, 210, 255)
+        draw.text((tx, ty), cta_label, font=font_cta, fill=cta_blue)
+
+        # Seta para baixo limpa (↓) desenhada vetorialmente
+        ax = tx + tw + 30
+        ay_top = by + 35
+        ay_bot = by + 67
+        draw.line([(ax, ay_top), (ax, ay_bot)], fill=cta_blue, width=6)
+        draw.line([(ax - 12, ay_bot - 12), (ax, ay_bot)], fill=cta_blue, width=6)
+        draw.line([(ax + 12, ay_bot - 12), (ax, ay_bot)], fill=cta_blue, width=6)
+
+        clean_title = ' '.join(str(title or '').split())
+        digest = hashlib.md5(f'wa_story|{clean_title}|{price_val}|{clean_coupon}|{thumbnail_url}'.encode('utf-8')).hexdigest()[:12]
+        out_base = Path(output_dir) if output_dir else Path(tempfile.gettempdir())
+        out_base.mkdir(parents=True, exist_ok=True)
+        out_path = out_base / f'{filename_prefix}_{digest}.png'
+        canvas.convert('RGB').save(str(out_path), format='PNG', optimize=True)
+        return str(out_path)
+    except Exception:
+        logger.warning('Falha ao renderizar Story WhatsApp.', exc_info=True)
+        return None
+
+
+def export_daily_whatsapp_stories(limit=6):
+    """
+    Gera Stories 1080x1920 no estilo Status do WhatsApp para as melhores ofertas recentes (48h)
+    e salva em backend/media/stories/AAAA-MM-DD/ junto com stories_manifest.json.
+    """
+    import json
+    from datetime import timedelta
+    from django.conf import settings
+    from django.utils import timezone
+    from .models import IncomingAffiliateOffer, IncomingOfferStatus
+    from .monthly_stats import compute_site_offer_analysis, select_standout_offers
+
+    today_key = timezone.localdate().isoformat()
+    out_dir = Path(settings.BASE_DIR) / 'media' / 'stories' / today_key
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    cutoff = timezone.now() - timedelta(hours=48)
+    base_qs = IncomingAffiliateOffer.objects.filter(
+        status=IncomingOfferStatus.PUBLISHED,
+        product__isnull=False,
+        published_at__gte=cutoff,
+    )
+    if not base_qs.exists():
+        base_qs = IncomingAffiliateOffer.objects.filter(
+            status=IncomingOfferStatus.PUBLISHED,
+            product__isnull=False,
+        )
+
+    site_analysis = compute_site_offer_analysis()
+    standouts = select_standout_offers(base_qs, site_analysis=site_analysis, limit=max(1, int(limit)))
+
+    vitrine_base = (getattr(settings, 'AFFILIATE_BOT_VITRINE_BASE_URL', '') or '').strip().rstrip('/')
+    items = []
+    for idx, offer in enumerate(standouts, 1):
+        img_path = generate_whatsapp_status_story(
+            title=offer.get('title') or '',
+            price=offer.get('price') or 0,
+            original_price=offer.get('original_price'),
+            coupon=offer.get('coupon') or '',
+            thumbnail_url=offer.get('thumbnail') or '',
+            output_dir=out_dir,
+            filename_prefix=f'{idx:02d}_story_{offer.get("id")}',
+        )
+        if not img_path:
+            continue
+        filename = Path(img_path).name
+        affiliate_url = (offer.get('affiliate_url') or '').strip()
+        vitrine_url = f'{vitrine_base}/oferta/{offer.get("id")}' if vitrine_base else ''
+        # Usa link curto de afiliado se for curto (ex.: meli.la / s.shopee.com.br), senão link da vitrine
+        preferred_link = affiliate_url if (affiliate_url and len(affiliate_url) <= 45) else (vitrine_url or affiliate_url)
+        items.append({
+            'offer_id': str(offer.get('id') or ''),
+            'title': offer.get('title') or '',
+            'store': offer.get('store_label') or offer.get('store') or '',
+            'price': offer.get('price') or 0,
+            'original_price': offer.get('original_price'),
+            'discount_pct': offer.get('discount_pct') or 0,
+            'coupon': offer.get('coupon') or '',
+            'link': preferred_link,
+            'filename': filename,
+            'image_url': f'/media/stories/{today_key}/{filename}',
+            'file_path': img_path,
+        })
+
+    manifest_path = out_dir / 'stories_manifest.json'
+    manifest_path.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding='utf-8')
+    return {
+        'date': today_key,
+        'generated': len(items),
+        'output_dir': str(out_dir),
+        'items': items,
+    }

@@ -89,6 +89,10 @@ export const api = {
     body: JSON.stringify(payload),
   }),
   exportSocialAssets: () => request('/publications/export-social-assets/', { method: 'POST' }),
+  exportWhatsAppStories: (limit = 6) => request('/publications/export-whatsapp-stories/', {
+    method: 'POST',
+    body: JSON.stringify({ limit }),
+  }),
   saveMonthlyRevenue: (payload) => request('/publications/monthly-revenue/', {
     method: 'POST',
     body: JSON.stringify(payload),

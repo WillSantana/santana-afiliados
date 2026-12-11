@@ -474,6 +474,7 @@ class PublicationViewSet(viewsets.ModelViewSet):
         today_key = timezone.localdate().isoformat()
         videos_manifest_path = _Path(settings.BASE_DIR) / 'media' / 'videos' / today_key / 'videos_manifest.json'
         pins_manifest_path = _Path(settings.BASE_DIR) / 'media' / 'pins' / today_key / 'pins_manifest.json'
+        stories_manifest_path = _Path(settings.BASE_DIR) / 'media' / 'stories' / today_key / 'stories_manifest.json'
 
         videos_items = []
         if videos_manifest_path.exists():
@@ -488,6 +489,13 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 pins_items = _json.loads(pins_manifest_path.read_text(encoding='utf-8')) or []
             except Exception:
                 pins_items = []
+
+        stories_items = []
+        if stories_manifest_path.exists():
+            try:
+                stories_items = _json.loads(stories_manifest_path.read_text(encoding='utf-8')) or []
+            except Exception:
+                stories_items = []
 
         yt_recent_uploads = [
             {
@@ -531,6 +539,11 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 'connected': has_pinterest_api_credentials(),
                 'pins_today': len(pins_items),
                 'board_id': (getattr(settings, 'PINTEREST_BOARD_ID', '') or '').strip(),
+            },
+            'whatsapp_stories': {
+                'date': today_key,
+                'stories_today': len(stories_items),
+                'items': stories_items,
             },
             'vip_micro_verticals': {
                 'total_vip_groups': sum(1 for g in groups if g.get('is_vip')),
@@ -747,6 +760,22 @@ class PublicationViewSet(viewsets.ModelViewSet):
             'revenue_other': float(summary.revenue_other or 0),
             'revenue_total': float(summary.revenue_total or 0),
         })
+
+    @action(detail=False, methods=['post'], url_path='export-whatsapp-stories')
+    def export_whatsapp_stories_action(self, request):
+        from .card_generator import export_daily_whatsapp_stories
+
+        try:
+            limit = 6
+            if isinstance(request.data, dict) and request.data.get('limit'):
+                limit = max(1, min(12, int(request.data.get('limit'))))
+            result = export_daily_whatsapp_stories(limit=limit)
+            return Response({'ok': True, **result})
+        except Exception as exc:
+            return Response(
+                {'ok': False, 'error': str(exc)},
+                status=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            )
 
     @action(detail=False, methods=['get'], url_path='deliveries')
     def deliveries(self, request):
