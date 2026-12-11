@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:51:07.734926+00:00",
+  "generated_at": "2026-12-11T01:31:34.801376+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1358,
-    "offers_with_discount": 1275,
-    "avg_discount_pct": 41.8,
+    "total_offers_analyzed": 1364,
+    "offers_with_discount": 1281,
+    "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 172.51
+    "avg_savings_brl": 171.94
   },
   "featured_deals": [
     {
@@ -35,7 +35,7 @@
       "affiliate_url": "https://s.shopee.com.br/60Tpw6Tah0",
       "published_at": "2026-12-10T18:58:51.465072+00:00",
       "highlight_badge": "OFERTA MAIS GRITANTE",
-      "highlight_reason": "90% OFF (2.2x acima da média do site) · economia de R$ 351,00"
+      "highlight_reason": "90% OFF (2.1x acima da média do site) · economia de R$ 351,00"
     },
     {
       "id": "7419",
@@ -79,6 +79,96 @@
     }
   ],
   "offers": [
+    {
+      "id": "7579",
+      "item_id": "MLB4281324681",
+      "title": "Kit 5 Panos De Prato Atoalhado 100% Algodão Grande Premium",
+      "price": 46.29,
+      "original_price": 68.99,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_694998-MLB116851786318_092026-O-kit-5-panos-de-prato-atoalhado-100-algodo-grande-premium.webp",
+      "affiliate_url": "https://meli.la/2GQTLVL",
+      "published_at": "2026-12-11T01:25:49.953107+00:00"
+    },
+    {
+      "id": "7578",
+      "item_id": "MLB5025926602",
+      "title": "Manta Para Sofá Gigante Decorativa Protetora 3,00x1,80 King",
+      "price": 53.19,
+      "original_price": 99.99,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_751604-MLB118772553691_102026-O-manta-para-sofa-gigante-decorativa-protetora-300x180-king.webp",
+      "affiliate_url": "https://meli.la/2mgwYDv",
+      "published_at": "2026-12-11T01:23:25.315604+00:00"
+    },
+    {
+      "id": "7577",
+      "item_id": "MLB5083715180",
+      "title": "Garrafa Térmica 600 Ml Inox Fitness Academia Gelado",
+      "price": 39.99,
+      "original_price": 78.99,
+      "discount_pct": 49,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_645286-MLB79576532179_092024-O-garrafa-termica-600-ml-inox-fitness-academia-gelado.webp",
+      "affiliate_url": "https://meli.la/2JCGWi5",
+      "published_at": "2026-12-11T01:21:02.042981+00:00"
+    },
+    {
+      "id": "7574",
+      "item_id": "SHP432679242_58266428707",
+      "title": "Depilador Aparador Feminino Intimo remoção de pelos Elétrico 4 em 1 Sem fio Indolor mulheres",
+      "price": 35.89,
+      "original_price": 89.72,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l7-mqywxd01zjt10b",
+      "affiliate_url": "https://s.shopee.com.br/7VIe7OcZFJ",
+      "published_at": "2026-12-11T00:56:09.751359+00:00"
+    },
+    {
+      "id": "7575",
+      "item_id": "SHP1331917936_58207432572",
+      "title": "Conjunto Femenino Gola Alta Malha Rib Plus Size Blackfriday**$",
+      "price": 89.99,
+      "original_price": 126.75,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-mm5xpnmb39529f",
+      "affiliate_url": "https://s.shopee.com.br/5AujKy1wNV",
+      "published_at": "2026-12-11T00:54:04.722702+00:00"
+    },
+    {
+      "id": "7576",
+      "item_id": "SHP1146529360_46005521154",
+      "title": "Espelhos Decorativos de Luxo em Couro Orgânico Quarto Corpo Inteiro Design Premium Sala Banheiro Polido Hall e Salão",
+      "price": 98.0,
+      "original_price": 204.17,
+      "discount_pct": 52,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk13s4vqsveqa6",
+      "affiliate_url": "https://s.shopee.com.br/9AQs6AzUXN",
+      "published_at": "2026-12-11T00:52:00.991290+00:00"
+    },
     {
       "id": "7570",
       "item_id": "SHP343832749_22093842598",
@@ -1788,96 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lf-mub94t0i18n5c2",
       "affiliate_url": "https://s.shopee.com.br/8fUZrBNOhW",
       "published_at": "2026-12-10T00:10:30.106872+00:00"
-    },
-    {
-      "id": "6992",
-      "item_id": "MLB15345937",
-      "title": "Fone De Ouvido Headset Gamer Havit H2002d P3 Para PS3/PS4/PS5/XBOX/PC Cor Preto",
-      "price": 225.99,
-      "original_price": 329.0,
-      "discount_pct": 31,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_759854-MLA99487952684_112025-O.webp",
-      "affiliate_url": "https://meli.la/2UpxPkD",
-      "published_at": "2026-12-10T00:03:32.451337+00:00"
-    },
-    {
-      "id": "6988",
-      "item_id": "SHP325008325_25745811858",
-      "title": "Jogo de Panelas Legacy Antiaderente Revestimento Cerâmico 5 Peças Tampa de Vidro",
-      "price": 319.6,
-      "original_price": 523.93,
-      "discount_pct": 39,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2p13dpzuvbd9",
-      "affiliate_url": "https://s.shopee.com.br/gSIJzmqyv",
-      "published_at": "2026-12-09T23:59:03.683654+00:00"
-    },
-    {
-      "id": "6984",
-      "item_id": "MLB74537690",
-      "title": "Water Cooler Kalkan Aura Lite 360mm Argb Preto",
-      "price": 242.57,
-      "original_price": 327.8,
-      "discount_pct": 26,
-      "coupon": "AQUITEMPROMO",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_850643-MLA112555421466_062026-O.webp",
-      "affiliate_url": "https://meli.la/24dCP8a",
-      "published_at": "2026-12-09T23:50:15.818390+00:00"
-    },
-    {
-      "id": "6973",
-      "item_id": "MLB53250495",
-      "title": "Caixa De Som Bluetooth Potente Amplificada 1000w PMPO Grande Potencia Microfone P10 10w-Saida Karaoke Usb Pendrive",
-      "price": 292.95,
-      "original_price": 429.89,
-      "discount_pct": 32,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_782932-MLA99490697473_112025-O.webp",
-      "affiliate_url": "https://meli.la/2TVob1o",
-      "published_at": "2026-12-09T23:43:44.864367+00:00"
-    },
-    {
-      "id": "6960",
-      "item_id": "SHP1673582147_22794703463",
-      "title": "calça cargo masculina jogger com punho e cordão  P M G GG várias cores.",
-      "price": 59.85,
-      "original_price": 95.0,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820me-mpwup2g3dbsz81",
-      "affiliate_url": "https://s.shopee.com.br/4LLae0F6E8",
-      "published_at": "2026-12-09T23:28:17.318245+00:00"
-    },
-    {
-      "id": "6943",
-      "item_id": "MLB22661333",
-      "title": "Placa Mãe Asrock B450m-hdv R4.0 B450 Amd Am4 Matx Ddr4 Preto",
-      "price": 470.91,
-      "original_price": 651.04,
-      "discount_pct": 28,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_807217-MLA99527550222_122025-O.webp",
-      "affiliate_url": "https://meli.la/1TgjhBn",
-      "published_at": "2026-12-09T23:16:45.164926+00:00"
     }
   ]
 }
