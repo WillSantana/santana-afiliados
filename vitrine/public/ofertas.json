@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:47:49.710830+00:00",
+  "generated_at": "2026-12-11T16:19:14.085564+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1407,
-    "offers_with_discount": 1322,
+    "total_offers_analyzed": 1410,
+    "offers_with_discount": 1325,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 171.12
+    "avg_savings_brl": 171.29
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "7709",
+      "item_id": "SHP564780452_55407032474",
+      "title": "Smart TV 32\" Philco P32CRB Roku TV HDMI USB",
+      "price": 999.0,
+      "original_price": 1611.29,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l7-mlnye4u7hret5d",
+      "affiliate_url": "https://s.shopee.com.br/4Vf3YMTOer",
+      "published_at": "2026-12-11T16:05:57.779353+00:00"
+    },
+    {
+      "id": "7705",
+      "item_id": "SHP811879342_23025155762",
+      "title": "Grill e Sanduicheira Fama FGR01 Revestimento Cerâmico 750W",
+      "price": 49.9,
+      "original_price": 110.89,
+      "discount_pct": 55,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825bd-muw5iewyqdca83",
+      "affiliate_url": "https://s.shopee.com.br/4fyTk7gdMi",
+      "published_at": "2026-12-11T15:58:56.304496+00:00"
+    },
+    {
+      "id": "7699",
+      "item_id": "SHP1319872804_20599554500",
+      "title": "Bermuda Feminino Social Linho Rústico Elegante com Bolso Tendência",
+      "price": 33.99,
+      "original_price": 99.97,
+      "discount_pct": 66,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ma-mr7pr9zwsah1dd",
+      "affiliate_url": "https://s.shopee.com.br/60TrJurywu",
+      "published_at": "2026-12-11T15:48:25.271837+00:00"
+    },
     {
       "id": "7697",
       "item_id": "SHP1426423897_23599671693",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258t-mvnd8hrh46q258",
       "affiliate_url": "https://s.shopee.com.br/1159rCHG3p",
       "published_at": "2026-12-10T17:06:28.113037+00:00"
-    },
-    {
-      "id": "7392",
-      "item_id": "MLB51647173",
-      "title": "Torneira Gourmet Parede Cozinha Preta Flexível 2 Jatos Chuveirinho Cone 1/4 Volta Luxo Premium Silicone Cone Mais Vendida Preto Fosco",
-      "price": 37.95,
-      "original_price": 69.0,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_616490-MLA111500394001_052026-O.webp",
-      "affiliate_url": "https://meli.la/2QzxfnC",
-      "published_at": "2026-12-10T17:04:21.789833+00:00"
-    },
-    {
-      "id": "7394",
-      "item_id": "SHP435383573_43334892789",
-      "title": "Kit 4 Bory Splash Árabe Masculino Perfume Inspirações Luxo",
-      "price": 57.99,
-      "original_price": 99.98,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259g-mtsmd4ot2ner60",
-      "affiliate_url": "https://s.shopee.com.br/4qHsPtc1Di",
-      "published_at": "2026-12-10T17:01:29.225377+00:00"
-    },
-    {
-      "id": "7390",
-      "item_id": "MLB43520500",
-      "title": "Lixeira Automática Sensor Inteligente Escritório Branco",
-      "price": 64.99,
-      "original_price": 257.99,
-      "discount_pct": 75,
-      "coupon": "MAISOFERTAS20",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_690128-MLA100965134818_122025-O.webp",
-      "affiliate_url": "https://meli.la/2egkVfQ",
-      "published_at": "2026-12-10T16:59:20.119309+00:00"
     }
   ]
 }
