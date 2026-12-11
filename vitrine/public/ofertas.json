@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:15:21.299060+00:00",
+  "generated_at": "2026-12-11T12:51:34.972498+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1373,
-    "offers_with_discount": 1289,
+    "total_offers_analyzed": 1375,
+    "offers_with_discount": 1291,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 173.62
+    "avg_savings_brl": 173.42
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "7589",
+      "item_id": "SHP811879342_22197514607",
+      "title": "Ventilador de Mesa Prime Air Maxx Force 6 pás 60W AVTE01",
+      "price": 99.9,
+      "original_price": 149.1,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825a4-mudirk0nhngna6",
+      "affiliate_url": "https://s.shopee.com.br/AKcqFlqA2i",
+      "published_at": "2026-12-11T12:24:10.780141+00:00"
+    },
+    {
+      "id": "7598",
+      "item_id": "MLB73150012",
+      "title": "Máquina de Cortar Cabelo Inova Sem Fio Display Digital LED Silenciosa 4 Pentes Guia Recarregável USB-C para Barba e Cabelo Predo",
+      "price": 69.3,
+      "original_price": 99.0,
+      "discount_pct": 30,
+      "coupon": "PEGUEISEU30",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_620369-MLA120387772146_112026-O.webp",
+      "affiliate_url": "https://meli.la/1ykfrrV",
+      "published_at": "2026-12-11T12:20:54.039682+00:00"
+    },
     {
       "id": "7597",
       "item_id": "SHP339973519_23330339611",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8dq90menppta0",
       "affiliate_url": "https://s.shopee.com.br/4B2BErtx50",
       "published_at": "2026-12-10T11:15:07.963959+00:00"
-    },
-    {
-      "id": "7186",
-      "item_id": "SHP566429879_18698048499",
-      "title": "Tênis Feminino Casual Social Tradicional Básico Liso Confortável Envio Imediato Macio e Confortável",
-      "price": 49.8,
-      "original_price": 99.6,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lt-mw7kk3ee1hc1ff",
-      "affiliate_url": "https://s.shopee.com.br/AUwEm3pbkO",
-      "published_at": "2026-12-10T11:09:14.337466+00:00"
-    },
-    {
-      "id": "7011",
-      "item_id": "MLB35276826",
-      "title": "Sanduicheira Grill 2 Em 1 Kian Preta Elétrica 750w Cor Preto,Seu Mixto Quente Ultra Rápido, e Outros Petiscos",
-      "price": 129.0,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "PROMOMELI",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_811189-MLA117367368715_092026-O.webp",
-      "affiliate_url": "https://meli.la/1cdMYBX",
-      "published_at": "2026-12-10T11:06:15.511849+00:00"
     }
   ]
 }
