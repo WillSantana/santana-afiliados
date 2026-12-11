@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:18:21.323317+00:00",
+  "generated_at": "2026-12-11T00:51:07.734926+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1355,
-    "offers_with_discount": 1272,
+    "total_offers_analyzed": 1358,
+    "offers_with_discount": 1275,
     "avg_discount_pct": 41.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 172.86
+    "avg_savings_brl": 172.51
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "7570",
+      "item_id": "SHP343832749_22093842598",
+      "title": "Potes de vidro 2L tampa bambu 1, 2, 3 ou 4 porta alimentos macarrão hermético madeira",
+      "price": 36.9,
+      "original_price": 57.66,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-820mg-mqxowo51arr9fa",
+      "affiliate_url": "https://s.shopee.com.br/6L6giaxdgm",
+      "published_at": "2026-12-11T00:46:36.736347+00:00"
+    },
+    {
+      "id": "7568",
+      "item_id": "SHP426433533_21646178828",
+      "title": "Kit Sortido 2 ou 6 Peças Roupa Infantil Verão Menina Conjunto Infantil Bebê Menina Conjuntos Verão Entrega Rapida",
+      "price": 21.9,
+      "original_price": 49.77,
+      "discount_pct": 56,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lk-mt80nicsf8cl2f",
+      "affiliate_url": "https://s.shopee.com.br/9fN8fCaalH",
+      "published_at": "2026-12-11T00:24:26.863146+00:00"
+    },
+    {
+      "id": "7566",
+      "item_id": "SHP594157579_21599248399",
+      "title": "Mesa de Cabeceira Retrô Compacta com Nicho para Quarto Sala Casal ou Solteiro Palma",
+      "price": 29.9,
+      "original_price": 49.83,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rd6x-luv5vclgwaxb45",
+      "affiliate_url": "https://s.shopee.com.br/1Cd94pTsm",
+      "published_at": "2026-12-11T00:19:21.783474+00:00"
+    },
     {
       "id": "7560",
       "item_id": "MLB72043079",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_807217-MLA99527550222_122025-O.webp",
       "affiliate_url": "https://meli.la/1TgjhBn",
       "published_at": "2026-12-09T23:16:45.164926+00:00"
-    },
-    {
-      "id": "6954",
-      "item_id": "SHP1109263850_57359762191",
-      "title": "Brinquedo Tartaruga Fujão Elétrico com Som Luz LED e Movimento Automático Infantil Educativo Bebê",
-      "price": 24.8,
-      "original_price": 49.6,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m0-moze1hzwtpty48",
-      "affiliate_url": "https://s.shopee.com.br/8KrjNdCMg7",
-      "published_at": "2026-12-09T23:13:07.433706+00:00"
-    },
-    {
-      "id": "6955",
-      "item_id": "MLB3394821555",
-      "title": "Kit 2 Short Masculino Bermuda Praia Casual Mauricinho",
-      "price": 54.03,
-      "original_price": 85.7,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "fashion",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_808741-MLB115662521829_082026-O-kit-2-short-masculino-bermuda-praia-casual-mauricinho.webp",
-      "affiliate_url": "https://meli.la/2kLNR4N",
-      "published_at": "2026-12-09T22:51:37.091972+00:00"
-    },
-    {
-      "id": "6753",
-      "item_id": "SHP666555913_23997071013",
-      "title": "Cinta Reboque 4x4 10ton X 5 Mts Dupla Costura + 2 Manilhas  Desatolamento Carro Jeep Caminhão Guincho Guincheiro",
-      "price": 72.9,
-      "original_price": 121.5,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcuzgrzf23291f",
-      "affiliate_url": "https://s.shopee.com.br/3qPIYnw4Cr",
-      "published_at": "2026-12-09T22:48:16.096039+00:00"
     }
   ]
 }
