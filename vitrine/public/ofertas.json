@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:04:57.678292+00:00",
+  "generated_at": "2026-12-11T02:37:08.386622+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1364,
-    "offers_with_discount": 1281,
+    "total_offers_analyzed": 1365,
+    "offers_with_discount": 1282,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 171.94
+    "avg_savings_brl": 172.8
   },
   "featured_deals": [
     {
@@ -58,27 +58,42 @@
       "highlight_reason": "79% OFF (1.9x acima da média do site) · economia de R$ 1.124,81"
     },
     {
-      "id": "7303",
-      "item_id": "SHP1127030290_23598683017",
-      "title": "Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler APENAS 110V Jimmystore",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7ra3j-mblwmvx5pq1o34",
+      "id": "7582",
+      "item_id": "SHP1937748757_52420097457",
+      "title": "IMIKEYA – Cafeteira turca, cafeteira grega, cafeteira árabe, mini espumador de leite de 320 ml, panela para aquecer mant",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82589-mut4a7s5jojpc2",
       "store": "shopee",
       "store_label": "Shopee",
-      "category": "beauty",
-      "price": 41.99,
-      "original_price": 299.93,
+      "category": "home",
+      "price": 208.54,
+      "original_price": 1489.57,
       "discount_pct": 86,
-      "savings_brl": 257.94,
+      "savings_brl": 1281.03,
       "coupon": "",
-      "deliveries_count": 1,
-      "deal_score": 149.5,
-      "affiliate_url": "https://s.shopee.com.br/BW2isl3wB",
-      "published_at": "2026-12-10T15:10:14.070612+00:00",
+      "deliveries_count": 0,
+      "deal_score": 154.1,
+      "affiliate_url": "https://s.shopee.com.br/2qWofTClNm",
+      "published_at": "2026-12-11T02:32:58.306005+00:00",
       "highlight_badge": "MEGA ECONOMIA",
-      "highlight_reason": "86% OFF (2.1x acima da média do site) · economia de R$ 257,94"
+      "highlight_reason": "86% OFF (2.1x acima da média do site) · economia de R$ 1.281,03"
     }
   ],
   "offers": [
+    {
+      "id": "7582",
+      "item_id": "SHP1937748757_52420097457",
+      "title": "IMIKEYA – Cafeteira turca, cafeteira grega, cafeteira árabe, mini espumador de leite de 320 ml, panela para aquecer mant",
+      "price": 208.54,
+      "original_price": 1489.57,
+      "discount_pct": 86,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82589-mut4a7s5jojpc2",
+      "affiliate_url": "https://s.shopee.com.br/2qWofTClNm",
+      "published_at": "2026-12-11T02:32:58.306005+00:00"
+    },
     {
       "id": "7579",
       "item_id": "MLB4281324681",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_963416-MLA96135271509_102025-O.webp",
       "affiliate_url": "https://meli.la/2fxNRzN",
       "published_at": "2026-12-10T00:13:44.649258+00:00"
-    },
-    {
-      "id": "6991",
-      "item_id": "SHP1343318906_47921292258",
-      "title": "The Legend of Zelda: Ocarina of Time – Nintendo Switch 2 (Foil/Especial)",
-      "price": 397.9,
-      "original_price": 641.77,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lf-mub94t0i18n5c2",
-      "affiliate_url": "https://s.shopee.com.br/8fUZrBNOhW",
-      "published_at": "2026-12-10T00:10:30.106872+00:00"
     }
   ]
 }
