@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:51:34.972498+00:00",
+  "generated_at": "2026-12-11T13:39:55.494176+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1375,
-    "offers_with_discount": 1291,
+    "total_offers_analyzed": 1378,
+    "offers_with_discount": 1293,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 173.42
+    "avg_savings_brl": 173.34
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "7591",
+      "item_id": "MLB22661333",
+      "title": "Placa Mãe Asrock B450m-hdv R4.0 B450 Amd Am4 Matx Ddr4 Preto",
+      "price": 470.91,
+      "original_price": 651.04,
+      "discount_pct": 28,
+      "coupon": "HORADAPROMO",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_807217-MLA99527550222_122025-O.webp",
+      "affiliate_url": "https://meli.la/1TgjhBn",
+      "published_at": "2026-12-11T13:25:42.814488+00:00"
+    },
+    {
+      "id": "7606",
+      "item_id": "MLB8923630",
+      "title": "Aspirador De Água e Pó Wap Gtw 10 Compacto 1400w 10 Litros Amarelo",
+      "price": 529.89,
+      "original_price": 529.9,
+      "discount_pct": 0,
+      "coupon": "OFFHOJE",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_944970-MLA99949674111_112025-O.webp",
+      "affiliate_url": "https://meli.la/2vDDs1h",
+      "published_at": "2026-12-11T13:22:21.457361+00:00"
+    },
+    {
+      "id": "7605",
+      "item_id": "SHP1481128774_20299662924",
+      "title": "Portátil Abdominais Ventosas Fortes 3 Ajustes | Protege Barriga/Joelhos | Casa/Academia /Resistente V2",
+      "price": 38.99,
+      "original_price": 108.31,
+      "discount_pct": 64,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg93czpmz30ld9",
+      "affiliate_url": "https://s.shopee.com.br/7VIeucO67J",
+      "published_at": "2026-12-11T12:56:05.777107+00:00"
+    },
     {
       "id": "7589",
       "item_id": "SHP811879342_22197514607",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_806782-MLA111955986663_052026-O.webp",
       "affiliate_url": "https://meli.la/2s6NhkR",
       "published_at": "2026-12-10T11:32:44.259473+00:00"
-    },
-    {
-      "id": "7190",
-      "item_id": "SHP1541348350_19098205730",
-      "title": "Gaabor Aspirador de pó portátil 2 em 1 com fio e haste de pressão sucção forte de 16000Pa dust off GVCW-M15A",
-      "price": 189.0,
-      "original_price": 356.6,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc1qxfiwwjvrbd",
-      "affiliate_url": "https://s.shopee.com.br/7pvTc1RECG",
-      "published_at": "2026-12-10T11:21:43.156660+00:00"
-    },
-    {
-      "id": "7189",
-      "item_id": "SHP425326129_22492675357",
-      "title": "Novo Guarda Chuva Automático Alta Resistência a Chuvas e Vento Forte Com Proteção UV",
-      "price": 26.99,
-      "original_price": 59.98,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-md27szddhb8ye6",
-      "affiliate_url": "https://s.shopee.com.br/2LaX3f5pSs",
-      "published_at": "2026-12-10T11:18:48.751481+00:00"
-    },
-    {
-      "id": "7188",
-      "item_id": "SHP1512108548_23698384152",
-      "title": "Bicicleta Bike Ergometrica Spinning Academia Fitness Profissional 120kg",
-      "price": 489.99,
-      "original_price": 1580.61,
-      "discount_pct": 69,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8dq90menppta0",
-      "affiliate_url": "https://s.shopee.com.br/4B2BErtx50",
-      "published_at": "2026-12-10T11:15:07.963959+00:00"
     }
   ]
 }
