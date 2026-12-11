@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:04:02.209920+00:00",
+  "generated_at": "2026-12-11T21:17:35.539132+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1422,
-    "offers_with_discount": 1337,
+    "total_offers_analyzed": 1423,
+    "offers_with_discount": 1338,
     "avg_discount_pct": 42.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 170.59
+    "avg_savings_brl": 170.47
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "7749",
+      "item_id": "MLB75368699",
+      "title": "Luminária Luz Led Leitura Recarregável Clipe Livro Usb Noite Branco",
+      "price": 21.82,
+      "original_price": 26.71,
+      "discount_pct": 18,
+      "coupon": "PRECOESPECIAL",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_701735-MLA114402922817_072026-O.webp",
+      "affiliate_url": "https://meli.la/1MqnG3B",
+      "published_at": "2026-12-11T18:05:43.894566+00:00"
+    },
     {
       "id": "7743",
       "item_id": "SHP862830026_51352412625",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-mumbnh68lj4094",
       "affiliate_url": "https://s.shopee.com.br/W8tKDzSQV",
       "published_at": "2026-12-10T18:03:57.587522+00:00"
-    },
-    {
-      "id": "7417",
-      "item_id": "SHP489831446_58200197675",
-      "title": "Sandália Feminina Rasteirinha Rasteira Confortável e Leve Tendência Estilo Blogueira promoção",
-      "price": 27.99,
-      "original_price": 90.29,
-      "discount_pct": 69,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l7-moidyjbi8dfq40",
-      "affiliate_url": "https://s.shopee.com.br/5VXZGitSgl",
-      "published_at": "2026-12-10T17:53:53.114270+00:00"
     }
   ]
 }
