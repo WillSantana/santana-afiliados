@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:22:56.897384+00:00",
+  "generated_at": "2026-12-11T23:24:31.124294+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 121,
+  "total": 120,
   "site_analysis": {
     "total_offers_analyzed": 1423,
     "offers_with_discount": 1338,
@@ -79,21 +79,6 @@
     }
   ],
   "offers": [
-    {
-      "id": "7811",
-      "item_id": "AMZNB0BTYDLTM3",
-      "title": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA",
-      "price": 114.0,
-      "original_price": 249.0,
-      "discount_pct": 54,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "technology",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51ZCYgJNdsL._AC_SL1500_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B0BTYDLTM3?tag=santanaafilia-20",
-      "published_at": "2026-12-11T23:22:56.813016+00:00"
-    },
     {
       "id": "7749",
       "item_id": "MLB75368699",
