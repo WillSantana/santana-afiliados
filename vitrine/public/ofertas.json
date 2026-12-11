@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:37:08.386622+00:00",
+  "generated_at": "2026-12-11T03:12:23.315742+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1365,
-    "offers_with_discount": 1282,
+    "total_offers_analyzed": 1367,
+    "offers_with_discount": 1284,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 172.8
+    "avg_savings_brl": 172.59
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "7584",
+      "item_id": "MLB4020676149",
+      "title": "Camiseta Básica Masculina Algodão Lisa Malha Peruana Premium",
+      "price": 40.71,
+      "original_price": 69.0,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_896929-MLB114435489234_082026-O-camiseta-basica-masculina-algodo-lisa-malha-peruana-premium.webp",
+      "affiliate_url": "https://meli.la/1FEdcz6",
+      "published_at": "2026-12-11T02:56:40.943238+00:00"
+    },
+    {
+      "id": "7585",
+      "item_id": "MLB4465154231",
+      "title": "Top Lupo Loba Fitness Confortável Ótima Sustentação Academia",
+      "price": 43.97,
+      "original_price": 89.56,
+      "discount_pct": 51,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_810796-MLB120434171317_102026-O-top-lupo-loba-fitness-confortavel-otima-sustentaco-academia.webp",
+      "affiliate_url": "https://meli.la/31etCjy",
+      "published_at": "2026-12-11T02:54:15.100572+00:00"
+    },
     {
       "id": "7582",
       "item_id": "SHP1937748757_52420097457",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma8h2a209aih3d",
       "affiliate_url": "https://s.shopee.com.br/qliYH7Kjb",
       "published_at": "2026-12-10T00:28:10.903331+00:00"
-    },
-    {
-      "id": "7002",
-      "item_id": "MLB78755883",
-      "title": "Tapete Splash Sprinkler Pad 250cm Infantil, Piscina de Água para Criança, Brinquedo de Verão para Exterior Cokunst Arco‑íris",
-      "price": 75.98,
-      "original_price": 129.99,
-      "discount_pct": 42,
-      "coupon": "HORADABRINCADEIRA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_936038-MLA115559608558_082026-O.webp",
-      "affiliate_url": "https://meli.la/1TjhQPU",
-      "published_at": "2026-12-10T00:16:33.773628+00:00"
-    },
-    {
-      "id": "6998",
-      "item_id": "MLB21283759",
-      "title": "Cadeira de Descanso Musical Urso Polar Até 18kgs cor cinza e branco Maxi Baby",
-      "price": 168.22,
-      "original_price": 399.0,
-      "discount_pct": 58,
-      "coupon": "HORADABRINCADEIRA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_963416-MLA96135271509_102025-O.webp",
-      "affiliate_url": "https://meli.la/2fxNRzN",
-      "published_at": "2026-12-10T00:13:44.649258+00:00"
     }
   ]
 }
