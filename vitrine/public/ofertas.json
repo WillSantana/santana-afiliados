@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:36:52.194872+00:00",
+  "generated_at": "2026-12-11T12:15:21.299060+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1369,
-    "offers_with_discount": 1286,
+    "total_offers_analyzed": 1373,
+    "offers_with_discount": 1289,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 173.07
+    "avg_savings_brl": 173.62
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "7597",
+      "item_id": "SHP339973519_23330339611",
+      "title": "Mini Geladeira Portátil 45 Litros 12v/24v 110v/220v Geladeira para Geladeira Caminhão Geladeira Ônibus Geladeira Van",
+      "price": 1529.91,
+      "original_price": 2390.48,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ld-mrueynffmiv808",
+      "affiliate_url": "https://s.shopee.com.br/30qFUwU9JD",
+      "published_at": "2026-12-11T12:03:53.591449+00:00"
+    },
+    {
+      "id": "7599",
+      "item_id": "MLB39329927",
+      "title": "Copo Térmico 473ml Com Tampa Abridor",
+      "price": 23.8,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "ECONOMIANOML",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_923784-MLA82471958903_022025-O.webp",
+      "affiliate_url": "https://meli.la/2SZ5Y1w",
+      "published_at": "2026-12-11T12:01:12.747162+00:00"
+    },
+    {
+      "id": "7592",
+      "item_id": "MLB45909730",
+      "title": "Memória Ram 16gb Ddr4 Dissipador De Calor 3200mhz Ioway Pro",
+      "price": 831.04,
+      "original_price": 874.78,
+      "discount_pct": 5,
+      "coupon": "HORADAPROMO",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_704407-MLA99937526435_112025-O.webp",
+      "affiliate_url": "https://meli.la/1aPsFCN",
+      "published_at": "2026-12-11T11:48:10.380907+00:00"
+    },
+    {
+      "id": "7594",
+      "item_id": "SHP1057481903_55153011873",
+      "title": "Kit 4em1 Ferramentas Martelete Esmerilhadeira Lixadeira Parafusadeira Chave Impacto 2 Baterias 128v",
+      "price": 669.49,
+      "original_price": 999.24,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi680lqtgl5288",
+      "affiliate_url": "https://s.shopee.com.br/8KrloDKOqh",
+      "published_at": "2026-12-11T11:45:32.840655+00:00"
+    },
     {
       "id": "7595",
       "item_id": "MLB75731970",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_811189-MLA117367368715_092026-O.webp",
       "affiliate_url": "https://meli.la/1cdMYBX",
       "published_at": "2026-12-10T11:06:15.511849+00:00"
-    },
-    {
-      "id": "7017",
-      "item_id": "SHP463386636_23892855108",
-      "title": "Kit Festa Descartável Papel 60 Unidades Com Prato E Copo Para 30 Pessoas Temático Silver Festas",
-      "price": 59.65,
-      "original_price": 102.84,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m8-mogt146mcetie2",
-      "affiliate_url": "https://s.shopee.com.br/40ikM5FzJQ",
-      "published_at": "2026-12-10T00:56:37.225611+00:00"
-    },
-    {
-      "id": "7012",
-      "item_id": "MLB22207852",
-      "title": "Máscara Clareadora Facial Lakma 10g",
-      "price": 49.0,
-      "original_price": 85.0,
-      "discount_pct": 42,
-      "coupon": "DESCONTODEHOJE",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_814092-MLU74829199426_032024-O.webp",
-      "affiliate_url": "https://meli.la/1Yct8z5",
-      "published_at": "2026-12-10T00:53:42.647552+00:00"
-    },
-    {
-      "id": "7025",
-      "item_id": "SHP562281331_21197688618",
-      "title": "Kit com 130 Bichinho Virtual Original Egg 168 Bichos Em 1 Nostálgico Pet Virtual",
-      "price": 1070.99,
-      "original_price": 1508.44,
-      "discount_pct": 29,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvj5bz8xmra8a3",
-      "affiliate_url": "https://s.shopee.com.br/7KzCJMXVWz",
-      "published_at": "2026-12-10T00:44:15.438423+00:00"
-    },
-    {
-      "id": "6997",
-      "item_id": "MLB62645299",
-      "title": "Mesa de Atividades Infantil 2 em 1 com Cadeira Orelhinha para Blocos de Montar e Desenhar Rosa",
-      "price": 128.15,
-      "original_price": 259.9,
-      "discount_pct": 51,
-      "coupon": "HORADABRINCADEIRA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_978153-MLA99845859027_112025-O.webp",
-      "affiliate_url": "https://meli.la/1YBzgrf",
-      "published_at": "2026-12-10T00:41:49.503902+00:00"
     }
   ]
 }
