@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:43:33.731322+00:00",
+  "generated_at": "2026-12-11T15:14:53.299762+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1397,
-    "offers_with_discount": 1312,
+    "total_offers_analyzed": 1401,
+    "offers_with_discount": 1316,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 172.07
+    "avg_savings_brl": 171.74
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "7663",
+      "item_id": "SHP367839228_23197279616",
+      "title": "Kit 4 Pares Sapato Social Masculino Moda Evangélica Gospel Mega Oferta",
+      "price": 168.87,
+      "original_price": 259.8,
+      "discount_pct": 35,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lq57l3ogwilbc3",
+      "affiliate_url": "https://s.shopee.com.br/907SpyaGff",
+      "published_at": "2026-12-11T14:58:09.831607+00:00"
+    },
+    {
+      "id": "7666",
+      "item_id": "SHP457864097_25293647491",
+      "title": "Celimax The Vita A Retinal Shot Tightening Booster 15ml",
+      "price": 136.49,
+      "original_price": 220.15,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134207-825ai-mr9pynhmd43k22",
+      "affiliate_url": "https://s.shopee.com.br/6q2yFqdLto",
+      "published_at": "2026-12-11T14:55:59.276833+00:00"
+    },
+    {
+      "id": "7651",
+      "item_id": "SHP1200823050_58259832566",
+      "title": "Barbeador Elétrico 4 Em 1 Para Mulheres Remoção De Pelos Corporais feminino/aparador de pelos do nariz e sobrancelhas",
+      "price": 35.55,
+      "original_price": 60.25,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-mujrqqgsfhtt5f",
+      "affiliate_url": "https://s.shopee.com.br/qll6EWjsY",
+      "published_at": "2026-12-11T14:47:25.986360+00:00"
+    },
+    {
+      "id": "7652",
+      "item_id": "SHP1843347821_58215436416",
+      "title": "Capa Pet de Carro Resistente à Água com Bolso Porta Objetos",
+      "price": 123.0,
+      "original_price": 175.71,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lu-mrcm0j9gz4784f",
+      "affiliate_url": "https://s.shopee.com.br/6VQ7qRCQlD",
+      "published_at": "2026-12-11T14:45:21.302569+00:00"
+    },
     {
       "id": "7648",
       "item_id": "SHP794836016_21514881255",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-mruiirfj7dol14",
       "affiliate_url": "https://s.shopee.com.br/8VBAiFNs9G",
       "published_at": "2026-12-10T16:07:40.160735+00:00"
-    },
-    {
-      "id": "7362",
-      "item_id": "SHP1460040589_19699603282",
-      "title": "Conjunto de facas de aço inoxidável 5 peças Tesouras profissionais para cozinhas profissionais",
-      "price": 59.89,
-      "original_price": 149.72,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ls-mlep4qrlgp3955",
-      "affiliate_url": "https://s.shopee.com.br/1159mFiTZw",
-      "published_at": "2026-12-10T15:55:29.014773+00:00"
-    },
-    {
-      "id": "7341",
-      "item_id": "MLB50456732",
-      "title": "Kit 21 Organizador Multiuso Modular Gavetas Acrilico Rebirth",
-      "price": 64.01,
-      "original_price": 209.9,
-      "discount_pct": 70,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_994423-MLA84887845660_052025-O.webp",
-      "affiliate_url": "https://meli.la/2szuhtN",
-      "published_at": "2026-12-10T15:52:23.840241+00:00"
-    },
-    {
-      "id": "7351",
-      "item_id": "SHP1526679420_23598459975",
-      "title": "Roupão Atoalhado Infantil Menina Menino Poncho Saída de Banho Toalha para Criança",
-      "price": 31.99,
-      "original_price": 61.52,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m6-mw1nc1w41beq2d",
-      "affiliate_url": "https://s.shopee.com.br/LpSxJNuCO",
-      "published_at": "2026-12-10T15:29:55.148086+00:00"
-    },
-    {
-      "id": "7316",
-      "item_id": "MLB4254136265",
-      "title": "Kit 2 Arandela Led 8w Cabeceira Leitura Articulada Usbc",
-      "price": 279.35,
-      "original_price": 383.99,
-      "discount_pct": 27,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_734141-MLB109852324384_042026-O-kit-2-arandela-led-8w-cabeceira-leitura-articulada-usbc.webp",
-      "affiliate_url": "https://meli.la/2E8g31w",
-      "published_at": "2026-12-10T15:27:24.760701+00:00"
     }
   ]
 }
