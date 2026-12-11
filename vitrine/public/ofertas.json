@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:54:40.003532+00:00",
+  "generated_at": "2026-12-11T11:36:52.194872+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1367,
-    "offers_with_discount": 1284,
+    "total_offers_analyzed": 1369,
+    "offers_with_discount": 1286,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 172.59
+    "avg_savings_brl": 173.07
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "7595",
+      "item_id": "MLB75731970",
+      "title": "Kit Acessórios Banheiro Luxo de 6 Peças com Lixeira e Saboneteira Preto Organização Lavabo",
+      "price": 74.99,
+      "original_price": 149.9,
+      "discount_pct": 50,
+      "coupon": "OFERTAVIPML",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_683227-MLA118356201088_102026-O.webp",
+      "affiliate_url": "https://meli.la/14gFxPr",
+      "published_at": "2026-12-11T11:24:22.515906+00:00"
+    },
+    {
+      "id": "7588",
+      "item_id": "SHP1853243527_58216657788",
+      "title": "Estrado de Metal para Cama  Casal Suporte Colchão  Fácil Montar Ripas Aço Suporta 500kg，Espessado, Pé redondo",
+      "price": 294.99,
+      "original_price": 1179.96,
+      "discount_pct": 75,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l4-mtexxw0h8ide3f",
+      "affiliate_url": "https://s.shopee.com.br/3VmW24qmHI",
+      "published_at": "2026-12-11T11:12:30.358367+00:00"
+    },
     {
       "id": "7584",
       "item_id": "MLB4020676149",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_978153-MLA99845859027_112025-O.webp",
       "affiliate_url": "https://meli.la/1YBzgrf",
       "published_at": "2026-12-10T00:41:49.503902+00:00"
-    },
-    {
-      "id": "7009",
-      "item_id": "SHP952014476_22799528775",
-      "title": "Conjunto Sala de Jantar 4 Cadeiras Biamar Carraro Nogal Rosê",
-      "price": 1554.33,
-      "original_price": 2220.47,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m0-mr1wp3cxxwjoaf",
-      "affiliate_url": "https://s.shopee.com.br/AUwE4F0spy",
-      "published_at": "2026-12-10T00:30:38.787652+00:00"
-    },
-    {
-      "id": "7008",
-      "item_id": "SHP853376161_23594044166",
-      "title": "Vibrador Luxo Feminino Rosa Sugador de Clitóris e Estimulador de Ponto G Vai e Vem Recarregável Sex Shop",
-      "price": 54.11,
-      "original_price": 108.22,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma8h2a209aih3d",
-      "affiliate_url": "https://s.shopee.com.br/qliYH7Kjb",
-      "published_at": "2026-12-10T00:28:10.903331+00:00"
     }
   ]
 }
