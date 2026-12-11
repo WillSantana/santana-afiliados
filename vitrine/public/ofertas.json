@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:30:07.826475+00:00",
+  "generated_at": "2026-12-11T18:04:02.209920+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,8 +10,8 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1419,
-    "offers_with_discount": 1334,
+    "total_offers_analyzed": 1422,
+    "offers_with_discount": 1337,
     "avg_discount_pct": 42.0,
     "max_discount_pct": 90,
     "avg_savings_brl": 170.59
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "7743",
+      "item_id": "SHP862830026_51352412625",
+      "title": "Varal De Chão Inox Reforçado Secalux Com Abas Dobrável Portátil Grande Roupas Apartamento",
+      "price": 52.89,
+      "original_price": 146.92,
+      "discount_pct": 64,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
+      "affiliate_url": "https://s.shopee.com.br/1W1S6CnrRH",
+      "published_at": "2026-12-11T17:53:04.009155+00:00"
+    },
+    {
+      "id": "7745",
+      "item_id": "SHP340477685_23193813033",
+      "title": "Jogo de Panelas Revestimento Ceramica Antiaderente Indução 8 peças Extream",
+      "price": 439.0,
+      "original_price": 798.18,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mf-mlz2k4zo7dhj71",
+      "affiliate_url": "https://s.shopee.com.br/8VBCQvRBvb",
+      "published_at": "2026-12-11T17:50:58.478933+00:00"
+    },
+    {
+      "id": "7741",
+      "item_id": "MLB81084551",
+      "title": "Kit 4 Body Splash Árabe Masculinos 200ml cada Qualidade Premium",
+      "price": 66.77,
+      "original_price": 125.99,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_751495-MLA120789121842_112026-O.webp",
+      "affiliate_url": "https://meli.la/1hMsDae",
+      "published_at": "2026-12-11T17:48:38.931746+00:00"
+    },
     {
       "id": "7735",
       "item_id": "SHP465639879_22597426395",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l7-moidyjbi8dfq40",
       "affiliate_url": "https://s.shopee.com.br/5VXZGitSgl",
       "published_at": "2026-12-10T17:53:53.114270+00:00"
-    },
-    {
-      "id": "7418",
-      "item_id": "SHP1846758086_58271446804",
-      "title": "Cadeira Dobrável Camping Praia Pesca Reforçada Até 150kg com Porta Copos e Apoio de Braço Aleatorio",
-      "price": 78.89,
-      "original_price": 119.53,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l6-murmel8xvcw375",
-      "affiliate_url": "https://s.shopee.com.br/3B9eUI5qJ7",
-      "published_at": "2026-12-10T17:51:47.618352+00:00"
-    },
-    {
-      "id": "7419",
-      "item_id": "SHP1932427736_58268900109",
-      "title": "Colchão Inflável King 200*180*44cm Vem Com Uma Bomba Inflável De Bateria De Lítio Embutida E Removível JOYFOX",
-      "price": 299.0,
-      "original_price": 1423.81,
-      "discount_pct": 79,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825au-mti3d5taj2875e",
-      "affiliate_url": "https://s.shopee.com.br/1W1QV0vRMR",
-      "published_at": "2026-12-10T17:49:37.718258+00:00"
-    },
-    {
-      "id": "7401",
-      "item_id": "MLB50829128",
-      "title": "Cooktop 5 Bocas A Gás Atlas Agile Up Mega Chama Preto",
-      "price": 394.11,
-      "original_price": 602.07,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_861641-MLA100053796807_122025-O.webp",
-      "affiliate_url": "https://meli.la/12mcJkE",
-      "published_at": "2026-12-10T17:38:46.944160+00:00"
     }
   ]
 }
