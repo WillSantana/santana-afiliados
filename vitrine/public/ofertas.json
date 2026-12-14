@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:05:44.047661+00:00",
+  "generated_at": "2026-12-14T11:26:07.044565+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 54,
+  "total": 58,
   "site_analysis": {
-    "total_offers_analyzed": 1477,
-    "offers_with_discount": 1390,
+    "total_offers_analyzed": 1480,
+    "offers_with_discount": 1393,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.77
+    "avg_savings_brl": 167.69
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "8230",
+      "item_id": "AMZNB0GH2BTS86",
+      "title": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
+      "price": 79.79,
+      "original_price": 109.99,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "home",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61+pPXwEKGL._AC_SL1500_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0GH2BTS86?tag=santanaafilia-20",
+      "published_at": "2026-12-14T11:26:07.008201+00:00"
+    },
+    {
+      "id": "8177",
+      "item_id": "MLB22306109",
+      "title": "Ventilador de Mesa Arno Ultra Silence Force Bluetooth VDBT",
+      "price": 296.99,
+      "original_price": 589.99,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_648907-MLA118752389118_102026-O.webp",
+      "affiliate_url": "https://meli.la/2Jp84vp",
+      "published_at": "2026-12-14T11:22:53.505176+00:00"
+    },
+    {
+      "id": "8182",
+      "item_id": "SHP1619145136_23694425028",
+      "title": "Prateleira Sapateira 9 Andares De Metal E Plastico Organizador Multiuso Prata Para Sapatos Calçados a",
+      "price": 39.99,
+      "original_price": 99.98,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rdvo-mcb1mf1khcohec",
+      "affiliate_url": "https://s.shopee.com.br/1W1WRSXWw8",
+      "published_at": "2026-12-14T11:18:08.785322+00:00"
+    },
+    {
+      "id": "8097",
+      "item_id": "MLB15588369",
+      "title": "Final Fantasy VII Remake Standard Edition PS4 Midia Fisica",
+      "price": 149.99,
+      "original_price": 194.0,
+      "discount_pct": 23,
+      "coupon": "MELI21",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_709743-MLA99012235612_112025-O.webp",
+      "affiliate_url": "https://meli.la/1jx5Ka9",
+      "published_at": "2026-12-14T11:11:43.202605+00:00"
+    },
     {
       "id": "8151",
       "item_id": "SHP1198407784_23997726120",
