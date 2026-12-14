@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:40:56.974834+00:00",
+  "generated_at": "2026-12-14T23:12:00.294269+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1553,
-    "offers_with_discount": 1462,
+    "total_offers_analyzed": 1558,
+    "offers_with_discount": 1466,
     "avg_discount_pct": 42.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.23
+    "avg_savings_brl": 165.98
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "8637",
+      "item_id": "MLB57490176",
+      "title": "Kit 2 Refletor Super Led 400w Ip67 Holofote Bivolt Prova D'água Branco Frio 6500k Preto",
+      "price": 59.99,
+      "original_price": 99.98,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_753073-MLA110946060098_052026-O.webp",
+      "affiliate_url": "https://meli.la/1rTZQ49",
+      "published_at": "2026-12-14T23:06:07.044607+00:00"
+    },
+    {
+      "id": "8605",
+      "item_id": "SHP1606190083_23394535462",
+      "title": "Carregador Turbo 45W USB-C Carregamento  Rápido com Cabo Tipo-C 1 Metro para Android galaxy",
+      "price": 29.9,
+      "original_price": 61.02,
+      "discount_pct": 51,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mf-ms3e5fq877yf3b",
+      "affiliate_url": "https://s.shopee.com.br/4Vf8mogisZ",
+      "published_at": "2026-12-14T22:57:12.636668+00:00"
+    },
+    {
+      "id": "8618",
+      "item_id": "MLB77672147",
+      "title": "Blister Duplo Com Moeda Celebração 30 Anos Pokémon TCG Português",
+      "price": 134.9,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "MELIUZBRINQ",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_896714-MLA117063745326_102026-O.webp",
+      "affiliate_url": "https://meli.la/1RoFRKz",
+      "published_at": "2026-12-14T22:48:24.809308+00:00"
+    },
+    {
+      "id": "8573",
+      "item_id": "SHP308244953_50169997386",
+      "title": "Purificador de Água WAP TOUCH ESSENTIAL WC PA1001 Painel Touch Água Natural e Gelada Sistema De Avisos Filtro Classe C",
+      "price": 588.99,
+      "original_price": 795.93,
+      "discount_pct": 26,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lz-mut414cfherk7a",
+      "affiliate_url": "https://s.shopee.com.br/AAJVShxrgj",
+      "published_at": "2026-12-14T22:45:45.548454+00:00"
+    },
+    {
+      "id": "8601",
+      "item_id": "MLB5575360392",
+      "title": "Kit 2 Shorts Bermuda Tactel Elástico Sandrini Academia Sport",
+      "price": 59.99,
+      "original_price": 81.25,
+      "discount_pct": 26,
+      "coupon": "OPAECONOMIZEI",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_732130-MLB96411913938_102025-O-kit-2-shorts-bermuda-tactel-elastico-sandrini-academia-sport.webp",
+      "affiliate_url": "https://meli.la/2pF4Kyh",
+      "published_at": "2026-12-14T22:43:43.623178+00:00"
+    },
     {
       "id": "8496",
       "item_id": "SHP564780452_40534196101",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lk-mwaxz4a3uigxd5",
       "affiliate_url": "https://s.shopee.com.br/7pvZ9h85zN",
       "published_at": "2026-12-13T22:46:40.371146+00:00"
-    },
-    {
-      "id": "8078",
-      "item_id": "MLB41584684",
-      "title": "Jogo Ps5 Metaphor Refantazio Rpg Mídia Física E",
-      "price": 156.94,
-      "original_price": 253.13,
-      "discount_pct": 38,
-      "coupon": "MELI21",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_769559-MLA99504369284_112025-O.webp",
-      "affiliate_url": "https://meli.la/33GHEuE",
-      "published_at": "2026-12-13T22:41:24.020266+00:00"
-    },
-    {
-      "id": "8064",
-      "item_id": "MLB2100217873",
-      "title": "The Yakuza Remastered Collection (jogo Físico) - Ps4",
-      "price": 191.77,
-      "original_price": 201.87,
-      "discount_pct": 5,
-      "coupon": "MELI21",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_966218-MLB80230430597_102024-O.webp",
-      "affiliate_url": "https://meli.la/2tdseCV",
-      "published_at": "2026-12-13T22:36:35.552753+00:00"
-    },
-    {
-      "id": "8074",
-      "item_id": "SHP294841476_21999543034",
-      "title": "Calça Jeans Feminina Wide Leg Marmorizada Cintura Alta Sem Lycra",
-      "price": 61.98,
-      "original_price": 129.12,
-      "discount_pct": 52,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m0-mwjc1vwnta8332",
-      "affiliate_url": "https://s.shopee.com.br/8po6Kjxkgr",
-      "published_at": "2026-12-13T22:33:54.992678+00:00"
-    },
-    {
-      "id": "8067",
-      "item_id": "SHP1178848006_55764955243",
-      "title": "Jesus de Pelúcia Musical que Respira e Brilha 38cm Boneco Brinquedo Infantil para Bebê Dormir Presente Dia das Crianças",
-      "price": 69.9,
-      "original_price": 118.47,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825ag-mr68h8xn55vw8a",
-      "affiliate_url": "https://s.shopee.com.br/30qJNjMh2x",
-      "published_at": "2026-12-13T22:29:47.758701+00:00"
-    },
-    {
-      "id": "8073",
-      "item_id": "MLB66637122",
-      "title": "Panela Arroz Eletrica Fmaxx 10 Xicaras 1.8l 700w Prateado 60hz",
-      "price": 132.95,
-      "original_price": 209.0,
-      "discount_pct": 36,
-      "coupon": "OFFHOJE",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_860856-MLA108704846485_032026-O.webp",
-      "affiliate_url": "https://meli.la/16hEud2",
-      "published_at": "2026-12-13T22:27:25.197342+00:00"
     }
   ]
 }
