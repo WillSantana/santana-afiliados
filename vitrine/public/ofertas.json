@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:52:15.268429+00:00",
+  "generated_at": "2026-12-14T18:23:26.008070+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1547,
-    "offers_with_discount": 1456,
+    "total_offers_analyzed": 1548,
+    "offers_with_discount": 1457,
     "avg_discount_pct": 42.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.51
+    "avg_savings_brl": 166.41
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "8428",
+      "item_id": "MLB69273824",
+      "title": "Luminária Arandela Solar Jardim Parede Externa 100 Leds Com Sensor De Movimento Prova D'água Quintal Corredor Potente 20w Iluminação Led Inteligente Automática Forte Econômica Sustentável Preta",
+      "price": 25.79,
+      "original_price": 39.99,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_965679-MLA111332860445_052026-O.webp",
+      "affiliate_url": "https://meli.la/1zehs25",
+      "published_at": "2026-12-14T17:53:56.097528+00:00"
+    },
     {
       "id": "8391",
       "item_id": "MLB53664803",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mf-mor984tocruo79",
       "affiliate_url": "https://s.shopee.com.br/9pgdUoXyni",
       "published_at": "2026-12-13T22:08:55.305419+00:00"
-    },
-    {
-      "id": "8055",
-      "item_id": "MLB29159087",
-      "title": "Kit 20 - Toalhas De Rosto Para Salão - Profiline- Cor Branco 20 Brancas",
-      "price": 78.99,
-      "original_price": 160.87,
-      "discount_pct": 51,
-      "coupon": "PRECOREDUZIDO",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_662917-MLA99956779189_112025-O.webp",
-      "affiliate_url": "https://meli.la/2bGJNQr",
-      "published_at": "2026-12-13T22:02:26.388063+00:00"
     }
   ]
 }
