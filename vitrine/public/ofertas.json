@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:33:31.162655+00:00",
+  "generated_at": "2026-12-14T11:43:25.850356+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 58,
+  "total": 59,
   "site_analysis": {
-    "total_offers_analyzed": 1480,
-    "offers_with_discount": 1393,
+    "total_offers_analyzed": 1482,
+    "offers_with_discount": 1395,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.69
+    "avg_savings_brl": 167.48
   },
   "featured_deals": [
     {
@@ -80,6 +80,21 @@
   ],
   "offers": [
     {
+      "id": "8183",
+      "item_id": "SHP1695518686_58220901761",
+      "title": "Pisca Pisca Natal 10m 100 LEDs 8 Funções 110V/220V Colorido ou Amarelo Decoração",
+      "price": 21.9,
+      "original_price": 34.76,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ls-muixqmy72qyp4f",
+      "affiliate_url": "https://s.shopee.com.br/70MT0Kp98j",
+      "published_at": "2026-12-14T11:39:07.406603+00:00"
+    },
+    {
       "id": "8230",
       "item_id": "AMZNB0GH2BTS86",
       "title": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
@@ -92,7 +107,7 @@
       "category": "home",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61+pPXwEKGL._AC_SL1500_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B0GH2BTS86?tag=santanaafilia-20",
-      "published_at": "2026-12-14T11:33:31.124779+00:00"
+      "published_at": "2026-12-14T11:35:43.883948+00:00"
     },
     {
       "id": "8177",
