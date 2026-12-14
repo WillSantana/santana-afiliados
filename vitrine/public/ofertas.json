@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:35:21.901613+00:00",
+  "generated_at": "2026-12-14T22:08:34.512224+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1551,
-    "offers_with_discount": 1460,
+    "total_offers_analyzed": 1552,
+    "offers_with_discount": 1461,
     "avg_discount_pct": 42.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.18
+    "avg_savings_brl": 166.23
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "8554",
+      "item_id": "MLB45772917",
+      "title": "Mouse Gamer Redragon King Pro World Of Warcraft Aliança Azul",
+      "price": 179.9,
+      "original_price": 428.37,
+      "discount_pct": 58,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_989235-MLA95733862774_102025-O.webp",
+      "affiliate_url": "https://meli.la/2JFc5EA",
+      "published_at": "2026-12-14T21:42:24.341090+00:00"
+    },
     {
       "id": "8527",
       "item_id": "SHP758005026_51957226546",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820le-msq7detd301y18",
       "affiliate_url": "https://s.shopee.com.br/9fNDJQxzF0",
       "published_at": "2026-12-13T22:22:30.326118+00:00"
-    },
-    {
-      "id": "8057",
-      "item_id": "MLB80806959",
-      "title": "Controle XBOX Nano compatível com Consoles XBOX • PC com Windows • iOS e Android • Smart TVs",
-      "price": 499.9,
-      "original_price": 541.12,
-      "discount_pct": 8,
-      "coupon": "RNMELI",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_885765-MLA118362249916_102026-O.webp",
-      "affiliate_url": "https://meli.la/2cM5k48",
-      "published_at": "2026-12-13T22:19:28.623044+00:00"
     }
   ]
 }
