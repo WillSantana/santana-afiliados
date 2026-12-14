@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:26:56.281638+00:00",
+  "generated_at": "2026-12-14T19:57:55.410486+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1549,
-    "offers_with_discount": 1458,
+    "total_offers_analyzed": 1550,
+    "offers_with_discount": 1459,
     "avg_discount_pct": 42.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.34
+    "avg_savings_brl": 166.26
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "8454",
+      "item_id": "MLB65765786",
+      "title": "Adaptador de Tomada Two Lef 20A para 10A com 3 Pinos, Bivolt e Cabo de 90 Graus",
+      "price": 26.29,
+      "original_price": 78.89,
+      "discount_pct": 67,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_602005-MLA117482500837_092026-O.webp",
+      "affiliate_url": "https://meli.la/1ybJ8Np",
+      "published_at": "2026-12-14T19:36:47.116825+00:00"
+    },
     {
       "id": "8429",
       "item_id": "SHP435551855_22199373879",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzh2at03dsf989",
       "affiliate_url": "https://s.shopee.com.br/4Vf79NE3bR",
       "published_at": "2026-12-13T22:15:16.732756+00:00"
-    },
-    {
-      "id": "8050",
-      "item_id": "MLB70039210",
-      "title": "Kit 15 Potes Hermético Cadencia Mantimentos Retangular Cozinha Branco Rishon 22,4 Litros",
-      "price": 103.0,
-      "original_price": 149.0,
-      "discount_pct": 31,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_953451-MLA112765154710_062026-O.webp",
-      "affiliate_url": "https://meli.la/2HaSz6y",
-      "published_at": "2026-12-13T22:11:13.975550+00:00"
     }
   ]
 }
