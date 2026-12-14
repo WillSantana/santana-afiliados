@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:23:26.008070+00:00",
+  "generated_at": "2026-12-14T18:54:56.523516+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1548,
-    "offers_with_discount": 1457,
+    "total_offers_analyzed": 1549,
+    "offers_with_discount": 1458,
     "avg_discount_pct": 42.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.41
+    "avg_savings_brl": 166.34
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "8429",
+      "item_id": "SHP435551855_22199373879",
+      "title": "Camiseta Personalizada Frente e Costas Dry Fit, Com Sua Logo, Uniforme de Sua Empresa",
+      "price": 31.6,
+      "original_price": 90.29,
+      "discount_pct": 65,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820le-mrah9ug264ue6c",
+      "affiliate_url": "https://s.shopee.com.br/2BHDgJ88A4",
+      "published_at": "2026-12-14T18:35:45.259947+00:00"
+    },
     {
       "id": "8428",
       "item_id": "MLB69273824",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_953451-MLA112765154710_062026-O.webp",
       "affiliate_url": "https://meli.la/2HaSz6y",
       "published_at": "2026-12-13T22:11:13.975550+00:00"
-    },
-    {
-      "id": "8058",
-      "item_id": "SHP589696155_58211510076",
-      "title": "Kit 10 Marmita 900ml - Travas Hermética Premium BPA FREE Alta Vedação Freezer Microondas Lava Louças",
-      "price": 49.99,
-      "original_price": 79.35,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mf-mor984tocruo79",
-      "affiliate_url": "https://s.shopee.com.br/9pgdUoXyni",
-      "published_at": "2026-12-13T22:08:55.305419+00:00"
     }
   ]
 }
