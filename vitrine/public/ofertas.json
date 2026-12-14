@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:43:25.850356+00:00",
+  "generated_at": "2026-12-14T12:17:03.497624+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 59,
+  "total": 64,
   "site_analysis": {
-    "total_offers_analyzed": 1482,
-    "offers_with_discount": 1395,
+    "total_offers_analyzed": 1487,
+    "offers_with_discount": 1399,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.48
+    "avg_savings_brl": 167.23
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "8248",
+      "item_id": "SHP1298459571_58250756075",
+      "title": "Kit Tapete Jogo Passadeira Cozinha Belga Antiderrapante 2 Peças Em Promoção",
+      "price": 28.9,
+      "original_price": 60.21,
+      "discount_pct": 52,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh9eljc1r2112c",
+      "affiliate_url": "https://s.shopee.com.br/5VXfGURoA7",
+      "published_at": "2026-12-14T12:13:27.894204+00:00"
+    },
+    {
+      "id": "8102",
+      "item_id": "MLB2138815896",
+      "title": "Jogo Sworn Of The Vagrant Para Ps4 Standard Físico",
+      "price": 649.99,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "MELI21",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_657880-MLB120875694390_112026-O.webp",
+      "affiliate_url": "https://meli.la/2r7EGTa",
+      "published_at": "2026-12-14T12:05:18.312389+00:00"
+    },
+    {
+      "id": "8249",
+      "item_id": "SHP638399297_22394333549",
+      "title": "Jogo de Jantar Floralis Porcelana Decorada 20 Peças Tramontina",
+      "price": 239.9,
+      "original_price": 479.8,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rdvq-mdjdkmu83e9of6",
+      "affiliate_url": "https://s.shopee.com.br/5VXfFqvAJY",
+      "published_at": "2026-12-14T12:00:48.082603+00:00"
+    },
+    {
+      "id": "8251",
+      "item_id": "MLB83656349",
+      "title": "Máscara Protetor Facial Transparente Roçadeira Segurança Cinza ou Azul Gurumania",
+      "price": 25.99,
+      "original_price": 49.99,
+      "discount_pct": 48,
+      "coupon": "PRECOREDUZIDO",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_779543-MLA122292818417_112026-O.webp",
+      "affiliate_url": "https://meli.la/2o6omYj",
+      "published_at": "2026-12-14T11:56:01.000277+00:00"
+    },
+    {
+      "id": "8239",
+      "item_id": "SHP1653244470_58251323146",
+      "title": "Camisola sexy feminina sem bojo camisola feminina sensual camisola",
+      "price": 27.99,
+      "original_price": 49.98,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8226j-mhqvvf26k0zs52",
+      "affiliate_url": "https://s.shopee.com.br/4fyYFBiCji",
+      "published_at": "2026-12-14T11:48:15.718471+00:00"
+    },
     {
       "id": "8183",
       "item_id": "SHP1695518686_58220901761",
