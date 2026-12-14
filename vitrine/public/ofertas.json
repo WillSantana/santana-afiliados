@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:01:49.287490+00:00",
+  "generated_at": "2026-12-14T15:41:16.036892+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 92,
+  "total": 96,
   "site_analysis": {
-    "total_offers_analyzed": 1515,
-    "offers_with_discount": 1424,
+    "total_offers_analyzed": 1519,
+    "offers_with_discount": 1428,
     "avg_discount_pct": 42.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.84
+    "avg_savings_brl": 166.56
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "8355",
+      "item_id": "MLB3280227084",
+      "title": "Kit 5 Blusa Feminina Malha 100% Algodão Premium Atacado Lote",
+      "price": 76.99,
+      "original_price": 102.74,
+      "discount_pct": 25,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_698236-MLB111988935233_052026-O-kit-5-blusa-feminina-malha-100-algodo-premium-atacado-lote.webp",
+      "affiliate_url": "https://meli.la/1RchJjB",
+      "published_at": "2026-12-14T15:36:29.698402+00:00"
+    },
+    {
+      "id": "8366",
+      "item_id": "SHP977971359_22598330920",
+      "title": "Vestido Feminino longo verão de alças ajustáveis FESTA NATAL REVEILLON elegante luxo TECIDO PREMIUM",
+      "price": 49.99,
+      "original_price": 111.09,
+      "discount_pct": 55,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-mvqc4149ko3m61",
+      "affiliate_url": "https://s.shopee.com.br/3B9kiAY2P6",
+      "published_at": "2026-12-14T15:32:06.958821+00:00"
+    },
+    {
+      "id": "8351",
+      "item_id": "MLB18500304",
+      "title": "Far Cry 6 PS4 Físico",
+      "price": 99.99,
+      "original_price": 170.85,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_663260-MLA99487761698_112025-O.webp",
+      "affiliate_url": "https://meli.la/2SJGvwd",
+      "published_at": "2026-12-14T15:08:27.782902+00:00"
+    },
+    {
+      "id": "8359",
+      "item_id": "MLB75822463",
+      "title": "Escorredor De Louça Inox Porta Pratos Talheres Copos Preto Preto",
+      "price": 89.9,
+      "original_price": 189.9,
+      "discount_pct": 53,
+      "coupon": "LEVEAGORA35",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_813121-MLA113919100146_072026-O.webp",
+      "affiliate_url": "https://meli.la/2qfTA1f",
+      "published_at": "2026-12-14T15:04:31.373079+00:00"
+    },
     {
       "id": "8353",
       "item_id": "SHP1334945356_40511643985",
