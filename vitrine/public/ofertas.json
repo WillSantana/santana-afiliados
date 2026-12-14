@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:17:03.497624+00:00",
+  "generated_at": "2026-12-14T12:47:51.147902+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 64,
+  "total": 67,
   "site_analysis": {
-    "total_offers_analyzed": 1487,
-    "offers_with_discount": 1399,
+    "total_offers_analyzed": 1490,
+    "offers_with_discount": 1402,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.23
+    "avg_savings_brl": 167.18
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "8255",
+      "item_id": "SHP832036467_22892833180",
+      "title": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
+      "price": 29.9,
+      "original_price": 90.61,
+      "discount_pct": 67,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
+      "affiliate_url": "https://s.shopee.com.br/5LEF65buBr",
+      "published_at": "2026-12-14T12:38:59.944273+00:00"
+    },
+    {
+      "id": "8258",
+      "item_id": "MLB81162456",
+      "title": "Jogo Pinball de Mesa Infantil Fliperama Espacial Mini Brinquedo com 8 Bolinhas Sem Pilhas Menino Menina Crianças Space Branco Laranja Kizumba",
+      "price": 126.0,
+      "original_price": 209.9,
+      "discount_pct": 40,
+      "coupon": "PARABABYS",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_624013-MLA120382571623_102026-O.webp",
+      "affiliate_url": "https://meli.la/26kRR6W",
+      "published_at": "2026-12-14T12:33:03.090795+00:00"
+    },
+    {
+      "id": "8250",
+      "item_id": "MLB63650396",
+      "title": "Console De Jogos Portátil Oasis Diversão Infinita Azul E Vermelho",
+      "price": 169.0,
+      "original_price": 463.32,
+      "discount_pct": 64,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_954679-MLA113616376877_062026-O.webp",
+      "affiliate_url": "https://meli.la/2pqycQN",
+      "published_at": "2026-12-14T12:25:47.139931+00:00"
+    },
     {
       "id": "8248",
       "item_id": "SHP1298459571_58250756075",
