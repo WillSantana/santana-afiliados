@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:13:13.966717+00:00",
+  "generated_at": "2026-12-14T16:44:00.881898+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 103,
+  "total": 109,
   "site_analysis": {
-    "total_offers_analyzed": 1526,
-    "offers_with_discount": 1435,
-    "avg_discount_pct": 42.0,
+    "total_offers_analyzed": 1532,
+    "offers_with_discount": 1441,
+    "avg_discount_pct": 42.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.4
+    "avg_savings_brl": 166.38
   },
   "featured_deals": [
     {
@@ -79,6 +79,96 @@
     }
   ],
   "offers": [
+    {
+      "id": "8357",
+      "item_id": "MLB81278847",
+      "title": "Kit 12 Utensílios de Cozinha Silicone Preto Madeira Antiaderente Espátula Colher Concha Pegador Fouet Pincel Porta Utensílios Completo para Cozinhar Pítia",
+      "price": 41.99,
+      "original_price": 78.98,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_700654-MLA120474363701_102026-O.webp",
+      "affiliate_url": "https://meli.la/1qAq9vm",
+      "published_at": "2026-12-14T16:36:04.886659+00:00"
+    },
+    {
+      "id": "8386",
+      "item_id": "MLB58042032",
+      "title": "Tales of Xillia Remastered RPG Nintendo Switch Físico 2025",
+      "price": 199.99,
+      "original_price": 569.58,
+      "discount_pct": 65,
+      "coupon": "CORREAQUI",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_870541-MLA99995127567_112025-O.webp",
+      "affiliate_url": "https://meli.la/29pgJas",
+      "published_at": "2026-12-14T16:32:48.809198+00:00"
+    },
+    {
+      "id": "8358",
+      "item_id": "MLB39141230",
+      "title": "Star Wars Outlaws Ps5 Físico",
+      "price": 138.99,
+      "original_price": 227.81,
+      "discount_pct": 39,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_706372-MLA100031132299_122025-O.webp",
+      "affiliate_url": "https://meli.la/2Mq9pVX",
+      "published_at": "2026-12-14T16:29:12.605072+00:00"
+    },
+    {
+      "id": "8389",
+      "item_id": "MLB61644733",
+      "title": "Vaso Vidro Planta 23cm Flores Decoração Sala Plantas Festas",
+      "price": 38.9,
+      "original_price": 53.99,
+      "discount_pct": 28,
+      "coupon": "BENEFICIONOML",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_647973-MLA96652756080_112025-O.webp",
+      "affiliate_url": "https://meli.la/26LMMDr",
+      "published_at": "2026-12-14T16:26:56.185902+00:00"
+    },
+    {
+      "id": "8382",
+      "item_id": "MLB63873462",
+      "title": "Kit C/2 Travesseiros Antialérgico Impermeável 50x70 Lavável Branco",
+      "price": 59.99,
+      "original_price": 99.99,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_900342-MLA103153097096_012026-O.webp",
+      "affiliate_url": "https://meli.la/2P7qdpi",
+      "published_at": "2026-12-14T16:20:43.843127+00:00"
+    },
+    {
+      "id": "8384",
+      "item_id": "SHP377194001_22521617642",
+      "title": "Kit Unha Gel Completo Cabine Sun 5  ou Sun one 48W Lixadeira Caneta Pedicure e Manicure Extensão Unhas Porcelana Acrigel",
+      "price": 159.9,
+      "original_price": 399.75,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lt-mn37jqlmve9we0",
+      "affiliate_url": "https://s.shopee.com.br/gSPmYzhSj",
+      "published_at": "2026-12-14T16:18:26.466142+00:00"
+    },
     {
       "id": "8361",
       "item_id": "MLB43444252",
