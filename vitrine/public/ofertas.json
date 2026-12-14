@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:47:51.147902+00:00",
+  "generated_at": "2026-12-14T13:21:54.549096+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 67,
+  "total": 72,
   "site_analysis": {
-    "total_offers_analyzed": 1490,
-    "offers_with_discount": 1402,
+    "total_offers_analyzed": 1495,
+    "offers_with_discount": 1406,
     "avg_discount_pct": 41.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.18
+    "avg_savings_brl": 167.13
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "8254",
+      "item_id": "SHP1617510453_58270091060",
+      "title": "Mascara Hidratação Ouro Marroquino Fina Maria 500g | Hidratação Profunda Efeito Teia e Antifrizz | Fina Maria",
+      "price": 39.97,
+      "original_price": 79.94,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258e-mu2pnkkmwufa02",
+      "affiliate_url": "https://s.shopee.com.br/6q32vgQkfb",
+      "published_at": "2026-12-14T13:18:23.360003+00:00"
+    },
+    {
+      "id": "8287",
+      "item_id": "SHP1397809275_58256926114",
+      "title": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
+      "price": 31.97,
+      "original_price": 168.26,
+      "discount_pct": 81,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
+      "affiliate_url": "https://s.shopee.com.br/5qAVjACo8w",
+      "published_at": "2026-12-14T13:14:19.420663+00:00"
+    },
+    {
+      "id": "8280",
+      "item_id": "MLB86915770",
+      "title": "Travesseiro Ortopédico Cervical Japonês Borboleta Ergonômico Espuma Viscoelástica Memory Foam Alinha Pescoço E Coluna Fronha Removível Anti-ronco Branco/cinza",
+      "price": 133.9,
+      "original_price": 173.2,
+      "discount_pct": 23,
+      "coupon": "OFERTAVIPML",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_996409-MLA123320489809_122026-O.webp",
+      "affiliate_url": "https://meli.la/1Q7Aezb",
+      "published_at": "2026-12-14T13:04:25.885482+00:00"
+    },
+    {
+      "id": "8267",
+      "item_id": "SHP811034337_58261060170",
+      "title": "Secador de Cabelo Philco Motor BLDC Fast Dry 1600W PSDE17A",
+      "price": 379.9,
+      "original_price": 808.3,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxvxel1qfwicd",
+      "affiliate_url": "https://s.shopee.com.br/3B9kXN1BAZ",
+      "published_at": "2026-12-14T12:59:11.576207+00:00"
+    },
+    {
+      "id": "8269",
+      "item_id": "MLB80734848",
+      "title": "Garrafa Térmica Inox 600ml Tampa Flip-top 2 Bicos Canudo Alça Cor preta Antivazamento Academia Camping Quente e Fria",
+      "price": 48.97,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "ECONOMIANOAPP",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_689917-MLA120138319411_102026-O.webp",
+      "affiliate_url": "https://meli.la/1yXMMHh",
+      "published_at": "2026-12-14T12:51:25.299542+00:00"
+    },
     {
       "id": "8255",
       "item_id": "SHP832036467_22892833180",
