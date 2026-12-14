@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:08:34.512224+00:00",
+  "generated_at": "2026-12-14T22:40:56.974834+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,8 +10,8 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1552,
-    "offers_with_discount": 1461,
+    "total_offers_analyzed": 1553,
+    "offers_with_discount": 1462,
     "avg_discount_pct": 42.1,
     "max_discount_pct": 90,
     "avg_savings_brl": 166.23
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "8496",
+      "item_id": "SHP564780452_40534196101",
+      "title": "Ventilador Mesa e Parede 180W 8 Pás 50cm WAP FLOW TURBO WV03ES 127V",
+      "price": 229.9,
+      "original_price": 396.38,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ly-mso5ww0bo0lh89",
+      "affiliate_url": "https://s.shopee.com.br/2BHDnN7KP3",
+      "published_at": "2026-12-14T22:36:46.907942+00:00"
+    },
     {
       "id": "8554",
       "item_id": "MLB45772917",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_860856-MLA108704846485_032026-O.webp",
       "affiliate_url": "https://meli.la/16hEud2",
       "published_at": "2026-12-13T22:27:25.197342+00:00"
-    },
-    {
-      "id": "8068",
-      "item_id": "SHP1541359592_58217584464",
-      "title": "Kit Jogo De Lençol Liso Fronha Estampada 100% Algodão 200 Fios Toque Macio Com Elástico",
-      "price": 39.9,
-      "original_price": 55.42,
-      "discount_pct": 28,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820le-msq7detd301y18",
-      "affiliate_url": "https://s.shopee.com.br/9fNDJQxzF0",
-      "published_at": "2026-12-13T22:22:30.326118+00:00"
     }
   ]
 }
