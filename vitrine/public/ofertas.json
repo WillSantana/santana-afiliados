@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:29:51.934665+00:00",
+  "generated_at": "2026-12-14T21:02:07.808581+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1550,
-    "offers_with_discount": 1459,
+    "total_offers_analyzed": 1551,
+    "offers_with_discount": 1460,
     "avg_discount_pct": 42.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.26
+    "avg_savings_brl": 166.18
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "8527",
+      "item_id": "SHP758005026_51957226546",
+      "title": "Bíblia Sagrada Slim Capa Marrom Nvi Luxo Vontade de Deus Fé Amor Proposito",
+      "price": 48.19,
+      "original_price": 96.38,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m5-mlu3qxmcp0qv98",
+      "affiliate_url": "https://s.shopee.com.br/5VXfnUO4xR",
+      "published_at": "2026-12-14T20:39:15.799593+00:00"
+    },
     {
       "id": "8454",
       "item_id": "MLB65765786",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_885765-MLA118362249916_102026-O.webp",
       "affiliate_url": "https://meli.la/2cM5k48",
       "published_at": "2026-12-13T22:19:28.623044+00:00"
-    },
-    {
-      "id": "8060",
-      "item_id": "SHP961416088_22997743686",
-      "title": "Jogo De Pano De Prato 15 Unidades Premium Panos de Pratos Atoalhados 100% Algodão",
-      "price": 119.8,
-      "original_price": 272.27,
-      "discount_pct": 56,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzh2at03dsf989",
-      "affiliate_url": "https://s.shopee.com.br/4Vf79NE3bR",
-      "published_at": "2026-12-13T22:15:16.732756+00:00"
     }
   ]
 }
