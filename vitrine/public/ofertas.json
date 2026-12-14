@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:12:00.294269+00:00",
+  "generated_at": "2026-12-14T23:42:51.973777+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1558,
-    "offers_with_discount": 1466,
+    "total_offers_analyzed": 1561,
+    "offers_with_discount": 1468,
     "avg_discount_pct": 42.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 165.98
+    "avg_savings_brl": 165.87
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "8650",
+      "item_id": "SHP1276175739_22794858968",
+      "title": "Mesa para Volante de Carro Multifuncional – Bandeja para Refeições, Notebook e Porta Copo",
+      "price": 39.98,
+      "original_price": 78.39,
+      "discount_pct": 49,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82613-ml5kx47fho9b3c",
+      "affiliate_url": "https://s.shopee.com.br/AUwLyKAoWL",
+      "published_at": "2026-12-14T23:33:33.885320+00:00"
+    },
+    {
+      "id": "8645",
+      "item_id": "MLB30276433",
+      "title": "Boneco Funko Pop! Pokémon - Pikachu Sitting",
+      "price": 147.9,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "FUNKO12",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_626991-MLA99499651738_112025-O.webp",
+      "affiliate_url": "https://meli.la/2T9YXhu",
+      "published_at": "2026-12-14T23:24:31.428147+00:00"
+    },
+    {
+      "id": "8613",
+      "item_id": "SHP402598512_50955601844",
+      "title": "Escrivaninha Home Office De Escritório Resistente Com Porta E Nicho Mesa De Estudo Para Computador Notebook MDF Maxi",
+      "price": 215.91,
+      "original_price": 348.24,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqd2ib07i80dd",
+      "affiliate_url": "https://s.shopee.com.br/4LLibjqfRF",
+      "published_at": "2026-12-14T23:15:28.334504+00:00"
+    },
     {
       "id": "8637",
       "item_id": "MLB57490176",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_837757-MLB118404234115_092026-O.webp",
       "affiliate_url": "https://meli.la/2gXDWsP",
       "published_at": "2026-12-13T22:57:23.533703+00:00"
-    },
-    {
-      "id": "8095",
-      "item_id": "MLB80301749",
-      "title": "Kit Banheiro Luxo 4 Peças Aço Inox 304 Preto Fosco com Papeleira, Cabide e Porta-Toalhas para Parede",
-      "price": 126.78,
-      "original_price": 264.14,
-      "discount_pct": 52,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_693458-MLA118935537226_112026-O.webp",
-      "affiliate_url": "https://meli.la/1NjWkhN",
-      "published_at": "2026-12-13T22:53:07.456925+00:00"
-    },
-    {
-      "id": "8077",
-      "item_id": "SHP1462786458_26838898028",
-      "title": "Caixa de armazenamento de 56L roupas de algodão cremalheira  tecido cesta dobrável quarto",
-      "price": 31.89,
-      "original_price": 151.86,
-      "discount_pct": 79,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mckabwib3z0h0a",
-      "affiliate_url": "https://s.shopee.com.br/8po6LPKidW",
-      "published_at": "2026-12-13T22:49:45.463505+00:00"
-    },
-    {
-      "id": "8094",
-      "item_id": "SHP1198407784_21099546181",
-      "title": "ROMANTIC CROWN Bolsa Feminina Pequena de Ombro Impermeável, Mini Tiracolo de Couro para Trabalho e Festa",
-      "price": 69.98,
-      "original_price": 699.8,
-      "discount_pct": 90,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lk-mwaxz4a3uigxd5",
-      "affiliate_url": "https://s.shopee.com.br/7pvZ9h85zN",
-      "published_at": "2026-12-13T22:46:40.371146+00:00"
     }
   ]
 }
