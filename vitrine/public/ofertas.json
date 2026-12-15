@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:47:58.780474+00:00",
+  "generated_at": "2026-12-15T17:19:31.080347+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1623,
-    "offers_with_discount": 1529,
+    "total_offers_analyzed": 1628,
+    "offers_with_discount": 1534,
     "avg_discount_pct": 42.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.49
+    "avg_savings_brl": 168.15
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "8964",
+      "item_id": "MLB14605138",
+      "title": "Pipoqueira Popflix Mondial Branco 1200W PP-04",
+      "price": 159.9,
+      "original_price": 266.9,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_919382-MLA121669802775_112026-O.webp",
+      "affiliate_url": "https://meli.la/1s7QaDb",
+      "published_at": "2026-12-15T17:15:30.251260+00:00"
+    },
+    {
+      "id": "8955",
+      "item_id": "MLB41533813",
+      "title": "Grelha compacta Arno Grill preta",
+      "price": 149.0,
+      "original_price": 249.99,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_859927-MLA99456744824_112025-O.webp",
+      "affiliate_url": "https://meli.la/2uWUL6u",
+      "published_at": "2026-12-15T17:08:16.544709+00:00"
+    },
+    {
+      "id": "8956",
+      "item_id": "SHP1102625640_22694166348",
+      "title": "Aranha 75CM Com Pelos Realista Grande Maleáveis de Pelúcia Preto Para Decoração Festa Halloween",
+      "price": 24.88,
+      "original_price": 45.24,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258b-mqm30ase6ia74f",
+      "affiliate_url": "https://s.shopee.com.br/8fUix7Isug",
+      "published_at": "2026-12-15T17:03:25.505027+00:00"
+    },
+    {
+      "id": "8949",
+      "item_id": "SHP1443730896_22898543949",
+      "title": "Porta Temperos Giratório 12 Potes em Inox Rosé Gold Organizador de Cozinha",
+      "price": 58.5,
+      "original_price": 110.38,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-mra8yuka3kece6",
+      "affiliate_url": "https://s.shopee.com.br/40itO8xwsY",
+      "published_at": "2026-12-15T16:55:17.180012+00:00"
+    },
+    {
+      "id": "8954",
+      "item_id": "SHP436773535_21038591899",
+      "title": "Kit 6 Peças Roupa Infantil Menina Conjunto Verão Algodão 3 Camisetas + 3 Shorts",
+      "price": 39.99,
+      "original_price": 78.41,
+      "discount_pct": 49,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l5-mqmos424l0xu1c",
+      "affiliate_url": "https://s.shopee.com.br/7VIlYMPXtZ",
+      "published_at": "2026-12-15T16:49:30.860959+00:00"
+    },
     {
       "id": "8944",
       "item_id": "MLB27794460",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l5-mt8bq8vdntvm96",
       "affiliate_url": "https://s.shopee.com.br/4LLi2153UM",
       "published_at": "2026-12-14T14:33:53.704031+00:00"
-    },
-    {
-      "id": "8336",
-      "item_id": "SHP332156311_22594516602",
-      "title": "Kit Árvore de Natal Grande Pinheiro 1,20m + Bolinhas Luxo Enfeite Natalino Decoração Casa Escritório",
-      "price": 39.7,
-      "original_price": 64.03,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820md-mtsimd58rchsff",
-      "affiliate_url": "https://s.shopee.com.br/4Vf8DzDNuc",
-      "published_at": "2026-12-14T14:26:06.966840+00:00"
-    },
-    {
-      "id": "8337",
-      "item_id": "MLB58472284",
-      "title": "Churrasqueira Elétrica INMA BBQ Prime Com Depósito de Gordura e Termostato Ajustável",
-      "price": 109.41,
-      "original_price": 160.9,
-      "discount_pct": 32,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_753191-MLA100064067211_122025-O.webp",
-      "affiliate_url": "https://meli.la/26TEEAQ",
-      "published_at": "2026-12-14T14:21:12.965021+00:00"
-    },
-    {
-      "id": "8322",
-      "item_id": "SHP1047966090_41479612701",
-      "title": "Body Splash Midnight Grace – Golden & Grace - Body Splash Feminino - 200ML",
-      "price": 49.9,
-      "original_price": 80.48,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mg-msj00psbdgjq97",
-      "affiliate_url": "https://s.shopee.com.br/7KzJaoGckq",
-      "published_at": "2026-12-14T14:18:40.710829+00:00"
-    },
-    {
-      "id": "8329",
-      "item_id": "MLB59323822",
-      "title": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0,5ms IPS HDR10 Base Ajustável Q27G4F Preto",
-      "price": 1207.99,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "CORREAQUI",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_739170-MLA98410816390_112025-O.webp",
-      "affiliate_url": "https://meli.la/1nQgJjb",
-      "published_at": "2026-12-14T14:15:28.853404+00:00"
-    },
-    {
-      "id": "8331",
-      "item_id": "MLB60122616",
-      "title": "Headset Gamer Sem Fio Fallen Morcego Pro Wireless Bluetooth Com Som Imersivo Driver 53mm Cor Preto",
-      "price": 501.9,
-      "original_price": 986.68,
-      "discount_pct": 49,
-      "coupon": "CORREAQUI",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_672324-MLA99505767880_112025-O.webp",
-      "affiliate_url": "https://meli.la/2sHMNyA",
-      "published_at": "2026-12-14T14:13:17.012114+00:00"
     }
   ]
 }
