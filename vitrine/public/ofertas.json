@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:50:07.359567+00:00",
+  "generated_at": "2026-12-15T19:07:39.638399+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1644,
-    "offers_with_discount": 1549,
+    "total_offers_analyzed": 1647,
+    "offers_with_discount": 1552,
     "avg_discount_pct": 42.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.4
+    "avg_savings_brl": 168.23
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "9067",
+      "item_id": "SHP1284795277_23193516644",
+      "title": "KIT ESCOLAR SEANITE FEMINO LANCHEIRA+ESTOJO+ MOCHILA CARRINHO",
+      "price": 119.8,
+      "original_price": 234.9,
+      "discount_pct": 49,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m4-mw5xnkjr2m836e",
+      "affiliate_url": "https://s.shopee.com.br/BWAxiq5OT",
+      "published_at": "2026-12-15T18:58:58.094295+00:00"
+    },
+    {
+      "id": "9054",
+      "item_id": "MLB75983729",
+      "title": "Controle Sem Fio QRD Spark N5 Para PS4/PS3/PC/IOS/Android/TV/Steam Deck",
+      "price": 254.15,
+      "original_price": 299.0,
+      "discount_pct": 15,
+      "coupon": "VEMAGORA",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_633912-MLA114009025784_072026-O.webp",
+      "affiliate_url": "https://meli.la/1cXk9Ma",
+      "published_at": "2026-12-15T18:53:52.309125+00:00"
+    },
+    {
+      "id": "9059",
+      "item_id": "MLB78808060",
+      "title": "Controle sem fio EasySMX X05 Pro, botões silenciosos, sensor Hall, bateria de 1000mAh, 3 modos para Switch/PC/celular, Preto",
+      "price": 199.0,
+      "original_price": 279.0,
+      "discount_pct": 29,
+      "coupon": "VEMAGORA",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_608505-MLA117060589643_092026-O.webp",
+      "affiliate_url": "https://meli.la/1d9pnq2",
+      "published_at": "2026-12-15T18:51:20.384672+00:00"
+    },
     {
       "id": "9021",
       "item_id": "MLB36471540",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_900342-MLA103153097096_012026-O.webp",
       "affiliate_url": "https://meli.la/2P7qdpi",
       "published_at": "2026-12-14T16:20:43.843127+00:00"
-    },
-    {
-      "id": "8384",
-      "item_id": "SHP377194001_22521617642",
-      "title": "Kit Unha Gel Completo Cabine Sun 5  ou Sun one 48W Lixadeira Caneta Pedicure e Manicure Extensão Unhas Porcelana Acrigel",
-      "price": 159.9,
-      "original_price": 399.75,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lt-mn37jqlmve9we0",
-      "affiliate_url": "https://s.shopee.com.br/gSPmYzhSj",
-      "published_at": "2026-12-14T16:18:26.466142+00:00"
-    },
-    {
-      "id": "8361",
-      "item_id": "MLB43444252",
-      "title": "Principia Kit Primeira Rotina C/ Gl-02 + Ah-2 + Ps-01 Fps60",
-      "price": 85.0,
-      "original_price": 162.0,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_805750-MLA101175903019_122025-O.webp",
-      "affiliate_url": "https://meli.la/29B6X6L",
-      "published_at": "2026-12-14T16:09:39.551728+00:00"
-    },
-    {
-      "id": "8362",
-      "item_id": "MLB39274504",
-      "title": "Endless Dungeon Day One Edition Xbox One Xbox X Mídia Física Ação Estratégia",
-      "price": 99.99,
-      "original_price": 329.08,
-      "discount_pct": 70,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_900166-MLA99456767026_112025-O.webp",
-      "affiliate_url": "https://meli.la/2Jb76dJ",
-      "published_at": "2026-12-14T16:05:35.790760+00:00"
     }
   ]
 }
