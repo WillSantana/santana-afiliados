@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:42:51.973777+00:00",
+  "generated_at": "2026-12-15T00:14:18.711678+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1561,
-    "offers_with_discount": 1468,
+    "total_offers_analyzed": 1565,
+    "offers_with_discount": 1472,
     "avg_discount_pct": 42.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 165.87
+    "avg_savings_brl": 165.7
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "8674",
+      "item_id": "SHP1831176190_58264071800",
+      "title": "Suporte Controle GTA Headset Ps5 Xbox Gamer Mesa Fone De Ouvido",
+      "price": 27.72,
+      "original_price": 66.0,
+      "discount_pct": 58,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m7-mt0yhiquza4k8f",
+      "affiliate_url": "https://s.shopee.com.br/1gKxTXq9V4",
+      "published_at": "2026-12-15T00:02:21.763715+00:00"
+    },
+    {
+      "id": "8680",
+      "item_id": "MLB67009393",
+      "title": "Cadeira De Escritório Ergonomica Giratoria Office Secretaria Apoio Lombar Reforçado Estofado Mesh Altura Regulável LED TOOLS",
+      "price": 227.47,
+      "original_price": 399.0,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_873948-MLA117359397543_092026-O.webp",
+      "affiliate_url": "https://meli.la/31bHdZ2",
+      "published_at": "2026-12-14T23:52:35.288094+00:00"
+    },
+    {
+      "id": "8667",
+      "item_id": "SHP1072624004_58273223221",
+      "title": "Cartão de Memória Micro SD 32GB 64GB 128GB BODON TECH Classe 10 U3 A1 V30 Para Câmera de Segurança",
+      "price": 55.99,
+      "original_price": 151.32,
+      "discount_pct": 63,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m8-mvm50dr48z5ue3",
+      "affiliate_url": "https://s.shopee.com.br/5VXg1kwZ2e",
+      "published_at": "2026-12-14T23:45:43.071777+00:00"
+    },
+    {
+      "id": "8672",
+      "item_id": "MLB64569045",
+      "title": "Patinete Infantil Luppy 3 Rodas Led Dobrável Rosa Maxi Toys",
+      "price": 54.9,
+      "original_price": 159.99,
+      "discount_pct": 66,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_908031-MLA105002843116_012026-O.webp",
+      "affiliate_url": "https://meli.la/1KGmQcz",
+      "published_at": "2026-12-14T23:43:34.503000+00:00"
+    },
     {
       "id": "8650",
       "item_id": "SHP1276175739_22794858968",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_800215-MLA100024503091_122025-O.webp",
       "affiliate_url": "https://meli.la/1gfCQHu",
       "published_at": "2026-12-13T23:09:38.364534+00:00"
-    },
-    {
-      "id": "8083",
-      "item_id": "MLB28052658",
-      "title": "Corrediça Gaveta Trilho Telescópico 50cm Amortecedor O Par Cor Cromado - Compra Segura Ekom",
-      "price": 30.41,
-      "original_price": 61.06,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_942971-MLA95496227052_102025-O.webp",
-      "affiliate_url": "https://meli.la/1XhxuiW",
-      "published_at": "2026-12-13T23:05:58.725342+00:00"
-    },
-    {
-      "id": "8085",
-      "item_id": "MLB5857442960",
-      "title": "Tênis Kappa Pulse Supra Unissex De Corrida Conforto",
-      "price": 129.99,
-      "original_price": 259.99,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "fashion",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_802382-MLB117165413363_092026-O-tnis-kappa-pulse-supra-unissex-de-corrida-conforto.webp",
-      "affiliate_url": "https://meli.la/2cUPkNQ",
-      "published_at": "2026-12-13T23:02:30.544051+00:00"
-    },
-    {
-      "id": "8076",
-      "item_id": "SHP1319872804_20599554500",
-      "title": "Bermuda Feminino Social Linho Rústico Elegante com Bolso Tendência",
-      "price": 33.99,
-      "original_price": 99.97,
-      "discount_pct": 66,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ma-mr7pr9zwsah1dd",
-      "affiliate_url": "https://s.shopee.com.br/60TrJurywu",
-      "published_at": "2026-12-13T22:59:47.118761+00:00"
-    },
-    {
-      "id": "8111",
-      "item_id": "MLB2097735687",
-      "title": "Jogo Gothic 2 Complete Classic Ps5 Midia Fisica",
-      "price": 199.97,
-      "original_price": 253.13,
-      "discount_pct": 21,
-      "coupon": "MELI21",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_837757-MLB118404234115_092026-O.webp",
-      "affiliate_url": "https://meli.la/2gXDWsP",
-      "published_at": "2026-12-13T22:57:23.533703+00:00"
     }
   ]
 }
