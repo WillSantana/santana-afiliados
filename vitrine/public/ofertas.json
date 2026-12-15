@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:28:27.373431+00:00",
+  "generated_at": "2026-12-15T23:43:45.860444+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 121,
+  "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1703,
-    "offers_with_discount": 1608,
+    "total_offers_analyzed": 1705,
+    "offers_with_discount": 1610,
     "avg_discount_pct": 42.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.9
+    "avg_savings_brl": 166.88
   },
   "featured_deals": [
     {
@@ -80,6 +80,21 @@
   ],
   "offers": [
     {
+      "id": "9226",
+      "item_id": "SHP1577747933_22899193666",
+      "title": "OralGos Pacote de Escova de Dentes Super Macia,Nano Cerdas de Super Densidade+6 cores,Capa Protetora",
+      "price": 29.8,
+      "original_price": 51.38,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m3-mux8a91kf2td25",
+      "affiliate_url": "https://s.shopee.com.br/1Li8eeuXxp",
+      "published_at": "2026-12-15T23:30:54.309848+00:00"
+    },
+    {
       "id": "2005",
       "item_id": "AMZNB07XQR2WNZ",
       "title": "MONDIAL Climatizador Flash Air, Branco/Preto, 80W, 110V - CL-03",
@@ -92,7 +107,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71tgspfZK8L._AC_SL1500_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B07XQR2WNZ?tag=santanaafilia-20",
-      "published_at": "2026-12-15T23:28:27.306113+00:00"
+      "published_at": "2026-12-15T23:28:45.882164+00:00"
     },
     {
       "id": "9217",
@@ -1863,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lz-mvfqjmzdk2rk69",
       "affiliate_url": "https://s.shopee.com.br/5qAXK3zABX",
       "published_at": "2026-12-15T13:07:48.996583+00:00"
-    },
-    {
-      "id": "8829",
-      "item_id": "MLB39944739",
-      "title": "Amazon Alexa Show 5 3a Geração Cor Preto",
-      "price": 697.66,
-      "original_price": 849.0,
-      "discount_pct": 18,
-      "coupon": "VEMAGORA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_876529-MLA111154245448_052026-O.webp",
-      "affiliate_url": "https://meli.la/1QYpd43",
-      "published_at": "2026-12-15T13:02:09.546870+00:00"
-    },
-    {
-      "id": "8807",
-      "item_id": "SHP1464153561_58265947571",
-      "title": "Jogo de Lençol Casal/Queen/King 4 Peças Fronha Borboletas Micropercal 400 Fios Ponto Palito",
-      "price": 49.9,
-      "original_price": 69.31,
-      "discount_pct": 28,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lx-mredjgloui9z83",
-      "affiliate_url": "https://s.shopee.com.br/AUwMs3ZwNf",
-      "published_at": "2026-12-15T12:59:19.967652+00:00"
     }
   ]
 }
