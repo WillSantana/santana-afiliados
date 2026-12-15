@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:51:00.505313+00:00",
+  "generated_at": "2026-12-15T18:03:29.153876+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1634,
-    "offers_with_discount": 1540,
+    "total_offers_analyzed": 1636,
+    "offers_with_discount": 1542,
     "avg_discount_pct": 42.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.97
+    "avg_savings_brl": 168.34
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "8979",
+      "item_id": "SHP1549432275_23294923144",
+      "title": "Kit Ferramentas Mecânica 108 Peças Profissional Completo Jogo de Chaves Soquete com Maleta Resistente",
+      "price": 229.98,
+      "original_price": 403.47,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ls-mml952za9qfa63",
+      "affiliate_url": "https://s.shopee.com.br/3qPTGDchgt",
+      "published_at": "2026-12-15T17:57:13.922044+00:00"
+    },
+    {
+      "id": "8982",
+      "item_id": "SHP882904544_23393255353",
+      "title": "Sofá 3 Lugares Retrátil e Reclinável Cama inBox Senses 2,00m Velusoft Café",
+      "price": 1259.0,
+      "original_price": 1998.41,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7reol-mduwj4x9czebea",
+      "affiliate_url": "https://s.shopee.com.br/2BHFGk2Q2U",
+      "published_at": "2026-12-15T17:53:13.885077+00:00"
+    },
     {
       "id": "8977",
       "item_id": "SHP1398321074_58201876118",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_663260-MLA99487761698_112025-O.webp",
       "affiliate_url": "https://meli.la/2SJGvwd",
       "published_at": "2026-12-14T15:08:27.782902+00:00"
-    },
-    {
-      "id": "8359",
-      "item_id": "MLB75822463",
-      "title": "Escorredor De Louça Inox Porta Pratos Talheres Copos Preto Preto",
-      "price": 89.9,
-      "original_price": 189.9,
-      "discount_pct": 53,
-      "coupon": "LEVEAGORA35",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_813121-MLA113919100146_072026-O.webp",
-      "affiliate_url": "https://meli.la/2qfTA1f",
-      "published_at": "2026-12-14T15:04:31.373079+00:00"
-    },
-    {
-      "id": "8353",
-      "item_id": "SHP1334945356_40511643985",
-      "title": "Máquina Lavadora Tanquinho de lavar Roupas Semi Automática lavagem por Turbilhonamento Libell 17kg - Branco",
-      "price": 434.99,
-      "original_price": 701.6,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lg-mqg7mgz3a4g1aa",
-      "affiliate_url": "https://s.shopee.com.br/3LTArvQpbg",
-      "published_at": "2026-12-14T14:54:44.003999+00:00"
     }
   ]
 }
