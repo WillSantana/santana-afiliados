@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:46:25.478558+00:00",
+  "generated_at": "2026-12-15T01:17:52.687936+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,9 +10,9 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1565,
-    "offers_with_discount": 1472,
-    "avg_discount_pct": 42.1,
+    "total_offers_analyzed": 1566,
+    "offers_with_discount": 1473,
+    "avg_discount_pct": 42.2,
     "max_discount_pct": 90,
     "avg_savings_brl": 165.7
   },
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "8696",
+      "item_id": "MLB62148802",
+      "title": "Torneira de Cozinha Inox 304 Prata Água Fria – 4 Modos de Jato | Bica Alta Gourmet Controle de água fria Design Moderno Winda",
+      "price": 90.01,
+      "original_price": 255.8,
+      "discount_pct": 65,
+      "coupon": "LEVEAGORA35",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_811202-MLA98368191243_112025-O.webp",
+      "affiliate_url": "https://meli.la/1qodg1v",
+      "published_at": "2026-12-15T00:46:51.638824+00:00"
+    },
     {
       "id": "8674",
       "item_id": "SHP1831176190_58264071800",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_781903-MLA99594396026_122025-O.webp",
       "affiliate_url": "https://meli.la/2uaMLZo",
       "published_at": "2026-12-13T23:12:07.885757+00:00"
-    },
-    {
-      "id": "8109",
-      "item_id": "MLB19827726",
-      "title": "Jogo Mortal Shell Enhanced Edition Ps5 Midia Fisica",
-      "price": 199.97,
-      "original_price": 253.13,
-      "discount_pct": 21,
-      "coupon": "MELI21",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_800215-MLA100024503091_122025-O.webp",
-      "affiliate_url": "https://meli.la/1gfCQHu",
-      "published_at": "2026-12-13T23:09:38.364534+00:00"
     }
   ]
 }
