@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:03:29.153876+00:00",
+  "generated_at": "2026-12-15T18:18:11.499459+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1636,
-    "offers_with_discount": 1542,
+    "total_offers_analyzed": 1637,
+    "offers_with_discount": 1543,
     "avg_discount_pct": 42.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.34
+    "avg_savings_brl": 168.31
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "8983",
+      "item_id": "MLB68817424",
+      "title": "Teclado Mecânico Fire Phoenix BK-X68 Magnético Branco, com 65% e Layout QWERTY",
+      "price": 262.0,
+      "original_price": 372.55,
+      "discount_pct": 30,
+      "coupon": "VEMAGORA",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_858143-MLA122475791705_112026-O.webp",
+      "affiliate_url": "https://meli.la/2xcJDvk",
+      "published_at": "2026-12-15T18:06:34.007573+00:00"
+    },
     {
       "id": "8979",
       "item_id": "SHP1549432275_23294923144",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-mvqc4149ko3m61",
       "affiliate_url": "https://s.shopee.com.br/3B9kiAY2P6",
       "published_at": "2026-12-14T15:32:06.958821+00:00"
-    },
-    {
-      "id": "8351",
-      "item_id": "MLB18500304",
-      "title": "Far Cry 6 PS4 Físico",
-      "price": 99.99,
-      "original_price": 170.85,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_663260-MLA99487761698_112025-O.webp",
-      "affiliate_url": "https://meli.la/2SJGvwd",
-      "published_at": "2026-12-14T15:08:27.782902+00:00"
     }
   ]
 }
