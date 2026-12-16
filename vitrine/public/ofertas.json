@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:46:53.660626+00:00",
+  "generated_at": "2026-12-16T01:18:41.022562+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -18,26 +18,6 @@
   },
   "featured_deals": [
     {
-      "id": "8151",
-      "item_id": "SHP1198407784_23997726120",
-      "title": "ROMANTIC CROWN Mochlia De Viagem Feminina Multifuncional Impermeável Reforçada Expansível para Trilha Esportiva",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mg-msxmjc85ee4n07",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "price": 109.98,
-      "original_price": 687.37,
-      "discount_pct": 84,
-      "savings_brl": 577.39,
-      "coupon": "",
-      "deliveries_count": 1,
-      "deal_score": 151.5,
-      "affiliate_url": "https://s.shopee.com.br/gSOlm5UIO",
-      "published_at": "2026-12-14T01:00:12.925260+00:00",
-      "highlight_badge": "OFERTA MAIS GRITANTE",
-      "highlight_reason": "84% OFF (2.0x acima da média do site) · economia de R$ 577,39"
-    },
-    {
       "id": "8399",
       "item_id": "MLB51908441",
       "title": "Caminhão Dinossauro Pista Com Carrinhos Maleta Transporte Cor Azul",
@@ -54,7 +34,7 @@
       "deal_score": 143.4,
       "affiliate_url": "https://meli.la/2sQF6UA",
       "published_at": "2026-12-14T17:40:11.189352+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_badge": "OFERTA MAIS GRITANTE",
       "highlight_reason": "79% OFF (1.9x acima da média do site) · economia de R$ 244,10"
     },
     {
@@ -76,6 +56,26 @@
       "published_at": "2026-12-14T14:40:45.066205+00:00",
       "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "76% OFF (1.8x acima da média do site) · economia de R$ 383,13"
+    },
+    {
+      "id": "8287",
+      "item_id": "SHP1397809275_58256926114",
+      "title": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "price": 31.97,
+      "original_price": 168.26,
+      "discount_pct": 81,
+      "savings_brl": 136.29,
+      "coupon": "",
+      "deliveries_count": 1,
+      "deal_score": 139.1,
+      "affiliate_url": "https://s.shopee.com.br/5qAVjACo8w",
+      "published_at": "2026-12-14T13:14:19.420663+00:00",
+      "highlight_badge": "DESCONTO AGRESSIVO",
+      "highlight_reason": "81% OFF (1.9x acima da média do site) · economia de R$ 136,29"
     }
   ],
   "offers": [
