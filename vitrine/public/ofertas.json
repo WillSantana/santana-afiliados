@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:32:54.895339+00:00",
+  "generated_at": "2026-12-16T20:33:20.596536+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 120,
+  "total": 121,
   "site_analysis": {
     "total_offers_analyzed": 1765,
     "offers_with_discount": 1667,
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "9652",
+      "item_id": "AMZNB0FK1NJLXB",
+      "title": "Caixa de Som JBL Boombox 4, Bluetooth, IP68, Preto",
+      "price": 2260.05,
+      "original_price": 3199.0,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "technology",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71FPDlwePVL._AC_SL1500_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0FK1NJLXB?tag=santanaafilia-20",
+      "published_at": "2026-12-16T20:33:20.476679+00:00"
+    },
     {
       "id": "9559",
       "item_id": "SHP394272323_22994698779",
