@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:41:29.334859+00:00",
+  "generated_at": "2026-12-16T23:13:19.847968+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,8 +10,8 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1769,
-    "offers_with_discount": 1671,
+    "total_offers_analyzed": 1771,
+    "offers_with_discount": 1673,
     "avg_discount_pct": 42.6,
     "max_discount_pct": 90,
     "avg_savings_brl": 167.28
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "9694",
+      "item_id": "SHP1640657731_46950539207",
+      "title": "Câmera IP Sem Fio 1080P À Prova D'água Visão Noturna Infravermelha Amplamente Utilizada Em 360 ° Vigilância De Segurança",
+      "price": 56.99,
+      "original_price": 189.97,
+      "discount_pct": 70,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mggftvecy68992",
+      "affiliate_url": "https://s.shopee.com.br/70MWvJS948",
+      "published_at": "2026-12-16T23:06:22.151760+00:00"
+    },
+    {
+      "id": "9692",
+      "item_id": "MLB75010188",
+      "title": "Grill e Sanduicheira Square, Mondial Preto 750W SQ-01-FB",
+      "price": 95.0,
+      "original_price": 299.0,
+      "discount_pct": 68,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_610988-MLA114214819933_072026-O.webp",
+      "affiliate_url": "https://meli.la/19oAf1Y",
+      "published_at": "2026-12-16T22:44:00.862035+00:00"
+    },
     {
       "id": "9653",
       "item_id": "MLB5408593708",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_764106-MLB122149406355_112026-O.webp",
       "affiliate_url": "https://meli.la/2MDf5wP",
       "published_at": "2026-12-15T19:27:05.056146+00:00"
-    },
-    {
-      "id": "9101",
-      "item_id": "MLB17263868",
-      "title": "Mixer Britânia BMX400P cor preto",
-      "price": 119.99,
-      "original_price": 275.57,
-      "discount_pct": 56,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_661131-MLA99461655890_112025-O.webp",
-      "affiliate_url": "https://meli.la/295G7Ps",
-      "published_at": "2026-12-15T19:21:51.494028+00:00"
-    },
-    {
-      "id": "9068",
-      "item_id": "MLB24775973",
-      "title": "Fritadeira Elétrica Big Fry 2,5L Mondial 1800 watts FT-07 220V",
-      "price": 289.9,
-      "original_price": 489.9,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_897748-MLA100050483863_122025-O.webp",
-      "affiliate_url": "https://meli.la/1Y9aYdV",
-      "published_at": "2026-12-15T19:19:17.847442+00:00"
     }
   ]
 }
