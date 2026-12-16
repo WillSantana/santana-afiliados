@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:17:30.690976+00:00",
+  "generated_at": "2026-12-16T12:54:16.799011+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1712,
-    "offers_with_discount": 1617,
+    "total_offers_analyzed": 1717,
+    "offers_with_discount": 1622,
     "avg_discount_pct": 42.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.53
+    "avg_savings_brl": 166.29
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "9389",
+      "item_id": "SHP1611027648_23094335905",
+      "title": "Caxinha de Som G -Speaker COR BRANCA Com Relógio Luminária Bluetooth Inteligente Carregador Sem Fio Led Luz Rgb-TC",
+      "price": 39.99,
+      "original_price": 59.69,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rdyx-mdq5d0cm8riibc",
+      "affiliate_url": "https://s.shopee.com.br/5Aus6XjiCq",
+      "published_at": "2026-12-16T12:49:42.235885+00:00"
+    },
+    {
+      "id": "9375",
+      "item_id": "MLB80684766",
+      "title": "Batedeira de Bolo Modelo SC-133KB 300W 7 Velocidades com Tigela e Acessórios",
+      "price": 78.99,
+      "original_price": 198.0,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_740658-MLA120388955953_102026-O.webp",
+      "affiliate_url": "https://meli.la/1L2AEhe",
+      "published_at": "2026-12-16T12:47:18.064780+00:00"
+    },
+    {
+      "id": "9357",
+      "item_id": "MLB47366653",
+      "title": "Fogão de Mesa Elétrico INMA de 2 Bocas com Proteção contra Superaquecimento",
+      "price": 99.99,
+      "original_price": 168.65,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_648560-MLA89509186214_082025-O.webp",
+      "affiliate_url": "https://meli.la/2r9Q74p",
+      "published_at": "2026-12-16T12:35:57.236899+00:00"
+    },
+    {
+      "id": "9356",
+      "item_id": "SHP917214515_22298555807",
+      "title": "Vestido Feminino Costa Nua com Bojo Longo Soltinho Decote Elegante Sensual",
+      "price": 54.9,
+      "original_price": 148.38,
+      "discount_pct": 63,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820li-mu6gtv0qojr549",
+      "affiliate_url": "https://s.shopee.com.br/7AfwSCQzlw",
+      "published_at": "2026-12-16T12:22:07.242034+00:00"
+    },
+    {
+      "id": "9345",
+      "item_id": "MLB18580665",
+      "title": "Taiff Black Ion Secador De Cabelo Profissional 2000w Cor Preto",
+      "price": 211.46,
+      "original_price": 349.88,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_742671-MLU78597786812_082024-O.webp",
+      "affiliate_url": "https://meli.la/1uLgJqM",
+      "published_at": "2026-12-16T12:17:53.151330+00:00"
+    },
     {
       "id": "9344",
       "item_id": "SHP1711616916_58270633734",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258s-mqq6rmxrcc9b33",
       "affiliate_url": "https://s.shopee.com.br/9V3pjt9FAg",
       "published_at": "2026-12-15T13:53:00.363462+00:00"
-    },
-    {
-      "id": "8822",
-      "item_id": "MLB79197432",
-      "title": "Castlevania Belmonts Curse Midnight Edition Ps5 Midia Fisica",
-      "price": 259.97,
-      "original_price": 329.08,
-      "discount_pct": 21,
-      "coupon": "VALEPROMOS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_979458-MLA116049593768_092026-O.webp",
-      "affiliate_url": "https://meli.la/17pHWb8",
-      "published_at": "2026-12-15T13:49:26.883204+00:00"
-    },
-    {
-      "id": "8842",
-      "item_id": "SHP1426423897_23599671693",
-      "title": "Kit 3 ou 6 Tapete De Banheiro 45x70cm Pezinho Piso Luxo Atoalhado 100% Algodão Premium",
-      "price": 29.9,
-      "original_price": 69.53,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-820lf-mue1ofvyqghs42",
-      "affiliate_url": "https://s.shopee.com.br/1qeObJBMb4",
-      "published_at": "2026-12-15T13:44:52.437268+00:00"
-    },
-    {
-      "id": "8827",
-      "item_id": "MLB2107337043",
-      "title": "Jogo Shinobi Art Of Vengeance Deluxe Edition Switch 2",
-      "price": 249.97,
-      "original_price": 316.42,
-      "discount_pct": 21,
-      "coupon": "VALEPROMOS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_888980-MLB116699636458_092026-O.webp",
-      "affiliate_url": "https://meli.la/2AZ6CVN",
-      "published_at": "2026-12-15T13:42:18.438319+00:00"
-    },
-    {
-      "id": "8849",
-      "item_id": "SHP1250722502_22398941542",
-      "title": "Hello Kitty, paleta de maquiagem Coulommi, maquiagem infantil, maquiagem divertida, promoção, presente",
-      "price": 55.99,
-      "original_price": 79.99,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf19y3yc1ekkb9",
-      "affiliate_url": "https://s.shopee.com.br/30qLyz5VPE",
-      "published_at": "2026-12-15T13:39:00.953794+00:00"
-    },
-    {
-      "id": "8851",
-      "item_id": "MLB36476927",
-      "title": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB",
-      "price": 708.89,
-      "original_price": 1321.9,
-      "discount_pct": 46,
-      "coupon": "MELI8R",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-O.webp",
-      "affiliate_url": "https://meli.la/2dRRbHU",
-      "published_at": "2026-12-15T13:35:33.028675+00:00"
     }
   ]
 }
