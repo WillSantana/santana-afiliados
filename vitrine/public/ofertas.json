@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:08:46.651780+00:00",
+  "generated_at": "2026-12-16T15:40:38.434040+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1744,
-    "offers_with_discount": 1646,
+    "total_offers_analyzed": 1746,
+    "offers_with_discount": 1648,
     "avg_discount_pct": 42.5,
     "max_discount_pct": 90,
-    "avg_savings_brl": 165.66
+    "avg_savings_brl": 165.63
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "9449",
+      "item_id": "MLB63331546",
+      "title": "Tenda Gazebo Branco Polietileno 3x3 Metros Desmontável Camping Praia Pesca USD Cor BRANCO",
+      "price": 189.9,
+      "original_price": 287.19,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_652113-MLA101398304464_122025-O.webp",
+      "affiliate_url": "https://meli.la/119iPtF",
+      "published_at": "2026-12-16T15:34:43.596991+00:00"
+    },
+    {
+      "id": "9452",
+      "item_id": "MLB16141678",
+      "title": "Panela De Pressão Elétrica Philco Ppp01p 6L",
+      "price": 369.0,
+      "original_price": 549.9,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_835498-MLA99535706272_122025-O.webp",
+      "affiliate_url": "https://meli.la/2nbN7G4",
+      "published_at": "2026-12-16T15:13:41.205355+00:00"
+    },
     {
       "id": "9403",
       "item_id": "SHP1167945223_52660324546",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_859927-MLA99456744824_112025-O.webp",
       "affiliate_url": "https://meli.la/2uWUL6u",
       "published_at": "2026-12-15T17:08:16.544709+00:00"
-    },
-    {
-      "id": "8956",
-      "item_id": "SHP1102625640_22694166348",
-      "title": "Aranha 75CM Com Pelos Realista Grande Maleáveis de Pelúcia Preto Para Decoração Festa Halloween",
-      "price": 24.88,
-      "original_price": 45.24,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258b-mqm30ase6ia74f",
-      "affiliate_url": "https://s.shopee.com.br/8fUix7Isug",
-      "published_at": "2026-12-15T17:03:25.505027+00:00"
-    },
-    {
-      "id": "8949",
-      "item_id": "SHP1443730896_22898543949",
-      "title": "Porta Temperos Giratório 12 Potes em Inox Rosé Gold Organizador de Cozinha",
-      "price": 58.5,
-      "original_price": 110.38,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-mra8yuka3kece6",
-      "affiliate_url": "https://s.shopee.com.br/40itO8xwsY",
-      "published_at": "2026-12-15T16:55:17.180012+00:00"
     }
   ]
 }
