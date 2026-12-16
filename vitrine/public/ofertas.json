@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:28:44.901473+00:00",
+  "generated_at": "2026-12-16T19:59:53.539837+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1764,
-    "offers_with_discount": 1666,
+    "total_offers_analyzed": 1765,
+    "offers_with_discount": 1667,
     "avg_discount_pct": 42.6,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.8
+    "avg_savings_brl": 166.76
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "9559",
+      "item_id": "SHP394272323_22994698779",
+      "title": "Conjunto Moda Praia Infantil Menina Blusa UV 50+ Manga Longa Short Sereia Roupa de Banho Piscina Verão",
+      "price": 52.99,
+      "original_price": 151.4,
+      "discount_pct": 65,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m5-mw5v3kuizsaqcb",
+      "affiliate_url": "https://s.shopee.com.br/7KzN1ZFnYn",
+      "published_at": "2026-12-16T19:40:39.326293+00:00"
+    },
     {
       "id": "9554",
       "item_id": "MLB78857841",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_633912-MLA114009025784_072026-O.webp",
       "affiliate_url": "https://meli.la/1cXk9Ma",
       "published_at": "2026-12-15T18:53:52.309125+00:00"
-    },
-    {
-      "id": "9059",
-      "item_id": "MLB78808060",
-      "title": "Controle sem fio EasySMX X05 Pro, botões silenciosos, sensor Hall, bateria de 1000mAh, 3 modos para Switch/PC/celular, Preto",
-      "price": 199.0,
-      "original_price": 279.0,
-      "discount_pct": 29,
-      "coupon": "VEMAGORA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_608505-MLA117060589643_092026-O.webp",
-      "affiliate_url": "https://meli.la/1d9pnq2",
-      "published_at": "2026-12-15T18:51:20.384672+00:00"
     }
   ]
 }
