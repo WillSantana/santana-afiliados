@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:09:38.671634+00:00",
+  "generated_at": "2026-12-16T11:45:25.946041+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1705,
-    "offers_with_discount": 1610,
+    "total_offers_analyzed": 1709,
+    "offers_with_discount": 1614,
     "avg_discount_pct": 42.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.88
+    "avg_savings_brl": 166.76
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "9337",
+      "item_id": "SHP325008325_21699552487",
+      "title": "05 Potes de Vidro Hermético Transparente Tampa Bambu Porta Alimentos",
+      "price": 79.9,
+      "original_price": 199.75,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m1-mo9xlkk1v092b8",
+      "affiliate_url": "https://s.shopee.com.br/40iudh0Rb0",
+      "published_at": "2026-12-16T11:41:46.616894+00:00"
+    },
+    {
+      "id": "9335",
+      "item_id": "SHP1157950131_21999323729",
+      "title": "Calça Jeans Feminina Cintura Alta Capri Tecido Leve",
+      "price": 55.99,
+      "original_price": 139.98,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxbe1voatqqae1",
+      "affiliate_url": "https://s.shopee.com.br/6VQFbb8EE4",
+      "published_at": "2026-12-16T11:38:45.491469+00:00"
+    },
+    {
+      "id": "9330",
+      "item_id": "MLB82903155",
+      "title": "Parafusadeira Furadeira Profissional 2 Baterias Maleta Kit Completo Led Eixo Flexível Vários Níveis Torque Adeske",
+      "price": 107.63,
+      "original_price": 299.0,
+      "discount_pct": 64,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_816063-MLA121496523660_122026-O.webp",
+      "affiliate_url": "https://meli.la/2MjUj6J",
+      "published_at": "2026-12-16T11:26:23.503926+00:00"
+    },
+    {
+      "id": "9329",
+      "item_id": "MLB69723852",
+      "title": "Creme Facial Oukeya Sebo Bovino E Mel 110g Fórmula Leve Hidratação Diária Suaviza Nutre Pele Macia Toque Seco Confortável",
+      "price": 92.87,
+      "original_price": 169.0,
+      "discount_pct": 45,
+      "coupon": "OFERTANAMAO",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_809568-MLA110777976992_052026-O.webp",
+      "affiliate_url": "https://meli.la/1buWaYV",
+      "published_at": "2026-12-16T11:14:24.121143+00:00"
+    },
     {
       "id": "9226",
       "item_id": "SHP1577747933_22899193666",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4eoxlwzb64h41",
       "affiliate_url": "https://s.shopee.com.br/9pgg6HBKpf",
       "published_at": "2026-12-15T13:21:54.100232+00:00"
-    },
-    {
-      "id": "8834",
-      "item_id": "MLB2062418702",
-      "title": "Jogo Dragon Ball Sparking Zero Launch Edition Switch Fisico",
-      "price": 256.47,
-      "original_price": 430.24,
-      "discount_pct": 40,
-      "coupon": "VALEPROMOS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_916543-MLB98174896986_112025-O.webp",
-      "affiliate_url": "https://meli.la/1SyhMEd",
-      "published_at": "2026-12-15T13:17:05.483785+00:00"
-    },
-    {
-      "id": "8835",
-      "item_id": "SHP936289488_22936881537",
-      "title": "Jogo de taças de cristal Xtra para vinho 560 ml 06 peças",
-      "price": 231.47,
-      "original_price": 564.56,
-      "discount_pct": 59,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ls-mrkikbfolxc571",
-      "affiliate_url": "https://s.shopee.com.br/5VXgvpQgLx",
-      "published_at": "2026-12-15T13:14:17.923880+00:00"
-    },
-    {
-      "id": "8828",
-      "item_id": "MLB2104651300",
-      "title": "Jogo Shinobi Art Of Vengeance Deluxe Edition Ps5 Midia Fisic",
-      "price": 199.97,
-      "original_price": 291.1,
-      "discount_pct": 31,
-      "coupon": "VALEPROMOS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_717245-MLB116751367462_092026-O.webp",
-      "affiliate_url": "https://meli.la/2HBEV1g",
-      "published_at": "2026-12-15T13:10:02.280379+00:00"
-    },
-    {
-      "id": "8837",
-      "item_id": "SHP1494995608_23898462042",
-      "title": "HUAWEI MatePad SE 11\" | Tablet | Design de Corpo Único em Metal | 7700 mAh + Superbateria de 22,5 W",
-      "price": 1199.0,
-      "original_price": 2305.77,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lz-mvfqjmzdk2rk69",
-      "affiliate_url": "https://s.shopee.com.br/5qAXK3zABX",
-      "published_at": "2026-12-15T13:07:48.996583+00:00"
     }
   ]
 }
