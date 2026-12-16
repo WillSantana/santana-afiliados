@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:41:28.252096+00:00",
+  "generated_at": "2026-12-16T21:04:57.712051+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 121,
+  "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1765,
-    "offers_with_discount": 1667,
+    "total_offers_analyzed": 1766,
+    "offers_with_discount": 1668,
     "avg_discount_pct": 42.6,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.76
+    "avg_savings_brl": 167.22
   },
   "featured_deals": [
     {
@@ -92,7 +92,7 @@
       "category": "technology",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71FPDlwePVL._AC_SL1500_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B0FK1NJLXB?tag=santanaafilia-20",
-      "published_at": "2026-12-16T20:41:28.104793+00:00"
+      "published_at": "2026-12-16T20:41:56.813141+00:00"
     },
     {
       "id": "9559",
@@ -1878,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m4-mw5xnkjr2m836e",
       "affiliate_url": "https://s.shopee.com.br/BWAxiq5OT",
       "published_at": "2026-12-15T18:58:58.094295+00:00"
-    },
-    {
-      "id": "9054",
-      "item_id": "MLB75983729",
-      "title": "Controle Sem Fio QRD Spark N5 Para PS4/PS3/PC/IOS/Android/TV/Steam Deck",
-      "price": 254.15,
-      "original_price": 299.0,
-      "discount_pct": 15,
-      "coupon": "VEMAGORA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_633912-MLA114009025784_072026-O.webp",
-      "affiliate_url": "https://meli.la/1cXk9Ma",
-      "published_at": "2026-12-15T18:53:52.309125+00:00"
     }
   ]
 }
