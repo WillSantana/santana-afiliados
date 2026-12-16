@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:09:28.923395+00:00",
+  "generated_at": "2026-12-16T22:41:29.334859+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1768,
-    "offers_with_discount": 1670,
+    "total_offers_analyzed": 1769,
+    "offers_with_discount": 1671,
     "avg_discount_pct": 42.6,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.31
+    "avg_savings_brl": 167.28
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "9653",
+      "item_id": "MLB5408593708",
+      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
+      "price": 99.8,
+      "original_price": 229.99,
+      "discount_pct": 57,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_692628-MLB119722648743_102026-O-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
+      "affiliate_url": "https://meli.la/2VDQzrb",
+      "published_at": "2026-12-16T22:21:01.795738+00:00"
+    },
     {
       "id": "9668",
       "item_id": "SHP1611255418_58251620229",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_897748-MLA100050483863_122025-O.webp",
       "affiliate_url": "https://meli.la/1Y9aYdV",
       "published_at": "2026-12-15T19:19:17.847442+00:00"
-    },
-    {
-      "id": "9055",
-      "item_id": "MLB80273961",
-      "title": "Cadeira de Escritório Presidente Levitus Marqs Home Ergonômica Reclinável com Apoio de Pés",
-      "price": 769.9,
-      "original_price": 1399.9,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_815577-MLA117330516408_102026-O.webp",
-      "affiliate_url": "https://meli.la/2YKL5aA",
-      "published_at": "2026-12-15T19:13:13.151071+00:00"
     }
   ]
 }
