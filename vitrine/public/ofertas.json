@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:25:22.714218+00:00",
+  "generated_at": "2026-12-16T18:57:04.111269+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1763,
-    "offers_with_discount": 1665,
-    "avg_discount_pct": 42.5,
+    "total_offers_analyzed": 1764,
+    "offers_with_discount": 1666,
+    "avg_discount_pct": 42.6,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.78
+    "avg_savings_brl": 166.8
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "9554",
+      "item_id": "MLB78857841",
+      "title": "Cascata Natal Luz Fixa 400 Leds 10 Metros Branco Quente Extensível Macho Fêmea A Prova D'agua área interna e externa LARUNO",
+      "price": 57.99,
+      "original_price": 249.9,
+      "discount_pct": 77,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_633444-MLA116500347702_092026-O.webp",
+      "affiliate_url": "https://meli.la/2WkDNmb",
+      "published_at": "2026-12-16T18:39:49.397325+00:00"
+    },
     {
       "id": "9552",
       "item_id": "SHP811034337_58204705757",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_608505-MLA117060589643_092026-O.webp",
       "affiliate_url": "https://meli.la/1d9pnq2",
       "published_at": "2026-12-15T18:51:20.384672+00:00"
-    },
-    {
-      "id": "9021",
-      "item_id": "MLB36471540",
-      "title": "Churrasqueira Elétrica Britânia Bcq90 Com Suporte 1500w Cor Preto",
-      "price": 159.0,
-      "original_price": 279.99,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_610183-MLA116568285954_092026-O.webp",
-      "affiliate_url": "https://meli.la/1EHoRdW",
-      "published_at": "2026-12-15T18:46:17.255873+00:00"
     }
   ]
 }
