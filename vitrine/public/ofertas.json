@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:40:38.434040+00:00",
+  "generated_at": "2026-12-16T16:16:21.302232+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1746,
-    "offers_with_discount": 1648,
+    "total_offers_analyzed": 1751,
+    "offers_with_discount": 1653,
     "avg_discount_pct": 42.5,
     "max_discount_pct": 90,
-    "avg_savings_brl": 165.63
+    "avg_savings_brl": 165.78
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "9472",
+      "item_id": "SHP1603441729_42936531671",
+      "title": "1 Toalha De Mesa De Plástico , Uma Nova Retangular Com design De Borboleta E floral , ideal Para Decorar Mesas Em Festas",
+      "price": 20.02,
+      "original_price": 38.5,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259b-mv5fzxva74ea36",
+      "affiliate_url": "https://s.shopee.com.br/8VBKI7U1nu",
+      "published_at": "2026-12-16T16:12:09.014796+00:00"
+    },
+    {
+      "id": "9460",
+      "item_id": "MLB15349892",
+      "title": "Catherine: Full Body Standard Edition (Físico)",
+      "price": 199.99,
+      "original_price": 405.03,
+      "discount_pct": 51,
+      "coupon": "MELIMAISTECH",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_956493-MLA99977188703_112025-O.webp",
+      "affiliate_url": "https://meli.la/2u75fvJ",
+      "published_at": "2026-12-16T16:03:11.050905+00:00"
+    },
+    {
+      "id": "9461",
+      "item_id": "SHP408653169_23793732515",
+      "title": "Kit 4 Forma De Gelo Fundo Silicone 14 Cubos Tampa Rígida",
+      "price": 25.9,
+      "original_price": 43.17,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-mso8lagjmdc625",
+      "affiliate_url": "https://s.shopee.com.br/7VIn5KE0xL",
+      "published_at": "2026-12-16T15:59:32.153647+00:00"
+    },
+    {
+      "id": "9470",
+      "item_id": "MLB43407217",
+      "title": "Mesa Em L Com Prateleira Klm Store - Preto / Preto",
+      "price": 266.95,
+      "original_price": 689.9,
+      "discount_pct": 61,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_841277-MLA116647686717_082026-O.webp",
+      "affiliate_url": "https://meli.la/2zeXxiz",
+      "published_at": "2026-12-16T15:49:14.434949+00:00"
+    },
+    {
+      "id": "9451",
+      "item_id": "SHP791248992_28629290093",
+      "title": "XT505 GPS Drone aéreo profissional sem escovas com câmara HD 4K e GPS + 2 baterias",
+      "price": 575.69,
+      "original_price": 992.57,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m792x7rb2zbe18",
+      "affiliate_url": "https://s.shopee.com.br/6q36H6Wrjn",
+      "published_at": "2026-12-16T15:46:31.552244+00:00"
+    },
     {
       "id": "9449",
       "item_id": "MLB63331546",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_617907-MLA115244115272_082026-O.webp",
       "affiliate_url": "https://meli.la/2qcKFZU",
       "published_at": "2026-12-15T17:34:39.776829+00:00"
-    },
-    {
-      "id": "8965",
-      "item_id": "MLB2140072734",
-      "title": "Memória Ram Gamer 8gb Ddr4 3200mhz Udimm Para Pc",
-      "price": 494.01,
-      "original_price": 548.9,
-      "discount_pct": 10,
-      "coupon": "VEMAGORA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_771166-MLB119659685824_112026-O.webp",
-      "affiliate_url": "https://meli.la/1LdJhxo",
-      "published_at": "2026-12-15T17:31:02.727966+00:00"
-    },
-    {
-      "id": "8971",
-      "item_id": "SHP429262942_8048295435",
-      "title": "TAPETE HIGIÊNICO LAVÁVEL 100x70 - Kit com 3 tapetes. 200 lavagens",
-      "price": 83.3,
-      "original_price": 119.0,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-mo64bowyfabk87",
-      "affiliate_url": "https://s.shopee.com.br/5Auqoj2yXQ",
-      "published_at": "2026-12-15T17:28:03.203635+00:00"
-    },
-    {
-      "id": "8969",
-      "item_id": "SHP280641391_20699604688",
-      "title": "Banheira Dobrável Retrátil 30L Infantil  - Compacta e Prática - BENE CASA",
-      "price": 119.05,
-      "original_price": 180.38,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mh-mmbql6am8mx085",
-      "affiliate_url": "https://s.shopee.com.br/8Krsa37MQE",
-      "published_at": "2026-12-15T17:21:06.848540+00:00"
-    },
-    {
-      "id": "8964",
-      "item_id": "MLB14605138",
-      "title": "Pipoqueira Popflix Mondial Branco 1200W PP-04",
-      "price": 159.9,
-      "original_price": 266.9,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_919382-MLA121669802775_112026-O.webp",
-      "affiliate_url": "https://meli.la/1s7QaDb",
-      "published_at": "2026-12-15T17:15:30.251260+00:00"
-    },
-    {
-      "id": "8955",
-      "item_id": "MLB41533813",
-      "title": "Grelha compacta Arno Grill preta",
-      "price": 149.0,
-      "original_price": 249.99,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_859927-MLA99456744824_112025-O.webp",
-      "affiliate_url": "https://meli.la/2uWUL6u",
-      "published_at": "2026-12-15T17:08:16.544709+00:00"
     }
   ]
 }
