@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:38:37.334606+00:00",
+  "generated_at": "2026-12-16T22:09:28.923395+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1767,
-    "offers_with_discount": 1669,
+    "total_offers_analyzed": 1768,
+    "offers_with_discount": 1670,
     "avg_discount_pct": 42.6,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.17
+    "avg_savings_brl": 167.31
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "9668",
+      "item_id": "SHP1611255418_58251620229",
+      "title": "3 EM 1 Esmerilhadeira Angular Lixadeira e Motosserra 1500w Ferramenta Multifuncional Uso Profissional Aitoolzo Laranja",
+      "price": 205.99,
+      "original_price": 605.85,
+      "discount_pct": 66,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhzx97199vd2e7",
+      "affiliate_url": "https://s.shopee.com.br/2BHH7HFjby",
+      "published_at": "2026-12-16T21:42:37.141682+00:00"
+    },
     {
       "id": "9547",
       "item_id": "MLB2122250177",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_815577-MLA117330516408_102026-O.webp",
       "affiliate_url": "https://meli.la/2YKL5aA",
       "published_at": "2026-12-15T19:13:13.151071+00:00"
-    },
-    {
-      "id": "9065",
-      "item_id": "SHP1933082621_58269548817",
-      "title": "VESTIDO MACAQUINHO FEMININO CASUAL TECIDO CHIFFFON CON DETALLE NA CINTURA ELASTEX NAS COSTAS TODO FORRADO-LOOK ELEGANTE",
-      "price": 84.99,
-      "original_price": 149.11,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m6-mtsh9uxz826aae",
-      "affiliate_url": "https://s.shopee.com.br/9pggTkujq8",
-      "published_at": "2026-12-15T19:09:16.372011+00:00"
     }
   ]
 }
