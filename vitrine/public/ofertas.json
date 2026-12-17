@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:05:18.977219+00:00",
+  "generated_at": "2026-12-17T12:16:06.805574+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,8 +10,8 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1815,
-    "offers_with_discount": 1717,
+    "total_offers_analyzed": 1816,
+    "offers_with_discount": 1718,
     "avg_discount_pct": 42.7,
     "max_discount_pct": 90,
     "avg_savings_brl": 165.72
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "9844",
+      "item_id": "MLB63903331",
+      "title": "Luminária Pendente LED em Formato de Borboleta, Luminária Decorativa Moderna com Design Elegante 127-220v, Luz Tricolor Ajustável, Ideal para Quartos, Mesas de Cabeceira e Corredores, Tieesa Dourado",
+      "price": 89.0,
+      "original_price": 250.0,
+      "discount_pct": 64,
+      "coupon": "DESCONTOEXTRA",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_895740-MLA105078663233_012026-O.webp",
+      "affiliate_url": "https://meli.la/1vpzVtJ",
+      "published_at": "2026-12-17T11:31:48.897570+00:00"
+    },
     {
       "id": "9780",
       "item_id": "MLB5365327772",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
       "affiliate_url": "https://s.shopee.com.br/5AurCBDvbe",
       "published_at": "2026-12-15T23:08:38.429965+00:00"
-    },
-    {
-      "id": "9176",
-      "item_id": "SHP1672861664_40331456554",
-      "title": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
-      "price": 20.37,
-      "original_price": 30.4,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4",
-      "affiliate_url": "https://s.shopee.com.br/1Cl2XfhXp",
-      "published_at": "2026-12-15T23:06:34.034685+00:00"
     }
   ]
 }
