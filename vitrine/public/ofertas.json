@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:23:14.261215+00:00",
+  "generated_at": "2026-12-17T19:56:08.398036+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1895,
-    "offers_with_discount": 1792,
+    "total_offers_analyzed": 1896,
+    "offers_with_discount": 1793,
     "avg_discount_pct": 42.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 164.98
+    "avg_savings_brl": 164.92
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "10058",
+      "item_id": "MLB80776999",
+      "title": "Kit 5 Toalhas De Banho Hotel - Linha Lyra - Majo Home 5 Branco Liso",
+      "price": 63.65,
+      "original_price": 129.9,
+      "discount_pct": 51,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_911924-MLA118310187852_102026-O.webp",
+      "affiliate_url": "https://meli.la/2RGPVet",
+      "published_at": "2026-12-17T19:49:00.924011+00:00"
+    },
     {
       "id": "10048",
       "item_id": "MLB6616173536",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m62wn3jaexf6d6",
       "affiliate_url": "https://s.shopee.com.br/50bSeR2AMx",
       "published_at": "2026-12-17T00:02:06.448033+00:00"
-    },
-    {
-      "id": "9734",
-      "item_id": "MLB64353889",
-      "title": "Ssd M.2 Nvme Redragon Ground 256gb Pcie 3.0 Gd-410",
-      "price": 441.89,
-      "original_price": 490.99,
-      "discount_pct": 10,
-      "coupon": "MELIMAISTECH",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_924268-MLA113722717530_072026-O.webp",
-      "affiliate_url": "https://meli.la/1N9dm2U",
-      "published_at": "2026-12-17T00:00:00.612445+00:00"
     }
   ]
 }
