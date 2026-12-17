@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:27:59.449234+00:00",
+  "generated_at": "2026-12-17T20:59:58.782939+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1896,
-    "offers_with_discount": 1793,
+    "total_offers_analyzed": 1897,
+    "offers_with_discount": 1794,
     "avg_discount_pct": 42.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 164.92
+    "avg_savings_brl": 164.95
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "10094",
+      "item_id": "MLB67818001",
+      "title": "Bolsa Tiracolo Gash em Poliéster Lisa Cor Fendi",
+      "price": 68.19,
+      "original_price": 279.99,
+      "discount_pct": 76,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_706841-MLA109409297396_042026-O.webp",
+      "affiliate_url": "https://meli.la/2CAqFo1",
+      "published_at": "2026-12-17T20:50:54.847801+00:00"
+    },
     {
       "id": "10058",
       "item_id": "MLB80776999",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_827803-MLA99461312220_112025-O.webp",
       "affiliate_url": "https://meli.la/2ASDGWr",
       "published_at": "2026-12-17T00:04:08.273305+00:00"
-    },
-    {
-      "id": "9722",
-      "item_id": "SHP607566210_21248114982",
-      "title": "Boia infantil de natação colete flutuante  de 1 a 6 anos",
-      "price": 36.9,
-      "original_price": 59.52,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m62wn3jaexf6d6",
-      "affiliate_url": "https://s.shopee.com.br/50bSeR2AMx",
-      "published_at": "2026-12-17T00:02:06.448033+00:00"
     }
   ]
 }
