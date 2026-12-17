@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:02:49.214189+00:00",
+  "generated_at": "2026-12-17T14:34:35.485479+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1833,
-    "offers_with_discount": 1734,
-    "avg_discount_pct": 42.7,
+    "total_offers_analyzed": 1838,
+    "offers_with_discount": 1739,
+    "avg_discount_pct": 42.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 165.66
+    "avg_savings_brl": 165.5
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "9924",
+      "item_id": "SHP411798095_22698791130",
+      "title": "Calça Legging Branca, Calça Feminina Slim Fitness Academia Confortavel Treino Corrida Ginastica Yoga Calça Esporte",
+      "price": 23.99,
+      "original_price": 34.77,
+      "discount_pct": 31,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcc5ptf487hc64",
+      "affiliate_url": "https://s.shopee.com.br/W94FKBSEf",
+      "published_at": "2026-12-17T14:25:23.237385+00:00"
+    },
+    {
+      "id": "9912",
+      "item_id": "MLB24379937",
+      "title": "Sonic Origins Plus Edition (Físico)",
+      "price": 149.99,
+      "original_price": 379.71,
+      "discount_pct": 60,
+      "coupon": "MELI12",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_676997-MLA100008031541_122025-O.webp",
+      "affiliate_url": "https://meli.la/2TfWkRv",
+      "published_at": "2026-12-17T14:21:29.013368+00:00"
+    },
+    {
+      "id": "9916",
+      "item_id": "SHP1310381126_22998237719",
+      "title": "Calça Masculina Jogger Poliamida C/Elastano Esportiva Academia Slim Treino",
+      "price": 39.97,
+      "original_price": 79.94,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l4-mvnuhd7qtnuq48",
+      "affiliate_url": "https://s.shopee.com.br/6L6rBQ9TB3",
+      "published_at": "2026-12-17T14:15:28.788922+00:00"
+    },
+    {
+      "id": "9918",
+      "item_id": "SHP1351905981_28975398035",
+      "title": "Máquina de Tosa Pet Profissional para Cães e Gatos, Aparador de Pelos Recarregável USB Bivolt+Acessórios",
+      "price": 94.38,
+      "original_price": 196.62,
+      "discount_pct": 52,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m5xzvqcuwf81be",
+      "affiliate_url": "https://s.shopee.com.br/80F5AD9zZ3",
+      "published_at": "2026-12-17T14:12:24.531358+00:00"
+    },
+    {
+      "id": "9913",
+      "item_id": "MLB24379939",
+      "title": "Sonic Origins Plus Standard (Físico)",
+      "price": 129.99,
+      "original_price": 306.71,
+      "discount_pct": 58,
+      "coupon": "MELI12",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_683074-MLA70698332125_072023-O.webp",
+      "affiliate_url": "https://meli.la/18AD2iP",
+      "published_at": "2026-12-17T14:08:26.663082+00:00"
+    },
     {
       "id": "9905",
       "item_id": "SHP939446263_52768536168",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_946902-MLA113626514437_062026-O.webp",
       "affiliate_url": "https://meli.la/1oX5HRW",
       "published_at": "2026-12-16T13:12:50.407654+00:00"
-    },
-    {
-      "id": "9379",
-      "item_id": "SHP1224304136_22599662714",
-      "title": "Luminária Led Meia Lua Maca Estética Maquiagem Em 3 Cores",
-      "price": 229.59,
-      "original_price": 604.18,
-      "discount_pct": 62,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825a7-ms2ttw1545xh25",
-      "affiliate_url": "https://s.shopee.com.br/70MWI4yxDf",
-      "published_at": "2026-12-16T13:02:03.356331+00:00"
-    },
-    {
-      "id": "9389",
-      "item_id": "SHP1611027648_23094335905",
-      "title": "Caxinha de Som G -Speaker COR BRANCA Com Relógio Luminária Bluetooth Inteligente Carregador Sem Fio Led Luz Rgb-TC",
-      "price": 39.99,
-      "original_price": 59.69,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rdyx-mdq5d0cm8riibc",
-      "affiliate_url": "https://s.shopee.com.br/5Aus6XjiCq",
-      "published_at": "2026-12-16T12:49:42.235885+00:00"
-    },
-    {
-      "id": "9375",
-      "item_id": "MLB80684766",
-      "title": "Batedeira de Bolo Modelo SC-133KB 300W 7 Velocidades com Tigela e Acessórios",
-      "price": 78.99,
-      "original_price": 198.0,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_740658-MLA120388955953_102026-O.webp",
-      "affiliate_url": "https://meli.la/1L2AEhe",
-      "published_at": "2026-12-16T12:47:18.064780+00:00"
-    },
-    {
-      "id": "9357",
-      "item_id": "MLB47366653",
-      "title": "Fogão de Mesa Elétrico INMA de 2 Bocas com Proteção contra Superaquecimento",
-      "price": 99.99,
-      "original_price": 168.65,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_648560-MLA89509186214_082025-O.webp",
-      "affiliate_url": "https://meli.la/2r9Q74p",
-      "published_at": "2026-12-16T12:35:57.236899+00:00"
-    },
-    {
-      "id": "9356",
-      "item_id": "SHP917214515_22298555807",
-      "title": "Vestido Feminino Costa Nua com Bojo Longo Soltinho Decote Elegante Sensual",
-      "price": 54.9,
-      "original_price": 148.38,
-      "discount_pct": 63,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820li-mu6gtv0qojr549",
-      "affiliate_url": "https://s.shopee.com.br/7AfwSCQzlw",
-      "published_at": "2026-12-16T12:22:07.242034+00:00"
     }
   ]
 }
