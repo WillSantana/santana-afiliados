@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:15:16.726449+00:00",
+  "generated_at": "2026-12-17T15:16:04.288123+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 120,
+  "total": 121,
   "site_analysis": {
     "total_offers_analyzed": 1847,
     "offers_with_discount": 1746,
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "9950",
+      "item_id": "AMZNB0DHLBLFXQ",
+      "title": "Fone de Ouvido Intra-Auricular Sem Fio JBL Wave Buds 2, Branco",
+      "price": 235.0,
+      "original_price": 466.66,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "technology",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/31AilnfwkbL._AC_SL1000_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B0DHLBLFXQ?tag=santanaafilia-20",
+      "published_at": "2026-12-17T15:16:04.223919+00:00"
+    },
     {
       "id": "9945",
       "item_id": "SHP499950777_14963041774",
