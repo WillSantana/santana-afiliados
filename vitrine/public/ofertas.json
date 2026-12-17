@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:30:18.853460+00:00",
+  "generated_at": "2026-12-17T02:03:27.611476+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1814,
-    "offers_with_discount": 1716,
+    "total_offers_analyzed": 1815,
+    "offers_with_discount": 1717,
     "avg_discount_pct": 42.7,
     "max_discount_pct": 90,
-    "avg_savings_brl": 165.69
+    "avg_savings_brl": 165.72
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "9780",
+      "item_id": "MLB5365327772",
+      "title": "Tênis Rbd Game Low Puma",
+      "price": 279.99,
+      "original_price": 499.99,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_732930-MLB121485469199_112026-O-tnis-rbd-game-low-puma.webp",
+      "affiliate_url": "https://meli.la/12AD42G",
+      "published_at": "2026-12-17T01:31:00.857744+00:00"
+    },
     {
       "id": "9768",
       "item_id": "SHP342086228_40830814218",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4",
       "affiliate_url": "https://s.shopee.com.br/1Cl2XfhXp",
       "published_at": "2026-12-15T23:06:34.034685+00:00"
-    },
-    {
-      "id": "9185",
-      "item_id": "SHP1775279572_58272684754",
-      "title": "Mochila de Transporte para Gatos Dobrável com Janela Transparente, Tela Lateral e Alça de Mão",
-      "price": 56.8,
-      "original_price": 157.78,
-      "discount_pct": 64,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m3-mvcxjc4tgflva2",
-      "affiliate_url": "https://s.shopee.com.br/2Lafog5WEI",
-      "published_at": "2026-12-15T23:04:22.211494+00:00"
     }
   ]
 }
