@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:55:29.995746+00:00",
+  "generated_at": "2026-12-17T15:56:03.813243+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 120,
+  "total": 121,
   "site_analysis": {
     "total_offers_analyzed": 1858,
     "offers_with_discount": 1757,
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "9977",
+      "item_id": "AMZNB00861CC7Y",
+      "title": "Whisky Johnnie Walker Black Label 12 Anos 750ml",
+      "price": 89.91,
+      "original_price": 177.9,
+      "discount_pct": 49,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/510jpeJgzvL._AC_SL1000_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B00861CC7Y?tag=santanaafilia-20",
+      "published_at": "2026-12-17T15:56:03.748988+00:00"
+    },
     {
       "id": "9947",
       "item_id": "SHP1063352009_58207999914",
