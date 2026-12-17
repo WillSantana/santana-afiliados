@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:04:50.318410+00:00",
+  "generated_at": "2026-12-17T22:37:40.053201+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1905,
-    "offers_with_discount": 1802,
+    "total_offers_analyzed": 1909,
+    "offers_with_discount": 1806,
     "avg_discount_pct": 43.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 164.89
+    "avg_savings_brl": 164.84
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "10172",
+      "item_id": "SHP1517201913_19398266613",
+      "title": "Aparador Buffet Rack Sala D Estar Café Armário Cozinha Prateleira Interna Veneza 2,3,4 Portas Outlet",
+      "price": 194.42,
+      "original_price": 329.53,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-moxwnw6dmtja5e",
+      "affiliate_url": "https://s.shopee.com.br/2LaiyAxQVD",
+      "published_at": "2026-12-17T22:31:06.114029+00:00"
+    },
+    {
+      "id": "10173",
+      "item_id": "SHP298417197_23093587995",
+      "title": "quadros flores tulipas rosas delicadas flores gold luxo dourado 3 peças para sala e quarto",
+      "price": 26.9,
+      "original_price": 59.78,
+      "discount_pct": 55,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3qomvjipf4rf3",
+      "affiliate_url": "https://s.shopee.com.br/6VQHvgl8Cu",
+      "published_at": "2026-12-17T22:29:00.515794+00:00"
+    },
+    {
+      "id": "10175",
+      "item_id": "SHP1485970646_58253048409",
+      "title": "Step Academia 60x28x10  Exercícios Fitness Aeróbico Esporte Pilates Yoga Fisioterapia Estepe",
+      "price": 59.88,
+      "original_price": 103.24,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lz-mnosyga499fl0a",
+      "affiliate_url": "https://s.shopee.com.br/AUwQgtQoA2",
+      "published_at": "2026-12-17T22:26:53.863721+00:00"
+    },
+    {
+      "id": "10168",
+      "item_id": "SHP965237276_58267939307",
+      "title": "Cama Box Queen + Colchão Life D33 Pillow Top Couro Branco 61x158x188cm - e-Shop Casa",
+      "price": 989.99,
+      "original_price": 1356.15,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825a6-mszmreknbdhk5b",
+      "affiliate_url": "https://s.shopee.com.br/1LiBkeq2Ec",
+      "published_at": "2026-12-17T22:06:40.082961+00:00"
+    },
     {
       "id": "10163",
       "item_id": "MLB79070357",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lu-mvvjzj8l82kg4c",
       "affiliate_url": "https://s.shopee.com.br/6AnQ4TtzEQ",
       "published_at": "2026-12-17T00:29:46.851743+00:00"
-    },
-    {
-      "id": "9750",
-      "item_id": "SHP1468001620_58207657402",
-      "title": "Caixa Caixinha De Som Bluetooth Potente Pendrive Fm Sd Portátil Ipx6",
-      "price": 62.9,
-      "original_price": 99.84,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m9-mm9qmldg6rcw4b",
-      "affiliate_url": "https://s.shopee.com.br/3B9oUpDRWz",
-      "published_at": "2026-12-17T00:27:42.339544+00:00"
-    },
-    {
-      "id": "9751",
-      "item_id": "SHP698230941_22198378805",
-      "title": "Kit de potes mantimentos de cozinha com 5 peças porta condimentos",
-      "price": 28.87,
-      "original_price": 82.49,
-      "discount_pct": 65,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7pu3w7n0g8yf6",
-      "affiliate_url": "https://s.shopee.com.br/2qWy64RDPN",
-      "published_at": "2026-12-17T00:25:37.987537+00:00"
-    },
-    {
-      "id": "9752",
-      "item_id": "SHP1169146045_22693190513",
-      "title": "Calça Jogger Masculina Esportiva Para Academia e Corrida",
-      "price": 23.9,
-      "original_price": 43.45,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lr-mtyivjsfj8cj09",
-      "affiliate_url": "https://s.shopee.com.br/AAJYpP7CDY",
-      "published_at": "2026-12-17T00:23:33.312524+00:00"
-    },
-    {
-      "id": "9708",
-      "item_id": "SHP847598018_58201839882",
-      "title": "Jogo de Panelas Indução Antiaderente Revestimento Cerâmico 5 Peças Tampa em Vidro Hauskraft",
-      "price": 297.9,
-      "original_price": 402.57,
-      "discount_pct": 26,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lh-mv61hhyd2gao22",
-      "affiliate_url": "https://s.shopee.com.br/30qOI5gAdD",
-      "published_at": "2026-12-17T00:21:28.473876+00:00"
     }
   ]
 }
