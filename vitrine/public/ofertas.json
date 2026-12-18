@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:40:14.577936+00:00",
+  "generated_at": "2026-12-18T16:11:21.257867+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1961,
-    "offers_with_discount": 1856,
+    "total_offers_analyzed": 1966,
+    "offers_with_discount": 1861,
     "avg_discount_pct": 43.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.32
+    "avg_savings_brl": 167.03
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "10443",
+      "item_id": "MLB69729556",
+      "title": "Luminária Lustre Teto Moderno Pendente Para Sala 6 Lâmpadas",
+      "price": 48.99,
+      "original_price": 115.0,
+      "discount_pct": 57,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_869062-MLA110789286872_052026-O.webp",
+      "affiliate_url": "https://meli.la/2cpVJYN",
+      "published_at": "2026-12-18T16:07:45.470755+00:00"
+    },
+    {
+      "id": "10416",
+      "item_id": "SHP1382685526_22497982173",
+      "title": "Suporte Porta Celular Moto Bike Á Prova Dágua 360° Articulado 6.5 POLEGADAS",
+      "price": 34.79,
+      "original_price": 69.58,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-7r98o-m1ioorbbsm3532",
+      "affiliate_url": "https://s.shopee.com.br/1CpLObA5g",
+      "published_at": "2026-12-18T15:58:30.798970+00:00"
+    },
+    {
+      "id": "10424",
+      "item_id": "SHP759746224_50802826981",
+      "title": "Biquini Mula Manca Argola Amarração Lateral Moda Praia Verão",
+      "price": 49.9,
+      "original_price": 131.32,
+      "discount_pct": 62,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m9-msyg5hokoxl074",
+      "affiliate_url": "https://s.shopee.com.br/qlwKjGln5",
+      "published_at": "2026-12-18T15:50:17.806182+00:00"
+    },
+    {
+      "id": "10405",
+      "item_id": "MLB72248747",
+      "title": "Bolsa De Ombro Baguete Tiracolo Média Feminina Casual Cor Branco",
+      "price": 38.0,
+      "original_price": 99.9,
+      "discount_pct": 62,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_983083-MLA115959341023_082026-O.webp",
+      "affiliate_url": "https://meli.la/1ViFjVN",
+      "published_at": "2026-12-18T15:47:23.756439+00:00"
+    },
+    {
+      "id": "10408",
+      "item_id": "SHP1006215031_52162940348",
+      "title": "Sutiã sem alças de alta qualidade com ajuste de três níveis, topo reforçado, enchimento removível e fecho frontal",
+      "price": 27.31,
+      "original_price": 62.07,
+      "discount_pct": 56,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825an-mtxj37oz0n421e",
+      "affiliate_url": "https://s.shopee.com.br/9pgl2UftkH",
+      "published_at": "2026-12-18T15:41:25.751629+00:00"
+    },
     {
       "id": "10403",
       "item_id": "MLB15246568",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m1-mrqb2k1k737qa3",
       "affiliate_url": "https://s.shopee.com.br/3B9pTSQAsq",
       "published_at": "2026-12-17T15:11:31.647405+00:00"
-    },
-    {
-      "id": "9946",
-      "item_id": "MLB78269096",
-      "title": "Travesseiro Ortopédico Betwo Cervical, para Alívio da Dor no Pescoço e Coluna",
-      "price": 149.99,
-      "original_price": 399.99,
-      "discount_pct": 63,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_979772-MLA116689147463_082026-O.webp",
-      "affiliate_url": "https://meli.la/2JFkUCg",
-      "published_at": "2026-12-17T15:08:32.356533+00:00"
-    },
-    {
-      "id": "9942",
-      "item_id": "SHP1151260206_58219302637",
-      "title": "Boneco de Neve Decorativo com Vela Eletrônica Inclusa e Suporte Para Sala Mesa Estante Enfeite Natalino",
-      "price": 34.86,
-      "original_price": 49.8,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82595-mtpuv0fu6pdx1f",
-      "affiliate_url": "https://s.shopee.com.br/9AR2buDL1c",
-      "published_at": "2026-12-17T15:02:31.994554+00:00"
-    },
-    {
-      "id": "9943",
-      "item_id": "MLB23537280",
-      "title": "Smart TV 32WDSNMX 32'' HD LED",
-      "price": 818.1,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "TECHMELIMAIS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_824259-MLA99939289013_112025-O.webp",
-      "affiliate_url": "https://meli.la/1RxQ9hE",
-      "published_at": "2026-12-17T15:00:08.531369+00:00"
-    },
-    {
-      "id": "9937",
-      "item_id": "SHP1517183266_19599681836",
-      "title": "Conjunto Feminino Cropped e Short Saia Conjunto Feminino Verão Conjunto Feminino Luxo Varias Cores",
-      "price": 49.82,
-      "original_price": 106.0,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdymhcg7wtfn82",
-      "affiliate_url": "https://s.shopee.com.br/3qPWFFSJDu",
-      "published_at": "2026-12-17T14:52:57.589419+00:00"
-    },
-    {
-      "id": "9936",
-      "item_id": "MLB60056902",
-      "title": "Cascata de Natal Estrela com 138 LEDs de 3 Metros Quente IP44 para Decoração",
-      "price": 39.99,
-      "original_price": 199.9,
-      "discount_pct": 80,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_754564-MLA95741275054_102025-O.webp",
-      "affiliate_url": "https://meli.la/2BpUf9N",
-      "published_at": "2026-12-17T14:47:37.559571+00:00"
     }
   ]
 }
