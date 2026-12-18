@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:06:43.278569+00:00",
+  "generated_at": "2026-12-18T23:38:14.986528+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1991,
-    "offers_with_discount": 1885,
+    "total_offers_analyzed": 1992,
+    "offers_with_discount": 1886,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.57
+    "avg_savings_brl": 167.5
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "10668",
+      "item_id": "SHP1774623537_58259749592",
+      "title": "Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note E Poco X7 Android",
+      "price": 29.51,
+      "original_price": 50.02,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258n-mr8vmek85csha1",
+      "affiliate_url": "https://s.shopee.com.br/70Ma8mM9N6",
+      "published_at": "2026-12-18T23:07:15.320711+00:00"
+    },
     {
       "id": "10534",
       "item_id": "MLB79723699",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m2-mvax97ax08hted",
       "affiliate_url": "https://s.shopee.com.br/3qPWN7pAUZ",
       "published_at": "2026-12-17T16:45:53.773912+00:00"
-    },
-    {
-      "id": "9994",
-      "item_id": "SHP1166391508_58201389653",
-      "title": "Cama de Casal de Metal Dobrável com Estrado de Aço, Estrutura Resistente e Fácil Instalação-O17",
-      "price": 239.99,
-      "original_price": 1499.94,
-      "discount_pct": 84,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m2-mv8l60xiz6yr25",
-      "affiliate_url": "https://s.shopee.com.br/6q37wNFpEw",
-      "published_at": "2026-12-17T16:42:21.430761+00:00"
     }
   ]
 }
