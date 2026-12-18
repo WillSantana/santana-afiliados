@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:05:33.551625+00:00",
+  "generated_at": "2026-12-18T15:40:14.577936+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1957,
-    "offers_with_discount": 1852,
+    "total_offers_analyzed": 1961,
+    "offers_with_discount": 1856,
     "avg_discount_pct": 43.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.98
+    "avg_savings_brl": 167.32
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "10403",
+      "item_id": "MLB15246568",
+      "title": "Call of Duty: Modern Warfare Edição Padrão Xbox One",
+      "price": 149.99,
+      "original_price": 218.88,
+      "discount_pct": 31,
+      "coupon": "GVMEL1",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_925875-MLA99989829259_112025-O.webp",
+      "affiliate_url": "https://meli.la/1xU5Rjt",
+      "published_at": "2026-12-18T15:36:07.160362+00:00"
+    },
+    {
+      "id": "10337",
+      "item_id": "MLB5408593708",
+      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
+      "price": 99.8,
+      "original_price": 229.99,
+      "discount_pct": 57,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_974922-MLB118087970434_102026-O-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
+      "affiliate_url": "https://meli.la/2VDQzrb",
+      "published_at": "2026-12-18T15:23:27.578448+00:00"
+    },
+    {
+      "id": "10362",
+      "item_id": "SHP1557539807_58254601572",
+      "title": "Garrafa Modus Térmica 1000ml Aço Inoxidável Com Alça Paracord Garrafa Térmica Café",
+      "price": 59.99,
+      "original_price": 181.79,
+      "discount_pct": 67,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6ryvmadhah3fb",
+      "affiliate_url": "https://s.shopee.com.br/7Afzpqu9Cg",
+      "published_at": "2026-12-18T15:13:59.434247+00:00"
+    },
+    {
+      "id": "10361",
+      "item_id": "SHP1379077822_45602759400",
+      "title": "Mesa com Regulagem de Altura Elétrica Estrutura Mesa com regulagem eletrônica e memória | 72-120cm",
+      "price": 509.0,
+      "original_price": 1497.06,
+      "discount_pct": 66,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhzkfreke39ie6",
+      "affiliate_url": "https://s.shopee.com.br/AAJbO2KAmG",
+      "published_at": "2026-12-18T15:10:46.059423+00:00"
+    },
     {
       "id": "10335",
       "item_id": "MLB3767582401",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_754564-MLA95741275054_102025-O.webp",
       "affiliate_url": "https://meli.la/2BpUf9N",
       "published_at": "2026-12-17T14:47:37.559571+00:00"
-    },
-    {
-      "id": "9934",
-      "item_id": "MLB53882045",
-      "title": "Placa Mãe Msi B840m Gaming Wifi6e Am5 2xddr5 Amd B840 Matx Cor Branco",
-      "price": 880.0,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "TECHMELIMAIS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_662912-MLA99945608233_112025-O.webp",
-      "affiliate_url": "https://meli.la/15XTFe9",
-      "published_at": "2026-12-17T14:43:36.890330+00:00"
-    },
-    {
-      "id": "9933",
-      "item_id": "SHP1383463294_22999454687",
-      "title": "Mini Liquidificador Portátil 400ml 6 Lâminas Recarregável USB Mixer Suco Shake",
-      "price": 36.74,
-      "original_price": 78.17,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82621-mlh3gn4xczk470",
-      "affiliate_url": "https://s.shopee.com.br/AUwQAj97TW",
-      "published_at": "2026-12-17T14:40:16.062983+00:00"
-    },
-    {
-      "id": "9896",
-      "item_id": "MLB2064471072",
-      "title": "Jogo Disney Epic Mickey Rebrushed Switch 2",
-      "price": 237.47,
-      "original_price": 316.42,
-      "discount_pct": 25,
-      "coupon": "MELI12",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_988309-MLB117268200306_102026-O.webp",
-      "affiliate_url": "https://meli.la/1ufSGU1",
-      "published_at": "2026-12-17T14:35:02.841367+00:00"
-    },
-    {
-      "id": "9924",
-      "item_id": "SHP411798095_22698791130",
-      "title": "Calça Legging Branca, Calça Feminina Slim Fitness Academia Confortavel Treino Corrida Ginastica Yoga Calça Esporte",
-      "price": 23.99,
-      "original_price": 34.77,
-      "discount_pct": 31,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcc5ptf487hc64",
-      "affiliate_url": "https://s.shopee.com.br/W94FKBSEf",
-      "published_at": "2026-12-17T14:25:23.237385+00:00"
     }
   ]
 }
