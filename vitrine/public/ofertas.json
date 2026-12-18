@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:59:53.519235+00:00",
+  "generated_at": "2026-12-18T13:33:10.533179+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1943,
-    "offers_with_discount": 1838,
+    "total_offers_analyzed": 1946,
+    "offers_with_discount": 1841,
     "avg_discount_pct": 43.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.02
+    "avg_savings_brl": 166.83
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "10322",
+      "item_id": "MLB39016424",
+      "title": "Kaiak Sonar Deo Colônia Natura Feminino 100 ml",
+      "price": 110.59,
+      "original_price": 172.8,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_945038-MLA87441059249_072025-O.webp",
+      "affiliate_url": "https://meli.la/1qXvGUS",
+      "published_at": "2026-12-18T13:31:44.086341+00:00"
+    },
+    {
+      "id": "10324",
+      "item_id": "MLB50722875",
+      "title": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 Preto",
+      "price": 109.99,
+      "original_price": 199.0,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_696266-MLA97205822349_112025-O.webp",
+      "affiliate_url": "https://meli.la/1nPNdsZ",
+      "published_at": "2026-12-18T13:27:04.821674+00:00"
+    },
+    {
+      "id": "10321",
+      "item_id": "MLB5121897008",
+      "title": "Body Bebê Papai Noel Com Gorro Mêsversario Fantasia Natal",
+      "price": 33.67,
+      "original_price": 44.9,
+      "discount_pct": 25,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_940171-MLB93718555632_102025-O-body-beb-papai-noel-com-gorro-msversario-fantasia-natal.webp",
+      "affiliate_url": "https://meli.la/2p6k58q",
+      "published_at": "2026-12-18T13:18:19.716191+00:00"
+    },
     {
       "id": "10319",
       "item_id": "SHP1073417513_58200724334",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lz-mu9absqxz9j43f",
       "affiliate_url": "https://s.shopee.com.br/7pveuSCzkG",
       "published_at": "2026-12-17T13:21:11.803547+00:00"
-    },
-    {
-      "id": "9881",
-      "item_id": "MLB34365389",
-      "title": "Carregador Portátil Hyperx Chargeplay Clutch Nintendo Switch",
-      "price": 174.0,
-      "original_price": 299.0,
-      "discount_pct": 42,
-      "coupon": "MELI12",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_604533-MLA100013267305_122025-O.webp",
-      "affiliate_url": "https://meli.la/2UEWUJz",
-      "published_at": "2026-12-17T13:18:10.339851+00:00"
-    },
-    {
-      "id": "9874",
-      "item_id": "SHP721033344_50371930775",
-      "title": "Kit Mochila de Rodinhas Com Lancheira Infantil Ana Castela Boiaderinha - Clio Style",
-      "price": 189.96,
-      "original_price": 301.52,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825a2-mvq5r7zfp81tbc",
-      "affiliate_url": "https://s.shopee.com.br/8KrvUWwtnS",
-      "published_at": "2026-12-17T13:10:47.748971+00:00"
-    },
-    {
-      "id": "9879",
-      "item_id": "MLB80783827",
-      "title": "Mixer Manual Elétrico 2 Velocidades Portátil Multiuso Misturador de Mão para Cozinha Batedor Triturador Alimentos Sucos Vitaminas Molhos",
-      "price": 69.97,
-      "original_price": 149.0,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_860464-MLA118322086616_102026-O.webp",
-      "affiliate_url": "https://meli.la/2Xx3Wa6",
-      "published_at": "2026-12-17T13:05:54.347163+00:00"
     }
   ]
 }
