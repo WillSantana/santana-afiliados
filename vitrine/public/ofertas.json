@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:11:21.257867+00:00",
+  "generated_at": "2026-12-18T16:42:53.424473+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1966,
-    "offers_with_discount": 1861,
+    "total_offers_analyzed": 1969,
+    "offers_with_discount": 1864,
     "avg_discount_pct": 43.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.03
+    "avg_savings_brl": 167.4
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "10447",
+      "item_id": "SHP1314813681_46855560687",
+      "title": "YESOP Cadeira Ergonômica Escritório Gamer Estudo Assento Zero Gravity Capacidade 150kg Cor Preto",
+      "price": 869.0,
+      "original_price": 2020.93,
+      "discount_pct": 57,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk1w8un1845eb8",
+      "affiliate_url": "https://s.shopee.com.br/3VmhYi8FNT",
+      "published_at": "2026-12-18T16:35:22.488448+00:00"
+    },
+    {
+      "id": "10460",
+      "item_id": "MLB57350160",
+      "title": "Chaleira Elétrica Inox 1,8L 1000W Aquecimento Rápido Automática",
+      "price": 41.9,
+      "original_price": 59.9,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_778090-MLA117076735697_092026-O.webp",
+      "affiliate_url": "https://meli.la/2UjMCNK",
+      "published_at": "2026-12-18T16:32:16.479389+00:00"
+    },
+    {
+      "id": "10446",
+      "item_id": "SHP1022889520_29058857695",
+      "title": "Lenovo GM2 PRO Fone de ouvido para jogos de baixa latência Cancelamento inteligente de ruído",
+      "price": 52.99,
+      "original_price": 89.81,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m5vbeyo02t9y3b",
+      "affiliate_url": "https://s.shopee.com.br/AKd1fbOF84",
+      "published_at": "2026-12-18T16:19:10.849228+00:00"
+    },
     {
       "id": "10443",
       "item_id": "MLB69729556",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_812083-MLB123661766101_122026-O-miniatura-carrinho-de-ferro-fusca-herbie-53-porta-motor.webp",
       "affiliate_url": "https://meli.la/33Hq2tt",
       "published_at": "2026-12-17T15:25:18.518969+00:00"
-    },
-    {
-      "id": "9951",
-      "item_id": "SHP359168917_20999203046",
-      "title": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
-      "price": 129.99,
-      "original_price": 199.98,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lg-mralqrfevhfp9f",
-      "affiliate_url": "https://s.shopee.com.br/BWDuVMyd4",
-      "published_at": "2026-12-17T15:22:40.037083+00:00"
-    },
-    {
-      "id": "9950",
-      "item_id": "AMZNB0DHLBLFXQ",
-      "title": "Fone de Ouvido Intra-Auricular Sem Fio JBL Wave Buds 2, Branco",
-      "price": 235.0,
-      "original_price": 466.66,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "technology",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/31AilnfwkbL._AC_SL1000_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B0DHLBLFXQ?tag=santanaafilia-20",
-      "published_at": "2026-12-17T15:16:37.120722+00:00"
-    },
-    {
-      "id": "9945",
-      "item_id": "SHP499950777_14963041774",
-      "title": "Tênis Infantil Menina Escolar Feminino Volta As Aulas",
-      "price": 59.9,
-      "original_price": 99.83,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m1-mrqb2k1k737qa3",
-      "affiliate_url": "https://s.shopee.com.br/3B9pTSQAsq",
-      "published_at": "2026-12-17T15:11:31.647405+00:00"
     }
   ]
 }
