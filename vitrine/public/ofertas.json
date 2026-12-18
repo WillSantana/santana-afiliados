@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:14:01.908284+00:00",
+  "generated_at": "2026-12-18T17:45:17.217635+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1973,
-    "offers_with_discount": 1867,
+    "total_offers_analyzed": 1977,
+    "offers_with_discount": 1871,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.52
+    "avg_savings_brl": 167.82
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "10492",
+      "item_id": "SHP1738946853_58209073475",
+      "title": "Chinelo Feminino EVA - Macio, Confortável, Estilo Verão para Passeios e Lazer",
+      "price": 35.12,
+      "original_price": 195.11,
+      "discount_pct": 82,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ls-mnh1z33tb4e92f",
+      "affiliate_url": "https://s.shopee.com.br/4fyf1HGevT",
+      "published_at": "2026-12-18T17:38:58.883639+00:00"
+    },
+    {
+      "id": "10451",
+      "item_id": "MLB32161346",
+      "title": "Lixadeira Teto E Parede Telescópica Profissional Com Led E Saco Coletor The Black Tools Btl750 750w",
+      "price": 630.0,
+      "original_price": 1099.9,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_963954-MLA117313553226_102026-O.webp",
+      "affiliate_url": "https://meli.la/2Rs3SqD",
+      "published_at": "2026-12-18T17:36:39.934671+00:00"
+    },
+    {
+      "id": "10484",
+      "item_id": "SHP1754933018_23499364961",
+      "title": "Detergente Roupa Preta Protege O Preto | Realça A Cor | Evita Desbotamento 1kg AlvejaPro Oficial",
+      "price": 33.9,
+      "original_price": 47.75,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lt-mvdv57fbhzb6fc",
+      "affiliate_url": "https://s.shopee.com.br/qlwRPpzWF",
+      "published_at": "2026-12-18T17:27:48.906285+00:00"
+    },
+    {
+      "id": "10489",
+      "item_id": "MLB38303057",
+      "title": "Teclado Aula F75 Sem Fio Mecânico Thunder Black Tri Mode Gasket Hot Swapp Inglês US",
+      "price": 369.0,
+      "original_price": 950.0,
+      "discount_pct": 61,
+      "coupon": "MELIMAISTEMTEC",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_708935-MLA100005092589_122025-O.webp",
+      "affiliate_url": "https://meli.la/2GgkiXC",
+      "published_at": "2026-12-18T17:24:47.721092+00:00"
+    },
     {
       "id": "10472",
       "item_id": "SHP1357469135_58254192375",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8261y-mmhz7kfues5e0f",
       "affiliate_url": "https://s.shopee.com.br/8KrvfrLn08",
       "published_at": "2026-12-17T15:53:09.420254+00:00"
-    },
-    {
-      "id": "9962",
-      "item_id": "SHP526596865_21797017525",
-      "title": "Bolsa Mala Esportiva Mochila Costa Transversal Fitness Treino Futebol Academia impermeável fang",
-      "price": 44.99,
-      "original_price": 99.98,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rbk0-lkrcqohj08ds21",
-      "affiliate_url": "https://s.shopee.com.br/20xs82wf5L",
-      "published_at": "2026-12-17T15:50:44.359316+00:00"
-    },
-    {
-      "id": "9963",
-      "item_id": "MLB3925474800",
-      "title": "Shorts Jeans Feminino Cordão Cintura Alta Levanta Bumbum",
-      "price": 50.34,
-      "original_price": 99.9,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_926089-MLB117273011854_102026-O-shorts-jeans-feminino-cordo-cintura-alta-levanta-bumbum.webp",
-      "affiliate_url": "https://meli.la/1EhRgKp",
-      "published_at": "2026-12-17T15:48:18.449629+00:00"
-    },
-    {
-      "id": "9965",
-      "item_id": "SHP493208904_20299492651",
-      "title": "Kit 3 Sutiã Básico Com Bojo Escolha Cor Do P Ao Gg Direto da Fábrica",
-      "price": 30.99,
-      "original_price": 59.6,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0t9utao8pz5a4",
-      "affiliate_url": "https://s.shopee.com.br/6AnR5CbiuO",
-      "published_at": "2026-12-17T15:43:23.548358+00:00"
-    },
-    {
-      "id": "9966",
-      "item_id": "MLB4176241956",
-      "title": "Kit Jogo Lençol Roupa Cama Solteiro 2p C/ Elástico 400 Fios",
-      "price": 32.9,
-      "original_price": 56.9,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_817623-MLB105439065127_012026-O-kit-jogo-lencol-roupa-cama-solteiro-2p-c-elastico-400-fios.webp",
-      "affiliate_url": "https://meli.la/1sFAN7w",
-      "published_at": "2026-12-17T15:40:58.806621+00:00"
     }
   ]
 }
