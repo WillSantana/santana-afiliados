@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:28:31.431089+00:00",
+  "generated_at": "2026-12-18T12:59:53.519235+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1942,
-    "offers_with_discount": 1837,
+    "total_offers_analyzed": 1943,
+    "offers_with_discount": 1838,
     "avg_discount_pct": 43.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.08
+    "avg_savings_brl": 167.02
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "10319",
+      "item_id": "SHP1073417513_58200724334",
+      "title": "Cinta 2 em 1 Shorts Modeladora + Espartilho 3fechos ~ Compressão ~ Redução Maxima De Medidas F-767",
+      "price": 28.88,
+      "original_price": 80.22,
+      "discount_pct": 64,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjvt1ljs2cjme4",
+      "affiliate_url": "https://s.shopee.com.br/1gL38M3Jmi",
+      "published_at": "2026-12-18T12:57:19.245949+00:00"
+    },
     {
       "id": "10309",
       "item_id": "MLB76561818",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_860464-MLA118322086616_102026-O.webp",
       "affiliate_url": "https://meli.la/2Xx3Wa6",
       "published_at": "2026-12-17T13:05:54.347163+00:00"
-    },
-    {
-      "id": "9866",
-      "item_id": "SHP1310381126_22394455386",
-      "title": "Calça Feminina Dry Fit Com Elastano Esportiva Fitness Slim Fit",
-      "price": 33.06,
-      "original_price": 54.2,
-      "discount_pct": 39,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
-      "affiliate_url": "https://s.shopee.com.br/907cGzIYwl",
-      "published_at": "2026-12-17T12:58:38.872176+00:00"
     }
   ]
 }
