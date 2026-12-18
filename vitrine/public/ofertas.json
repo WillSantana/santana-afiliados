@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:16:58.202820+00:00",
+  "generated_at": "2026-12-18T00:49:45.519495+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1929,
-    "offers_with_discount": 1825,
+    "total_offers_analyzed": 1932,
+    "offers_with_discount": 1828,
     "avg_discount_pct": 43.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 165.88
+    "avg_savings_brl": 165.66
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "10220",
+      "item_id": "SHP1208293187_52367828765",
+      "title": "Enfeites de Natal Kit 101 Peças Bolas Pendentes com Estrela Ponteira para Decoração de Árvore de Natal",
+      "price": 69.89,
+      "original_price": 98.44,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825ar-mt4kdaxj72mie1",
+      "affiliate_url": "https://s.shopee.com.br/W94uhvafj",
+      "published_at": "2026-12-18T00:26:09.141028+00:00"
+    },
+    {
+      "id": "10219",
+      "item_id": "SHP1737320619_58206417875",
+      "title": "Estetoscópio Rappaport Profissional Original Duplo Adulto e Pediátrico com Olivas e Película Extra",
+      "price": 59.99,
+      "original_price": 84.49,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ll-mlxvg1ctfhmv2a",
+      "affiliate_url": "https://s.shopee.com.br/8VBMREe2BO",
+      "published_at": "2026-12-18T00:23:38.223315+00:00"
+    },
+    {
+      "id": "10217",
+      "item_id": "MLB80001518",
+      "title": "Relógio Poedagar Masculino Aço Inox Old Money C/caixa Fundo Azul Cristallandia",
+      "price": 99.9,
+      "original_price": 150.0,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_814884-MLA116833445014_092026-O.webp",
+      "affiliate_url": "https://meli.la/1Dwa4FW",
+      "published_at": "2026-12-18T00:21:33.371302+00:00"
+    },
     {
       "id": "10214",
       "item_id": "SHP1371911195_42870296283",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjlznigr6ward1",
       "affiliate_url": "https://s.shopee.com.br/70MX7oJ9Et",
       "published_at": "2026-12-17T01:25:05.454031+00:00"
-    },
-    {
-      "id": "9776",
-      "item_id": "SHP415788660_22394177968",
-      "title": "Kit 5 Calças Jeans Masculina Trabalho/Passeio Elastano Lycra Direto Da Fábrica",
-      "price": 222.1,
-      "original_price": 444.2,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcgmmx0byha9a7",
-      "affiliate_url": "https://s.shopee.com.br/7VIniaXb6x",
-      "published_at": "2026-12-17T01:23:01.988977+00:00"
-    },
-    {
-      "id": "9772",
-      "item_id": "MLB15009014",
-      "title": "Controle Nintendo Switch Pro",
-      "price": 297.76,
-      "original_price": 399.0,
-      "discount_pct": 25,
-      "coupon": "MELIMAISTECH",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_901414-MLA99504976988_112025-O.webp",
-      "affiliate_url": "https://meli.la/2KNZEY4",
-      "published_at": "2026-12-17T01:20:43.715267+00:00"
-    },
-    {
-      "id": "9774",
-      "item_id": "MLB17406840",
-      "title": "Mouse Gamer Sem Fio Logitech G Pro X Superlight - Preto",
-      "price": 722.0,
-      "original_price": 999.9,
-      "discount_pct": 28,
-      "coupon": "MELIMAISTECH",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_638542-MLA99949670497_112025-O.webp",
-      "affiliate_url": "https://meli.la/2JFMqQj",
-      "published_at": "2026-12-17T01:18:15.875845+00:00"
     }
   ]
 }
