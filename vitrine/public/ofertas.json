@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:02:41.152553+00:00",
+  "generated_at": "2026-12-18T22:34:19.524784+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1990,
-    "offers_with_discount": 1884,
+    "total_offers_analyzed": 1991,
+    "offers_with_discount": 1885,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.62
+    "avg_savings_brl": 167.57
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "10534",
+      "item_id": "MLB79723699",
+      "title": "Cafeteira Italiana 600ml 12 Xícaras Café Expresso Alumínio Preta",
+      "price": 94.06,
+      "original_price": 180.89,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_701806-MLA118022418061_092026-O.webp",
+      "affiliate_url": "https://meli.la/1d3TBoj",
+      "published_at": "2026-12-18T22:20:34.395702+00:00"
+    },
     {
       "id": "10581",
       "item_id": "SHP448166462_48462771661",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m2-mv8l60xiz6yr25",
       "affiliate_url": "https://s.shopee.com.br/6q37wNFpEw",
       "published_at": "2026-12-17T16:42:21.430761+00:00"
-    },
-    {
-      "id": "9993",
-      "item_id": "MLB79105879",
-      "title": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carregador",
-      "price": 59.96,
-      "original_price": 149.9,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_890835-MLA118391945759_092026-O.webp",
-      "affiliate_url": "https://meli.la/1PqRV7b",
-      "published_at": "2026-12-17T16:38:31.606068+00:00"
     }
   ]
 }
