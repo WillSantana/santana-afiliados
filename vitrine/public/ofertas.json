@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:42:53.424473+00:00",
+  "generated_at": "2026-12-18T17:14:01.908284+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1969,
-    "offers_with_discount": 1864,
-    "avg_discount_pct": 43.1,
+    "total_offers_analyzed": 1973,
+    "offers_with_discount": 1867,
+    "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.4
+    "avg_savings_brl": 167.52
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "10472",
+      "item_id": "SHP1357469135_58254192375",
+      "title": "Jogo de Panelas Antiaderente 11 Peças Completo com Revestimento em Mármore – Linha Premium Luxo para Cozinha Moderna",
+      "price": 502.99,
+      "original_price": 1005.98,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk0nrwsbwvsz18",
+      "affiliate_url": "https://s.shopee.com.br/LpfotjLqD",
+      "published_at": "2026-12-18T17:09:48.688859+00:00"
+    },
+    {
+      "id": "10466",
+      "item_id": "MLB59323822",
+      "title": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0,5ms IPS HDR10 Base Ajustável Q27G4F Preto",
+      "price": 1255.26,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "MELIMAISTEMTEC",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_739170-MLA98410816390_112025-O.webp",
+      "affiliate_url": "https://meli.la/1nQgJjb",
+      "published_at": "2026-12-18T17:01:30.620124+00:00"
+    },
+    {
+      "id": "10473",
+      "item_id": "SHP1262200225_55416913665",
+      "title": "Kit 2 Câmeras De Câmera De Segurança IP Doméstica À Prova D'água 360 ° 2.4 GHz",
+      "price": 113.9,
+      "original_price": 284.75,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-msfdha7va1af04",
+      "affiliate_url": "https://s.shopee.com.br/80F6w1w8cB",
+      "published_at": "2026-12-18T16:57:29.868268+00:00"
+    },
+    {
+      "id": "10462",
+      "item_id": "MLB29220995",
+      "title": "Pré-treino Evolution 300G Termogênico Blueberry - Soldiers Nutrition",
+      "price": 44.9,
+      "original_price": 99.9,
+      "discount_pct": 55,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_671155-MLA100109181339_122025-O.webp",
+      "affiliate_url": "https://meli.la/1eCDP4P",
+      "published_at": "2026-12-18T16:45:08.951701+00:00"
+    },
     {
       "id": "10447",
       "item_id": "SHP1314813681_46855560687",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_817623-MLB105439065127_012026-O-kit-jogo-lencol-roupa-cama-solteiro-2p-c-elastico-400-fios.webp",
       "affiliate_url": "https://meli.la/1sFAN7w",
       "published_at": "2026-12-17T15:40:58.806621+00:00"
-    },
-    {
-      "id": "9961",
-      "item_id": "SHP811879342_58209780774",
-      "title": "Ventilador de Coluna Prime Air Silencioso 160W AVCE02",
-      "price": 126.9,
-      "original_price": 309.51,
-      "discount_pct": 59,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudirnz0hekn8e",
-      "affiliate_url": "https://s.shopee.com.br/A009dqc2a5",
-      "published_at": "2026-12-17T15:38:30.738201+00:00"
-    },
-    {
-      "id": "9949",
-      "item_id": "MLB65849452",
-      "title": "Terminator 2d - No Fate (day One Edition) - Switch Europeu",
-      "price": 299.99,
-      "original_price": 417.68,
-      "discount_pct": 28,
-      "coupon": "TECHMELIMAIS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_765984-MLA106794405380_022026-O.webp",
-      "affiliate_url": "https://meli.la/1tXHsV1",
-      "published_at": "2026-12-17T15:35:13.264727+00:00"
-    },
-    {
-      "id": "9960",
-      "item_id": "SHP994175276_58256774882",
-      "title": "Novo Drone V88 Profissional HD Aéreo Câmera Dupla Evitar Quadcopter Com TELA",
-      "price": 204.17,
-      "original_price": 567.14,
-      "discount_pct": 64,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lo-mlq3ftl9d4av46",
-      "affiliate_url": "https://s.shopee.com.br/115Kue0SyA",
-      "published_at": "2026-12-17T15:29:26.688054+00:00"
-    },
-    {
-      "id": "9952",
-      "item_id": "MLB4048474883",
-      "title": "Miniatura Carrinho De Ferro Fusca Herbie 53 Porta Motor",
-      "price": 25.5,
-      "original_price": 35.0,
-      "discount_pct": 27,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_812083-MLB123661766101_122026-O-miniatura-carrinho-de-ferro-fusca-herbie-53-porta-motor.webp",
-      "affiliate_url": "https://meli.la/33Hq2tt",
-      "published_at": "2026-12-17T15:25:18.518969+00:00"
     }
   ]
 }
