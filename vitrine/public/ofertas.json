@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:36:10.511530+00:00",
+  "generated_at": "2026-12-18T15:05:33.551625+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1954,
-    "offers_with_discount": 1849,
-    "avg_discount_pct": 43.0,
+    "total_offers_analyzed": 1957,
+    "offers_with_discount": 1852,
+    "avg_discount_pct": 43.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.05
+    "avg_savings_brl": 166.98
   },
   "featured_deals": [
     {
@@ -35,7 +35,7 @@
       "affiliate_url": "https://meli.la/1pgSY8h",
       "published_at": "2026-12-17T13:49:01.118674+00:00",
       "highlight_badge": "OFERTA MAIS GRITANTE",
-      "highlight_reason": "84% OFF (2.0x acima da média do site) · economia de R$ 588,16"
+      "highlight_reason": "84% OFF (1.9x acima da média do site) · economia de R$ 588,16"
     },
     {
       "id": "9994",
@@ -55,7 +55,7 @@
       "affiliate_url": "https://s.shopee.com.br/6q37wNFpEw",
       "published_at": "2026-12-17T16:42:21.430761+00:00",
       "highlight_badge": "MEGA ECONOMIA",
-      "highlight_reason": "84% OFF (2.0x acima da média do site) · economia de R$ 1.259,95"
+      "highlight_reason": "84% OFF (1.9x acima da média do site) · economia de R$ 1.259,95"
     },
     {
       "id": "10326",
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "10335",
+      "item_id": "MLB3767582401",
+      "title": "Tênis Feminino Ortopédico Ultra Conforto Benévola Esporão",
+      "price": 109.99,
+      "original_price": 299.99,
+      "discount_pct": 63,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_612717-MLB118520527457_092026-O-tnis-feminino-ortopedico-ultra-conforto-benevola-esporo.webp",
+      "affiliate_url": "https://meli.la/1J1HA8E",
+      "published_at": "2026-12-18T14:51:24.925741+00:00"
+    },
+    {
+      "id": "10334",
+      "item_id": "SHP615604454_21099297838",
+      "title": "Vestido Infantil Menina Vermelho Natal Listrado Barrado Luxo Para Festas  Disponível Em 2 Cores",
+      "price": 33.9,
+      "original_price": 99.71,
+      "discount_pct": 66,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m9-mtxsyci6daf750",
+      "affiliate_url": "https://s.shopee.com.br/5qAcDCJMmU",
+      "published_at": "2026-12-18T14:46:00.123710+00:00"
+    },
+    {
+      "id": "10332",
+      "item_id": "MLB69116220",
+      "title": "Torneira Gourmet Cozinha Monocomando Misturadora Água Quente Fria Preta Fosca Bica Flexível Alta Giratória 360 ABS Não Enferruja Arejador Vedação Cerâmica Alavanca Bancada Mesa 1 Furo Via Flix FC-104",
+      "price": 77.99,
+      "original_price": 199.99,
+      "discount_pct": 61,
+      "coupon": "SOUVIP22",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_764946-MLA110297566336_052026-O.webp",
+      "affiliate_url": "https://meli.la/2tDfBai",
+      "published_at": "2026-12-18T14:38:36.765277+00:00"
+    },
     {
       "id": "10348",
       "item_id": "SHP1477632115_23698805703",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcc5ptf487hc64",
       "affiliate_url": "https://s.shopee.com.br/W94FKBSEf",
       "published_at": "2026-12-17T14:25:23.237385+00:00"
-    },
-    {
-      "id": "9912",
-      "item_id": "MLB24379937",
-      "title": "Sonic Origins Plus Edition (Físico)",
-      "price": 149.99,
-      "original_price": 379.71,
-      "discount_pct": 60,
-      "coupon": "MELI12",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_676997-MLA100008031541_122025-O.webp",
-      "affiliate_url": "https://meli.la/2TfWkRv",
-      "published_at": "2026-12-17T14:21:29.013368+00:00"
-    },
-    {
-      "id": "9916",
-      "item_id": "SHP1310381126_22998237719",
-      "title": "Calça Masculina Jogger Poliamida C/Elastano Esportiva Academia Slim Treino",
-      "price": 39.97,
-      "original_price": 79.94,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l4-mvnuhd7qtnuq48",
-      "affiliate_url": "https://s.shopee.com.br/6L6rBQ9TB3",
-      "published_at": "2026-12-17T14:15:28.788922+00:00"
-    },
-    {
-      "id": "9918",
-      "item_id": "SHP1351905981_28975398035",
-      "title": "Máquina de Tosa Pet Profissional para Cães e Gatos, Aparador de Pelos Recarregável USB Bivolt+Acessórios",
-      "price": 94.38,
-      "original_price": 196.62,
-      "discount_pct": 52,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m5xzvqcuwf81be",
-      "affiliate_url": "https://s.shopee.com.br/80F5AD9zZ3",
-      "published_at": "2026-12-17T14:12:24.531358+00:00"
     }
   ]
 }
