@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:51:26.387782+00:00",
+  "generated_at": "2026-12-18T11:25:10.251601+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1932,
-    "offers_with_discount": 1828,
+    "total_offers_analyzed": 1935,
+    "offers_with_discount": 1831,
     "avg_discount_pct": 43.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 165.66
+    "avg_savings_brl": 166.33
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "10299",
+      "item_id": "MLB64064437",
+      "title": "Kit Porta-toalhas Autoadesivo 4 Peças Preto Aço Inoxidável 304 Sem Furo Winda GJ001-B Preto",
+      "price": 69.0,
+      "original_price": 140.0,
+      "discount_pct": 51,
+      "coupon": "LEVEAGORA35",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_986198-MLA104256913627_012026-O.webp",
+      "affiliate_url": "https://meli.la/1pgPYpQ",
+      "published_at": "2026-12-18T11:20:15.847836+00:00"
+    },
+    {
+      "id": "10222",
+      "item_id": "SHP936658468_23798347762",
+      "title": "Pneu 175/70R13 Goodyear Kelly Edge Touring 2 82T Aro 13",
+      "price": 291.99,
+      "original_price": 442.41,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7tt9nh3q2bma3",
+      "affiliate_url": "https://s.shopee.com.br/8VBMSDXKuU",
+      "published_at": "2026-12-18T11:16:13.909462+00:00"
+    },
+    {
+      "id": "10237",
+      "item_id": "MLB35152824",
+      "title": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6",
+      "price": 1582.7,
+      "original_price": 3082.9,
+      "discount_pct": 49,
+      "coupon": "TECHMELIMAIS",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_935641-MLA99453190476_112025-O.webp",
+      "affiliate_url": "https://meli.la/2ug4g25",
+      "published_at": "2026-12-18T11:06:16.381236+00:00"
+    },
     {
       "id": "10220",
       "item_id": "SHP1208293187_52367828765",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_895740-MLA105078663233_012026-O.webp",
       "affiliate_url": "https://meli.la/1vpzVtJ",
       "published_at": "2026-12-17T11:31:48.897570+00:00"
-    },
-    {
-      "id": "9780",
-      "item_id": "MLB5365327772",
-      "title": "Tênis Rbd Game Low Puma",
-      "price": 279.99,
-      "original_price": 499.99,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "fashion",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_732930-MLB121485469199_112026-O-tnis-rbd-game-low-puma.webp",
-      "affiliate_url": "https://meli.la/12AD42G",
-      "published_at": "2026-12-17T01:31:00.857744+00:00"
-    },
-    {
-      "id": "9768",
-      "item_id": "SHP342086228_40830814218",
-      "title": "Aspirador De Pó Vertical 2 Em 1 Portátil Gaabor 650w",
-      "price": 149.99,
-      "original_price": 220.57,
-      "discount_pct": 32,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m8-mo5vncqk1ssi68",
-      "affiliate_url": "https://s.shopee.com.br/7KzNWZIduZ",
-      "published_at": "2026-12-17T01:27:11.753712+00:00"
-    },
-    {
-      "id": "9775",
-      "item_id": "SHP1593208796_58253071629",
-      "title": "Relógio Masculino Pulseira Corrente Prata Dourado Quartzo Luxo",
-      "price": 26.9,
-      "original_price": 48.91,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjlznigr6ward1",
-      "affiliate_url": "https://s.shopee.com.br/70MX7oJ9Et",
-      "published_at": "2026-12-17T01:25:05.454031+00:00"
     }
   ]
 }
