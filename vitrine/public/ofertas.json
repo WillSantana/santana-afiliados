@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:56:26.970630+00:00",
+  "generated_at": "2026-12-18T12:28:31.431089+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1940,
-    "offers_with_discount": 1836,
+    "total_offers_analyzed": 1942,
+    "offers_with_discount": 1837,
     "avg_discount_pct": 43.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.15
+    "avg_savings_brl": 167.08
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "10309",
+      "item_id": "MLB76561818",
+      "title": "Relógio De Pulso Feminino Kit Folheado A Ouro 18k Kit Presente Semi Jóia Luxuosa Qualidade Marca Popsy",
+      "price": 49.9,
+      "original_price": 79.9,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_880664-MLA115851639029_082026-O.webp",
+      "affiliate_url": "https://meli.la/1erVKnt",
+      "published_at": "2026-12-18T12:11:38.757271+00:00"
+    },
+    {
+      "id": "10311",
+      "item_id": "MLB39329927",
+      "title": "Copo Térmico 473ml Com Tampa Abridor",
+      "price": 29.99,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "LEVEAGORA35",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_923784-MLA82471958903_022025-O.webp",
+      "affiliate_url": "https://meli.la/2SZ5Y1w",
+      "published_at": "2026-12-18T12:06:56.636729+00:00"
+    },
     {
       "id": "10302",
       "item_id": "SHP1388709282_58259538464",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m0-mvnuhd7qxvk3af",
       "affiliate_url": "https://s.shopee.com.br/907cGzIYwl",
       "published_at": "2026-12-17T12:58:38.872176+00:00"
-    },
-    {
-      "id": "9852",
-      "item_id": "MLB38715192",
-      "title": "Teclado Mecânico Aula F75 RGB, Sem Fio, Bluetooth, Wireless 2.4ghz, Tri-Mode. Switch Leobog",
-      "price": 369.0,
-      "original_price": 599.0,
-      "discount_pct": 38,
-      "coupon": "TECHMELIMAIS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_843447-MLA99995615829_112025-O.webp",
-      "affiliate_url": "https://meli.la/1xaEovb",
-      "published_at": "2026-12-17T12:54:43.461886+00:00"
-    },
-    {
-      "id": "9865",
-      "item_id": "SHP1241281618_58251395089",
-      "title": "Estrado De Metal Para Cama De Casal Fácil De Instalar e Dobrável Com Suportes De Ripas De Aço -O17",
-      "price": 219.99,
-      "original_price": 687.47,
-      "discount_pct": 68,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lf-mubvmpjvbmypa9",
-      "affiliate_url": "https://s.shopee.com.br/gSUKgvKTK",
-      "published_at": "2026-12-17T12:51:40.979952+00:00"
     }
   ]
 }
