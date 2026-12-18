@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:31:05.165740+00:00",
+  "generated_at": "2026-12-18T22:02:41.152553+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1989,
-    "offers_with_discount": 1883,
+    "total_offers_analyzed": 1990,
+    "offers_with_discount": 1884,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.67
+    "avg_savings_brl": 167.62
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "10581",
+      "item_id": "SHP448166462_48462771661",
+      "title": "Sutiã Feminino Sem Costura Costas Para Fio De Peito Pequeno Macio Com Almofada",
+      "price": 26.99,
+      "original_price": 87.06,
+      "discount_pct": 69,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825b1-mqrsmcsenxmo18",
+      "affiliate_url": "https://s.shopee.com.br/6AnSygm3sS",
+      "published_at": "2026-12-18T21:33:43.116076+00:00"
+    },
     {
       "id": "10532",
       "item_id": "SHP1663121073_58259741428",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_890835-MLA118391945759_092026-O.webp",
       "affiliate_url": "https://meli.la/1PqRV7b",
       "published_at": "2026-12-17T16:38:31.606068+00:00"
-    },
-    {
-      "id": "9990",
-      "item_id": "MLB44958956",
-      "title": "Monitor Gamer 34\" Curvo 1ms, 165Hz, UltraWide (QHD) - 3440x1440 AMD FreeSync, HDMI, DP, HQ Premium HQ34C16",
-      "price": 1282.47,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "TECHMELIMAIS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_949541-MLA99941683289_112025-O.webp",
-      "affiliate_url": "https://meli.la/28rfcGX",
-      "published_at": "2026-12-17T16:35:59.332800+00:00"
     }
   ]
 }
