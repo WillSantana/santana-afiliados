@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:25:10.251601+00:00",
+  "generated_at": "2026-12-18T11:56:26.970630+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 1935,
-    "offers_with_discount": 1831,
+    "total_offers_analyzed": 1940,
+    "offers_with_discount": 1836,
     "avg_discount_pct": 43.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.33
+    "avg_savings_brl": 167.15
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "10302",
+      "item_id": "SHP1388709282_58259538464",
+      "title": "Geladeira Refrigerador HQ Frost Free Side By Side 460 Litros Inox HQ-460SBSFF",
+      "price": 3455.44,
+      "original_price": 5007.88,
+      "discount_pct": 31,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-820ly-mng6j8o37r4564",
+      "affiliate_url": "https://s.shopee.com.br/LpfS3NW43",
+      "published_at": "2026-12-18T11:49:08.019546+00:00"
+    },
+    {
+      "id": "10306",
+      "item_id": "MLB19972126",
+      "title": "Mascara Capilar Combate O Frizz Siage Eudora 250g",
+      "price": 39.99,
+      "original_price": 100.0,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_633281-MLA99389163460_112025-O.webp",
+      "affiliate_url": "https://meli.la/2u1nPoe",
+      "published_at": "2026-12-18T11:43:36.620147+00:00"
+    },
+    {
+      "id": "10304",
+      "item_id": "SHP412968566_58255909354",
+      "title": "Fritadeira Air Fryer 3.6L Mondial AF36BI Preta 127V",
+      "price": 219.9,
+      "original_price": 301.23,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825ao-mv12qwr1zx8gc9",
+      "affiliate_url": "https://s.shopee.com.br/1gL32zJNsJ",
+      "published_at": "2026-12-18T11:40:14.780776+00:00"
+    },
+    {
+      "id": "10305",
+      "item_id": "MLB80501767",
+      "title": "Cadeira De Balanço Sonatta KaBaby Automática Com Mosquiteiro Bluetooth e Controle Remoto",
+      "price": 298.9,
+      "original_price": 899.9,
+      "discount_pct": 67,
+      "coupon": "PARABABYS",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_901278-MLA120715375144_112026-O.webp",
+      "affiliate_url": "https://meli.la/1xE8FQy",
+      "published_at": "2026-12-18T11:35:52.943546+00:00"
+    },
+    {
+      "id": "10301",
+      "item_id": "SHP300375300_52652822227",
+      "title": "5 Pano Prato Cozinha Xadrez Branco c/ Dourado Grande Algodão Macio Laune Haus",
+      "price": 39.99,
+      "original_price": 90.89,
+      "discount_pct": 56,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-820lc-mqyl9gjvgzrbc5",
+      "affiliate_url": "https://s.shopee.com.br/7KzPmZ5gar",
+      "published_at": "2026-12-18T11:28:50.281327+00:00"
+    },
     {
       "id": "10299",
       "item_id": "MLB64064437",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lf-mubvmpjvbmypa9",
       "affiliate_url": "https://s.shopee.com.br/gSUKgvKTK",
       "published_at": "2026-12-17T12:51:40.979952+00:00"
-    },
-    {
-      "id": "9853",
-      "item_id": "MLB31054937",
-      "title": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4",
-      "price": 929.69,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "TECHMELIMAIS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_796826-MLA99992353565_112025-O.webp",
-      "affiliate_url": "https://meli.la/1Nzm8ew",
-      "published_at": "2026-12-17T12:38:56.665060+00:00"
-    },
-    {
-      "id": "9856",
-      "item_id": "SHP1468415010_40685564388",
-      "title": "LIVE Bolsa Feminina com Alça Lateral Transversal Faixa de Mão de Couro B736",
-      "price": 63.35,
-      "original_price": 129.29,
-      "discount_pct": 51,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825a8-muvdnya269l224",
-      "affiliate_url": "https://s.shopee.com.br/80F53b7wN1",
-      "published_at": "2026-12-17T12:34:21.497682+00:00"
-    },
-    {
-      "id": "9848",
-      "item_id": "MLB81253735",
-      "title": "Travesseiro Cervical Japonês Borboleta NUVOM Ergonômico Ortopédico Espuma Viscoelástica 45D Memory Foam Anti-Ronco Alinha Pescoço e Coluna Dormir de Lado ou de Costas com Fronha Removível",
-      "price": 149.9,
-      "original_price": 259.0,
-      "discount_pct": 42,
-      "coupon": "DESCONTOEXTRA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_996496-MLA119498722932_112026-O.webp",
-      "affiliate_url": "https://meli.la/216AGPg",
-      "published_at": "2026-12-17T12:32:06.851871+00:00"
-    },
-    {
-      "id": "9845",
-      "item_id": "SHP774018786_23294697149",
-      "title": "Painel Neon LED “Feliz Ano Novo” | Decoração Festa Réveillon 2027 | 62X15",
-      "price": 185.0,
-      "original_price": 349.06,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-821ex-mhan4ap9q9l616",
-      "affiliate_url": "https://s.shopee.com.br/8KrvQzBJfd",
-      "published_at": "2026-12-17T12:26:46.280774+00:00"
-    },
-    {
-      "id": "9844",
-      "item_id": "MLB63903331",
-      "title": "Luminária Pendente LED em Formato de Borboleta, Luminária Decorativa Moderna com Design Elegante 127-220v, Luz Tricolor Ajustável, Ideal para Quartos, Mesas de Cabeceira e Corredores, Tieesa Dourado",
-      "price": 89.0,
-      "original_price": 250.0,
-      "discount_pct": 64,
-      "coupon": "DESCONTOEXTRA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_895740-MLA105078663233_012026-O.webp",
-      "affiliate_url": "https://meli.la/1vpzVtJ",
-      "published_at": "2026-12-17T11:31:48.897570+00:00"
     }
   ]
 }
