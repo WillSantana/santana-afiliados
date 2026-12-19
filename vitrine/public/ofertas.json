@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:36:39.681682+00:00",
+  "generated_at": "2026-12-19T15:13:31.284709+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2043,
-    "offers_with_discount": 1936,
+    "total_offers_analyzed": 2048,
+    "offers_with_discount": 1941,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 165.63
+    "avg_savings_brl": 165.38
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "10862",
+      "item_id": "MLB5788135420",
+      "title": "Toalha De Banho Banhão Praia Piscina Gigante 76x150 Verão",
+      "price": 37.9,
+      "original_price": 59.9,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_651805-MLB116651867047_082026-O-toalha-de-banho-banho-praia-piscina-gigante-76x150-vero.webp",
+      "affiliate_url": "https://meli.la/28rpJAH",
+      "published_at": "2026-12-19T15:08:45.906551+00:00"
+    },
+    {
+      "id": "10872",
+      "item_id": "SHP342086228_47560403527",
+      "title": "Ferro A Vapor Portátil Pocket Gaabor 2 em 1 1200W Verde",
+      "price": 139.99,
+      "original_price": 199.99,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ma-mo5xjerkq0aqb7",
+      "affiliate_url": "https://s.shopee.com.br/7VIp8A5J2V",
+      "published_at": "2026-12-19T15:02:21.853791+00:00"
+    },
+    {
+      "id": "10867",
+      "item_id": "MLB78850035",
+      "title": "Mangueira De Jardim 10m Metros Com Esguicho Trançada Reforçada Para Irrigação Lavagem poço quintal",
+      "price": 24.99,
+      "original_price": 60.0,
+      "discount_pct": 58,
+      "coupon": "MELIGARANTE15",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_870595-MLA117088959021_092026-O.webp",
+      "affiliate_url": "https://meli.la/2q6MdPV",
+      "published_at": "2026-12-19T14:56:00.613326+00:00"
+    },
+    {
+      "id": "10865",
+      "item_id": "SHP328687466_28127624973",
+      "title": "Kit 6 Cuecas Boxer Reebok Masculina Original Lisa Microfibra",
+      "price": 69.98,
+      "original_price": 120.66,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6ppwq7siog783",
+      "affiliate_url": "https://s.shopee.com.br/4fygQ3hHS3",
+      "published_at": "2026-12-19T14:51:34.159266+00:00"
+    },
+    {
+      "id": "10854",
+      "item_id": "MLB21511097",
+      "title": "Fritadeira Sem Óleo Air Fryer 3,5L Mondial 1500W AF-31",
+      "price": 219.0,
+      "original_price": 399.59,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_752803-MLA99685375508_122025-O.webp",
+      "affiliate_url": "https://meli.la/2yj7gFh",
+      "published_at": "2026-12-19T14:40:22.072716+00:00"
+    },
     {
       "id": "10857",
       "item_id": "SHP328536526_50072281540",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf4wog2znhmvd6",
       "affiliate_url": "https://s.shopee.com.br/115LUaOPc2",
       "published_at": "2026-12-18T00:11:00.038121+00:00"
-    },
-    {
-      "id": "10211",
-      "item_id": "MLB64361060",
-      "title": "Modelador De Cachos Estilo Cerâmica Cacheador De Cabelos Bivolt",
-      "price": 44.29,
-      "original_price": 69.99,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_918640-MLA107466807237_022026-O.webp",
-      "affiliate_url": "https://meli.la/1mW6x9z",
-      "published_at": "2026-12-18T00:05:50.246132+00:00"
-    },
-    {
-      "id": "10207",
-      "item_id": "SHP1009975506_53163487684",
-      "title": "Smart Tv Philco 43\" Full Hd Roku Tv P43cra",
-      "price": 1411.96,
-      "original_price": 2664.08,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l6-mqby38vkei9sa2",
-      "affiliate_url": "https://s.shopee.com.br/8KrwDXIcn5",
-      "published_at": "2026-12-18T00:03:20.383615+00:00"
-    },
-    {
-      "id": "10208",
-      "item_id": "MLB65952157",
-      "title": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recursos Ai Android E Segurança Snapdragon - Preto",
-      "price": 1353.44,
-      "original_price": 2538.57,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-O.webp",
-      "affiliate_url": "https://meli.la/2febASn",
-      "published_at": "2026-12-18T00:01:17.040259+00:00"
-    },
-    {
-      "id": "10206",
-      "item_id": "SHP1497695220_58203836159",
-      "title": "Escova Alisadora Sem Fio Recarregável 2 em 1 com Íons Negativos Portátil",
-      "price": 44.96,
-      "original_price": 121.51,
-      "discount_pct": 63,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkips0hkyha946",
-      "affiliate_url": "https://s.shopee.com.br/W94shB1Wd",
-      "published_at": "2026-12-17T23:57:09.725396+00:00"
-    },
-    {
-      "id": "10203",
-      "item_id": "MLB74212416",
-      "title": "Kit Pele E Olhos C Blush Rosa Mauve E Contorno Marrom Pincel",
-      "price": 219.19,
-      "original_price": 491.0,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_949753-MLA112385930644_062026-O.webp",
-      "affiliate_url": "https://meli.la/2of5Yk1",
-      "published_at": "2026-12-17T23:51:15.586140+00:00"
     }
   ]
 }
