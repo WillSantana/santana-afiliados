@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:16:07.734868+00:00",
+  "generated_at": "2026-12-19T12:48:28.301429+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2028,
-    "offers_with_discount": 1921,
+    "total_offers_analyzed": 2031,
+    "offers_with_discount": 1924,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.31
+    "avg_savings_brl": 166.21
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "10827",
+      "item_id": "MLB39027625",
+      "title": "Bebedouro Refrigerado Eletrônico Veronna BE200 Agua Gelada Cor Branco",
+      "price": 349.2,
+      "original_price": 567.7,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_658567-MLA99972044863_112025-O.webp",
+      "affiliate_url": "https://meli.la/1ovoamT",
+      "published_at": "2026-12-19T12:36:50.464127+00:00"
+    },
+    {
+      "id": "10814",
+      "item_id": "SHP629724239_15736182275",
+      "title": "planta bambu artificial 1 unidade de 1mt Altura/ vaso não acompanha",
+      "price": 48.0,
+      "original_price": 68.57,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/06aced9437fba74af8c96f88a066fa22",
+      "affiliate_url": "https://s.shopee.com.br/A00CaxNGM4",
+      "published_at": "2026-12-19T12:26:43.252629+00:00"
+    },
+    {
+      "id": "10824",
+      "item_id": "MLB40583845",
+      "title": "Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável",
+      "price": 309.0,
+      "original_price": 550.0,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_746691-MLA118789821329_102026-O.webp",
+      "affiliate_url": "https://meli.la/1TphX2R",
+      "published_at": "2026-12-19T12:23:45.270777+00:00"
+    },
     {
       "id": "10817",
       "item_id": "SHP1397076460_58256962652",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m2-msvwr05m0bgnf8",
       "affiliate_url": "https://s.shopee.com.br/4B2NAXQzRQ",
       "published_at": "2026-12-17T22:45:34.349098+00:00"
-    },
-    {
-      "id": "10180",
-      "item_id": "SHP1721810104_58258549901",
-      "title": "【110V/220V】 5 Em 1 Máquina Solda Inversora Profissional Mini máquina de solda digital （MMA200-250）-D13",
-      "price": 215.99,
-      "original_price": 617.11,
-      "discount_pct": 65,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lz-mqmyoqj51ibmbc",
-      "affiliate_url": "https://s.shopee.com.br/9V3tWC1rmR",
-      "published_at": "2026-12-17T22:43:27.415755+00:00"
-    },
-    {
-      "id": "10177",
-      "item_id": "SHP441278828_41256440832",
-      "title": "Step Academia Exercicio Anti Impacto Fisioterapia 30x30x10",
-      "price": 32.9,
-      "original_price": 45.69,
-      "discount_pct": 28,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbr0heyxk61z59",
-      "affiliate_url": "https://s.shopee.com.br/2LaiygFlrm",
-      "published_at": "2026-12-17T22:38:27.385793+00:00"
-    },
-    {
-      "id": "10172",
-      "item_id": "SHP1517201913_19398266613",
-      "title": "Aparador Buffet Rack Sala D Estar Café Armário Cozinha Prateleira Interna Veneza 2,3,4 Portas Outlet",
-      "price": 194.42,
-      "original_price": 329.53,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-moxwnw6dmtja5e",
-      "affiliate_url": "https://s.shopee.com.br/2LaiyAxQVD",
-      "published_at": "2026-12-17T22:31:06.114029+00:00"
     }
   ]
 }
