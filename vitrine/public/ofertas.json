@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:11:10.602073+00:00",
+  "generated_at": "2026-12-19T22:42:05.920884+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2090,
-    "offers_with_discount": 1982,
+    "total_offers_analyzed": 2091,
+    "offers_with_discount": 1983,
     "avg_discount_pct": 43.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.61
+    "avg_savings_brl": 167.55
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "11109",
+      "item_id": "SHP1103934359_23397982095",
+      "title": "Expositor de Perfumes Cosméticos 3 Andares Multiuso Organizador Prateleira Diamante Acrílico Porta Maquiagem Beleza",
+      "price": 29.99,
+      "original_price": 69.74,
+      "discount_pct": 57,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1qfaspn0ejuf9",
+      "affiliate_url": "https://s.shopee.com.br/9fNMrtiIM3",
+      "published_at": "2026-12-19T22:18:21.032974+00:00"
+    },
     {
       "id": "10971",
       "item_id": "MLB70509767",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_739170-MLA98410816390_112025-O.webp",
       "affiliate_url": "https://meli.la/1nQgJjb",
       "published_at": "2026-12-18T17:01:30.620124+00:00"
-    },
-    {
-      "id": "10473",
-      "item_id": "SHP1262200225_55416913665",
-      "title": "Kit 2 Câmeras De Câmera De Segurança IP Doméstica À Prova D'água 360 ° 2.4 GHz",
-      "price": 113.9,
-      "original_price": 284.75,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-msfdha7va1af04",
-      "affiliate_url": "https://s.shopee.com.br/80F6w1w8cB",
-      "published_at": "2026-12-18T16:57:29.868268+00:00"
     }
   ]
 }
