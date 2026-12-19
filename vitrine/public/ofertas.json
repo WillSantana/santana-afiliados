@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:43:18.295643+00:00",
+  "generated_at": "2026-12-19T02:59:00.714375+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 120,
+  "total": 121,
   "site_analysis": {
     "total_offers_analyzed": 2020,
     "offers_with_discount": 1914,
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "10757",
+      "item_id": "AMZNB004Q47N5G",
+      "title": "Whisky Johnnie Walker Red Label, 1L",
+      "price": 74.2,
+      "original_price": 115.9,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "other",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51zNcnEgdFL._AC_SL1000_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B004Q47N5G?tag=santanaafilia-20",
+      "published_at": "2026-12-19T02:59:00.656634+00:00"
+    },
     {
       "id": "10753",
       "item_id": "SHP378143264_58265132817",
