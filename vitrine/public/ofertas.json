@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:04:20.035192+00:00",
+  "generated_at": "2026-12-19T01:36:58.862994+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2019,
-    "offers_with_discount": 1913,
+    "total_offers_analyzed": 2020,
+    "offers_with_discount": 1914,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.69
+    "avg_savings_brl": 166.62
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "10753",
+      "item_id": "SHP378143264_58265132817",
+      "title": "Panela De Arroz Elétrica Multi-Camadas/De Dupla Camada Dormitório Doméstico Funções 1.8L",
+      "price": 65.88,
+      "original_price": 95.48,
+      "discount_pct": 31,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-820lj-mrgfdat21t6ue2",
+      "affiliate_url": "https://s.shopee.com.br/115N9usUJG",
+      "published_at": "2026-12-19T01:15:39.217284+00:00"
+    },
     {
       "id": "10747",
       "item_id": "SHP296363855_20597689349",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7ra0m-mbiekvbfvrrqb3",
       "affiliate_url": "https://s.shopee.com.br/6VQHsgGKRj",
       "published_at": "2026-12-17T21:45:13.256425+00:00"
-    },
-    {
-      "id": "10031",
-      "item_id": "SHP1328472746_58200651904",
-      "title": "Tapete de Atividades Térmico Infantil Emborrachado Educativo Bebê Crianças Tatame Dobrável Estampas",
-      "price": 89.99,
-      "original_price": 138.45,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh3h9ri6ul1cf5",
-      "affiliate_url": "https://s.shopee.com.br/7fcF2E3pOd",
-      "published_at": "2026-12-17T21:43:06.812804+00:00"
     }
   ]
 }
