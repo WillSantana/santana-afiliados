@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:08:37.092790+00:00",
+  "generated_at": "2026-12-19T21:40:07.606482+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2089,
-    "offers_with_discount": 1981,
+    "total_offers_analyzed": 2090,
+    "offers_with_discount": 1982,
     "avg_discount_pct": 43.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.51
+    "avg_savings_brl": 167.61
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "10971",
+      "item_id": "MLB70509767",
+      "title": "Colchão Para Berço Americano D18 70x130 Cm Impermeável E Antiácaro",
+      "price": 213.99,
+      "original_price": 580.0,
+      "discount_pct": 63,
+      "coupon": "POUPAAGORA15",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_905642-MLA112441254517_052026-O.webp",
+      "affiliate_url": "https://meli.la/2S8R4od",
+      "published_at": "2026-12-19T21:33:00.724604+00:00"
+    },
     {
       "id": "10965",
       "item_id": "SHP1252857157_58204813363",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-msfdha7va1af04",
       "affiliate_url": "https://s.shopee.com.br/80F6w1w8cB",
       "published_at": "2026-12-18T16:57:29.868268+00:00"
-    },
-    {
-      "id": "10462",
-      "item_id": "MLB29220995",
-      "title": "Pré-treino Evolution 300G Termogênico Blueberry - Soldiers Nutrition",
-      "price": 44.9,
-      "original_price": 99.9,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_671155-MLA100109181339_122025-O.webp",
-      "affiliate_url": "https://meli.la/1eCDP4P",
-      "published_at": "2026-12-18T16:45:08.951701+00:00"
     }
   ]
 }
