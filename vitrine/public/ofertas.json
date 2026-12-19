@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:42:05.920884+00:00",
+  "generated_at": "2026-12-19T23:16:11.019099+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2091,
-    "offers_with_discount": 1983,
+    "total_offers_analyzed": 2092,
+    "offers_with_discount": 1984,
     "avg_discount_pct": 43.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.55
+    "avg_savings_brl": 167.54
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "11080",
+      "item_id": "MLB80140328",
+      "title": "Travesseiro Japonês Cervical Nasa Ortopédico Ergonômico Anatômico Pescoço Coluna Adapttaflex Branco/cinza",
+      "price": 79.99,
+      "original_price": 229.0,
+      "discount_pct": 65,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_644743-MLA118570211791_102026-O.webp",
+      "affiliate_url": "https://meli.la/1cR3DhL",
+      "published_at": "2026-12-19T23:03:37.613620+00:00"
+    },
     {
       "id": "11109",
       "item_id": "SHP1103934359_23397982095",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk0nrwsbwvsz18",
       "affiliate_url": "https://s.shopee.com.br/LpfotjLqD",
       "published_at": "2026-12-18T17:09:48.688859+00:00"
-    },
-    {
-      "id": "10466",
-      "item_id": "MLB59323822",
-      "title": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0,5ms IPS HDR10 Base Ajustável Q27G4F Preto",
-      "price": 1255.26,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "MELIMAISTEMTEC",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_739170-MLA98410816390_112025-O.webp",
-      "affiliate_url": "https://meli.la/1nQgJjb",
-      "published_at": "2026-12-18T17:01:30.620124+00:00"
     }
   ]
 }
