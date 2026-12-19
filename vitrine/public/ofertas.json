@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:09:20.629608+00:00",
+  "generated_at": "2026-12-19T11:40:27.691178+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2022,
-    "offers_with_discount": 1916,
+    "total_offers_analyzed": 2024,
+    "offers_with_discount": 1918,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.52
+    "avg_savings_brl": 166.36
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "10775",
+      "item_id": "MLB81900564",
+      "title": "Balão Metalizado Ano Novo 2027 Gigante 75cm Com Base Dourado Decoração Réveillon Réveillon Festa",
+      "price": 33.09,
+      "original_price": 44.9,
+      "discount_pct": 26,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_683215-MLA119576783804_112026-O.webp",
+      "affiliate_url": "https://meli.la/12iPwvf",
+      "published_at": "2026-12-19T11:30:29.120730+00:00"
+    },
+    {
+      "id": "10798",
+      "item_id": "MLB53854040",
+      "title": "2 Fronha Travesseiro Avulsa 50x70 Toque Aveludado Percal Flex 200 Fios Poliéster Premium cor Branco Liso",
+      "price": 22.16,
+      "original_price": 49.8,
+      "discount_pct": 56,
+      "coupon": "OFERTAEXCLUSIVAML25",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_634576-MLA113158897289_062026-O.webp",
+      "affiliate_url": "https://meli.la/1G7nPL3",
+      "published_at": "2026-12-19T11:16:10.035139+00:00"
+    },
     {
       "id": "10797",
       "item_id": "SHP1393510332_20499840117",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_939452-MLA117361369787_092026-O.webp",
       "affiliate_url": "https://meli.la/25ZPG1T",
       "published_at": "2026-12-17T22:00:36.719423+00:00"
-    },
-    {
-      "id": "10159",
-      "item_id": "MLB28003734",
-      "title": "Kit Braé Essential Sérum e Óleo para Cabelos Danificados com Ácido Hialurônico",
-      "price": 123.17,
-      "original_price": 290.73,
-      "discount_pct": 58,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_933743-MLA99934923741_112025-O.webp",
-      "affiliate_url": "https://meli.la/23Lt9NL",
-      "published_at": "2026-12-17T21:54:24.148435+00:00"
-    },
-    {
-      "id": "10152",
-      "item_id": "SHP539970515_21197732207",
-      "title": "Conjunto de 6 Formas Para bolo Pães e Doces Material Silicone Kit Premium Air Fryer Forno e Freezer",
-      "price": 69.9,
-      "original_price": 129.44,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lu-muwf13r38ykj7a",
-      "affiliate_url": "https://s.shopee.com.br/7fcFH7doUe",
-      "published_at": "2026-12-17T21:49:32.878688+00:00"
     }
   ]
 }
