@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:40:27.691178+00:00",
+  "generated_at": "2026-12-19T12:16:07.734868+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2024,
-    "offers_with_discount": 1918,
+    "total_offers_analyzed": 2028,
+    "offers_with_discount": 1921,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.36
+    "avg_savings_brl": 166.31
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "10817",
+      "item_id": "SHP1397076460_58256962652",
+      "title": "Guarda Roupa Arara Roupeiro Grande Portatil Cabideiro Para Roupa Sapateira Organizador Multiuso Armário bom",
+      "price": 94.48,
+      "original_price": 304.77,
+      "discount_pct": 69,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rasp-mad2osvuua9i28",
+      "affiliate_url": "https://s.shopee.com.br/8AYYPx7khh",
+      "published_at": "2026-12-19T12:11:20.098179+00:00"
+    },
+    {
+      "id": "10754",
+      "item_id": "MLB80103132",
+      "title": "Memória Ram Puskill Para Pc Ddr4 16gb 3200 Mhz Preto Amd Intel Computador Desktop - Psk-d4d16m3200b-16gb",
+      "price": 989.01,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "MELIMAISTEMTEC",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_730016-MLA116943934726_092026-O.webp",
+      "affiliate_url": "https://meli.la/1mFSVKv",
+      "published_at": "2026-12-19T12:01:34.317103+00:00"
+    },
+    {
+      "id": "10790",
+      "item_id": "SHP1855095856_58262774075",
+      "title": "Leave-in Sérum Capilar Para Cabelos Finos Injeção de Massa, Aumenta o Volume em 61%, Elseve Collagen Lifter 100ml",
+      "price": 37.9,
+      "original_price": 61.13,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ly-mpmhu2skuq6905",
+      "affiliate_url": "https://s.shopee.com.br/1LiEFssHA3",
+      "published_at": "2026-12-19T11:59:10.420595+00:00"
+    },
+    {
+      "id": "10799",
+      "item_id": "SHP457864097_18866975811",
+      "title": "beauty of joseon revive eye serum ginseng + retinal 10ml [mini] / 30ml [original]",
+      "price": 38.97,
+      "original_price": 194.85,
+      "discount_pct": 80,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134207-8259u-mrqkxrp0z85if5",
+      "affiliate_url": "https://s.shopee.com.br/5VXnCYIZnC",
+      "published_at": "2026-12-19T11:44:50.630804+00:00"
+    },
     {
       "id": "10775",
       "item_id": "MLB81900564",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-moxwnw6dmtja5e",
       "affiliate_url": "https://s.shopee.com.br/2LaiyAxQVD",
       "published_at": "2026-12-17T22:31:06.114029+00:00"
-    },
-    {
-      "id": "10173",
-      "item_id": "SHP298417197_23093587995",
-      "title": "quadros flores tulipas rosas delicadas flores gold luxo dourado 3 peças para sala e quarto",
-      "price": 26.9,
-      "original_price": 59.78,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3qomvjipf4rf3",
-      "affiliate_url": "https://s.shopee.com.br/6VQHvgl8Cu",
-      "published_at": "2026-12-17T22:29:00.515794+00:00"
-    },
-    {
-      "id": "10175",
-      "item_id": "SHP1485970646_58253048409",
-      "title": "Step Academia 60x28x10  Exercícios Fitness Aeróbico Esporte Pilates Yoga Fisioterapia Estepe",
-      "price": 59.88,
-      "original_price": 103.24,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lz-mnosyga499fl0a",
-      "affiliate_url": "https://s.shopee.com.br/AUwQgtQoA2",
-      "published_at": "2026-12-17T22:26:53.863721+00:00"
-    },
-    {
-      "id": "10168",
-      "item_id": "SHP965237276_58267939307",
-      "title": "Cama Box Queen + Colchão Life D33 Pillow Top Couro Branco 61x158x188cm - e-Shop Casa",
-      "price": 989.99,
-      "original_price": 1356.15,
-      "discount_pct": 27,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825a6-mszmreknbdhk5b",
-      "affiliate_url": "https://s.shopee.com.br/1LiBkeq2Ec",
-      "published_at": "2026-12-17T22:06:40.082961+00:00"
-    },
-    {
-      "id": "10163",
-      "item_id": "MLB79070357",
-      "title": "Travesseiro Cervical Ginsing com Memória e Ergonômico de 60 x 23 cm",
-      "price": 77.59,
-      "original_price": 188.0,
-      "discount_pct": 59,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_939452-MLA117361369787_092026-O.webp",
-      "affiliate_url": "https://meli.la/25ZPG1T",
-      "published_at": "2026-12-17T22:00:36.719423+00:00"
     }
   ]
 }
