@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:48:28.301429+00:00",
+  "generated_at": "2026-12-19T13:20:30.971374+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2031,
-    "offers_with_discount": 1924,
+    "total_offers_analyzed": 2034,
+    "offers_with_discount": 1927,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.21
+    "avg_savings_brl": 166.07
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "10840",
+      "item_id": "SHP752743341_22197258603",
+      "title": "Kit Mochila Escolar Infantil 2 em 1 Carrinho Removível Menino Menina Resistente Volta As Aulas",
+      "price": 69.9,
+      "original_price": 158.86,
+      "discount_pct": 56,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lptej8dmewinb3",
+      "affiliate_url": "https://s.shopee.com.br/9AR5f7zf0q",
+      "published_at": "2026-12-19T13:09:43.954833+00:00"
+    },
+    {
+      "id": "10839",
+      "item_id": "MLB41654010",
+      "title": "Controle de celular USB-C EasySMX M05 Android iPhone 15/16 com sensor de efeito Hall Branco",
+      "price": 179.0,
+      "original_price": 279.9,
+      "discount_pct": 36,
+      "coupon": "SJBFJGK",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_666970-MLA113343944978_072026-O.webp",
+      "affiliate_url": "https://meli.la/2Zwezhe",
+      "published_at": "2026-12-19T12:55:28.474475+00:00"
+    },
+    {
+      "id": "10829",
+      "item_id": "SHP1046016014_22098208730",
+      "title": "KIT 3 Regatas Casual Basica  Suplex Duplo Blusa Feminina  Blogueira Tendencia",
+      "price": 46.55,
+      "original_price": 89.52,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5ycn6lcnqnmd1",
+      "affiliate_url": "https://s.shopee.com.br/40iwbc0LAv",
+      "published_at": "2026-12-19T12:49:16.615160+00:00"
+    },
     {
       "id": "10827",
       "item_id": "MLB39027625",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_819888-MLB121823459355_112026-O.webp",
       "affiliate_url": "https://meli.la/1w9oHU5",
       "published_at": "2026-12-17T22:56:16.509956+00:00"
-    },
-    {
-      "id": "10185",
-      "item_id": "MLB63247353",
-      "title": "Fritadeira Elétrica Air Fryer Philco PAF12A Barbecue Digital 12L Preta - 220V",
-      "price": 499.0,
-      "original_price": 1254.94,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_929367-MLA101187584990_122025-O.webp",
-      "affiliate_url": "https://meli.la/1UWZ2ai",
-      "published_at": "2026-12-17T22:50:02.201208+00:00"
-    },
-    {
-      "id": "10184",
-      "item_id": "SHP1258611312_29931024626",
-      "title": "1800W Mini Motosserra Poda Jardinagem 2 Baterias 4 Polegadas",
-      "price": 126.98,
-      "original_price": 198.41,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mu4jlc7wyayp32",
-      "affiliate_url": "https://s.shopee.com.br/AKd0W0vTje",
-      "published_at": "2026-12-17T22:47:38.687125+00:00"
-    },
-    {
-      "id": "10182",
-      "item_id": "SHP1261129387_58267776731",
-      "title": "Beira Rio Sandália Feminina Salto Bloco Grosso Fivela Confortável Original",
-      "price": 99.9,
-      "original_price": 161.13,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m2-msvwr05m0bgnf8",
-      "affiliate_url": "https://s.shopee.com.br/4B2NAXQzRQ",
-      "published_at": "2026-12-17T22:45:34.349098+00:00"
     }
   ]
 }
