@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:59:00.714375+00:00",
+  "generated_at": "2026-12-19T03:14:19.177416+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 121,
+  "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2020,
-    "offers_with_discount": 1914,
+    "total_offers_analyzed": 2021,
+    "offers_with_discount": 1915,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.62
+    "avg_savings_brl": 166.55
   },
   "featured_deals": [
     {
@@ -92,7 +92,7 @@
       "category": "other",
       "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51zNcnEgdFL._AC_SL1000_.jpg",
       "affiliate_url": "https://www.amazon.com.br/dp/B004Q47N5G?tag=santanaafilia-20",
-      "published_at": "2026-12-19T02:59:00.656634+00:00"
+      "published_at": "2026-12-19T02:59:18.794636+00:00"
     },
     {
       "id": "10753",
@@ -1878,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820li-mw5ec4gsnq4j13",
       "affiliate_url": "https://s.shopee.com.br/1Co8sbqqU",
       "published_at": "2026-12-17T21:47:19.581765+00:00"
-    },
-    {
-      "id": "10156",
-      "item_id": "SHP1535794969_22798776364",
-      "title": "Grande Arara Guarda Roupa Dobrável Com Capa Tecido 4 Divisorias Para Roupeiro Organizador Roupas Armário",
-      "price": 54.99,
-      "original_price": 98.2,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7ra0m-mbiekvbfvrrqb3",
-      "affiliate_url": "https://s.shopee.com.br/6VQHsgGKRj",
-      "published_at": "2026-12-17T21:45:13.256425+00:00"
     }
   ]
 }
