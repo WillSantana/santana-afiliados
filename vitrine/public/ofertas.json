@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:20:30.971374+00:00",
+  "generated_at": "2026-12-19T13:56:39.921262+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,33 +10,13 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2034,
-    "offers_with_discount": 1927,
+    "total_offers_analyzed": 2036,
+    "offers_with_discount": 1929,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.07
+    "avg_savings_brl": 166.01
   },
   "featured_deals": [
-    {
-      "id": "9908",
-      "item_id": "MLB28242244",
-      "title": "Jogo Midia Fisica Dragons Dogma Dark Arisen Para Ps4",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_838327-MLA99930434013_112025-O.webp",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "price": 108.0,
-      "original_price": 696.16,
-      "discount_pct": 84,
-      "savings_brl": 588.16,
-      "coupon": "MELI12",
-      "deliveries_count": 12,
-      "deal_score": 166.4,
-      "affiliate_url": "https://meli.la/1pgSY8h",
-      "published_at": "2026-12-17T13:49:01.118674+00:00",
-      "highlight_badge": "OFERTA MAIS GRITANTE",
-      "highlight_reason": "84% OFF (1.9x acima da média do site) · economia de R$ 588,16"
-    },
     {
       "id": "9994",
       "item_id": "SHP1166391508_58201389653",
@@ -54,7 +34,7 @@
       "deal_score": 159.8,
       "affiliate_url": "https://s.shopee.com.br/6q37wNFpEw",
       "published_at": "2026-12-17T16:42:21.430761+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_badge": "OFERTA MAIS GRITANTE",
       "highlight_reason": "84% OFF (1.9x acima da média do site) · economia de R$ 1.259,95"
     },
     {
@@ -76,9 +56,59 @@
       "published_at": "2026-12-18T13:57:53.533297+00:00",
       "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "81% OFF (1.9x acima da média do site) · economia de R$ 554,17"
+    },
+    {
+      "id": "10033",
+      "item_id": "MLB55987903",
+      "title": "Pisca Led 50m 500 Led Estrobo Branco Quente Fio Verde Bivolt Luzes Amarelo 127 220v",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_694992-MLA118083317056_102026-O.webp",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "price": 99.99,
+      "original_price": 440.9,
+      "discount_pct": 77,
+      "savings_brl": 340.91,
+      "coupon": "",
+      "deliveries_count": 8,
+      "deal_score": 147.4,
+      "affiliate_url": "https://meli.la/2v7yxQX",
+      "published_at": "2026-12-17T18:20:53.529300+00:00",
+      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_reason": "77% OFF (1.8x acima da média do site) · economia de R$ 340,91"
     }
   ],
   "offers": [
+    {
+      "id": "10836",
+      "item_id": "SHP838651758_57957265444",
+      "title": "Senbenbao Fones De Ouvido Bluetooth Q10 2 Em 1 Novos De Conjunto Duplo ENC Com Cancelamento De Ruído Bateria De Longa Du",
+      "price": 48.55,
+      "original_price": 186.73,
+      "discount_pct": 74,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82609-mlvn4us2rzt137",
+      "affiliate_url": "https://s.shopee.com.br/4B2PkQmkBE",
+      "published_at": "2026-12-19T13:52:47.001268+00:00"
+    },
+    {
+      "id": "10837",
+      "item_id": "MLB15258301",
+      "title": "Dark Souls Trilogy Edição padrão (Físico)",
+      "price": 249.97,
+      "original_price": 317.68,
+      "discount_pct": 21,
+      "coupon": "SJBFJGK",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_722528-MLA99374396130_112025-O.webp",
+      "affiliate_url": "https://meli.la/1YCCTNe",
+      "published_at": "2026-12-19T13:31:46.932728+00:00"
+    },
     {
       "id": "10840",
       "item_id": "SHP752743341_22197258603",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_664638-MLA120452035038_112026-O.webp",
       "affiliate_url": "https://meli.la/1LD8UUp",
       "published_at": "2026-12-17T23:29:40.385026+00:00"
-    },
-    {
-      "id": "10190",
-      "item_id": "SHP1072763470_58264958222",
-      "title": "Conjunto 4 Cadeiras de Jantar com Pés em MDF Estofadas Fidelitá Itália Freijó/Grafite",
-      "price": 516.19,
-      "original_price": 1173.16,
-      "discount_pct": 56,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825ap-mr21yjd9veh2ae",
-      "affiliate_url": "https://s.shopee.com.br/2gDZQdvzmM",
-      "published_at": "2026-12-17T23:27:16.776648+00:00"
-    },
-    {
-      "id": "10186",
-      "item_id": "MLB58978915",
-      "title": "Amazon Echo Dot 5ª Geração Smart Speaker Com Alexa Cor Branco Glacier White",
-      "price": 449.97,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "TECHMELIMAIS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_819888-MLB121823459355_112026-O.webp",
-      "affiliate_url": "https://meli.la/1w9oHU5",
-      "published_at": "2026-12-17T22:56:16.509956+00:00"
     }
   ]
 }
