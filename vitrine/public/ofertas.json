@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:35:42.625004+00:00",
+  "generated_at": "2026-12-19T11:09:20.629608+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2021,
-    "offers_with_discount": 1915,
+    "total_offers_analyzed": 2022,
+    "offers_with_discount": 1916,
     "avg_discount_pct": 43.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.55
+    "avg_savings_brl": 166.52
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "10797",
+      "item_id": "SHP1393510332_20499840117",
+      "title": "Barraca Infantil Menina Tenda Minha Casinha",
+      "price": 60.76,
+      "original_price": 159.89,
+      "discount_pct": 62,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-md2b8ko2fn0217",
+      "affiliate_url": "https://s.shopee.com.br/AUwT7Wy6A2",
+      "published_at": "2026-12-19T11:04:26.447699+00:00"
+    },
     {
       "id": "10757",
       "item_id": "AMZNB004Q47N5G",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lu-muwf13r38ykj7a",
       "affiliate_url": "https://s.shopee.com.br/7fcFH7doUe",
       "published_at": "2026-12-17T21:49:32.878688+00:00"
-    },
-    {
-      "id": "10148",
-      "item_id": "SHP1616052629_23294511447",
-      "title": "Pó Facial Pérola SACE LADY FPS 30PA+++ Controlo de Óleo",
-      "price": 85.99,
-      "original_price": 159.24,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820li-mw5ec4gsnq4j13",
-      "affiliate_url": "https://s.shopee.com.br/1Co8sbqqU",
-      "published_at": "2026-12-17T21:47:19.581765+00:00"
     }
   ]
 }
