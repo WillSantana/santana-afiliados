@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:13:10.806433+00:00",
+  "generated_at": "2026-12-20T23:45:57.493218+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,8 +10,8 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2203,
-    "offers_with_discount": 2095,
+    "total_offers_analyzed": 2204,
+    "offers_with_discount": 2096,
     "avg_discount_pct": 43.5,
     "max_discount_pct": 90,
     "avg_savings_brl": 168.27
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "11561",
+      "item_id": "SHP325008325_41600786899",
+      "title": "Pista Dinossauro 2 em 1 Caminhão Cegonha Carro Brinquedo com Rampa Corrida",
+      "price": 69.9,
+      "original_price": 249.64,
+      "discount_pct": 72,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9q8hgfov0ah14",
+      "affiliate_url": "https://s.shopee.com.br/AUwVVE876o",
+      "published_at": "2026-12-20T23:34:40.500775+00:00"
+    },
     {
       "id": "11558",
       "item_id": "MLB37257779",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lr-mwfl0nzsx2ps12",
       "affiliate_url": "https://s.shopee.com.br/6fjl0ZmZVo",
       "published_at": "2026-12-19T17:50:21.538354+00:00"
-    },
-    {
-      "id": "10942",
-      "item_id": "SHP666651291_19297636913",
-      "title": "Sapatenis Masculino Casual Confort Ajustavél Acessórios de brinde Relógio e Carteira",
-      "price": 69.99,
-      "original_price": 139.98,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsqw1z3ei1vx59",
-      "affiliate_url": "https://s.shopee.com.br/AKd3MrJatc",
-      "published_at": "2026-12-19T17:47:20.991198+00:00"
     }
   ]
 }
