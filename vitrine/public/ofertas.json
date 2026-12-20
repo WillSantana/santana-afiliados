@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:36:38.032113+00:00",
+  "generated_at": "2026-12-20T22:11:00.944972+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2198,
-    "offers_with_discount": 2090,
+    "total_offers_analyzed": 2202,
+    "offers_with_discount": 2094,
     "avg_discount_pct": 43.5,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.28
+    "avg_savings_brl": 168.33
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "11537",
+      "item_id": "MLB78634620",
+      "title": "Fronha Travesseiro Corpo Grid 1,45x45 Com Ziper Toque Macio Respiravel 75% Algodao Protetora Confortavel E Resistente",
+      "price": 29.99,
+      "original_price": 64.9,
+      "discount_pct": 54,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_862833-MLA116822233699_082026-O.webp",
+      "affiliate_url": "https://meli.la/2kFXeoj",
+      "published_at": "2026-12-20T22:03:51.833320+00:00"
+    },
+    {
+      "id": "11545",
+      "item_id": "MLB6279691",
+      "title": "Perfume Masculino Azzaro Wanted Edt 100ml",
+      "price": 402.32,
+      "original_price": 919.0,
+      "discount_pct": 56,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_970371-MLA114307069732_082026-O.webp",
+      "affiliate_url": "https://meli.la/1uXr66p",
+      "published_at": "2026-12-20T22:01:15.298386+00:00"
+    },
+    {
+      "id": "11544",
+      "item_id": "MLB22609919",
+      "title": "Protetor Solar Facial Hydra-matte Fps50 Cor 5.0 30g Vichy",
+      "price": 61.63,
+      "original_price": 98.9,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_862969-MLA99834141503_112025-O.webp",
+      "affiliate_url": "https://meli.la/1jYCkr5",
+      "published_at": "2026-12-20T21:58:58.320116+00:00"
+    },
+    {
+      "id": "11469",
+      "item_id": "MLB57363361",
+      "title": "Cordão Pisca Pisca 30m 300 Leds Lph Interno P/ Árvore Natal Luz Decoração Condomínio Apartamento Casa Cor Das Luzes Branco Quente",
+      "price": 55.89,
+      "original_price": 233.17,
+      "discount_pct": 76,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_978316-MLA121472054111_112026-O.webp",
+      "affiliate_url": "https://meli.la/15Zwvz5",
+      "published_at": "2026-12-20T21:56:38.182912+00:00"
+    },
     {
       "id": "11444",
       "item_id": "SHP754590769_58208741912",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_763711-MLB110429219011_042026-O-kit-4-camisetas-termicas-dryfit-segunda-pele-camisa-uv50.webp",
       "affiliate_url": "https://meli.la/1BjZhki",
       "published_at": "2026-12-19T17:40:42.723068+00:00"
-    },
-    {
-      "id": "10936",
-      "item_id": "SHP445101578_23193518683",
-      "title": "Bermuda Modeladora Anágua Cinta Short Feminino Modelador Alta Compressão Reduz Medidas pos parto",
-      "price": 20.99,
-      "original_price": 40.37,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m29x89by72l25f",
-      "affiliate_url": "https://s.shopee.com.br/1gL52UJUr6",
-      "published_at": "2026-12-19T17:37:11.770621+00:00"
-    },
-    {
-      "id": "10944",
-      "item_id": "MLB48934694",
-      "title": "Kit 50 Guardanapos Tecido Oxford Branco 40x40 cm Festas Casamentos",
-      "price": 69.26,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "MELIGARANTE15",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_873182-MLA95666761420_102025-O.webp",
-      "affiliate_url": "https://meli.la/28E3T1c",
-      "published_at": "2026-12-19T17:34:14.851119+00:00"
-    },
-    {
-      "id": "10938",
-      "item_id": "SHP1396264576_23394170594",
-      "title": "BEIERMEI Creme Hidratante Facial Anti-Aging Retinol Wrinkle 30g/10.1FL Hidratante, nutritivo, hidratante e reafirmante",
-      "price": 73.0,
-      "original_price": 228.13,
-      "discount_pct": 68,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lq-mqiip5kypn9c88",
-      "affiliate_url": "https://s.shopee.com.br/7pviNHQs9X",
-      "published_at": "2026-12-19T17:31:42.318487+00:00"
-    },
-    {
-      "id": "10940",
-      "item_id": "MLB62998911",
-      "title": "Impressora Multifuncional HP DeskJet Ink Advantage 2975 Colorida 1 USB 2.0 de alta velocidade Wi-Fi de banda dupla - 100 a 240 VCA - AJ4Y4A#AK4",
-      "price": 568.8,
-      "original_price": 774.54,
-      "discount_pct": 27,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_641445-MLA107256158981_022026-O.webp",
-      "affiliate_url": "https://meli.la/1oEhKQy",
-      "published_at": "2026-12-19T17:26:21.197290+00:00"
     }
   ]
 }
