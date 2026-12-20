@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:07:44.361798+00:00",
+  "generated_at": "2026-12-20T01:40:05.393577+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2121,
-    "offers_with_discount": 2013,
+    "total_offers_analyzed": 2125,
+    "offers_with_discount": 2017,
     "avg_discount_pct": 43.4,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.47
+    "avg_savings_brl": 167.66
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "11194",
+      "item_id": "SHP1360747719_41714953574",
+      "title": "Pillow top cama solteiro, casal, Queen e king box protetor de colchão Toque de pluma 400 fios.",
+      "price": 78.8,
+      "original_price": 187.62,
+      "discount_pct": 58,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mf-mvlbh0dxm137c0",
+      "affiliate_url": "https://s.shopee.com.br/3qPa88s6mf",
+      "published_at": "2026-12-20T01:17:31.117673+00:00"
+    },
+    {
+      "id": "11195",
+      "item_id": "SHP794850458_58203079419",
+      "title": "Moedor de Carne Elétrico Multifuncional 3 em 1 para Carne, Legumes e Alimentos – Potente e Fácil de Usar",
+      "price": 69.99,
+      "original_price": 174.98,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825zv-mjbsva3tdamc44",
+      "affiliate_url": "https://s.shopee.com.br/5AuxiRzXJN",
+      "published_at": "2026-12-20T01:15:27.496902+00:00"
+    },
+    {
+      "id": "11191",
+      "item_id": "SHP1316514850_58210671976",
+      "title": "Piscina Estrutural Retangular 4000 Litros + Filtro + Capa + Lona Power Steel Bestway",
+      "price": 1590.0,
+      "original_price": 4416.67,
+      "discount_pct": 64,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m5-mo8exth3tqtc9f",
+      "affiliate_url": "https://s.shopee.com.br/2VuCXIkXKY",
+      "published_at": "2026-12-20T01:11:49.751707+00:00"
+    },
+    {
+      "id": "11189",
+      "item_id": "SHP868041658_22193204213",
+      "title": "Capa de Cobrir Moto em Couro Forrada Impermeável Anti-Uv Protetora Anti-Risco",
+      "price": 40.9,
+      "original_price": 55.27,
+      "discount_pct": 26,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyf1l76vxp2d35",
+      "affiliate_url": "https://s.shopee.com.br/6fjlUoci3x",
+      "published_at": "2026-12-20T01:09:45.874619+00:00"
+    },
     {
       "id": "11185",
       "item_id": "SHP1526679420_23598459975",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lo-mqor1lovswsi3c",
       "affiliate_url": "https://s.shopee.com.br/9V3vDtTTzV",
       "published_at": "2026-12-19T00:22:35.674048+00:00"
-    },
-    {
-      "id": "10726",
-      "item_id": "SHP1931708061_58272775698",
-      "title": "Colete de Peso 5kg para Treino Funcional Academia Cross Training Fitness Musculação Exercícios em Casa",
-      "price": 129.99,
-      "original_price": 199.98,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259i-mvzqhc2l95af1a",
-      "affiliate_url": "https://s.shopee.com.br/7KzQdlbRrI",
-      "published_at": "2026-12-19T00:20:30.531950+00:00"
-    },
-    {
-      "id": "10709",
-      "item_id": "SHP1509845472_22094296933",
-      "title": "CONTROLE XBOX ROBOT WHITE",
-      "price": 369.99,
-      "original_price": 499.99,
-      "discount_pct": 26,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rdwt-mcqce1imqu1f0e",
-      "affiliate_url": "https://s.shopee.com.br/6fjjqNz8wV",
-      "published_at": "2026-12-19T00:18:12.187926+00:00"
-    },
-    {
-      "id": "10711",
-      "item_id": "SHP1509845472_49118716756",
-      "title": "Controle Split Pad Pro Hori Nintendo Switch Sonic",
-      "price": 329.99,
-      "original_price": 999.97,
-      "discount_pct": 67,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258p-mvuzygfxigawad",
-      "affiliate_url": "https://s.shopee.com.br/4fyfSXtbwR",
-      "published_at": "2026-12-19T00:15:49.758978+00:00"
-    },
-    {
-      "id": "10713",
-      "item_id": "MLB52868715",
-      "title": "Fritadeira Elétrica Air Fryer Quad Fry 4,2 Litros 1400w Preto Elgin",
-      "price": 199.0,
-      "original_price": 299.0,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_831652-MLA119453464213_102026-O.webp",
-      "affiliate_url": "https://meli.la/2W3V2xD",
-      "published_at": "2026-12-19T00:13:35.207529+00:00"
     }
   ]
 }
