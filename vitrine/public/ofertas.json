@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:57:10.014669+00:00",
+  "generated_at": "2026-12-20T12:09:33.609404+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2127,
-    "offers_with_discount": 2019,
+    "total_offers_analyzed": 2128,
+    "offers_with_discount": 2020,
     "avg_discount_pct": 43.4,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.97
+    "avg_savings_brl": 168.91
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "11237",
+      "item_id": "MLB69729556",
+      "title": "Luminária Lustre Teto Moderno Pendente Para Sala 6 Lâmpadas",
+      "price": 63.99,
+      "original_price": 115.0,
+      "discount_pct": 44,
+      "coupon": "ECONOMIANACOMPRA25",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_869062-MLA110789286872_052026-O.webp",
+      "affiliate_url": "https://meli.la/2cpVJYN",
+      "published_at": "2026-12-20T12:03:49.000454+00:00"
+    },
     {
       "id": "11230",
       "item_id": "SHP1388709282_58269542093",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_768300-MLA112161988809_052026-O.webp",
       "affiliate_url": "https://meli.la/27JqQtd",
       "published_at": "2026-12-19T00:31:35.944494+00:00"
-    },
-    {
-      "id": "10714",
-      "item_id": "SHP356841149_23093560471",
-      "title": "Jogo De Toalhas Banhão Gigante Fio Penteado Grossa 4 peças 450g/m2 100% Algodão Trento Corttex",
-      "price": 114.74,
-      "original_price": 229.48,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mid21bhrbj0i11",
-      "affiliate_url": "https://s.shopee.com.br/5frCf8skQA",
-      "published_at": "2026-12-19T00:26:52.758854+00:00"
     }
   ]
 }
