@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:54:48.962696+00:00",
+  "generated_at": "2026-12-20T11:26:08.757543+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2126,
-    "offers_with_discount": 2018,
+    "total_offers_analyzed": 2127,
+    "offers_with_discount": 2019,
     "avg_discount_pct": 43.4,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.59
+    "avg_savings_brl": 168.97
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "11230",
+      "item_id": "SHP1388709282_58269542093",
+      "title": "Ar Condicionado Portátil HQ 10.000 BTU/h Frio Monofásico Branco HQ-AP10KJ",
+      "price": 2064.14,
+      "original_price": 5034.49,
+      "discount_pct": 59,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258l-mtshnqonglj663",
+      "affiliate_url": "https://s.shopee.com.br/4VfHZNmBLF",
+      "published_at": "2026-12-20T11:04:17.016780+00:00"
+    },
     {
       "id": "11199",
       "item_id": "SHP1468415010_55221619545",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mid21bhrbj0i11",
       "affiliate_url": "https://s.shopee.com.br/5frCf8skQA",
       "published_at": "2026-12-19T00:26:52.758854+00:00"
-    },
-    {
-      "id": "10723",
-      "item_id": "SHP1929361671_58269602113",
-      "title": "Cafeteira Italiana Alumínio 2/3 Xícaras Aço Decorada Top Cafeteira Rápida",
-      "price": 41.77,
-      "original_price": 119.34,
-      "discount_pct": 65,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258d-mttmyfksa2o7f7",
-      "affiliate_url": "https://s.shopee.com.br/8poEQoNzAH",
-      "published_at": "2026-12-19T00:24:40.125449+00:00"
     }
   ]
 }
