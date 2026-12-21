@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:48:00.115746+00:00",
+  "generated_at": "2026-12-21T22:25:21.871481+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2310,
-    "offers_with_discount": 2201,
+    "total_offers_analyzed": 2312,
+    "offers_with_discount": 2203,
     "avg_discount_pct": 43.6,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.09
+    "avg_savings_brl": 167.97
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "12047",
+      "item_id": "SHP482840775_22993705778",
+      "title": "Coleção Primeira Biblioteca Volume 01 - Box com 10 Livrinhos",
+      "price": 34.09,
+      "original_price": 100.26,
+      "discount_pct": 66,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rccq-m68eag264wcg7a",
+      "affiliate_url": "https://s.shopee.com.br/5qAhVRUR02",
+      "published_at": "2026-12-21T22:20:45.351781+00:00"
+    },
+    {
+      "id": "11998",
+      "item_id": "MLB3270916008",
+      "title": "Kit Quadro Decorativo Flores Plantas Banheiro Cozinha Lavabo",
+      "price": 28.01,
+      "original_price": 35.46,
+      "discount_pct": 21,
+      "coupon": "POUPAAGORA15",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_942872-MLB54227583433_032023-O-kit-quadro-decorativo-flores-plantas-banheiro-cozinha-lavabo.webp",
+      "affiliate_url": "https://meli.la/1X6g3T8",
+      "published_at": "2026-12-21T22:18:25.814367+00:00"
+    },
     {
       "id": "11992",
       "item_id": "SHP1074657572_19499850339",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rdwg-mdd8k3523cw0db",
       "affiliate_url": "https://s.shopee.com.br/6L6wDxr8XA",
       "published_at": "2026-12-20T18:06:13.426212+00:00"
-    },
-    {
-      "id": "11437",
-      "item_id": "SHP469224847_8669268350",
-      "title": "Colchonete Camping Camuflado Colchao dobravel Saco De Dormir  Pesca Acampamento Retiro Trilha C/ Saco De Trilha C/ Saco",
-      "price": 39.99,
-      "original_price": 78.41,
-      "discount_pct": 49,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mf-mriu48030vt324",
-      "affiliate_url": "https://s.shopee.com.br/6L6wDJ7M4H",
-      "published_at": "2026-12-20T18:03:28.026799+00:00"
-    },
-    {
-      "id": "11438",
-      "item_id": "SHP1459307687_54503798465",
-      "title": "Escada Telescópica Simples em INOX 2,7m – 4,3m Extensível Portátil Antiderrapante",
-      "price": 341.01,
-      "original_price": 793.05,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-81zvl-mids47s71rev71",
-      "affiliate_url": "https://s.shopee.com.br/4fyiE3E9Dy",
-      "published_at": "2026-12-20T17:53:49.352158+00:00"
     }
   ]
 }
