@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:34:09.150984+00:00",
+  "generated_at": "2026-12-21T18:09:56.394303+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2295,
-    "offers_with_discount": 2185,
+    "total_offers_analyzed": 2299,
+    "offers_with_discount": 2189,
     "avg_discount_pct": 43.6,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.38
+    "avg_savings_brl": 168.43
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "11891",
+      "item_id": "SHP1009975506_23393560547",
+      "title": "Fogão Suggar Neo Glass 4 Bocas Prata FGVNG410 Bivolt",
+      "price": 759.78,
+      "original_price": 1117.32,
+      "discount_pct": 32,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rfga-m36pfb12uhel52",
+      "affiliate_url": "https://s.shopee.com.br/AAJgNExbIz",
+      "published_at": "2026-12-21T18:04:36.244517+00:00"
+    },
+    {
+      "id": "11876",
+      "item_id": "SHP1281436474_23497671389",
+      "title": "Pedal de efeitos para guitarra Pedal recarregável de múltiplos efeitos para guitarra Pedais de efeitos para guitarra",
+      "price": 227.44,
+      "original_price": 406.14,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly7fmbpy68ph18",
+      "affiliate_url": "https://s.shopee.com.br/4fyjocifFd",
+      "published_at": "2026-12-21T17:50:50.203098+00:00"
+    },
+    {
+      "id": "11853",
+      "item_id": "SHP1322552631_21197992301",
+      "title": "Cafeteira de Vidro Borossilicato Com Tampa e Filtro 600ml",
+      "price": 69.99,
+      "original_price": 111.1,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m41sfpdomvupf2",
+      "affiliate_url": "https://s.shopee.com.br/LpkdzTfYS",
+      "published_at": "2026-12-21T17:46:29.043743+00:00"
+    },
+    {
+      "id": "11856",
+      "item_id": "SHP951290141_18698826077",
+      "title": "Parafusadeira Furadeira Sem Fio 12V Com Maleta Brocas e Acessórios BPF 12K3 Wap",
+      "price": 148.7,
+      "original_price": 337.95,
+      "discount_pct": 56,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7qvdh-lkbb0guky0lu75",
+      "affiliate_url": "https://s.shopee.com.br/907ix4MceB",
+      "published_at": "2026-12-21T17:36:44.355912+00:00"
+    },
     {
       "id": "11862",
       "item_id": "SHP534109767_45457691072",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_612271-MLA106970701186_022026-O.webp",
       "affiliate_url": "https://meli.la/23bamwz",
       "published_at": "2026-12-20T17:02:04.408284+00:00"
-    },
-    {
-      "id": "11390",
-      "item_id": "SHP342898831_22697176506",
-      "title": "Kit Copos de Vidro com Tampa de Bambu e Canudo de Reutilizável Hermético Suco Café Transparente",
-      "price": 39.9,
-      "original_price": 63.33,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lo-mnli3ufl3m6c4e",
-      "affiliate_url": "https://s.shopee.com.br/60U5jqXtqq",
-      "published_at": "2026-12-20T16:57:22.668140+00:00"
-    },
-    {
-      "id": "11410",
-      "item_id": "MLB1972946124",
-      "title": "Kit 3 Calça Jeans Masculina Slim Fit Lycra Direto Da Fabrica",
-      "price": 119.99,
-      "original_price": 299.99,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "fashion",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_961048-MLB75865109254_042024-O-kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica.webp",
-      "affiliate_url": "https://meli.la/2dfgyWx",
-      "published_at": "2026-12-20T16:53:46.412660+00:00"
-    },
-    {
-      "id": "11409",
-      "item_id": "MLB19506142",
-      "title": "Shampoo Anticaspa Intensivo Kerium DS 125ml La Roche-posay",
-      "price": 130.16,
-      "original_price": 192.9,
-      "discount_pct": 33,
-      "coupon": "LAROCHE15OFF",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_904883-MLA99930391381_112025-O.webp",
-      "affiliate_url": "https://meli.la/2DFUpA4",
-      "published_at": "2026-12-20T16:48:42.945770+00:00"
-    },
-    {
-      "id": "11394",
-      "item_id": "SHP832036467_18931705150",
-      "title": "Mini Processador Triturador Sem Fio Elétrico 250ML De Alimentos Para Legumes Alho Gengibre",
-      "price": 22.99,
-      "original_price": 47.9,
-      "discount_pct": 52,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mg-mnxpmvljjwucb8",
-      "affiliate_url": "https://s.shopee.com.br/5AuyjoMiMk",
-      "published_at": "2026-12-20T16:43:13.733135+00:00"
     }
   ]
 }
