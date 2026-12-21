@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:15:37.209033+00:00",
+  "generated_at": "2026-12-21T15:48:26.385337+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2276,
-    "offers_with_discount": 2167,
+    "total_offers_analyzed": 2278,
+    "offers_with_discount": 2169,
     "avg_discount_pct": 43.6,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.49
+    "avg_savings_brl": 167.45
   },
   "featured_deals": [
     {
@@ -38,26 +38,6 @@
       "highlight_reason": "77% OFF (1.8x acima da média do site) · economia de R$ 467,66"
     },
     {
-      "id": "10874",
-      "item_id": "SHP1782039369_43883853910",
-      "title": "Cadeira Gamer Reclinável com Almofadas de Apoio Lombar e Cervical Altura Ajustável para Escritório e PC",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ll-msfdqlwv7bbb9d",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "price": 439.0,
-      "original_price": 1513.79,
-      "discount_pct": 71,
-      "savings_brl": 1074.79,
-      "coupon": "",
-      "deliveries_count": 12,
-      "deal_score": 143.9,
-      "affiliate_url": "https://s.shopee.com.br/LphI31hF6",
-      "published_at": "2026-12-19T15:18:04.081440+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
-      "highlight_reason": "71% OFF (1.6x acima da média do site) · economia de R$ 1.074,79"
-    },
-    {
       "id": "11173",
       "item_id": "SHP1927258075_23395376678",
       "title": "[OFICIAL] LANBENA Máscara Removedora de Cravos 2.0 com Carvão de Bambu | Limpa Poros, Elimina Cravos Brancos e Reduz Ole",
@@ -76,9 +56,59 @@
       "published_at": "2026-12-20T00:46:36.702432+00:00",
       "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "82% OFF (1.9x acima da média do site) · economia de R$ 270,19"
+    },
+    {
+      "id": "10893",
+      "item_id": "SHP1620090649_52554657284",
+      "title": "Smartwatch Feminino Relógio Inteligente 45mm Tela Sempre Ativa Chamada Bluetooth Monitor Cardíaco Sono Android iOS",
+      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mt3i4ea3yvpc85",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "price": 48.99,
+      "original_price": 213.0,
+      "discount_pct": 77,
+      "savings_brl": 164.01,
+      "coupon": "",
+      "deliveries_count": 8,
+      "deal_score": 143.2,
+      "affiliate_url": "https://s.shopee.com.br/AUwTRW82no",
+      "published_at": "2026-12-19T15:53:24.669302+00:00",
+      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_reason": "77% OFF (1.8x acima da média do site) · economia de R$ 164,01"
     }
   ],
   "offers": [
+    {
+      "id": "11823",
+      "item_id": "MLB77206034",
+      "title": "Controle GameSir P1 Pocket Taco Bluetooth Vertical para Celular Android Retro Violeta",
+      "price": 203.49,
+      "original_price": 399.0,
+      "discount_pct": 49,
+      "coupon": "HSMELI",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_918341-MLA114715055072_082026-O.webp",
+      "affiliate_url": "https://meli.la/2JrUZQb",
+      "published_at": "2026-12-21T15:36:52.429334+00:00"
+    },
+    {
+      "id": "11778",
+      "item_id": "SHP373261329_23394690451",
+      "title": "Principia Kit Completo Peles Sensíveis c/ Gel de Limpeza GL-02 + Creme Hidratante CH-01 + Protetor Solar PS-01 FPS 60",
+      "price": 94.9,
+      "original_price": 150.63,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh9d339f89af1c",
+      "affiliate_url": "https://s.shopee.com.br/1LiHaidBVk",
+      "published_at": "2026-12-21T15:32:07.745300+00:00"
+    },
     {
       "id": "11782",
       "item_id": "MLB3171817722",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-msxyhhxxt89249",
       "affiliate_url": "https://s.shopee.com.br/5qAfR8Vd8v",
       "published_at": "2026-12-20T15:13:26.818288+00:00"
-    },
-    {
-      "id": "11335",
-      "item_id": "SHP344896374_21556389313",
-      "title": "Capa Colchão Solteiro Impermeável Protetor Hospitalar Antixixi Antialérgica Antiácaro Silencioso",
-      "price": 52.98,
-      "original_price": 80.27,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5a6ov8eigzpc0",
-      "affiliate_url": "https://s.shopee.com.br/4VfHoiJzad",
-      "published_at": "2026-12-20T15:10:05.451396+00:00"
-    },
-    {
-      "id": "11351",
-      "item_id": "MLB68834252",
-      "title": "Air Fryer Britânia 6,5L 1700W 8 Funções Painel Digital Redstone BAF65A",
-      "price": 287.1,
-      "original_price": 456.18,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_606677-MLA115733886141_082026-O.webp",
-      "affiliate_url": "https://meli.la/1HXsubX",
-      "published_at": "2026-12-20T15:07:29.169723+00:00"
     }
   ]
 }
