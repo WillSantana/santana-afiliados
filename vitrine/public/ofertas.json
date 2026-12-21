@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:49:46.301553+00:00",
+  "generated_at": "2026-12-21T11:23:03.304136+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2237,
-    "offers_with_discount": 2129,
+    "total_offers_analyzed": 2240,
+    "offers_with_discount": 2131,
     "avg_discount_pct": 43.5,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.27
+    "avg_savings_brl": 167.24
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "11692",
+      "item_id": "MLB78754874",
+      "title": "Pente Elétrico Alisador Barba Cabelo Masculino KAVON Chapinha Prancha Cerâmica Modelador Profissional Bivolt Portátil",
+      "price": 30.71,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "CUPOMDISPONIVEL25",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_663982-MLA116994753607_082026-O.webp",
+      "affiliate_url": "https://meli.la/2JXeGVV",
+      "published_at": "2026-12-21T11:18:54.089835+00:00"
+    },
+    {
+      "id": "11687",
+      "item_id": "SHP477830416_53569251039",
+      "title": "Fundo Fotográfico 1,50 x 2,20m Cenário Tecido Ano Novo Festa Decoração Réveillon Painel",
+      "price": 55.44,
+      "original_price": 84.0,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820me-mub6dcxw9gjm27",
+      "affiliate_url": "https://s.shopee.com.br/9AR8jMQJd5",
+      "published_at": "2026-12-21T11:15:26.198599+00:00"
+    },
+    {
+      "id": "11676",
+      "item_id": "MLB57468779",
+      "title": "Bomba Elétrica Portátil Digital Para Encher Pneu De Carro Moto Bicicleta Inflador Automotivo Cor Preto",
+      "price": 160.0,
+      "original_price": 399.98,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_919649-MLA112122698633_052026-O.webp",
+      "affiliate_url": "https://meli.la/2pfsM63",
+      "published_at": "2026-12-21T11:05:35.911944+00:00"
+    },
     {
       "id": "11650",
       "item_id": "MLB63944841",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m6-mw1nc1w41beq2d",
       "affiliate_url": "https://s.shopee.com.br/AUwU2ybwlP",
       "published_at": "2026-12-20T00:56:53.913950+00:00"
-    },
-    {
-      "id": "11182",
-      "item_id": "MLB19777760",
-      "title": "Água Micelar Solução de Limpeza 5 em 1 Limpa, Demaquila, Purifica, Suaviza e Reequilibra, Cuidado Diário para Todos os Tipos de Peles L'Oréal Paris 200ml",
-      "price": 34.9,
-      "original_price": 72.29,
-      "discount_pct": 52,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_716305-MLA116554271409_082026-O.webp",
-      "affiliate_url": "https://meli.la/2kCxuou",
-      "published_at": "2026-12-20T00:54:38.496262+00:00"
-    },
-    {
-      "id": "11186",
-      "item_id": "MLB68203100",
-      "title": "Torneira Para Cozinha Cromada Bica Alta Monocomando Arejador Giratória 360° Bancada Água Fria",
-      "price": 113.43,
-      "original_price": 199.0,
-      "discount_pct": 43,
-      "coupon": "DESCONTOEXTRA",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_857869-MLA120415772099_102026-O.webp",
-      "affiliate_url": "https://meli.la/1G52aQP",
-      "published_at": "2026-12-20T00:52:14.779985+00:00"
-    },
-    {
-      "id": "11176",
-      "item_id": "SHP897509880_58209966418",
-      "title": "Kit 2 Colheres Termossensíveis Buba Silicone Muda de Cor BPA Free Bebê Alimentação Segura",
-      "price": 22.5,
-      "original_price": 30.0,
-      "discount_pct": 25,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l5-mnpyl6p0wu10fb",
-      "affiliate_url": "https://s.shopee.com.br/BWHjQpQCI",
-      "published_at": "2026-12-20T00:48:48.020081+00:00"
     }
   ]
 }
