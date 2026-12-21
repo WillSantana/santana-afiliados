@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:59:07.173807+00:00",
+  "generated_at": "2026-12-21T02:30:03.686974+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2233,
-    "offers_with_discount": 2125,
+    "total_offers_analyzed": 2236,
+    "offers_with_discount": 2128,
     "avg_discount_pct": 43.5,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.18
+    "avg_savings_brl": 167.03
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "11648",
+      "item_id": "SHP943713750_23698029372",
+      "title": "JOGO DE CAMA Queen 500 Fios Percal Toque Algodão + 2 Fronhas 50x70 | Cobre Leito Luxo Sem Elástico",
+      "price": 39.57,
+      "original_price": 71.95,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820le-mnmy209iybcya0",
+      "affiliate_url": "https://s.shopee.com.br/115QQWQZms",
+      "published_at": "2026-12-21T02:25:53.558562+00:00"
+    },
+    {
+      "id": "11644",
+      "item_id": "SHP1810598598_58221979438",
+      "title": "Vestido Longo em Linho Assimétrico Elegante com Bolsos Laterais e Fenda",
+      "price": 66.99,
+      "original_price": 145.63,
+      "discount_pct": 54,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l4-muyxwt53jsw2e5",
+      "affiliate_url": "https://s.shopee.com.br/9AR88mIs52",
+      "published_at": "2026-12-21T02:14:57.128681+00:00"
+    },
+    {
+      "id": "11643",
+      "item_id": "SHP1291593373_23498510194",
+      "title": "kit 3 conjunto feminino short feminino de moletom cropped basico conjunto para o dia a dia Conjunto Feminino Moletinho",
+      "price": 128.99,
+      "original_price": 201.55,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lt-mugw13c85f5td9",
+      "affiliate_url": "https://s.shopee.com.br/2LanzbgdX1",
+      "published_at": "2026-12-21T02:06:00.737167+00:00"
+    },
     {
       "id": "11642",
       "item_id": "SHP347869385_23692245442",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lq-mvyad6btflkz2a",
       "affiliate_url": "https://s.shopee.com.br/2BHM6xL2r7",
       "published_at": "2026-12-20T00:46:36.702432+00:00"
-    },
-    {
-      "id": "11175",
-      "item_id": "MLB5354119258",
-      "title": "Chinelo Feminino Tamanco Ortopedica Confort Massageadora",
-      "price": 29.89,
-      "original_price": 78.9,
-      "discount_pct": 62,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "fashion",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_833537-MLB120476347887_102026-O-chinelo-feminino-tamanco-ortopedica-confort-massageadora.webp",
-      "affiliate_url": "https://meli.la/1dXpJSf",
-      "published_at": "2026-12-20T00:44:22.485367+00:00"
-    },
-    {
-      "id": "11177",
-      "item_id": "MLB65661155",
-      "title": "Tênis Flyer Runner Mesh Bdp Puma",
-      "price": 199.99,
-      "original_price": 349.99,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "fashion",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_952078-MLA106636612396_022026-O.webp",
-      "affiliate_url": "https://meli.la/2DRWeXF",
-      "published_at": "2026-12-20T00:41:51.797514+00:00"
-    },
-    {
-      "id": "11166",
-      "item_id": "SHP1588652179_21399839116",
-      "title": "Lampião Luminária Carregador Solar Camping Usb Led Lanterna",
-      "price": 38.96,
-      "original_price": 55.66,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfbf6mtx2jglde",
-      "affiliate_url": "https://s.shopee.com.br/1gL5VV10oT",
-      "published_at": "2026-12-20T00:38:46.050728+00:00"
     }
   ]
 }
