@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:41:01.268787+00:00",
+  "generated_at": "2026-12-21T14:12:30.594104+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2271,
-    "offers_with_discount": 2162,
+    "total_offers_analyzed": 2276,
+    "offers_with_discount": 2167,
     "avg_discount_pct": 43.6,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.57
+    "avg_savings_brl": 167.49
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "11782",
+      "item_id": "MLB3171817722",
+      "title": "Papel Adesivo Preto Fosco 10 Metros Lavável Papel De Parede",
+      "price": 37.9,
+      "original_price": 64.9,
+      "discount_pct": 42,
+      "coupon": "CUPOMESPECIAL25",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_615170-MLB71033019912_082023-O-papel-adesivo-preto-fosco-10-metros-lavavel-papel-de-parede.webp",
+      "affiliate_url": "https://meli.la/2DSLy9x",
+      "published_at": "2026-12-21T14:03:55.343698+00:00"
+    },
+    {
+      "id": "11766",
+      "item_id": "SHP616222685_58254148347",
+      "title": "Kit SOS Cachos Coco Shampoo + Condicionador + Creme de Pentear + Máscara Salon Line",
+      "price": 66.05,
+      "original_price": 93.03,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzwwsxlrz7l8a",
+      "affiliate_url": "https://s.shopee.com.br/1CtzrwpO2",
+      "published_at": "2026-12-21T13:56:43.314930+00:00"
+    },
+    {
+      "id": "11775",
+      "item_id": "SHP1611255418_58251620134",
+      "title": "Serra Circular Elétrica 1650w 185mmCom Guia Laser e Saída de Exaustão Aitoolzo Laranja",
+      "price": 319.99,
+      "original_price": 799.98,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m7-mvef9197rfuoce",
+      "affiliate_url": "https://s.shopee.com.br/3qPcYhwDU6",
+      "published_at": "2026-12-21T13:50:52.361561+00:00"
+    },
+    {
+      "id": "11765",
+      "item_id": "SHP1245742809_58205511504",
+      "title": "Sandália Infantil Menina Confortável Moda Feminina Vários Modelos Criança Promoção",
+      "price": 24.9,
+      "original_price": 69.17,
+      "discount_pct": 64,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lq-mwk5l693owzkd9",
+      "affiliate_url": "https://s.shopee.com.br/9fNPUCDyur",
+      "published_at": "2026-12-21T13:47:55.089705+00:00"
+    },
+    {
+      "id": "11776",
+      "item_id": "MLB6038454992",
+      "title": "Kit Tapete 3 Peças Passadeira Premium Soft Emborrachada Luxo",
+      "price": 62.79,
+      "original_price": 160.0,
+      "discount_pct": 61,
+      "coupon": "CUPOMNAHORA25",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_690675-MLB100573148656_122025-O-kit-tapete-3-pecas-passadeira-premium-soft-emborrachada-luxo.webp",
+      "affiliate_url": "https://meli.la/25MTrQS",
+      "published_at": "2026-12-21T13:42:47.335411+00:00"
+    },
     {
       "id": "11772",
       "item_id": "MLB47774357",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_606677-MLA115733886141_082026-O.webp",
       "affiliate_url": "https://meli.la/1HXsubX",
       "published_at": "2026-12-20T15:07:29.169723+00:00"
-    },
-    {
-      "id": "11345",
-      "item_id": "MLB77507619",
-      "title": "Esmerilhadeira Angular MOHOR 1100W, para Cortar e Lixar com Disco de 4.1/2\" (115 mm)",
-      "price": 112.51,
-      "original_price": 175.8,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_812132-MLA121658849316_122026-O.webp",
-      "affiliate_url": "https://meli.la/1QYtsMv",
-      "published_at": "2026-12-20T14:59:24.840590+00:00"
-    },
-    {
-      "id": "11337",
-      "item_id": "MLB36576997",
-      "title": "Kit Bolsa Tote Transversal E Bolsa Tiracolo Com Carteira Cor creme-preta",
-      "price": 96.99,
-      "original_price": 149.99,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "fashion",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_632180-MLA95531483170_102025-O.webp",
-      "affiliate_url": "https://meli.la/2dJsiuZ",
-      "published_at": "2026-12-20T14:54:22.006369+00:00"
-    },
-    {
-      "id": "11338",
-      "item_id": "MLB4300227313",
-      "title": "Regata Masculina Modelo Americano Canelada Premium",
-      "price": 29.9,
-      "original_price": 54.36,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_664360-MLB118736706272_102026-O-regata-masculina-modelo-americano-canelada-premium.webp",
-      "affiliate_url": "https://meli.la/2XyhXPQ",
-      "published_at": "2026-12-20T14:47:04.369984+00:00"
-    },
-    {
-      "id": "11334",
-      "item_id": "SHP1909361328_58216570741",
-      "title": "Chave de impacto Sem Fio 450nm sem escova 14pcs com 2 baterias Com Maleta e Acessórios (127v/220v )",
-      "price": 273.4,
-      "original_price": 569.58,
-      "discount_pct": 52,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lz-mv6v8hejuy9t88",
-      "affiliate_url": "https://s.shopee.com.br/5qAfOti7qb",
-      "published_at": "2026-12-20T14:41:20.273384+00:00"
-    },
-    {
-      "id": "11331",
-      "item_id": "SHP954497057_21599679537",
-      "title": "Tapete Geométrico de Sala Tamanho Grande Vários Tamanhos 3,00x2,00m 1,00x1,35m 2,00x1,35m 2,00x1,50m",
-      "price": 59.0,
-      "original_price": 78.67,
-      "discount_pct": 25,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lv-mmhy4kduc1dz48",
-      "affiliate_url": "https://s.shopee.com.br/1qeWcq6KMC",
-      "published_at": "2026-12-20T14:37:29.651477+00:00"
     }
   ]
 }
