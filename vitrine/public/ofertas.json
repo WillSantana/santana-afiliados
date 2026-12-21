@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:30:03.686974+00:00",
+  "generated_at": "2026-12-21T03:01:20.696369+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2236,
-    "offers_with_discount": 2128,
+    "total_offers_analyzed": 2237,
+    "offers_with_discount": 2129,
     "avg_discount_pct": 43.5,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.03
+    "avg_savings_brl": 167.27
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "11650",
+      "item_id": "MLB63944841",
+      "title": "Placa De Vídeo Arvex Amd Rx 580 8gb Gddr5 Dual Fan 256 Bits Arx-rx580-8gd5",
+      "price": 896.0,
+      "original_price": 1571.28,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_631391-MLA113365108049_062026-O.webp",
+      "affiliate_url": "https://meli.la/1hqkyLS",
+      "published_at": "2026-12-21T02:37:40.612707+00:00"
+    },
     {
       "id": "11648",
       "item_id": "SHP943713750_23698029372",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l5-mnpyl6p0wu10fb",
       "affiliate_url": "https://s.shopee.com.br/BWHjQpQCI",
       "published_at": "2026-12-20T00:48:48.020081+00:00"
-    },
-    {
-      "id": "11173",
-      "item_id": "SHP1927258075_23395376678",
-      "title": "[OFICIAL] LANBENA Máscara Removedora de Cravos 2.0 com Carvão de Bambu | Limpa Poros, Elimina Cravos Brancos e Reduz Ole",
-      "price": 59.31,
-      "original_price": 329.5,
-      "discount_pct": 82,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lq-mvyad6btflkz2a",
-      "affiliate_url": "https://s.shopee.com.br/2BHM6xL2r7",
-      "published_at": "2026-12-20T00:46:36.702432+00:00"
     }
   ]
 }
