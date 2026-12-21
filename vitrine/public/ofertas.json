@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:51:22.930737+00:00",
+  "generated_at": "2026-12-21T19:22:23.114518+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2306,
-    "offers_with_discount": 2197,
+    "total_offers_analyzed": 2308,
+    "offers_with_discount": 2199,
     "avg_discount_pct": 43.6,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.22
+    "avg_savings_brl": 168.17
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "11905",
+      "item_id": "SHP872424585_23793595084",
+      "title": "Videogame Portatil X7 PLUS Tela 4.8/4.3\" PSP +10000 Jogos Retro 8/16GB,Console de Mão Memoria Expansivel",
+      "price": 179.99,
+      "original_price": 359.98,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825au-mudgcikemvpj92",
+      "affiliate_url": "https://s.shopee.com.br/9fNPqapfFB",
+      "published_at": "2026-12-21T18:58:38.094673+00:00"
+    },
+    {
+      "id": "11918",
+      "item_id": "MLB39649742",
+      "title": "Almofada Apoio Inflável Avião Viagem Travesseiro Dormir Cor Preto Desenho Do Tecido Liso",
+      "price": 66.77,
+      "original_price": 129.9,
+      "discount_pct": 49,
+      "coupon": "POUPAAGORA15",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_608174-MLA99450915058_112025-O.webp",
+      "affiliate_url": "https://meli.la/2zBA167",
+      "published_at": "2026-12-21T18:56:07.453941+00:00"
+    },
     {
       "id": "11908",
       "item_id": "SHP822952523_58256995392",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_896679-MLA99845638301_112025-O.webp",
       "affiliate_url": "https://meli.la/1Aeozpj",
       "published_at": "2026-12-20T17:47:46.858414+00:00"
-    },
-    {
-      "id": "11429",
-      "item_id": "SHP1531785174_58266129247",
-      "title": "Porta Maquiagem Skincare Giratório 360 Graus Organizador 2 3 Andares para Perfumes Cremes",
-      "price": 40.99,
-      "original_price": 80.37,
-      "discount_pct": 49,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mg-mrubsch9ko3ob3",
-      "affiliate_url": "https://s.shopee.com.br/7Ag3BgBkY9",
-      "published_at": "2026-12-20T17:39:41.753072+00:00"
-    },
-    {
-      "id": "11422",
-      "item_id": "SHP1748423470_58211781714",
-      "title": "Kit Lençol 3Pçs Casal Queen Percal 600 Fios Linha Luxo Premium",
-      "price": 34.9,
-      "original_price": 60.17,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mc-mww1ui3iphq841",
-      "affiliate_url": "https://s.shopee.com.br/1qeWpC08mR",
-      "published_at": "2026-12-20T17:37:01.289308+00:00"
     }
   ]
 }
