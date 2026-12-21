@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:16:51.761650+00:00",
+  "generated_at": "2026-12-21T21:48:00.115746+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2308,
-    "offers_with_discount": 2199,
+    "total_offers_analyzed": 2310,
+    "offers_with_discount": 2201,
     "avg_discount_pct": 43.6,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.17
+    "avg_savings_brl": 168.09
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "11992",
+      "item_id": "SHP1074657572_19499850339",
+      "title": "kit Chuveiro Inox Quadrado 20x20 Articulado com Acabamento para Banheiro, Piscina Área Externa",
+      "price": 95.0,
+      "original_price": 202.13,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lm-mwlskawrur5ue6",
+      "affiliate_url": "https://s.shopee.com.br/4B2TTH4PgQ",
+      "published_at": "2026-12-21T21:35:30.631018+00:00"
+    },
+    {
+      "id": "11974",
+      "item_id": "MLB1465102269",
+      "title": "Tapete Sala Veludo Indiano 2,00x1,50 Luxuoso Aveludado -",
+      "price": 115.99,
+      "original_price": 159.0,
+      "discount_pct": 27,
+      "coupon": "POUPAAGORA15",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_933613-MLB122080353972_122026-O-tapete-sala-veludo-indiano-200x150-luxuoso-aveludado-.webp",
+      "affiliate_url": "https://meli.la/2Z4Mx8V",
+      "published_at": "2026-12-21T21:33:13.098656+00:00"
+    },
     {
       "id": "11905",
       "item_id": "SHP872424585_23793595084",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-81zvl-mids47s71rev71",
       "affiliate_url": "https://s.shopee.com.br/4fyiE3E9Dy",
       "published_at": "2026-12-20T17:53:49.352158+00:00"
-    },
-    {
-      "id": "11421",
-      "item_id": "SHP1064097782_58271707913",
-      "title": "Kit Conjunto Milano Dourado Original  Camiseta e Calça moletom Moda masculina camiseta casual Malha Algodão + Calça",
-      "price": 79.9,
-      "original_price": 128.87,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82581-muuxu8ooamfaa7",
-      "affiliate_url": "https://s.shopee.com.br/8fUqycIiGY",
-      "published_at": "2026-12-20T17:51:06.340843+00:00"
-    },
-    {
-      "id": "11439",
-      "item_id": "MLB37645036",
-      "title": "Protetor Solar Capital Soleil Hydra-matte Fps 50 Cor 6.0 30g Vichy",
-      "price": 57.89,
-      "original_price": 98.9,
-      "discount_pct": 41,
-      "coupon": "VICHY15OFF",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_896679-MLA99845638301_112025-O.webp",
-      "affiliate_url": "https://meli.la/1Aeozpj",
-      "published_at": "2026-12-20T17:47:46.858414+00:00"
     }
   ]
 }
