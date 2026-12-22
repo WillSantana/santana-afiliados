@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:10:01.871345+00:00",
+  "generated_at": "2026-12-22T21:42:16.685717+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,13 +10,33 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2391,
-    "offers_with_discount": 2280,
+    "total_offers_analyzed": 2393,
+    "offers_with_discount": 2282,
     "avg_discount_pct": 43.7,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.68
+    "avg_savings_brl": 166.74
   },
   "featured_deals": [
+    {
+      "id": "12464",
+      "item_id": "SHP1509466431_43809108037",
+      "title": "Esmerilhadeira Lixadeira Angular 115mm 11000rpm",
+      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mua3tmipjvnp84",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "price": 110.99,
+      "original_price": 528.52,
+      "discount_pct": 79,
+      "savings_brl": 417.53,
+      "coupon": "",
+      "deliveries_count": 0,
+      "deal_score": 141.7,
+      "affiliate_url": "https://s.shopee.com.br/8Ks41BVXvz",
+      "published_at": "2026-12-22T21:33:00.913365+00:00",
+      "highlight_badge": "OFERTA MAIS GRITANTE",
+      "highlight_reason": "79% OFF (1.8x acima da média do site) · economia de R$ 417,53"
+    },
     {
       "id": "12377",
       "item_id": "MLB79982377",
@@ -34,7 +54,7 @@
       "deal_score": 138.7,
       "affiliate_url": "https://meli.la/2gAkVXJ",
       "published_at": "2026-12-22T18:04:05.503776+00:00",
-      "highlight_badge": "OFERTA MAIS GRITANTE",
+      "highlight_badge": "DESCONTO AGRESSIVO",
       "highlight_reason": "75% OFF (1.7x acima da média do site) · economia de R$ 149,91"
     },
     {
@@ -56,29 +76,39 @@
       "published_at": "2026-12-21T17:11:42.698836+00:00",
       "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "72% OFF (1.6x acima da média do site) · economia de R$ 164,29"
-    },
-    {
-      "id": "11756",
-      "item_id": "SHP768604265_23591296899",
-      "title": "Clareador de virilha e Axila Manchas na Pele e Parte Intima - Clear Beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lr-mt3c0xgxp7no88",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "price": 28.99,
-      "original_price": 120.79,
-      "discount_pct": 76,
-      "savings_brl": 91.8,
-      "coupon": "",
-      "deliveries_count": 4,
-      "deal_score": 133.7,
-      "affiliate_url": "https://s.shopee.com.br/3qPcX0qIq3",
-      "published_at": "2026-12-21T13:29:57.359062+00:00",
-      "highlight_badge": "DESCONTO AGRESSIVO",
-      "highlight_reason": "76% OFF (1.7x acima da média do site) · economia de R$ 91,80"
     }
   ],
   "offers": [
+    {
+      "id": "12399",
+      "item_id": "MLB80460108",
+      "title": "Combo Booster Pokémon Celebração 30 Anos Copag Original",
+      "price": 254.9,
+      "original_price": 299.0,
+      "discount_pct": 15,
+      "coupon": "LVMELI",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_973590-MLA121731202078_122026-O.webp",
+      "affiliate_url": "https://meli.la/1373t9f",
+      "published_at": "2026-12-22T21:35:39.864348+00:00"
+    },
+    {
+      "id": "12464",
+      "item_id": "SHP1509466431_43809108037",
+      "title": "Esmerilhadeira Lixadeira Angular 115mm 11000rpm",
+      "price": 110.99,
+      "original_price": 528.52,
+      "discount_pct": 79,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mua3tmipjvnp84",
+      "affiliate_url": "https://s.shopee.com.br/8Ks41BVXvz",
+      "published_at": "2026-12-22T21:33:00.913365+00:00"
+    },
     {
       "id": "12402",
       "item_id": "MLB79065554",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m7-mvef9197rfuoce",
       "affiliate_url": "https://s.shopee.com.br/3qPcYhwDU6",
       "published_at": "2026-12-21T13:50:52.361561+00:00"
-    },
-    {
-      "id": "11765",
-      "item_id": "SHP1245742809_58205511504",
-      "title": "Sandália Infantil Menina Confortável Moda Feminina Vários Modelos Criança Promoção",
-      "price": 24.9,
-      "original_price": 69.17,
-      "discount_pct": 64,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lq-mwk5l693owzkd9",
-      "affiliate_url": "https://s.shopee.com.br/9fNPUCDyur",
-      "published_at": "2026-12-21T13:47:55.089705+00:00"
-    },
-    {
-      "id": "11776",
-      "item_id": "MLB6038454992",
-      "title": "Kit Tapete 3 Peças Passadeira Premium Soft Emborrachada Luxo",
-      "price": 62.79,
-      "original_price": 160.0,
-      "discount_pct": 61,
-      "coupon": "CUPOMNAHORA25",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_690675-MLB100573148656_122025-O-kit-tapete-3-pecas-passadeira-premium-soft-emborrachada-luxo.webp",
-      "affiliate_url": "https://meli.la/25MTrQS",
-      "published_at": "2026-12-21T13:42:47.335411+00:00"
     }
   ]
 }
