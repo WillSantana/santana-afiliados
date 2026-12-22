@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:43:51.497164+00:00",
+  "generated_at": "2026-12-22T11:19:14.261358+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2317,
-    "offers_with_discount": 2208,
+    "total_offers_analyzed": 2319,
+    "offers_with_discount": 2210,
     "avg_discount_pct": 43.7,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.18
+    "avg_savings_brl": 168.16
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "12162",
+      "item_id": "SHP1628500054_58258357657",
+      "title": "🧡 Creme De Massagem Drenagem Linfática – Morena Brasil | 1kg - Estimula A Circulação Sanguínea E Linfática",
+      "price": 39.9,
+      "original_price": 79.8,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-mmrlz61bbpc032",
+      "affiliate_url": "https://s.shopee.com.br/4LLuZHCSUv",
+      "published_at": "2026-12-22T11:15:30.960804+00:00"
+    },
+    {
+      "id": "12113",
+      "item_id": "MLB67490678",
+      "title": "Ventilador de Teto com Controle, 42\" e Luz LED para Ambientes Internos",
+      "price": 244.02,
+      "original_price": 499.0,
+      "discount_pct": 51,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_682514-MLA109160110978_042026-O.webp",
+      "affiliate_url": "https://meli.la/1vSfCaU",
+      "published_at": "2026-12-22T11:04:13.717824+00:00"
+    },
     {
       "id": "12109",
       "item_id": "MLB32717965",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_862969-MLA99834141503_112025-O.webp",
       "affiliate_url": "https://meli.la/1jYCkr5",
       "published_at": "2026-12-20T21:58:58.320116+00:00"
-    },
-    {
-      "id": "11469",
-      "item_id": "MLB57363361",
-      "title": "Cordão Pisca Pisca 30m 300 Leds Lph Interno P/ Árvore Natal Luz Decoração Condomínio Apartamento Casa Cor Das Luzes Branco Quente",
-      "price": 55.89,
-      "original_price": 233.17,
-      "discount_pct": 76,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_978316-MLA121472054111_112026-O.webp",
-      "affiliate_url": "https://meli.la/15Zwvz5",
-      "published_at": "2026-12-20T21:56:38.182912+00:00"
-    },
-    {
-      "id": "11444",
-      "item_id": "SHP754590769_58208741912",
-      "title": "Kit 5 Pulseiras Femininas Ajustáveis Estilo Praia Boho Chic Dourado/Prata Conjunto Elegante Moda Verão",
-      "price": 29.99,
-      "original_price": 90.88,
-      "discount_pct": 67,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-81ztk-mn05m4ijp05ka7",
-      "affiliate_url": "https://s.shopee.com.br/AUwVCeFThx",
-      "published_at": "2026-12-20T18:44:17.172857+00:00"
     }
   ]
 }
