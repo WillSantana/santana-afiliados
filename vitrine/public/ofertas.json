@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:19:14.261358+00:00",
+  "generated_at": "2026-12-22T11:41:17.540976+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2319,
-    "offers_with_discount": 2210,
+    "total_offers_analyzed": 2321,
+    "offers_with_discount": 2212,
     "avg_discount_pct": 43.7,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.16
+    "avg_savings_brl": 168.02
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "12190",
+      "item_id": "MLB19971135",
+      "title": "Fita Led Amarela 2835 Quente 5m 300 Led Dupla Face Fonte Cor da luz Branco-quente IP20 Maffacioli",
+      "price": 26.14,
+      "original_price": 48.62,
+      "discount_pct": 46,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_612334-MLA118393558147_092026-O.webp",
+      "affiliate_url": "https://meli.la/2Mygc9Y",
+      "published_at": "2026-12-22T11:31:33.044823+00:00"
+    },
+    {
+      "id": "12176",
+      "item_id": "SHP1557323370_22998933749",
+      "title": "Toalha de Banho Felpa Coral Vintage 70*140cm,280g – Secagem Rápida, Absorvente, Spa, Hotel e Casa",
+      "price": 28.71,
+      "original_price": 39.88,
+      "discount_pct": 28,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lb-mm1savb6qcjr52",
+      "affiliate_url": "https://s.shopee.com.br/907k8d1DhJ",
+      "published_at": "2026-12-22T11:28:09.666941+00:00"
+    },
     {
       "id": "12162",
       "item_id": "SHP1628500054_58258357657",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_862833-MLA116822233699_082026-O.webp",
       "affiliate_url": "https://meli.la/2kFXeoj",
       "published_at": "2026-12-20T22:03:51.833320+00:00"
-    },
-    {
-      "id": "11545",
-      "item_id": "MLB6279691",
-      "title": "Perfume Masculino Azzaro Wanted Edt 100ml",
-      "price": 402.32,
-      "original_price": 919.0,
-      "discount_pct": 56,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_970371-MLA114307069732_082026-O.webp",
-      "affiliate_url": "https://meli.la/1uXr66p",
-      "published_at": "2026-12-20T22:01:15.298386+00:00"
-    },
-    {
-      "id": "11544",
-      "item_id": "MLB22609919",
-      "title": "Protetor Solar Facial Hydra-matte Fps50 Cor 5.0 30g Vichy",
-      "price": 61.63,
-      "original_price": 98.9,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_862969-MLA99834141503_112025-O.webp",
-      "affiliate_url": "https://meli.la/1jYCkr5",
-      "published_at": "2026-12-20T21:58:58.320116+00:00"
     }
   ]
 }
