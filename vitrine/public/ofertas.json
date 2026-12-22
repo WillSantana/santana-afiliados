@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:29:32.090716+00:00",
+  "generated_at": "2026-12-22T16:01:47.402557+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2356,
-    "offers_with_discount": 2246,
+    "total_offers_analyzed": 2358,
+    "offers_with_discount": 2248,
     "avg_discount_pct": 43.7,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.56
+    "avg_savings_brl": 167.46
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "12313",
+      "item_id": "SHP408653169_46360468172",
+      "title": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
+      "price": 39.99,
+      "original_price": 99.98,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
+      "affiliate_url": "https://s.shopee.com.br/9pgrPnjFGT",
+      "published_at": "2026-12-22T15:58:21.653540+00:00"
+    },
+    {
+      "id": "12314",
+      "item_id": "MLB5044450006",
+      "title": "Conjunto Kit 12 Peças Utensílios Em Silicone Para Cozinha",
+      "price": 75.54,
+      "original_price": 139.9,
+      "discount_pct": 46,
+      "coupon": "MAISOFERTAS15",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_677590-MLB122981716081_122026-O-conjunto-kit-12-pecas-utensilios-em-silicone-para-cozinha.webp",
+      "affiliate_url": "https://meli.la/1VDhGs2",
+      "published_at": "2026-12-22T15:32:23.823901+00:00"
+    },
     {
       "id": "12297",
       "item_id": "SHP1457062546_52917359073",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820me-mub6dcxw9gjm27",
       "affiliate_url": "https://s.shopee.com.br/9AR8jMQJd5",
       "published_at": "2026-12-21T11:15:26.198599+00:00"
-    },
-    {
-      "id": "11676",
-      "item_id": "MLB57468779",
-      "title": "Bomba Elétrica Portátil Digital Para Encher Pneu De Carro Moto Bicicleta Inflador Automotivo Cor Preto",
-      "price": 160.0,
-      "original_price": 399.98,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_919649-MLA112122698633_052026-O.webp",
-      "affiliate_url": "https://meli.la/2pfsM63",
-      "published_at": "2026-12-21T11:05:35.911944+00:00"
-    },
-    {
-      "id": "11650",
-      "item_id": "MLB63944841",
-      "title": "Placa De Vídeo Arvex Amd Rx 580 8gb Gddr5 Dual Fan 256 Bits Arx-rx580-8gd5",
-      "price": 896.0,
-      "original_price": 1571.28,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_631391-MLA113365108049_062026-O.webp",
-      "affiliate_url": "https://meli.la/1hqkyLS",
-      "published_at": "2026-12-21T02:37:40.612707+00:00"
     }
   ]
 }
