@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:09:18.827356+00:00",
+  "generated_at": "2026-12-22T23:40:17.945178+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2394,
-    "offers_with_discount": 2283,
+    "total_offers_analyzed": 2395,
+    "offers_with_discount": 2284,
     "avg_discount_pct": 43.7,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.68
+    "avg_savings_brl": 166.65
   },
   "featured_deals": [
     {
@@ -38,6 +38,26 @@
       "highlight_reason": "79% OFF (1.8x acima da média do site) · economia de R$ 417,53"
     },
     {
+      "id": "12496",
+      "item_id": "MLB6204376680",
+      "title": "Copo Térmico 350ml Tampa Antivazamento Inox Parede Dupla",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_670485-MLB105434845426_012026-O-copo-termico-350ml-tampa-antivazamento-inox-parede-dupla.webp",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "price": 28.32,
+      "original_price": 123.17,
+      "discount_pct": 77,
+      "savings_brl": 94.85,
+      "coupon": "SUPERPROMO35",
+      "deliveries_count": 2,
+      "deal_score": 138.8,
+      "affiliate_url": "https://meli.la/1oiAa2U",
+      "published_at": "2026-12-22T23:11:29.124746+00:00",
+      "highlight_badge": "DESCONTO AGRESSIVO",
+      "highlight_reason": "77% OFF (1.8x acima da média do site) · economia de R$ 94,85"
+    },
+    {
       "id": "12377",
       "item_id": "MLB79982377",
       "title": "Árvore De Natal 2.10 Metros 600 Galhos Grande Tradicional Luxo Cor Verde PREMIUM Sambalelê",
@@ -56,29 +76,24 @@
       "published_at": "2026-12-22T18:04:05.503776+00:00",
       "highlight_badge": "DESCONTO AGRESSIVO",
       "highlight_reason": "75% OFF (1.7x acima da média do site) · economia de R$ 149,91"
-    },
-    {
-      "id": "11848",
-      "item_id": "SHP560378304_58272217757",
-      "title": "Kit 3 Camisetas Infantil Menino Manga Curta Camisa Básica Estampa NY Algodão Confortável Tamanhos 6 ao 16",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258y-mv408nirgyyw76",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "price": 63.89,
-      "original_price": 228.18,
-      "discount_pct": 72,
-      "savings_brl": 164.29,
-      "coupon": "",
-      "deliveries_count": 6,
-      "deal_score": 134.0,
-      "affiliate_url": "https://s.shopee.com.br/9AR97eyk3T",
-      "published_at": "2026-12-21T17:11:42.698836+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
-      "highlight_reason": "72% OFF (1.6x acima da média do site) · economia de R$ 164,29"
     }
   ],
   "offers": [
+    {
+      "id": "12496",
+      "item_id": "MLB6204376680",
+      "title": "Copo Térmico 350ml Tampa Antivazamento Inox Parede Dupla",
+      "price": 28.32,
+      "original_price": 123.17,
+      "discount_pct": 77,
+      "coupon": "SUPERPROMO35",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_670485-MLB105434845426_012026-O-copo-termico-350ml-tampa-antivazamento-inox-parede-dupla.webp",
+      "affiliate_url": "https://meli.la/1oiAa2U",
+      "published_at": "2026-12-22T23:11:29.124746+00:00"
+    },
     {
       "id": "12431",
       "item_id": "SHP558153208_22494944636",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_615170-MLB71033019912_082023-O-papel-adesivo-preto-fosco-10-metros-lavavel-papel-de-parede.webp",
       "affiliate_url": "https://meli.la/2DSLy9x",
       "published_at": "2026-12-21T14:03:55.343698+00:00"
-    },
-    {
-      "id": "11766",
-      "item_id": "SHP616222685_58254148347",
-      "title": "Kit SOS Cachos Coco Shampoo + Condicionador + Creme de Pentear + Máscara Salon Line",
-      "price": 66.05,
-      "original_price": 93.03,
-      "discount_pct": 29,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzwwsxlrz7l8a",
-      "affiliate_url": "https://s.shopee.com.br/1CtzrwpO2",
-      "published_at": "2026-12-21T13:56:43.314930+00:00"
     }
   ]
 }
