@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:33:45.474742+00:00",
+  "generated_at": "2026-12-22T19:04:41.279279+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2387,
-    "offers_with_discount": 2276,
+    "total_offers_analyzed": 2391,
+    "offers_with_discount": 2280,
     "avg_discount_pct": 43.7,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.9
+    "avg_savings_brl": 166.68
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "12402",
+      "item_id": "MLB79065554",
+      "title": "Garrafa Térmica 1L com Canudo Alça Aço Inox 304 À Prova de Vazamento Azul-turquesa",
+      "price": 69.99,
+      "original_price": 99.0,
+      "discount_pct": 29,
+      "coupon": "CUPOMNAHORA30",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_961420-MLA117360089299_092026-O.webp",
+      "affiliate_url": "https://meli.la/2eX4tkm",
+      "published_at": "2026-12-22T18:48:31.621793+00:00"
+    },
+    {
+      "id": "12396",
+      "item_id": "SHP360232828_23392491865",
+      "title": "A MAIS QUERIDA DO BRASIL!  Armário Espelheira com Porta Cleopatra - VÁRIAS CORES",
+      "price": 129.98,
+      "original_price": 249.96,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98p-lmhnd9ct375i07",
+      "affiliate_url": "https://s.shopee.com.br/9V41EAXr0n",
+      "published_at": "2026-12-22T18:43:58.175515+00:00"
+    },
+    {
+      "id": "12398",
+      "item_id": "MLB79396270",
+      "title": "Pokémon Celebração de 30 anos – Blister Triplo com Adesivo Exeggutor",
+      "price": 96.99,
+      "original_price": 99.99,
+      "discount_pct": 3,
+      "coupon": "LVMELI",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_744380-MLA116261011480_092026-O.webp",
+      "affiliate_url": "https://meli.la/1d8G9sR",
+      "published_at": "2026-12-22T18:41:25.863084+00:00"
+    },
+    {
+      "id": "12395",
+      "item_id": "SHP353873361_58213907160",
+      "title": "Conjunto 10 ou 20 Organizador de Sapatos Ajustável Antiderrapante Sapateira Porta Sapato",
+      "price": 25.64,
+      "original_price": 40.06,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-820m5-mtrihhr7gu83f1",
+      "affiliate_url": "https://s.shopee.com.br/LpmIZLGhm",
+      "published_at": "2026-12-22T18:36:18.823319+00:00"
+    },
     {
       "id": "12368",
       "item_id": "MLB18630341",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_690675-MLB100573148656_122025-O-kit-tapete-3-pecas-passadeira-premium-soft-emborrachada-luxo.webp",
       "affiliate_url": "https://meli.la/25MTrQS",
       "published_at": "2026-12-21T13:42:47.335411+00:00"
-    },
-    {
-      "id": "11772",
-      "item_id": "MLB47774357",
-      "title": "Yab - Kit 2 Luvas Térmica Silicone P/ Forno Fogão Cozinha Forrada -40ºc Até 230ºc Proteção Resistente Ao Calor - Vermelho",
-      "price": 34.91,
-      "original_price": 99.99,
-      "discount_pct": 65,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_931613-MLA109922794579_042026-O.webp",
-      "affiliate_url": "https://meli.la/2a8kyZg",
-      "published_at": "2026-12-21T13:36:13.604795+00:00"
-    },
-    {
-      "id": "11756",
-      "item_id": "SHP768604265_23591296899",
-      "title": "Clareador de virilha e Axila Manchas na Pele e Parte Intima - Clear Beauty",
-      "price": 28.99,
-      "original_price": 120.79,
-      "discount_pct": 76,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lr-mt3c0xgxp7no88",
-      "affiliate_url": "https://s.shopee.com.br/3qPcX0qIq3",
-      "published_at": "2026-12-21T13:29:57.359062+00:00"
-    },
-    {
-      "id": "11770",
-      "item_id": "MLB65784116",
-      "title": "Gancho De Parede Multiuso Cabideiro Preto Fosco - Kit 5 Unidades",
-      "price": 28.19,
-      "original_price": 56.99,
-      "discount_pct": 51,
-      "coupon": "SOUVIP22",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_676563-MLA107430244643_022026-O.webp",
-      "affiliate_url": "https://meli.la/21JoQH4",
-      "published_at": "2026-12-21T13:26:55.575603+00:00"
-    },
-    {
-      "id": "11751",
-      "item_id": "SHP1357469135_58211945177",
-      "title": "Jogo de Panelas Aço Inox 304 10 Peças Fundo Triplo com Tampas para Fogão a Gás, Elétrico e Indução",
-      "price": 629.99,
-      "original_price": 1499.98,
-      "discount_pct": 58,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ls-mu374zdjzw1ua9",
-      "affiliate_url": "https://s.shopee.com.br/9pgpfplqL7",
-      "published_at": "2026-12-21T13:23:14.802222+00:00"
     }
   ]
 }
