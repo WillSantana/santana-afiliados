@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:32:22.434019+00:00",
+  "generated_at": "2026-12-22T01:03:18.732433+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -18,26 +18,6 @@
   },
   "featured_deals": [
     {
-      "id": "11173",
-      "item_id": "SHP1927258075_23395376678",
-      "title": "[OFICIAL] LANBENA Máscara Removedora de Cravos 2.0 com Carvão de Bambu | Limpa Poros, Elimina Cravos Brancos e Reduz Ole",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lq-mvyad6btflkz2a",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "price": 59.31,
-      "original_price": 329.5,
-      "discount_pct": 82,
-      "savings_brl": 270.19,
-      "coupon": "",
-      "deliveries_count": 0,
-      "deal_score": 143.2,
-      "affiliate_url": "https://s.shopee.com.br/2BHM6xL2r7",
-      "published_at": "2026-12-20T00:46:36.702432+00:00",
-      "highlight_badge": "OFERTA MAIS GRITANTE",
-      "highlight_reason": "82% OFF (1.9x acima da média do site) · economia de R$ 270,19"
-    },
-    {
       "id": "11299",
       "item_id": "SHP457864097_29379615929",
       "title": "Dr.Althea 345 Relief Cream 50ml, 15ml, 147 Barrier Cream 50ml",
@@ -54,7 +34,7 @@
       "deal_score": 138.0,
       "affiliate_url": "https://s.shopee.com.br/qlzLmUg29",
       "published_at": "2026-12-20T13:15:56.064124+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_badge": "OFERTA MAIS GRITANTE",
       "highlight_reason": "73% OFF (1.7x acima da média do site) · economia de R$ 159,52"
     },
     {
@@ -76,6 +56,26 @@
       "published_at": "2026-12-21T17:11:42.698836+00:00",
       "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "72% OFF (1.6x acima da média do site) · economia de R$ 164,29"
+    },
+    {
+      "id": "11283",
+      "item_id": "SHP275158536_8130767755",
+      "title": "Máquina de Costura Singer Facilita Pro Dual Voltage 4511",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mc-mvdiadst3jsye0",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "price": 1195.64,
+      "original_price": 3985.47,
+      "discount_pct": 70,
+      "savings_brl": 2789.83,
+      "coupon": "",
+      "deliveries_count": 1,
+      "deal_score": 133.7,
+      "affiliate_url": "https://s.shopee.com.br/2qX3gGFOWM",
+      "published_at": "2026-12-20T12:26:53.153454+00:00",
+      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_reason": "70% OFF (1.6x acima da média do site) · economia de R$ 2.789,83"
     }
   ],
   "offers": [
