@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:01:47.402557+00:00",
+  "generated_at": "2026-12-22T16:35:44.525324+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2358,
-    "offers_with_discount": 2248,
+    "total_offers_analyzed": 2362,
+    "offers_with_discount": 2251,
     "avg_discount_pct": 43.7,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.46
+    "avg_savings_brl": 167.57
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "12329",
+      "item_id": "MLB24572441",
+      "title": "Mini Processador Alimentos Alho Elétrico Recarregável Usb Cor Verde",
+      "price": 26.99,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "DESCONTOEXTRA30",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_738204-MLA99585847040_122025-O.webp",
+      "affiliate_url": "https://meli.la/1dwa3Dx",
+      "published_at": "2026-12-22T16:31:18.639185+00:00"
+    },
+    {
+      "id": "12269",
+      "item_id": "SHP493109554_18397830468",
+      "title": "Kit Bolsa de Praia de Palha de Alta Qualidade e Chinelo de Tira",
+      "price": 59.9,
+      "original_price": 99.83,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lv-mtsgptlqfnr784",
+      "affiliate_url": "https://s.shopee.com.br/BWLx9ywgO",
+      "published_at": "2026-12-22T16:20:48.764715+00:00"
+    },
+    {
+      "id": "12309",
+      "item_id": "SHP446199435_22822292000",
+      "title": "BERMUDA  MASCULINA DM 100 % ALGODÃO DE SARJA BSJA",
+      "price": 64.84,
+      "original_price": 99.75,
+      "discount_pct": 35,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-820lo-mvrgtuhm5ts320",
+      "affiliate_url": "https://s.shopee.com.br/7KzWTRGDIn",
+      "published_at": "2026-12-22T16:17:31.463693+00:00"
+    },
+    {
+      "id": "12310",
+      "item_id": "MLB80744091",
+      "title": "Climatizador de Ar Portátil 15L Umidificador Evaporativo 3 Velocidades 3 Modos de Vento Temporizador Resfriamento Touch Controle Remoto",
+      "price": 539.99,
+      "original_price": 1199.99,
+      "discount_pct": 55,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_967603-MLA124033483681_122026-O.webp",
+      "affiliate_url": "https://meli.la/2owq9G1",
+      "published_at": "2026-12-22T16:04:52.171566+00:00"
+    },
     {
       "id": "12313",
       "item_id": "SHP408653169_46360468172",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820le-mvjl847ynqip79",
       "affiliate_url": "https://s.shopee.com.br/40j2biH85p",
       "published_at": "2026-12-21T11:40:40.385954+00:00"
-    },
-    {
-      "id": "11673",
-      "item_id": "MLB68590003",
-      "title": "Espelho Orgânico 70x30cm Moldura De Couro Caramelo Decorativos Sala Premium Luxo Closet Corpo Inteiro Para Quarto Sala Camarim Hall Moderno Reforçado Prime Vmex",
-      "price": 74.99,
-      "original_price": 219.0,
-      "discount_pct": 66,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_883025-MLA110850923287_042026-O.webp",
-      "affiliate_url": "https://meli.la/1yprcAm",
-      "published_at": "2026-12-21T11:32:27.148628+00:00"
-    },
-    {
-      "id": "11695",
-      "item_id": "SHP1874606371_58264285006",
-      "title": "Bebê Reborn Boneca 48cm Menina Silicone Kit Completo Pode dar Banho",
-      "price": 205.0,
-      "original_price": 602.94,
-      "discount_pct": 66,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lz-mqokfwy680sg54",
-      "affiliate_url": "https://s.shopee.com.br/1LiHQHNQTO",
-      "published_at": "2026-12-21T11:27:46.697919+00:00"
-    },
-    {
-      "id": "11692",
-      "item_id": "MLB78754874",
-      "title": "Pente Elétrico Alisador Barba Cabelo Masculino KAVON Chapinha Prancha Cerâmica Modelador Profissional Bivolt Portátil",
-      "price": 30.71,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "CUPOMDISPONIVEL25",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_663982-MLA116994753607_082026-O.webp",
-      "affiliate_url": "https://meli.la/2JXeGVV",
-      "published_at": "2026-12-21T11:18:54.089835+00:00"
-    },
-    {
-      "id": "11687",
-      "item_id": "SHP477830416_53569251039",
-      "title": "Fundo Fotográfico 1,50 x 2,20m Cenário Tecido Ano Novo Festa Decoração Réveillon Painel",
-      "price": 55.44,
-      "original_price": 84.0,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820me-mub6dcxw9gjm27",
-      "affiliate_url": "https://s.shopee.com.br/9AR8jMQJd5",
-      "published_at": "2026-12-21T11:15:26.198599+00:00"
     }
   ]
 }
