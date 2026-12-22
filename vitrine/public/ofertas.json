@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:12:45.306974+00:00",
+  "generated_at": "2026-12-22T22:26:44.973627+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2393,
-    "offers_with_discount": 2282,
+    "total_offers_analyzed": 2394,
+    "offers_with_discount": 2283,
     "avg_discount_pct": 43.7,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.74
+    "avg_savings_brl": 166.68
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "12431",
+      "item_id": "SHP558153208_22494944636",
+      "title": "Sandália Infantil Papete Menino Molekinho Dia a Dia Calce Facil Original Promoção",
+      "price": 57.99,
+      "original_price": 99.98,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-81zty-mn1ssihzfev9f0",
+      "affiliate_url": "https://s.shopee.com.br/9KkbAwrJRs",
+      "published_at": "2026-12-22T22:21:05.826718+00:00"
+    },
     {
       "id": "12399",
       "item_id": "MLB80460108",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzwwsxlrz7l8a",
       "affiliate_url": "https://s.shopee.com.br/1CtzrwpO2",
       "published_at": "2026-12-21T13:56:43.314930+00:00"
-    },
-    {
-      "id": "11775",
-      "item_id": "SHP1611255418_58251620134",
-      "title": "Serra Circular Elétrica 1650w 185mmCom Guia Laser e Saída de Exaustão Aitoolzo Laranja",
-      "price": 319.99,
-      "original_price": 799.98,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m7-mvef9197rfuoce",
-      "affiliate_url": "https://s.shopee.com.br/3qPcYhwDU6",
-      "published_at": "2026-12-21T13:50:52.361561+00:00"
     }
   ]
 }
