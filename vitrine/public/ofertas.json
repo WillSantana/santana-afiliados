@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:01:15.126522+00:00",
+  "generated_at": "2026-12-23T14:33:08.012910+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2448,
-    "offers_with_discount": 2333,
+    "total_offers_analyzed": 2453,
+    "offers_with_discount": 2338,
     "avg_discount_pct": 43.7,
     "max_discount_pct": 90,
-    "avg_savings_brl": 169.02
+    "avg_savings_brl": 169.23
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "12763",
+      "item_id": "SHP1459307687_48207091798",
+      "title": "Conjunto De Fondue De Fusão , Máquina Aquecedora De Fonte Chocolate Fofa Para Queijo , Manteiga & Doces",
+      "price": 78.99,
+      "original_price": 292.56,
+      "discount_pct": 73,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-823p1-moh9ekwwkjkdb8",
+      "affiliate_url": "https://s.shopee.com.br/7pvoYLy7CT",
+      "published_at": "2026-12-23T14:29:33.378020+00:00"
+    },
+    {
+      "id": "12709",
+      "item_id": "SHP829012010_58215579449",
+      "title": "Console Nintendo Switch OLED + Super Mario Bros + 3 Meses NSO",
+      "price": 1999.0,
+      "original_price": 2701.35,
+      "discount_pct": 26,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ld-mrhncjeix1jae6",
+      "affiliate_url": "https://s.shopee.com.br/4fymmIP1sb",
+      "published_at": "2026-12-23T14:24:23.259397+00:00"
+    },
+    {
+      "id": "12695",
+      "item_id": "SHP1883535850_58218866882",
+      "title": "Tamanco Feminino Mule Azul Marinho Salto Bloco Bico Quadrado com Borboleta Dourada Elegante",
+      "price": 59.99,
+      "original_price": 119.98,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-820mg-mudkb779j7ybe3",
+      "affiliate_url": "https://s.shopee.com.br/9pgsvAXtt4",
+      "published_at": "2026-12-23T14:20:59.920942+00:00"
+    },
+    {
+      "id": "12699",
+      "item_id": "SHP1696181639_58251807217",
+      "title": "Body Splash Cheiro de Perigo 200ml Spoiler Fragrância Feminina Perfumada Marcante para Dia e Noite",
+      "price": 67.7,
+      "original_price": 99.56,
+      "discount_pct": 32,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lz-mts5mch6xtz64f",
+      "affiliate_url": "https://s.shopee.com.br/6VQQwlELEj",
+      "published_at": "2026-12-23T14:11:56.537887+00:00"
+    },
+    {
+      "id": "12702",
+      "item_id": "SHP1605250258_58250310203",
+      "title": "Mesa de Cabeceira 100% MDF 2 Gavetas Toledo Nature 69x45 Cm Casamia",
+      "price": 221.02,
+      "original_price": 552.55,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lv-muuoz0kn4740f0",
+      "affiliate_url": "https://s.shopee.com.br/2BHRlGKKpN",
+      "published_at": "2026-12-23T14:07:47.799706+00:00"
+    },
     {
       "id": "12720",
       "item_id": "SHP1343318906_47921292258",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_774263-MLA82972047382_032025-O.webp",
       "affiliate_url": "https://meli.la/2K5FN7C",
       "published_at": "2026-12-22T12:39:54.822718+00:00"
-    },
-    {
-      "id": "12262",
-      "item_id": "MLB73958524",
-      "title": "Depilador Elétrico Feminino 4 Em 1 Aparador De Pelos Recarregável USB Rosto Buço Axila Corpo Área Íntima Bivolt",
-      "price": 49.9,
-      "original_price": 78.9,
-      "discount_pct": 37,
-      "coupon": "CUPOMESPECIAL25",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_741799-MLA112263135984_062026-O.webp",
-      "affiliate_url": "https://meli.la/2YWvo6R",
-      "published_at": "2026-12-22T12:37:39.965426+00:00"
-    },
-    {
-      "id": "12048",
-      "item_id": "SHP1841731411_58263459489",
-      "title": "Desentupidor Alta Pressão Tipo Bomba De Sucção Borracha Para Pia Vaso Sanitários Ralo Cano Esgoto",
-      "price": 28.58,
-      "original_price": 50.14,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259g-mq4ikbfwlvr5b7",
-      "affiliate_url": "https://s.shopee.com.br/1BOs0TSBGR",
-      "published_at": "2026-12-22T12:31:37.494624+00:00"
-    },
-    {
-      "id": "12238",
-      "item_id": "SHP1224304136_58261563816",
-      "title": "Assentador De Pisos Máquina 48v Recarregável Com 2 Baterias",
-      "price": 219.49,
-      "original_price": 309.14,
-      "discount_pct": 29,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-823q7-mosfvtrrmqrv2c",
-      "affiliate_url": "https://s.shopee.com.br/4VfKqJKzRU",
-      "published_at": "2026-12-22T12:26:30.561291+00:00"
-    },
-    {
-      "id": "12249",
-      "item_id": "MLB49765667",
-      "title": "Jogo Cyberpunk 2077 Ultimate Edition Switch 2 Midia Fisica",
-      "price": 429.0,
-      "original_price": 544.27,
-      "discount_pct": 21,
-      "coupon": "MELI5L",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_879411-MLA99446004616_112025-O.webp",
-      "affiliate_url": "https://meli.la/2NcuM8n",
-      "published_at": "2026-12-22T12:24:13.840790+00:00"
-    },
-    {
-      "id": "12245",
-      "item_id": "MLB67975419",
-      "title": "Tony Hawk S Pro Skater 3 + 4 Collector S Edition Ps5",
-      "price": 999.9,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "MELI5L",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_888776-MLA109548191450_042026-O.webp",
-      "affiliate_url": "https://meli.la/1nV2V8E",
-      "published_at": "2026-12-22T12:17:48.402036+00:00"
     }
   ]
 }
