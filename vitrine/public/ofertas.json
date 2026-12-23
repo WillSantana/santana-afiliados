@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:31:56.990634+00:00",
+  "generated_at": "2026-12-23T01:32:37.030835+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 120,
+  "total": 121,
   "site_analysis": {
     "total_offers_analyzed": 2433,
     "offers_with_discount": 2321,
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "12696",
+      "item_id": "AMZNB00N6AKNQW",
+      "title": "Kit Sabonete, PHEBO, Amarelo, 720g",
+      "price": 34.99,
+      "original_price": 50.0,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "amazon",
+      "store_label": "Amazon",
+      "category": "beauty",
+      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51rOgkMtK5L._AC_SL1000_.jpg",
+      "affiliate_url": "https://www.amazon.com.br/dp/B00N6AKNQW?tag=santanaafilia-20",
+      "published_at": "2026-12-23T01:32:36.956482+00:00"
+    },
     {
       "id": "12688",
       "item_id": "SHP1042165059_22498860007",
