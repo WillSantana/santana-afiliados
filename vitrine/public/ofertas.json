@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:25:28.871492+00:00",
+  "generated_at": "2026-12-23T14:01:15.126522+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2443,
-    "offers_with_discount": 2328,
+    "total_offers_analyzed": 2448,
+    "offers_with_discount": 2333,
     "avg_discount_pct": 43.7,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.67
+    "avg_savings_brl": 169.02
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "12720",
+      "item_id": "SHP1343318906_47921292258",
+      "title": "The Legend of Zelda: Ocarina of Time – Nintendo Switch 2 (Capa Standard)",
+      "price": 397.9,
+      "original_price": 641.77,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lf-mub94t0i18n5c2",
+      "affiliate_url": "https://s.shopee.com.br/9KkcJ3zmFt",
+      "published_at": "2026-12-23T13:57:48.322352+00:00"
+    },
+    {
+      "id": "12721",
+      "item_id": "SHP498370128_58257691316",
+      "title": "Console Nintendo Switch 2 Novo, Nacional com NF",
+      "price": 3979.9,
+      "original_price": 9949.75,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8261q-mmaj4ug6cttw27",
+      "affiliate_url": "https://s.shopee.com.br/2qX8YcWAEx",
+      "published_at": "2026-12-23T13:54:35.523771+00:00"
+    },
+    {
+      "id": "12703",
+      "item_id": "SHP290224892_49921118735",
+      "title": "Adaptador De Tomada Fêmea 20a 3p Para Macho 10a 3p 180 Graus Bivolt Lef 127/220v",
+      "price": 30.0,
+      "original_price": 50.0,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lc-mv3pre2jwj5s1a",
+      "affiliate_url": "https://s.shopee.com.br/2gDiLtQBSC",
+      "published_at": "2026-12-23T13:45:31.242970+00:00"
+    },
+    {
+      "id": "12706",
+      "item_id": "MLB45738214",
+      "title": "Air Cooler | Rise Mode | G800 Argb | 90mm",
+      "price": 124.39,
+      "original_price": 169.0,
+      "discount_pct": 26,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_814584-MLA96137099823_102025-O.webp",
+      "affiliate_url": "https://meli.la/23Zzid9",
+      "published_at": "2026-12-23T13:41:09.644962+00:00"
+    },
+    {
+      "id": "12756",
+      "item_id": "MLB65590440",
+      "title": "Persiana Cortina Pvc 120x130 Sala Quarto Horizontal Blackout Branco",
+      "price": 77.0,
+      "original_price": 119.0,
+      "discount_pct": 35,
+      "coupon": "OFERTASELECIONADA25",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_828737-MLA109319543804_042026-O.webp",
+      "affiliate_url": "https://meli.la/2e15cq3",
+      "published_at": "2026-12-23T13:30:06.886189+00:00"
+    },
     {
       "id": "12707",
       "item_id": "SHP1157950131_22697383155",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_888776-MLA109548191450_042026-O.webp",
       "affiliate_url": "https://meli.la/1nV2V8E",
       "published_at": "2026-12-22T12:17:48.402036+00:00"
-    },
-    {
-      "id": "12199",
-      "item_id": "SHP1242044379_18699254225",
-      "title": "Creatina Monohidratada Pura 300g Dark Lab - 100% Pura",
-      "price": 39.9,
-      "original_price": 75.28,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l8-ms0du9lcw8p1d3",
-      "affiliate_url": "https://s.shopee.com.br/6q3FcQBjsU",
-      "published_at": "2026-12-22T12:12:48.575840+00:00"
-    },
-    {
-      "id": "12172",
-      "item_id": "MLB76555385",
-      "title": "Copo Térmico Gigante 1,2l Inox Com Tampa E Inox Canudo Cor Rosa Cor pura / Material fosco",
-      "price": 48.99,
-      "original_price": 76.99,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_748204-MLA115840373047_082026-O.webp",
-      "affiliate_url": "https://meli.la/2XrcLY3",
-      "published_at": "2026-12-22T12:10:30.462170+00:00"
-    },
-    {
-      "id": "12241",
-      "item_id": "SHP378597608_23698517705",
-      "title": "Escova Secadora 110V Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler",
-      "price": 44.99,
-      "original_price": 99.98,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7ravk-ma1kw2axdoy9bb",
-      "affiliate_url": "https://s.shopee.com.br/9ARAO3X1ru",
-      "published_at": "2026-12-22T12:03:31.025619+00:00"
-    },
-    {
-      "id": "12242",
-      "item_id": "MLB28963580",
-      "title": "Kit Cronograma Capilar Soul Care Hidratação Nutrição Reconstrução Máscaras 3 Etapas Para Cabelo Ressecado Danificado Quebradiço Poroso Com Frizz Brilho Maciez Tratamento Completo Profissional Salão Em",
-      "price": 58.39,
-      "original_price": 99.99,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_784196-MLA117270928682_102026-O.webp",
-      "affiliate_url": "https://meli.la/2BaUn6q",
-      "published_at": "2026-12-22T12:00:58.452845+00:00"
-    },
-    {
-      "id": "12195",
-      "item_id": "SHP1292166883_58258568636",
-      "title": "Kit Pixel Art DIY Perler Beads 24 Cores 8400 Peças | Com MIni Ferro  e Ferramentas | Brinquedo Aniversário Infantil",
-      "price": 59.98,
-      "original_price": 117.61,
-      "discount_pct": 49,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mh-mvkg8jw6svep8c",
-      "affiliate_url": "https://s.shopee.com.br/2BHQ2MroRd",
-      "published_at": "2026-12-22T11:57:59.919535+00:00"
     }
   ]
 }
