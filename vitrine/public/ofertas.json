@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:24:52.316910+00:00",
+  "generated_at": "2026-12-23T21:56:28.329113+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2502,
-    "offers_with_discount": 2387,
+    "total_offers_analyzed": 2504,
+    "offers_with_discount": 2389,
     "avg_discount_pct": 43.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.59
+    "avg_savings_brl": 168.48
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "12931",
+      "item_id": "MLB5977782288",
+      "title": "Kit Jogo De Lençol Casal 3 Pç 400 Fios Conforto Toque Macio",
+      "price": 34.9,
+      "original_price": 54.9,
+      "discount_pct": 36,
+      "coupon": "LEVEAGORA35",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_911747-MLB117822781606_102026-O-kit-jogo-de-lencol-casal-3-pc-400-fios-conforto-toque-macio.webp",
+      "affiliate_url": "https://meli.la/2RVFWxq",
+      "published_at": "2026-12-23T21:37:39.847770+00:00"
+    },
+    {
+      "id": "12919",
+      "item_id": "MLB46301720",
+      "title": "Luminária de Emergência Bloco LED 5w 1200 lm Bivolt com Autonomia de 4h 6500k Branco Frio Para Parede e Teto Cod: ALUT000802 Alut by Avant",
+      "price": 48.9,
+      "original_price": 107.0,
+      "discount_pct": 54,
+      "coupon": "AVANT20OFF",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_677649-MLA114592181373_072026-O.webp",
+      "affiliate_url": "https://meli.la/1o18CgR",
+      "published_at": "2026-12-23T21:35:01.504059+00:00"
+    },
     {
       "id": "12876",
       "item_id": "SHP418289238_22698876340",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_973936-MLB117137433823_092026-O.webp",
       "affiliate_url": "https://meli.la/15BdRqu",
       "published_at": "2026-12-22T18:23:43.435272+00:00"
-    },
-    {
-      "id": "12383",
-      "item_id": "SHP1316611304_58250173758",
-      "title": "Conjunto Sala de Jantar Nira Kappesberg 4 Cadeiras Veludo Bege",
-      "price": 1579.99,
-      "original_price": 2323.51,
-      "discount_pct": 32,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8261s-ml5lhpzw3r4252",
-      "affiliate_url": "https://s.shopee.com.br/AKd8Brazqc",
-      "published_at": "2026-12-22T18:17:14.815772+00:00"
-    },
-    {
-      "id": "12373",
-      "item_id": "MLB19764231",
-      "title": "Creme Facial Anti-Idade , Preenche Linhas de Expressão, Hidrata e Tonifica a Pele, Revitalift Hialurônico, L'Oréal Paris, 49g",
-      "price": 50.83,
-      "original_price": 97.78,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_884252-MLA84548447396_052025-O.webp",
-      "affiliate_url": "https://meli.la/23Lzu4e",
-      "published_at": "2026-12-22T18:14:39.664406+00:00"
     }
   ]
 }
