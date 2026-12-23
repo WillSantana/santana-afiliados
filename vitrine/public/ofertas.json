@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:45:50.113355+00:00",
+  "generated_at": "2026-12-23T19:17:19.652321+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2499,
-    "offers_with_discount": 2384,
-    "avg_discount_pct": 43.7,
+    "total_offers_analyzed": 2502,
+    "offers_with_discount": 2387,
+    "avg_discount_pct": 43.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.63
+    "avg_savings_brl": 168.59
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "12876",
+      "item_id": "SHP418289238_22698876340",
+      "title": "BRINQUEDO - BONECO DE MONTAR - CARRO - BLOKEES TRANSFORMERS DEFENDER  - A QUEDA - COLECIONAVEIS - ORIGINAL",
+      "price": 24.0,
+      "original_price": 60.0,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-me64pb55m3gg27",
+      "affiliate_url": "https://s.shopee.com.br/3qPg5KcMIZ",
+      "published_at": "2026-12-23T18:55:36.307718+00:00"
+    },
+    {
+      "id": "12893",
+      "item_id": "SHP457864097_25611821032",
+      "title": "medicube collagen night wrapping mask large 75ml 4types",
+      "price": 134.64,
+      "original_price": 498.67,
+      "discount_pct": 73,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134207-824is-me8a4s0srl6teb",
+      "affiliate_url": "https://s.shopee.com.br/8poM2HGaF1",
+      "published_at": "2026-12-23T18:51:21.037919+00:00"
+    },
+    {
+      "id": "12892",
+      "item_id": "SHP1697906546_23295172362",
+      "title": "Organizador de Vassouras Parede Aco Inox Suporte Rodo Mop Vassourao Pa Gancho Area de Servico",
+      "price": 39.9,
+      "original_price": 59.55,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825ap-mscwz1r6xx520e",
+      "affiliate_url": "https://s.shopee.com.br/2gDigaR5MM",
+      "published_at": "2026-12-23T18:47:47.274660+00:00"
+    },
     {
       "id": "12887",
       "item_id": "SHP392316894_58253187121",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_884252-MLA84548447396_052025-O.webp",
       "affiliate_url": "https://meli.la/23Lzu4e",
       "published_at": "2026-12-22T18:14:39.664406+00:00"
-    },
-    {
-      "id": "12359",
-      "item_id": "SHP964602453_22293557620",
-      "title": "GA.MA ITALY Secador Breeze Tourmaline Ion",
-      "price": 149.9,
-      "original_price": 230.62,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7reqd-m2v1nimuo4pta6",
-      "affiliate_url": "https://s.shopee.com.br/2qX7FM4CEo",
-      "published_at": "2026-12-22T18:11:28.089767+00:00"
-    },
-    {
-      "id": "12377",
-      "item_id": "MLB79982377",
-      "title": "Árvore De Natal 2.10 Metros 600 Galhos Grande Tradicional Luxo Cor Verde PREMIUM Sambalelê",
-      "price": 49.99,
-      "original_price": 199.9,
-      "discount_pct": 75,
-      "coupon": "OFERTAMELI30",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_723530-MLA118352961513_092026-O.webp",
-      "affiliate_url": "https://meli.la/2gAkVXJ",
-      "published_at": "2026-12-22T18:04:05.503776+00:00"
-    },
-    {
-      "id": "12365",
-      "item_id": "SHP724696282_21197629154",
-      "title": "Rasteirinha Feminina Glitter Sandália Plana Tratorada Rasteira com Brilho",
-      "price": 41.9,
-      "original_price": 97.44,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6d30mw82yrpd3",
-      "affiliate_url": "https://s.shopee.com.br/8VBTzNfBio",
-      "published_at": "2026-12-22T18:01:18.294455+00:00"
     }
   ]
 }
