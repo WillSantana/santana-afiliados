@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:33:13.181251+00:00",
+  "generated_at": "2026-12-24T12:10:48.515194+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2541,
-    "offers_with_discount": 2423,
+    "total_offers_analyzed": 2546,
+    "offers_with_discount": 2428,
     "avg_discount_pct": 43.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.9
+    "avg_savings_brl": 168.71
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "13123",
+      "item_id": "SHP610107210_47401223666",
+      "title": "Pixar Carros 3 Relâmpago Mcqueen Brinquedos Mater Modelo Coleção 1 : 55 Veículos Diecast Liga Carro Brinquedo Para Crian",
+      "price": 24.85,
+      "original_price": 41.42,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-821dm-mgyjtweeb7d503",
+      "affiliate_url": "https://s.shopee.com.br/5Av4ofDQAA",
+      "published_at": "2026-12-24T12:07:37.362966+00:00"
+    },
+    {
+      "id": "13118",
+      "item_id": "SHP1855095856_58262774075",
+      "title": "Leave-in Sérum Capilar Para Cabelos Finos Injeção de Massa, Aumenta o Volume em 61%, Elseve Collagen Lifter 100ml",
+      "price": 37.9,
+      "original_price": 61.13,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ly-mpmhu2skuq6905",
+      "affiliate_url": "https://s.shopee.com.br/6L72B96jAc",
+      "published_at": "2026-12-24T12:03:29.055955+00:00"
+    },
+    {
+      "id": "13124",
+      "item_id": "MLB69619959",
+      "title": "Oculos Inteligente Microwear W AI 3 com Câmera 4K e Kit 3 Lentes Intercambiáveis",
+      "price": 281.2,
+      "original_price": 499.0,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_807031-MLA110932727488_052026-O.webp",
+      "affiliate_url": "https://meli.la/25osYv6",
+      "published_at": "2026-12-24T12:00:49.580081+00:00"
+    },
+    {
+      "id": "13121",
+      "item_id": "MLB77341842",
+      "title": "Aparador De Pelos Saco Homem P D'agua Barber Ultra Íntimos Preto 0",
+      "price": 153.22,
+      "original_price": 199.0,
+      "discount_pct": 23,
+      "coupon": "OFERTASELECIONADA25",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_674741-MLA116201059639_082026-O.webp",
+      "affiliate_url": "https://meli.la/2sC4LZ1",
+      "published_at": "2026-12-24T11:53:04.901308+00:00"
+    },
+    {
+      "id": "13114",
+      "item_id": "SHP1284795277_58254359578",
+      "title": "Bolsa Tote Feminina De Grande Capacidade Impermeável Versátil Para O Dia a Dia Bolsa De Ombro",
+      "price": 69.6,
+      "original_price": 131.32,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820md-mrx4zuadje9z90",
+      "affiliate_url": "https://s.shopee.com.br/8VBWkUMxE6",
+      "published_at": "2026-12-24T11:39:20.589248+00:00"
+    },
     {
       "id": "13113",
       "item_id": "SHP1760475382_58270905380",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mc-mpfbutwofkzl1a",
       "affiliate_url": "https://s.shopee.com.br/9pgs3fJA9I",
       "published_at": "2026-12-23T01:14:57.684229+00:00"
-    },
-    {
-      "id": "12681",
-      "item_id": "SHP1045085918_55066852442",
-      "title": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "price": 26.5,
-      "original_price": 36.81,
-      "discount_pct": 28,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
-      "affiliate_url": "https://s.shopee.com.br/70MggJOiRb",
-      "published_at": "2026-12-23T01:12:50.170560+00:00"
-    },
-    {
-      "id": "12682",
-      "item_id": "SHP1744924345_23094848232",
-      "title": "Kit 4 Bermudas Infantil Menino Chimpa Infanto Juvenil Masculino Short Calção 4 ao 16",
-      "price": 48.99,
-      "original_price": 69.99,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825zz-mkl0cnqzkyrp7e",
-      "affiliate_url": "https://s.shopee.com.br/5frJ5ibl4h",
-      "published_at": "2026-12-23T01:10:44.672249+00:00"
-    },
-    {
-      "id": "12680",
-      "item_id": "SHP1937497885_58271329966",
-      "title": "Massageador de Pescoço e Ombros 4D 8 Pontos com Aquecimento Recarregável Portátil Relaxante Muscular",
-      "price": 69.99,
-      "original_price": 170.71,
-      "discount_pct": 59,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258v-mwftmrj0hr7tdc",
-      "affiliate_url": "https://s.shopee.com.br/qm3Kgxvo0",
-      "published_at": "2026-12-23T01:08:39.238439+00:00"
-    },
-    {
-      "id": "12675",
-      "item_id": "MLB4512452222",
-      "title": "Jogo De Lençol Queen 3 Peças 400 Fios C/ Elástico Hotel",
-      "price": 29.98,
-      "original_price": 41.99,
-      "discount_pct": 29,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_870538-MLB79422474136_092024-O-jogo-de-lencol-queen-3-pecas-400-fios-c-elastico-hotel.webp",
-      "affiliate_url": "https://meli.la/11pEr7f",
-      "published_at": "2026-12-23T01:06:33.618904+00:00"
-    },
-    {
-      "id": "12677",
-      "item_id": "MLB80531749",
-      "title": "Mini Ar Condicionado Portátil Climatizador De Ar Evaporativo USB Umidificador 500ml Ventilador De Mesa com Névoa Fina 2 Saídas Base Antiderrapante Para Quarto Escritório Home Office Rezzet",
-      "price": 119.9,
-      "original_price": 159.9,
-      "discount_pct": 25,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_875781-MLA119291804385_102026-O.webp",
-      "affiliate_url": "https://meli.la/2TTCKDz",
-      "published_at": "2026-12-23T01:04:13.508371+00:00"
     }
   ]
 }
