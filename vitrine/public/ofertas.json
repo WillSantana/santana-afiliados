@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:32:35.441615+00:00",
+  "generated_at": "2026-12-24T16:04:46.900143+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2561,
-    "offers_with_discount": 2442,
+    "total_offers_analyzed": 2565,
+    "offers_with_discount": 2446,
     "avg_discount_pct": 43.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.25
+    "avg_savings_brl": 168.12
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "13189",
+      "item_id": "SHP1782859838_58267725198",
+      "title": "Mochila Térmica 23L Bolsa Cooler Grande Capacidade Impermeável Quente Frio Praia Piquenique Viagem Trabalho Bebidas",
+      "price": 52.95,
+      "original_price": 117.67,
+      "discount_pct": 55,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l9-mvqvd0dkcg00fc",
+      "affiliate_url": "https://s.shopee.com.br/8fUxEJAPBJ",
+      "published_at": "2026-12-24T15:49:38.647977+00:00"
+    },
+    {
+      "id": "13195",
+      "item_id": "SHP1511436104_49764236483",
+      "title": "Biquíni Plus Size Feminino Top Faixa com Alças Reguláveis  Suquíni Hot Pant Regulável Cintura Alta Moda Praia",
+      "price": 47.0,
+      "original_price": 70.15,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l5-mqsb334a8qv4e6",
+      "affiliate_url": "https://s.shopee.com.br/4qIEf38FeQ",
+      "published_at": "2026-12-24T15:45:02.414997+00:00"
+    },
+    {
+      "id": "13190",
+      "item_id": "SHP667672336_58212245576",
+      "title": "Bermuda Cargo Masculina Sarja Premium 6 Bolsos",
+      "price": 56.96,
+      "original_price": 89.0,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820li-mpavd59aheyre8",
+      "affiliate_url": "https://s.shopee.com.br/8fUxDfMADg",
+      "published_at": "2026-12-24T15:41:30.188836+00:00"
+    },
+    {
+      "id": "13192",
+      "item_id": "MLB77368357",
+      "title": "Panela De Pressão Elétrica Digital 6l, Fmaxx, Inox 1000w Cinza 60hz 220v",
+      "price": 263.0,
+      "original_price": 499.0,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_991019-MLA116206762169_082026-O.webp",
+      "affiliate_url": "https://meli.la/1q4GWnq",
+      "published_at": "2026-12-24T15:35:38.367813+00:00"
+    },
     {
       "id": "13193",
       "item_id": "MLB80114856",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lc-mv3pre2jwj5s1a",
       "affiliate_url": "https://s.shopee.com.br/2gDiLtQBSC",
       "published_at": "2026-12-23T13:45:31.242970+00:00"
-    },
-    {
-      "id": "12706",
-      "item_id": "MLB45738214",
-      "title": "Air Cooler | Rise Mode | G800 Argb | 90mm",
-      "price": 124.39,
-      "original_price": 169.0,
-      "discount_pct": 26,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_814584-MLA96137099823_102025-O.webp",
-      "affiliate_url": "https://meli.la/23Zzid9",
-      "published_at": "2026-12-23T13:41:09.644962+00:00"
-    },
-    {
-      "id": "12756",
-      "item_id": "MLB65590440",
-      "title": "Persiana Cortina Pvc 120x130 Sala Quarto Horizontal Blackout Branco",
-      "price": 77.0,
-      "original_price": 119.0,
-      "discount_pct": 35,
-      "coupon": "OFERTASELECIONADA25",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_828737-MLA109319543804_042026-O.webp",
-      "affiliate_url": "https://meli.la/2e15cq3",
-      "published_at": "2026-12-23T13:30:06.886189+00:00"
-    },
-    {
-      "id": "12707",
-      "item_id": "SHP1157950131_22697383155",
-      "title": "Calça Pantalona Feminina Cintura Alta  Com Bolso Tecido Duna",
-      "price": 32.99,
-      "original_price": 109.97,
-      "discount_pct": 70,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg76rg2cd98ndb",
-      "affiliate_url": "https://s.shopee.com.br/40j5uoswfi",
-      "published_at": "2026-12-23T13:21:48.450149+00:00"
-    },
-    {
-      "id": "12711",
-      "item_id": "SHP594422693_56269250343",
-      "title": "The Blood of Dawnwalker Steelbook Edition Xbox Series X Midia Fisica",
-      "price": 379.97,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "F1N4LD04N0SH0",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820le-muanpen4udj714",
-      "affiliate_url": "https://s.shopee.com.br/1Cx7cfQa7",
-      "published_at": "2026-12-23T13:18:21.087205+00:00"
     }
   ]
 }
