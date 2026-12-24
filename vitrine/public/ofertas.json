@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:01:49.330225+00:00",
+  "generated_at": "2026-12-24T19:33:36.795937+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2581,
-    "offers_with_discount": 2462,
+    "total_offers_analyzed": 2585,
+    "offers_with_discount": 2466,
     "avg_discount_pct": 43.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.87
+    "avg_savings_brl": 167.92
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "13234",
+      "item_id": "MLB81152079",
+      "title": "Piscina Inflável Redonda Sun Way 4760 Litros 300x76cm Grande Familiar Infantil Adulto Para Jardim Quintal Verão Lazer Diversão Com Borda Inflável",
+      "price": 439.99,
+      "original_price": 599.99,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_795583-MLA118692948308_102026-O.webp",
+      "affiliate_url": "https://meli.la/1KcsvDJ",
+      "published_at": "2026-12-24T19:30:26.226405+00:00"
+    },
+    {
+      "id": "13229",
+      "item_id": "SHP762919982_51602957428",
+      "title": "Jogo De Panelas 10 Peças Antiaderente Conjunto com Tampas de Vidro e Kit de Utensílios Marfim",
+      "price": 185.24,
+      "original_price": 343.04,
+      "discount_pct": 46,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-mpm9dmjg1mgwf2",
+      "affiliate_url": "https://s.shopee.com.br/7fcQGkHq6o",
+      "published_at": "2026-12-24T19:25:47.202885+00:00"
+    },
+    {
+      "id": "13241",
+      "item_id": "MLB62556906",
+      "title": "Lustre Led Espiral,Luminária de Teto Plafon LED Grande 41cm , Bivolt Automático 110-265V, Lustre Moderno De Luxo, Lustre Pendente Moderno, Ideal Para Sala E Quarto,Tieesa",
+      "price": 119.0,
+      "original_price": 240.0,
+      "discount_pct": 50,
+      "coupon": "LEVEAGORA35",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_638059-MLA115232033894_082026-O.webp",
+      "affiliate_url": "https://meli.la/1Dj2Fe7",
+      "published_at": "2026-12-24T19:12:55.463254+00:00"
+    },
+    {
+      "id": "13240",
+      "item_id": "SHP1137042457_58209496189",
+      "title": "DLI Mini Drone M3 com Tela 4,3 Profissional com Resolução 4K Dual Camera Wifi",
+      "price": 207.99,
+      "original_price": 562.14,
+      "discount_pct": 63,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m9-mnfknv7tnbpd5c",
+      "affiliate_url": "https://s.shopee.com.br/6q3JGEfJzN",
+      "published_at": "2026-12-24T19:08:39.297237+00:00"
+    },
     {
       "id": "13231",
       "item_id": "MLB73681303",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m30tmtxmt44352",
       "affiliate_url": "https://s.shopee.com.br/5LETed4V8D",
       "published_at": "2026-12-23T15:44:17.914342+00:00"
-    },
-    {
-      "id": "12742",
-      "item_id": "SHP1087936007_52259712200",
-      "title": "Helicóptero Controle Remoto Infantil Recarregável USB Mini Drone Voador 3 Modelos Brinquedo",
-      "price": 39.99,
-      "original_price": 59.69,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l5-mq6e14rm8yrk47",
-      "affiliate_url": "https://s.shopee.com.br/1BOug7S5lx",
-      "published_at": "2026-12-23T15:35:24.319048+00:00"
-    },
-    {
-      "id": "12801",
-      "item_id": "MLB25662351",
-      "title": "Shampoo Antiqueda Estimulante Aminexil Dercos Energy+ Vichy 200g",
-      "price": 95.21,
-      "original_price": 131.9,
-      "discount_pct": 28,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_748156-MLA119929952632_112026-O.webp",
-      "affiliate_url": "https://meli.la/2gTEmFJ",
-      "published_at": "2026-12-23T15:31:41.605789+00:00"
-    },
-    {
-      "id": "12793",
-      "item_id": "SHP1314327488_58261760024",
-      "title": "Aparador Feminino  4 Em 1 Recarregável USB Depilador Sobrancelha Nariz Axila Corpo 500mAh",
-      "price": 36.5,
-      "original_price": 58.87,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820la-moy94uiglu6862",
-      "affiliate_url": "https://s.shopee.com.br/3VmpSFsOIt",
-      "published_at": "2026-12-23T15:22:59.284271+00:00"
-    },
-    {
-      "id": "12795",
-      "item_id": "SHP321115312_22392476232",
-      "title": "kit com 10 Calcinha infantil Kids",
-      "price": 22.9,
-      "original_price": 40.18,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyv86epysgb9de",
-      "affiliate_url": "https://s.shopee.com.br/8AYf0dfXeQ",
-      "published_at": "2026-12-23T15:20:46.136143+00:00"
     }
   ]
 }
