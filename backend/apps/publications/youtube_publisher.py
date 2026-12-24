@@ -17,6 +17,7 @@ logger = logging.getLogger(__name__)
 YOUTUBE_SCOPES = [
     'https://www.googleapis.com/auth/youtube.upload',
     'https://www.googleapis.com/auth/youtube.readonly',
+    'https://www.googleapis.com/auth/youtube.force-ssl',
 ]
 
 
@@ -97,16 +98,19 @@ def authorize_youtube_oauth(port=8765):
 
 
 def _build_short_title(item):
+    short_title = (item.get('short_title') or '').strip()
     discount = int(item.get('discount_pct') or 0)
     store = (item.get('store') or 'Oferta').strip()
     caption = (item.get('caption') or '').strip()
     first_line = caption.splitlines()[0].strip() if caption else ''
-    if first_line:
+    if short_title:
+        base = short_title
+    elif first_line:
         base = first_line
     elif discount > 0:
-        base = f'🔥 {discount}% OFF na {store}! Achadinho verificado'
+        base = f'Achadinho com {discount}% OFF na {store}! Vale a pena?'
     else:
-        base = f'🔥 Achadinho verificado na {store}!'
+        base = f'Achadinho verificado na {store}! Confira o preço'
 
     suffix = ' #Shorts'
     max_base = 100 - len(suffix)
@@ -187,6 +191,71 @@ def upload_short_video(
     }
 
 
+def post_first_comment(video_id, comment_text):
+    """
+    Posta automaticamente o 1º comentário de engajamento logo após publicar o Short
+    (usando YouTube Data API v3 commentThreads.insert — requer escopo youtube.force-ssl).
+    """
+    from googleapiclient.discovery import build
+
+    if not video_id or not (comment_text or '').strip():
+        return {'ok': False, 'error': 'video_id ou comment_text vazio.'}
+
+    creds = _load_youtube_credentials()
+    if not creds:
+        return {'ok': False, 'error': 'Credenciais do YouTube ausentes.'}
+
+    try:
+        youtube = build('youtube', 'v3', credentials=creds)
+        body = {
+            'snippet': {
+                'videoId': video_id,
+                'topLevelComment': {
+                    'snippet': {
+                        'textOriginal': str(comment_text).strip()[:1000],
+                    }
+                },
+            }
+        }
+        resp = youtube.commentThreads().insert(part='snippet', body=body).execute()
+        return {'ok': True, 'comment_id': resp.get('id', '')}
+    except Exception as exc:
+        logger.warning('Não foi possível postar o 1º comentário automático no vídeo %s: %s', video_id, exc)
+        return {'ok': False, 'error': str(exc)}
+
+
+def _build_first_comment_text(item):
+    vip_url = (item.get('vip_url') or '').strip()
+    vitrine_url = (item.get('vitrine_url') or '').strip()
+    store = (item.get('store') or '').strip()
+    caption = (item.get('caption') or '').strip()
+
+    if store.lower() == 'gameplay':
+        lines = ['🎮 E aí, qual é a sua resposta? Comenta aqui embaixo pra gente ver qual vence! 👇']
+        if vip_url:
+            lines.append(f'🔥 Curte achadinhos e cupons reais todo dia (Shopee, Mercado Livre e Amazon)? Entra grátis no nosso Grupo VIP: {vip_url}')
+        return '\n\n'.join(lines)
+
+    if str(item.get('offer_id') or '').startswith('top3_'):
+        # Extrai as linhas "#1 ...", "#2 ...", "#3 ..." já formatadas com preço e link da vitrine
+        offer_lines = [ln.strip() for ln in caption.splitlines() if ln.strip().startswith(('#1 ', '#2 ', '#3 '))]
+        lines = ['✅ Ofertas verificadas hoje no Garimpo de Ofertas (preços conferidos no momento da postagem):']
+        if offer_lines:
+            lines.append('\n'.join(offer_lines))
+        if vip_url:
+            lines.append(f'🔥 Grupo VIP grátis (cupons e alertas antes de acabar): {vip_url}')
+        lines.append('👇 Qual desses 3 você compraria hoje? Comenta 1, 2 ou 3!')
+        return '\n\n'.join(lines)
+
+    lines = ['✅ Oferta verificada hoje no Garimpo de Ofertas!']
+    if vitrine_url:
+        lines.append(f'🛒 Conferir preço atualizado na vitrine: {vitrine_url}')
+    if vip_url:
+        lines.append(f'🔥 Grupo VIP grátis com cupons todo dia: {vip_url}')
+    lines.append('👇 Você pagaria esse valor hoje? Comenta SIM ou NÃO!')
+    return '\n\n'.join(lines)
+
+
 def publish_daily_shorts(date_key=None, limit=None, privacy_status=None):
     """
     Sobe até `limit` vídeos do `videos_manifest.json` do dia que ainda não tenham `youtube_video_id`.
@@ -232,6 +301,10 @@ def publish_daily_shorts(date_key=None, limit=None, privacy_status=None):
             item['youtube_video_id'] = res['video_id']
             item['youtube_url'] = res['url']
             item['youtube_uploaded_at'] = timezone.now().isoformat()
+            # Puxa automaticamente o 1º comentário de engajamento no Short recém-publicado
+            comment_res = post_first_comment(res['video_id'], _build_first_comment_text(item))
+            if comment_res.get('ok'):
+                item['youtube_first_comment_id'] = comment_res.get('comment_id', '')
             manifest_path.write_text(
                 json.dumps(items, ensure_ascii=False, indent=2),
                 encoding='utf-8',

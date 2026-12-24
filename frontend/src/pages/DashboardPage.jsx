@@ -32,6 +32,7 @@ const STORE_STYLES = {
   amazon: { bg: '#fff7ed', fg: '#c2410c', bar: '#ea580c', short: 'AMZ' },
   shopee: { bg: '#fff1f2', fg: '#be123c', bar: '#ee4d2d', short: 'SHP' },
   tiktok: { bg: '#f1f5f9', fg: '#0f172a', bar: '#334155', short: 'TTK' },
+  aliexpress: { bg: '#fef2f2', fg: '#b91c1c', bar: '#e62e04', short: 'ALI' },
 };
 
 export default function DashboardPage({ onNavigateTab }) {
@@ -41,6 +42,8 @@ export default function DashboardPage({ onNavigateTab }) {
   const [publishingShorts, setPublishingShorts] = useState(false);
   const [exportingAssets, setExportingAssets] = useState(false);
   const [exportingStories, setExportingStories] = useState(false);
+  const [sendingStories, setSendingStories] = useState(false);
+  const [storyTargetGroup, setStoryTargetGroup] = useState('Estudos wilson');
   const [copiedStoryId, setCopiedStoryId] = useState('');
   const [channelFeedback, setChannelFeedback] = useState('');
   const [revenueMonthKey, setRevenueMonthKey] = useState('');
@@ -49,10 +52,40 @@ export default function DashboardPage({ onNavigateTab }) {
     revenue_mercadolivre: '',
     revenue_amazon: '',
     revenue_tiktok: '',
+    revenue_aliexpress: '',
     revenue_other: '',
   });
   const [savingRevenue, setSavingRevenue] = useState(false);
   const [revenueFeedback, setRevenueFeedback] = useState('');
+  const [metaAdsForm, setMetaAdsForm] = useState({
+    status: 'Em análise',
+    budget_total: '49.99',
+    daily_budget: '10.00',
+    amount_spent: '0.00',
+    impressions: '0',
+    reach: '0',
+    link_clicks: '0',
+    landing_page_views: '0',
+    ad1_clicks: '0',
+    ad1_spent: '0.00',
+    ad2_clicks: '0',
+    ad2_spent: '0.00',
+    notes: '',
+  });
+  const [savingMetaAds, setSavingMetaAds] = useState(false);
+  const [metaAdsFeedback, setMetaAdsFeedback] = useState('');
+  const [editingMetaAds, setEditingMetaAds] = useState(false);
+  const [salesReport, setSalesReport] = useState({
+    total_orders: 0,
+    completed_orders: 0,
+    pending_orders: 0,
+    total_commission: 0,
+    by_origin: [],
+    items: [],
+    updated_at: '',
+    error: '',
+  });
+  const [loadingSales, setLoadingSales] = useState(false);
   const [activeSection, setActiveSection] = useState(
     () => sessionStorage.getItem('dash_active_section') || 'overview'
   );
@@ -67,6 +100,24 @@ export default function DashboardPage({ onNavigateTab }) {
       setError('');
       const res = await api.getDashboard();
       setData(res);
+      if (res?.meta_ads) {
+        const m = res.meta_ads;
+        setMetaAdsForm({
+          status: m.status || 'Em análise',
+          budget_total: String(m.budget_total ?? 49.99),
+          daily_budget: String(m.daily_budget ?? 10),
+          amount_spent: String(m.amount_spent ?? 0),
+          impressions: String(m.impressions ?? 0),
+          reach: String(m.reach ?? 0),
+          link_clicks: String(m.link_clicks ?? 0),
+          landing_page_views: String(m.landing_page_views ?? 0),
+          ad1_clicks: String(m.ad1_clicks ?? 0),
+          ad1_spent: String(m.ad1_spent ?? 0),
+          ad2_clicks: String(m.ad2_clicks ?? 0),
+          ad2_spent: String(m.ad2_spent ?? 0),
+          notes: m.notes || '',
+        });
+      }
     } catch (err) {
       setError(err.message || 'Falha ao carregar métricas');
     }
@@ -138,22 +189,158 @@ export default function DashboardPage({ onNavigateTab }) {
     }
   };
 
-  const handleCopyStoryLink = async (story) => {
-    if (!story?.link) return;
+  const copyTextToClipboard = async (text) => {
+    if (!text) return false;
     try {
-      await navigator.clipboard.writeText(story.link);
-      setCopiedStoryId(story.offer_id || story.filename);
-      setTimeout(() => setCopiedStoryId(''), 2000);
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
     } catch {
-      window.prompt('Copie o link da oferta:', story.link);
+      // fallback abaixo
+    }
+    try {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.left = '-9999px';
+      document.body.appendChild(textarea);
+      textarea.select();
+      const ok = document.execCommand('copy');
+      document.body.removeChild(textarea);
+      if (ok) return true;
+    } catch {
+      // fallback final
+    }
+    window.prompt('Copie o link da oferta:', text);
+    return false;
+  };
+
+  const triggerTextDownload = (filename, content) => {
+    const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+
+  const buildStoryLinkText = (story) => {
+    const lines = [
+      story.link || '',
+      '',
+      `Produto: ${story.title || ''}`,
+      `Preço: ${formatBRL(story.price)}`,
+    ];
+    if (story.coupon) {
+      lines.push(`Cupom: ${story.coupon}`);
+    }
+    lines.push(`Imagem: ${story.filename || ''}`);
+    return lines.join('\n');
+  };
+
+  const handleCopyStoryLink = async (story) => {
+    if (!story?.link) {
+      setError('Esta oferta não possui link de afiliado salvo.');
+      return;
+    }
+    const ok = await copyTextToClipboard(story.link);
+    const key = story.offer_id || story.filename;
+    if (ok) {
+      setCopiedStoryId(key);
+      setChannelFeedback(`Link copiado: ${story.link}`);
+      setTimeout(() => setCopiedStoryId(''), 2500);
     }
   };
 
+  const handleDownloadStoryLinkTxt = (story) => {
+    if (!story?.link) {
+      setError('Esta oferta não possui link de afiliado salvo.');
+      return;
+    }
+    const baseName = (story.filename || `story_${story.offer_id || 'oferta'}`).replace(/\.png$/i, '');
+    triggerTextDownload(`${baseName}_link.txt`, buildStoryLinkText(story));
+    setChannelFeedback(`Arquivo ${baseName}_link.txt baixado com o link da oferta.`);
+  };
+
+  const handleDownloadAllStoryLinks = () => {
+    const items = waStories.items || [];
+    if (!items.length) return;
+    const content = items
+      .map((st, idx) => {
+        const header = `=== Story ${String(idx + 1).padStart(2, '0')} (${st.filename || st.offer_id}) ===`;
+        return `${header}\n${buildStoryLinkText(st)}`;
+      })
+      .join('\n\n');
+    const dateTag = waStories.date || new Date().toISOString().slice(0, 10);
+    triggerTextDownload(`stories_links_${dateTag}.txt`, content);
+    setChannelFeedback(`Arquivo stories_links_${dateTag}.txt baixado com ${items.length} link(s).`);
+  };
+
+  const handleSendStoriesToGroup = async (offerIds = null) => {
+    const group = (storyTargetGroup || '').trim() || 'Estudos wilson';
+    setSendingStories(true);
+    setChannelFeedback('');
+    setError('');
+    try {
+      const res = await api.sendWhatsAppStories({
+        target_group: group,
+        ...(offerIds ? { offer_ids: offerIds } : {}),
+      });
+      setChannelFeedback(
+        `Stories enviados para "${res.target_group || group}": ${res.sent_count || 0} enviado(s)${res.failed_count ? `, ${res.failed_count} falha(s)` : ''}!`
+      );
+    } catch (err) {
+      setError(err.message || 'Falha ao enviar Stories para o grupo do WhatsApp');
+    } finally {
+      setSendingStories(false);
+    }
+  };
+
+  const handleDownloadStoryWithLink = async (story) => {
+    if (story?.image_url) {
+      const a = document.createElement('a');
+      a.href = story.image_url;
+      a.download = story.filename || 'story.png';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+    if (story?.link) {
+      const copied = await copyTextToClipboard(story.link);
+      const key = story.offer_id || story.filename;
+      if (copied) {
+        setCopiedStoryId(key);
+        setChannelFeedback(`Imagem baixada + Link copiado (${story.link})! Cole na legenda/sticker do Story.`);
+        setTimeout(() => setCopiedStoryId(''), 3000);
+      }
+    }
+  };
+
+  const loadSalesReport = useCallback(async (forceRefresh = false) => {
+    setLoadingSales(true);
+    try {
+      const res = await api.getSalesReport(forceRefresh);
+      if (res && typeof res === 'object') {
+        setSalesReport(res);
+      }
+    } catch {
+      // mantém dados anteriores se houver oscilação momentânea
+    } finally {
+      setLoadingSales(false);
+    }
+  }, []);
+
   useEffect(() => {
     loadDashboard();
+    loadSalesReport(false);
     const timer = setInterval(loadDashboard, 8000);
     return () => clearInterval(timer);
-  }, [loadDashboard]);
+  }, [loadDashboard, loadSalesReport]);
 
   const currentMonth = data?.current_month || {};
   const botStatus = data?.bot_status || {};
@@ -187,6 +374,7 @@ export default function DashboardPage({ onNavigateTab }) {
         revenue_mercadolivre: targetRow.revenue_mercadolivre ? String(targetRow.revenue_mercadolivre) : '',
         revenue_amazon: targetRow.revenue_amazon ? String(targetRow.revenue_amazon) : '',
         revenue_tiktok: targetRow.revenue_tiktok ? String(targetRow.revenue_tiktok) : '',
+        revenue_aliexpress: targetRow.revenue_aliexpress ? String(targetRow.revenue_aliexpress) : '',
         revenue_other: targetRow.revenue_other ? String(targetRow.revenue_other) : '',
       });
     }
@@ -202,6 +390,7 @@ export default function DashboardPage({ onNavigateTab }) {
         revenue_mercadolivre: row.revenue_mercadolivre ? String(row.revenue_mercadolivre) : '',
         revenue_amazon: row.revenue_amazon ? String(row.revenue_amazon) : '',
         revenue_tiktok: row.revenue_tiktok ? String(row.revenue_tiktok) : '',
+        revenue_aliexpress: row.revenue_aliexpress ? String(row.revenue_aliexpress) : '',
         revenue_other: row.revenue_other ? String(row.revenue_other) : '',
       });
     }
@@ -227,6 +416,25 @@ export default function DashboardPage({ onNavigateTab }) {
       setSavingRevenue(false);
     }
   };
+
+  const handleSaveMetaAds = async (e) => {
+    e.preventDefault();
+    setSavingMetaAds(true);
+    setMetaAdsFeedback('');
+    setError('');
+    try {
+      await api.saveMetaAdsMetrics(metaAdsForm);
+      setMetaAdsFeedback('Resultados do Meta Ads atualizados!');
+      setEditingMetaAds(false);
+      await loadDashboard();
+    } catch (err) {
+      setError(err.message || 'Falha ao salvar métricas do Meta Ads');
+    } finally {
+      setSavingMetaAds(false);
+    }
+  };
+
+  const metaAds = data?.meta_ads || {};
   const postsByGroup = data?.posts_by_group || [];
   const growthChannels = data?.growth_channels || {};
   const ytShorts = growthChannels.youtube_shorts || {};
@@ -257,6 +465,7 @@ export default function DashboardPage({ onNavigateTab }) {
 
   const dashboardSections = [
     { id: 'overview', label: 'Resumo' },
+    { id: 'sales', label: 'Vendas & Origem', badge: salesReport.total_orders || null },
     { id: 'channels', label: 'Canais & Escala', badge: `${activeGrowthCount}/4` },
     { id: 'vip', label: 'VIP & Grupos', badge: totalConfiguredGroups || null },
     { id: 'history', label: 'Ofertas & Histórico', badge: topOffers24h.length || null },
@@ -418,6 +627,175 @@ export default function DashboardPage({ onNavigateTab }) {
           </button>
         ))}
       </nav>
+
+      {/* ================= ABA: VENDAS & ORIGEM ================= */}
+      {activeSection === 'sales' && (
+        <div className="dash-section-panel" style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+          <div className="ripply-card">
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.65rem', marginBottom: '1rem' }}>
+              <div>
+                <h2 style={{ margin: 0, fontSize: '1rem', fontWeight: 800, color: '#0f172a' }}>
+                  Vendas Realizadas & Onde Aconteceram
+                </h2>
+                <div style={{ fontSize: '0.75rem', color: '#64748b', marginTop: '0.18rem' }}>
+                  Dados oficiais da API da Shopee (últimos 60 dias) com identificação de canal e grupo do WhatsApp
+                  {salesReport.updated_at ? ` · Atualizado em ${salesReport.updated_at}` : ''}
+                </div>
+              </div>
+              <button
+                type="button"
+                className="ripply-btn-dark"
+                style={{ fontSize: '0.76rem', padding: '0.42rem 0.9rem' }}
+                disabled={loadingSales}
+                onClick={() => loadSalesReport(true)}
+              >
+                {loadingSales ? 'Atualizando...' : 'Atualizar vendas agora'}
+              </button>
+            </div>
+
+            {salesReport.error && (
+              <div style={{ marginBottom: '0.9rem', padding: '0.65rem 0.85rem', borderRadius: '10px', background: '#fef2f2', color: '#b91c1c', fontSize: '0.78rem' }}>
+                {salesReport.error}
+              </div>
+            )}
+
+            {/* 4 KPIs de Vendas */}
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '0.75rem', marginBottom: '1.1rem' }}>
+              <div style={{ padding: '0.85rem', borderRadius: '12px', background: '#f0fdf4', border: '1px solid #bbf7d0' }}>
+                <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#166534' }}>Total de Vendas</div>
+                <div style={{ fontSize: '1.45rem', fontWeight: 800, color: '#14532d', marginTop: '0.2rem' }}>
+                  {salesReport.total_orders || 0}
+                </div>
+                <div style={{ fontSize: '0.7rem', color: '#15803d', marginTop: '0.15rem' }}>
+                  {salesReport.completed_orders || 0} concluída(s) · {salesReport.pending_orders || 0} pendente(s)
+                </div>
+              </div>
+              <div style={{ padding: '0.85rem', borderRadius: '12px', background: '#eff6ff', border: '1px solid #bfdbfe' }}>
+                <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#1e40af' }}>Comissão Acumulada</div>
+                <div style={{ fontSize: '1.45rem', fontWeight: 800, color: '#1e3a8a', marginTop: '0.2rem' }}>
+                  {formatBRL(salesReport.total_commission || 0)}
+                </div>
+                <div style={{ fontSize: '0.7rem', color: '#2563eb', marginTop: '0.15rem' }}>
+                  Shopee Open API oficial
+                </div>
+              </div>
+              <div style={{ padding: '0.85rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0' }}>
+                <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#475569' }}>Principal Origem</div>
+                <div style={{ fontSize: '0.95rem', fontWeight: 800, color: '#0f172a', marginTop: '0.35rem' }}>
+                  {(salesReport.by_origin || [])[0]?.origin || 'Aguardando vendas'}
+                </div>
+                <div style={{ fontSize: '0.7rem', color: '#64748b', marginTop: '0.15rem' }}>
+                  {(salesReport.by_origin || [])[0]
+                    ? `${salesReport.by_origin[0].orders} venda(s) · ${formatBRL(salesReport.by_origin[0].commission)}`
+                    : 'Rastreamento por grupo ativo'}
+                </div>
+              </div>
+            </div>
+
+            {/* Resumo por Origem / Grupo */}
+            {(salesReport.by_origin || []).length > 0 && (
+              <div style={{ marginBottom: '1.1rem' }}>
+                <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#0f172a', marginBottom: '0.5rem' }}>
+                  Vendas por Origem / Grupo
+                </div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.55rem' }}>
+                  {(salesReport.by_origin || []).map((orig) => (
+                    <div
+                      key={orig.origin}
+                      style={{
+                        padding: '0.5rem 0.8rem',
+                        borderRadius: '10px',
+                        border: '1px solid #e2e8f0',
+                        background: '#ffffff',
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: '0.6rem',
+                        fontSize: '0.76rem',
+                      }}
+                    >
+                      <span style={{ fontWeight: 700, color: '#0f172a' }}>{orig.origin}</span>
+                      <span style={{ padding: '0.12rem 0.45rem', borderRadius: '999px', background: '#dbeafe', color: '#1d4ed8', fontWeight: 700, fontSize: '0.7rem' }}>
+                        {orig.orders} {orig.orders === 1 ? 'venda' : 'vendas'}
+                      </span>
+                      <span style={{ fontWeight: 800, color: '#047857' }}>{formatBRL(orig.commission)}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Tabela Detalhada de Vendas */}
+            {!(salesReport.items || []).length ? (
+              <p style={{ margin: 0, fontSize: '0.82rem', color: '#64748b' }}>
+                Nenhuma venda registrada nos últimos 60 dias ainda.
+              </p>
+            ) : (
+              <div style={{ overflowX: 'auto' }}>
+                <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.78rem' }}>
+                  <thead>
+                    <tr style={{ borderBottom: '2px solid #e2e8f0', textAlign: 'left', color: '#475569' }}>
+                      <th style={{ padding: '0.55rem 0.5rem' }}>Data</th>
+                      <th style={{ padding: '0.55rem 0.5rem' }}>Produto Vendido</th>
+                      <th style={{ padding: '0.55rem 0.5rem' }}>Onde Foi Realizada</th>
+                      <th style={{ padding: '0.55rem 0.5rem' }}>Valor Pedido</th>
+                      <th style={{ padding: '0.55rem 0.5rem' }}>Comissão</th>
+                      <th style={{ padding: '0.55rem 0.5rem' }}>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {(salesReport.items || []).map((sale) => (
+                      <tr key={sale.conversion_id} style={{ borderBottom: '1px solid #f1f5f9' }}>
+                        <td style={{ padding: '0.6rem 0.5rem', whiteSpace: 'nowrap', color: '#475569' }}>
+                          {sale.date}
+                        </td>
+                        <td style={{ padding: '0.6rem 0.5rem', fontWeight: 600, color: '#0f172a', maxWidth: '320px' }}>
+                          <div>{sale.product_name}</div>
+                          <div style={{ fontSize: '0.68rem', color: '#94a3b8' }}>{sale.store}</div>
+                        </td>
+                        <td style={{ padding: '0.6rem 0.5rem' }}>
+                          <span style={{
+                            display: 'inline-block',
+                            padding: '0.16rem 0.5rem',
+                            borderRadius: '999px',
+                            background: sale.origin_channel === 'WhatsApp' ? '#dcfce7' : '#e0e7ff',
+                            color: sale.origin_channel === 'WhatsApp' ? '#166534' : '#3730a3',
+                            fontWeight: 700,
+                            fontSize: '0.7rem',
+                            marginRight: '0.35rem',
+                          }}>
+                            {sale.origin_channel}
+                          </span>
+                          <span style={{ fontWeight: 600, color: '#334155', fontSize: '0.74rem' }}>
+                            {sale.origin_group}
+                          </span>
+                        </td>
+                        <td style={{ padding: '0.6rem 0.5rem', whiteSpace: 'nowrap', color: '#334155' }}>
+                          {formatBRL(sale.order_value)}
+                        </td>
+                        <td style={{ padding: '0.6rem 0.5rem', whiteSpace: 'nowrap', fontWeight: 800, color: '#047857' }}>
+                          {formatBRL(sale.commission)}
+                        </td>
+                        <td style={{ padding: '0.6rem 0.5rem', whiteSpace: 'nowrap' }}>
+                          <span style={{
+                            padding: '0.15rem 0.5rem',
+                            borderRadius: '999px',
+                            fontSize: '0.69rem',
+                            fontWeight: 700,
+                            background: sale.status === 'Concluída' ? '#dcfce7' : '#fef3c7',
+                            color: sale.status === 'Concluída' ? '#166534' : '#92400e',
+                          }}>
+                            {sale.status}
+                          </span>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
 
       {/* ================= ABA 1: RESUMO ================= */}
       {activeSection === 'overview' && (
@@ -987,7 +1365,7 @@ export default function DashboardPage({ onNavigateTab }) {
               Comissões & Evolução Mensal (R$)
             </h2>
             <span style={{ fontSize: '0.75rem', color: '#64748b' }}>
-              Registre aqui os valores vistos na Shopee, Mercado Livre, Amazon e TikTok para acompanhar seu faturamento mês a mês
+              Registre aqui os valores vistos na Shopee, Mercado Livre, Amazon, AliExpress e TikTok para acompanhar seu faturamento mês a mês
             </span>
           </div>
           <div style={{ textAlign: 'right' }}>
@@ -1026,6 +1404,7 @@ export default function DashboardPage({ onNavigateTab }) {
                 { key: 'revenue_shopee', label: 'Shopee (R$)' },
                 { key: 'revenue_mercadolivre', label: 'Mercado Livre (R$)' },
                 { key: 'revenue_amazon', label: 'Amazon (R$)' },
+                { key: 'revenue_aliexpress', label: 'AliExpress (R$)' },
                 { key: 'revenue_tiktok', label: 'TikTok (R$)' },
                 { key: 'revenue_other', label: 'Outros / Low Ticket' },
               ].map((field) => (
@@ -1134,6 +1513,7 @@ export default function DashboardPage({ onNavigateTab }) {
                   <th style={{ textAlign: 'center' }}>Mercado Livre</th>
                   <th style={{ textAlign: 'center' }}>Amazon</th>
                   <th style={{ textAlign: 'center' }}>Shopee</th>
+                  <th style={{ textAlign: 'center' }}>AliExpress</th>
                   {hasTiktokHistory && <th style={{ textAlign: 'center' }}>TikTok</th>}
                   <th style={{ textAlign: 'center' }}>Total Enviados</th>
                   <th style={{ textAlign: 'center' }}>Envios Falhados</th>
@@ -1168,6 +1548,9 @@ export default function DashboardPage({ onNavigateTab }) {
                     </td>
                     <td style={{ textAlign: 'center', fontWeight: 600, color: '#be123c', fontVariantNumeric: 'tabular-nums' }}>
                       {row.sent_shopee}
+                    </td>
+                    <td style={{ textAlign: 'center', fontWeight: 600, color: '#b91c1c', fontVariantNumeric: 'tabular-nums' }}>
+                      {row.sent_aliexpress || 0}
                     </td>
                     {hasTiktokHistory && (
                       <td style={{ textAlign: 'center', fontWeight: 600, color: '#334155', fontVariantNumeric: 'tabular-nums' }}>
@@ -1431,6 +1814,150 @@ export default function DashboardPage({ onNavigateTab }) {
         </div>
       </div>
 
+      {/* Meta Ads · Acompanhamento da Campanha Grupo VIP */}
+      <div className="ripply-card">
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.9rem', flexWrap: 'wrap', gap: '0.6rem' }}>
+          <div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap' }}>
+              <h2 style={{ margin: 0, fontSize: '0.96rem', fontWeight: 800, color: '#0f172a' }}>
+                Meta Ads · Campanha Grupo VIP
+              </h2>
+              <span style={{
+                fontSize: '0.69rem', fontWeight: 700, padding: '0.16rem 0.55rem', borderRadius: '999px',
+                background: metaAds.status === 'Ativo' ? '#ecfdf5' : metaAds.status === 'Pausado' ? '#fef2f2' : '#eff6ff',
+                color: metaAds.status === 'Ativo' ? '#047857' : metaAds.status === 'Pausado' ? '#b91c1c' : '#1d4ed8',
+              }}>
+                {metaAds.status || 'Em análise'}
+              </span>
+              {metaAds.winner_ad && (
+                <span style={{
+                  fontSize: '0.69rem', fontWeight: 700, padding: '0.16rem 0.55rem', borderRadius: '999px',
+                  background: '#fefce8', color: '#854d0e',
+                }}>
+                  Vencedor: {metaAds.winner_ad}
+                </span>
+              )}
+            </div>
+            <div style={{ fontSize: '0.75rem', color: '#64748b', marginTop: '0.18rem' }}>
+              {metaAds.campaign_name || 'Garimpo de Ofertas - Grupo VIP (Tráfego)'} · Conta {metaAds.ad_account_id || '329830964423869'} · Orçamento {formatBRL(metaAds.daily_budget ?? 10)}/dia
+            </div>
+          </div>
+          <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', alignItems: 'center' }}>
+            <button
+              type="button"
+              className="ripply-btn-outline"
+              style={{ fontSize: '0.76rem', padding: '0.4rem 0.78rem' }}
+              onClick={() => { setEditingMetaAds((v) => !v); setMetaAdsFeedback(''); }}
+            >
+              {editingMetaAds ? 'Fechar edição' : 'Atualizar resultados'}
+            </button>
+            <a
+              href={metaAds.ads_manager_url || 'https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=329830964423869'}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ripply-btn-dark"
+              style={{ fontSize: '0.76rem', padding: '0.4rem 0.78rem', textDecoration: 'none' }}
+            >
+              Abrir Meta Ads ↗
+            </a>
+          </div>
+        </div>
+
+        {/* KPIs principais da campanha */}
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(135px, 1fr))', gap: '0.65rem', marginBottom: '0.85rem' }}>
+          {[
+            { label: 'Saldo Restante', value: formatBRL(metaAds.remaining_balance ?? 49.99), sub: `de ${formatBRL(metaAds.budget_total ?? 49.99)}`, color: '#047857' },
+            { label: 'Valor Gasto', value: formatBRL(metaAds.amount_spent ?? 0), sub: `${formatBRL(metaAds.daily_budget ?? 10)}/dia`, color: '#0f172a' },
+            { label: 'Cliques no Link', value: String(metaAds.link_clicks ?? 0), sub: `CTR ${metaAds.ctr ?? 0}%`, color: '#1d4ed8' },
+            { label: 'CPC Médio', value: formatBRL(metaAds.cpc ?? 0), sub: `${metaAds.impressions ?? 0} impr.`, color: '#7c3aed' },
+            { label: 'Views /vip', value: String(metaAds.landing_page_views ?? 0), sub: `CPV ${formatBRL(metaAds.cost_per_lpv ?? 0)}`, color: '#0369a1' },
+            { label: 'Entradas VIP (30d)', value: String(metaAds.vip_joins_30d ?? 0), sub: metaAds.cost_per_vip_join > 0 ? `${formatBRL(metaAds.cost_per_vip_join)}/membro` : 'via WhatsApp', color: '#059669' },
+          ].map((kpi) => (
+            <div key={kpi.label} style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '10px', padding: '0.65rem 0.75rem' }}>
+              <div style={{ fontSize: '0.68rem', fontWeight: 700, color: '#64748b', textTransform: 'uppercase' }}>{kpi.label}</div>
+              <div style={{ fontSize: '1.05rem', fontWeight: 800, color: kpi.color, marginTop: '0.15rem', fontVariantNumeric: 'tabular-nums' }}>{kpi.value}</div>
+              <div style={{ fontSize: '0.7rem', color: '#64748b', marginTop: '0.1rem' }}>{kpi.sub}</div>
+            </div>
+          ))}
+        </div>
+
+        {/* Comparativo AD01 (Banner) vs AD02 (Vídeo 9:16) */}
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.65rem', marginBottom: editingMetaAds ? '0.9rem' : '0' }}>
+          <div style={{ border: '1px solid #e2e8f0', borderRadius: '10px', padding: '0.7rem 0.85rem', background: '#ffffff' }}>
+            <div style={{ fontSize: '0.76rem', fontWeight: 700, color: '#0f172a' }}>AD01 · Banner Grupo VIP (Feed 1:1)</div>
+            <div style={{ fontSize: '0.74rem', color: '#475569', marginTop: '0.25rem', fontVariantNumeric: 'tabular-nums' }}>
+              Cliques: <strong>{metaAds.ad1_clicks ?? 0}</strong> · Gasto: <strong>{formatBRL(metaAds.ad1_spent ?? 0)}</strong> · CPC: <strong>{formatBRL(metaAds.ad1_cpc ?? 0)}</strong>
+            </div>
+          </div>
+          <div style={{ border: '1px solid #e2e8f0', borderRadius: '10px', padding: '0.7rem 0.85rem', background: '#ffffff' }}>
+            <div style={{ fontSize: '0.76rem', fontWeight: 700, color: '#0f172a' }}>AD02 · Vídeo Ofertas Reais (Reels/Stories 9:16)</div>
+            <div style={{ fontSize: '0.74rem', color: '#475569', marginTop: '0.25rem', fontVariantNumeric: 'tabular-nums' }}>
+              Cliques: <strong>{metaAds.ad2_clicks ?? 0}</strong> · Gasto: <strong>{formatBRL(metaAds.ad2_spent ?? 0)}</strong> · CPC: <strong>{formatBRL(metaAds.ad2_cpc ?? 0)}</strong>
+            </div>
+          </div>
+        </div>
+
+        {metaAdsFeedback && (
+          <div style={{ marginTop: '0.55rem', fontSize: '0.75rem', fontWeight: 700, color: '#047857' }}>
+            {metaAdsFeedback}
+          </div>
+        )}
+
+        {editingMetaAds && (
+          <form onSubmit={handleSaveMetaAds} style={{ marginTop: '0.75rem', background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '0.9rem' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(135px, 1fr))', gap: '0.55rem', marginBottom: '0.75rem' }}>
+              <label style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem', fontSize: '0.71rem', fontWeight: 600, color: '#475569' }}>
+                Status
+                <select
+                  className="modern-input"
+                  value={metaAdsForm.status}
+                  onChange={(e) => setMetaAdsForm((p) => ({ ...p, status: e.target.value }))}
+                  style={{ padding: '0.36rem 0.5rem', fontSize: '0.8rem' }}
+                >
+                  <option value="Em processamento">Em processamento</option>
+                  <option value="Em análise">Em análise</option>
+                  <option value="Ativo">Ativo</option>
+                  <option value="Pausado">Pausado</option>
+                  <option value="Concluído">Concluído</option>
+                </select>
+              </label>
+              {[
+                { key: 'amount_spent', label: 'Valor Gasto (R$)' },
+                { key: 'budget_total', label: 'Saldo Carregado (R$)' },
+                { key: 'impressions', label: 'Impressões' },
+                { key: 'reach', label: 'Alcance' },
+                { key: 'link_clicks', label: 'Cliques no Link' },
+                { key: 'landing_page_views', label: 'Views da Página /vip' },
+                { key: 'ad1_clicks', label: 'AD01 Cliques' },
+                { key: 'ad1_spent', label: 'AD01 Gasto (R$)' },
+                { key: 'ad2_clicks', label: 'AD02 Cliques' },
+                { key: 'ad2_spent', label: 'AD02 Gasto (R$)' },
+              ].map((f) => (
+                <label key={f.key} style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem', fontSize: '0.71rem', fontWeight: 600, color: '#475569' }}>
+                  {f.label}
+                  <input
+                    type="text"
+                    inputMode="decimal"
+                    className="modern-input"
+                    value={metaAdsForm[f.key]}
+                    onChange={(e) => setMetaAdsForm((p) => ({ ...p, [f.key]: e.target.value }))}
+                    style={{ padding: '0.36rem 0.5rem', fontSize: '0.8rem' }}
+                  />
+                </label>
+              ))}
+            </div>
+            <button
+              type="submit"
+              className="ripply-btn-dark"
+              disabled={savingMetaAds}
+              style={{ fontSize: '0.78rem', padding: '0.45rem 0.9rem' }}
+            >
+              {savingMetaAds ? 'Salvando...' : 'Salvar resultados do Meta Ads'}
+            </button>
+          </form>
+        )}
+      </div>
+
       {/* Stories para Status / Grupo do WhatsApp (1080x1920) */}
       <div className="ripply-card">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.9rem', flexWrap: 'wrap', gap: '0.6rem' }}>
@@ -1442,15 +1969,52 @@ export default function DashboardPage({ onNavigateTab }) {
               Arte pronta no estilo "Olha esse achadinho:" — baixe pelo celular, copie o link e poste no Status do Grupo VIP
             </div>
           </div>
-          <button
-            type="button"
-            className="ripply-btn-dark"
-            style={{ fontSize: '0.76rem', padding: '0.42rem 0.85rem' }}
-            disabled={exportingStories}
-            onClick={handleExportStories}
-          >
-            {exportingStories ? 'Gerando Stories...' : 'Gerar Stories agora'}
-          </button>
+          <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', alignItems: 'center' }}>
+            {(waStories.items || []).length > 0 && (
+              <>
+                <input
+                  type="text"
+                  value={storyTargetGroup}
+                  onChange={(e) => setStoryTargetGroup(e.target.value)}
+                  placeholder="Nome do grupo WhatsApp"
+                  aria-label="Grupo de destino dos Stories"
+                  style={{
+                    fontSize: '0.75rem',
+                    padding: '0.38rem 0.6rem',
+                    borderRadius: '8px',
+                    border: '1px solid #cbd5e1',
+                    width: '150px',
+                  }}
+                />
+                <button
+                  type="button"
+                  className="ripply-btn-dark"
+                  style={{ fontSize: '0.76rem', padding: '0.42rem 0.85rem', background: '#15803d' }}
+                  disabled={sendingStories}
+                  onClick={() => handleSendStoriesToGroup()}
+                >
+                  {sendingStories ? 'Enviando p/ WhatsApp...' : 'Enviar todos p/ WhatsApp'}
+                </button>
+                <button
+                  type="button"
+                  className="ripply-btn-outline"
+                  style={{ fontSize: '0.76rem', padding: '0.42rem 0.85rem' }}
+                  onClick={handleDownloadAllStoryLinks}
+                >
+                  Baixar todos os links (.txt)
+                </button>
+              </>
+            )}
+            <button
+              type="button"
+              className="ripply-btn-dark"
+              style={{ fontSize: '0.76rem', padding: '0.42rem 0.85rem' }}
+              disabled={exportingStories}
+              onClick={handleExportStories}
+            >
+              {exportingStories ? 'Gerando Stories...' : 'Gerar Stories agora'}
+            </button>
+          </div>
         </div>
 
         {!(waStories.items || []).length ? (
@@ -1458,7 +2022,7 @@ export default function DashboardPage({ onNavigateTab }) {
             Nenhum Story gerado hoje ainda. Clique em <strong>Gerar Stories agora</strong> para criar as artes das melhores ofertas.
           </p>
         ) : (
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(170px, 1fr))', gap: '0.9rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(185px, 1fr))', gap: '0.9rem' }}>
             {(waStories.items || []).map((st) => {
               const storyKey = st.offer_id || st.filename;
               const isCopied = copiedStoryId === storyKey;
@@ -1490,23 +2054,57 @@ export default function DashboardPage({ onNavigateTab }) {
                       <span>{formatBRL(st.price)}</span>
                       {st.discount_pct > 0 && <span>-{st.discount_pct}%</span>}
                     </div>
-                    <div style={{ display: 'flex', gap: '0.35rem', marginTop: 'auto', paddingTop: '0.25rem' }}>
+                    {st.link ? (
                       <a
-                        href={st.image_url}
-                        download={st.filename}
-                        className="ripply-btn-dark"
-                        style={{ flex: 1, justifyContent: 'center', fontSize: '0.7rem', padding: '0.36rem 0.45rem', textDecoration: 'none' }}
+                        href={st.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title={st.link}
+                        style={{
+                          fontSize: '0.66rem',
+                          color: '#2563eb',
+                          background: '#f1f5f9',
+                          borderRadius: '6px',
+                          padding: '0.24rem 0.4rem',
+                          whiteSpace: 'nowrap',
+                          overflow: 'hidden',
+                          textOverflow: 'ellipsis',
+                          textDecoration: 'none',
+                          display: 'block',
+                        }}
                       >
-                        Baixar
+                        {st.link}
                       </a>
+                    ) : (
+                      <div style={{ fontSize: '0.66rem', color: '#dc2626' }}>Sem link salvo</div>
+                    )}
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.3rem', marginTop: 'auto', paddingTop: '0.25rem' }}>
                       <button
                         type="button"
-                        className="ripply-btn-outline"
-                        style={{ flex: 1, justifyContent: 'center', fontSize: '0.7rem', padding: '0.36rem 0.45rem' }}
-                        onClick={() => handleCopyStoryLink(st)}
+                        className="ripply-btn-dark"
+                        style={{ width: '100%', justifyContent: 'center', fontSize: '0.7rem', padding: '0.38rem 0.45rem' }}
+                        onClick={() => handleDownloadStoryWithLink(st)}
                       >
-                        {isCopied ? 'Copiado!' : 'Link'}
+                        Baixar + Copiar Link
                       </button>
+                      <div style={{ display: 'flex', gap: '0.3rem' }}>
+                        <button
+                          type="button"
+                          className="ripply-btn-outline"
+                          style={{ flex: 1, justifyContent: 'center', fontSize: '0.68rem', padding: '0.32rem 0.35rem' }}
+                          onClick={() => handleCopyStoryLink(st)}
+                        >
+                          {isCopied ? 'Copiado!' : 'Copiar Link'}
+                        </button>
+                        <button
+                          type="button"
+                          className="ripply-btn-outline"
+                          style={{ flex: 1, justifyContent: 'center', fontSize: '0.68rem', padding: '0.32rem 0.35rem' }}
+                          onClick={() => handleDownloadStoryLinkTxt(st)}
+                        >
+                          Link (.txt)
+                        </button>
+                      </div>
                     </div>
                   </div>
                 </div>

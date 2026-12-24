@@ -93,11 +93,20 @@ export const api = {
     method: 'POST',
     body: JSON.stringify({ limit }),
   }),
+  sendWhatsAppStories: (payload = {}) => request('/publications/send-whatsapp-stories/', {
+    method: 'POST',
+    body: JSON.stringify(payload),
+  }),
   saveMonthlyRevenue: (payload) => request('/publications/monthly-revenue/', {
     method: 'POST',
     body: JSON.stringify(payload),
   }),
+  saveMetaAdsMetrics: (payload) => request('/publications/meta-ads-metrics/', {
+    method: 'POST',
+    body: JSON.stringify(payload),
+  }),
   getDashboard: () => request('/publications/dashboard/'),
+  getSalesReport: (refresh = false) => request(`/publications/sales-report/${refresh ? '?refresh=1' : ''}`),
   getDeliveries: (params = {}) => {
     const query = new URLSearchParams(params).toString();
     return request(`/publications/deliveries/${query ? `?${query}` : ''}`);

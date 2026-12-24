@@ -295,6 +295,7 @@ class PublicationViewSet(viewsets.ModelViewSet):
         )
         from .models import StoreClickStats
         from .product_urls import (
+            STORE_ALIEXPRESS,
             STORE_AMAZON,
             STORE_MERCADOLIVRE,
             STORE_SHOPEE,
@@ -312,7 +313,7 @@ class PublicationViewSet(viewsets.ModelViewSet):
         store_metrics = []
         total_clicks_all = 0
         total_orders_all = 0
-        for store_key in (STORE_MERCADOLIVRE, STORE_AMAZON, STORE_SHOPEE, STORE_TIKTOK):
+        for store_key in (STORE_MERCADOLIVRE, STORE_AMAZON, STORE_SHOPEE, STORE_TIKTOK, STORE_ALIEXPRESS):
             store_offers = month_offers.filter(store=store_key)
             store_counts = Counter(store_offers.values_list('status', flat=True))
             store_incoming_aff = set(
@@ -538,7 +539,7 @@ class PublicationViewSet(viewsets.ModelViewSet):
             'pinterest': {
                 'connected': has_pinterest_api_credentials(),
                 'pins_today': len(pins_items),
-                'board_id': (getattr(settings, 'PINTEREST_BOARD_ID', '') or '').strip(),
+                'board_id': (getattr(settings, 'PINTEREST_BOARD_ID', '') or os.getenv('PINTEREST_BOARD_ID', '')).strip(),
             },
             'whatsapp_stories': {
                 'date': today_key,
@@ -562,6 +563,8 @@ class PublicationViewSet(viewsets.ModelViewSet):
             },
         }
 
+        meta_ads_payload = self._build_meta_ads_payload()
+
         return Response({
             'current_month': {
                 'year': month_bounds['year'],
@@ -569,6 +572,7 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 'label': month_bounds['label'],
                 'month_name': month_bounds['month_name'],
             },
+            'meta_ads': meta_ads_payload,
             'bot_status': {
                 'running': self._is_bot_running(),
                 'chrome_connected': self._is_chrome_connected(),
@@ -716,6 +720,7 @@ class PublicationViewSet(viewsets.ModelViewSet):
             'revenue_amazon',
             'revenue_shopee',
             'revenue_tiktok',
+            'revenue_aliexpress',
             'revenue_other',
         )
         parsed = {}
@@ -757,9 +762,159 @@ class PublicationViewSet(viewsets.ModelViewSet):
             'revenue_amazon': float(summary.revenue_amazon or 0),
             'revenue_shopee': float(summary.revenue_shopee or 0),
             'revenue_tiktok': float(summary.revenue_tiktok or 0),
+            'revenue_aliexpress': float(summary.revenue_aliexpress or 0),
             'revenue_other': float(summary.revenue_other or 0),
             'revenue_total': float(summary.revenue_total or 0),
         })
+
+    def _build_meta_ads_payload(self):
+        from datetime import timedelta
+        from .models import MetaAdsCampaignMetrics, VipGroupMemberEvent, VipGroupMemberEventType
+
+        row, _ = MetaAdsCampaignMetrics.objects.get_or_create(
+            campaign_id='120252638052040444',
+            defaults={
+                'ad_account_id': '329830964423869',
+                'campaign_name': 'Garimpo de Ofertas - Grupo VIP (Tráfego)',
+                'status': 'Em análise',
+                'budget_total': 49.99,
+                'daily_budget': 10.00,
+            },
+        )
+        spent = float(row.amount_spent or 0)
+        budget_total = float(row.budget_total or 0)
+        remaining = max(0.0, round(budget_total - spent, 2))
+        clicks = int(row.link_clicks or 0)
+        impressions = int(row.impressions or 0)
+        lpv = int(row.landing_page_views or 0)
+
+        cpc = round(spent / clicks, 2) if clicks > 0 else 0.0
+        ctr = round((clicks / impressions) * 100.0, 2) if impressions > 0 else 0.0
+        cpv = round(spent / lpv, 2) if lpv > 0 else 0.0
+
+        vip_joins_30d = VipGroupMemberEvent.objects.filter(
+            event_type=VipGroupMemberEventType.JOINED,
+            detected_at__gte=timezone.now() - timedelta(days=30),
+        ).count()
+        cost_per_vip_join = round(spent / vip_joins_30d, 2) if (spent > 0 and vip_joins_30d > 0) else 0.0
+
+        ad1_clicks = int(row.ad1_clicks or 0)
+        ad2_clicks = int(row.ad2_clicks or 0)
+        ad1_spent = float(row.ad1_spent or 0)
+        ad2_spent = float(row.ad2_spent or 0)
+        ad1_cpc = round(ad1_spent / ad1_clicks, 2) if ad1_clicks > 0 else 0.0
+        ad2_cpc = round(ad2_spent / ad2_clicks, 2) if ad2_clicks > 0 else 0.0
+
+        winner_ad = ''
+        if ad1_clicks > 0 and ad2_clicks > 0:
+            if ad1_cpc > 0 and ad2_cpc > 0:
+                winner_ad = 'AD01 (Banner)' if ad1_cpc <= ad2_cpc else 'AD02 (Vídeo 9:16)'
+            else:
+                winner_ad = 'AD01 (Banner)' if ad1_clicks >= ad2_clicks else 'AD02 (Vídeo 9:16)'
+        elif ad1_clicks > 0:
+            winner_ad = 'AD01 (Banner)'
+        elif ad2_clicks > 0:
+            winner_ad = 'AD02 (Vídeo 9:16)'
+
+        return {
+            'campaign_id': row.campaign_id,
+            'ad_account_id': row.ad_account_id,
+            'campaign_name': row.campaign_name,
+            'status': row.status,
+            'budget_total': budget_total,
+            'daily_budget': float(row.daily_budget or 0),
+            'amount_spent': spent,
+            'remaining_balance': remaining,
+            'impressions': impressions,
+            'reach': int(row.reach or 0),
+            'link_clicks': clicks,
+            'landing_page_views': lpv,
+            'cpc': cpc,
+            'ctr': ctr,
+            'cost_per_lpv': cpv,
+            'vip_joins_30d': vip_joins_30d,
+            'cost_per_vip_join': cost_per_vip_join,
+            'ad1_clicks': ad1_clicks,
+            'ad1_spent': ad1_spent,
+            'ad1_cpc': ad1_cpc,
+            'ad2_clicks': ad2_clicks,
+            'ad2_spent': ad2_spent,
+            'ad2_cpc': ad2_cpc,
+            'winner_ad': winner_ad,
+            'notes': row.notes or '',
+            'ads_manager_url': f'https://adsmanager.facebook.com/adsmanager/manage/campaigns?act={row.ad_account_id}',
+            'updated_at': row.updated_at.isoformat() if row.updated_at else None,
+        }
+
+    @action(detail=False, methods=['post'], url_path='meta-ads-metrics')
+    def meta_ads_metrics_action(self, request):
+        from decimal import Decimal, InvalidOperation
+        from .models import MetaAdsCampaignMetrics
+
+        data = request.data if isinstance(request.data, dict) else {}
+
+        def _parse_dec(key, default=Decimal('0.00')):
+            raw = data.get(key)
+            if raw in (None, ''):
+                return default
+            norm = str(raw).strip().replace('R$', '').replace(' ', '')
+            if ',' in norm and '.' in norm:
+                norm = norm.replace('.', '').replace(',', '.')
+            elif ',' in norm:
+                norm = norm.replace(',', '.')
+            val = Decimal(norm).quantize(Decimal('0.01'))
+            if val < 0:
+                raise ValueError(f'{key} não pode ser negativo.')
+            return val
+
+        def _parse_int(key, default=0):
+            raw = data.get(key)
+            if raw in (None, ''):
+                return default
+            val = int(str(raw).strip().replace('.', '').replace(',', ''))
+            if val < 0:
+                raise ValueError(f'{key} não pode ser negativo.')
+            return val
+
+        try:
+            row, _ = MetaAdsCampaignMetrics.objects.get_or_create(
+                campaign_id='120252638052040444',
+                defaults={
+                    'ad_account_id': '329830964423869',
+                    'campaign_name': 'Garimpo de Ofertas - Grupo VIP (Tráfego)',
+                },
+            )
+            if data.get('status'):
+                row.status = str(data['status']).strip()[:32]
+            if 'budget_total' in data:
+                row.budget_total = _parse_dec('budget_total', row.budget_total)
+            if 'daily_budget' in data:
+                row.daily_budget = _parse_dec('daily_budget', row.daily_budget)
+            if 'amount_spent' in data:
+                row.amount_spent = _parse_dec('amount_spent', Decimal('0.00'))
+            if 'impressions' in data:
+                row.impressions = _parse_int('impressions', 0)
+            if 'reach' in data:
+                row.reach = _parse_int('reach', 0)
+            if 'link_clicks' in data:
+                row.link_clicks = _parse_int('link_clicks', 0)
+            if 'landing_page_views' in data:
+                row.landing_page_views = _parse_int('landing_page_views', 0)
+            if 'ad1_clicks' in data:
+                row.ad1_clicks = _parse_int('ad1_clicks', 0)
+            if 'ad1_spent' in data:
+                row.ad1_spent = _parse_dec('ad1_spent', Decimal('0.00'))
+            if 'ad2_clicks' in data:
+                row.ad2_clicks = _parse_int('ad2_clicks', 0)
+            if 'ad2_spent' in data:
+                row.ad2_spent = _parse_dec('ad2_spent', Decimal('0.00'))
+            if 'notes' in data:
+                row.notes = str(data.get('notes') or '').strip()[:255]
+            row.save()
+        except (InvalidOperation, ValueError) as exc:
+            return Response({'error': f'Dados inválidos: {exc}'}, status=status.HTTP_400_BAD_REQUEST)
+
+        return Response({'ok': True, 'meta_ads': self._build_meta_ads_payload()})
 
     @action(detail=False, methods=['post'], url_path='export-whatsapp-stories')
     def export_whatsapp_stories_action(self, request):
@@ -775,6 +930,62 @@ class PublicationViewSet(viewsets.ModelViewSet):
             return Response(
                 {'ok': False, 'error': str(exc)},
                 status=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            )
+
+    @action(detail=False, methods=['get'], url_path='sales-report')
+    def sales_report_action(self, request):
+        from .click_sync import fetch_shopee_sales_report
+
+        force = str(request.query_params.get('refresh') or '').strip().lower() in ('1', 'true', 'yes')
+        days = int(request.query_params.get('days') or 60)
+        report = fetch_shopee_sales_report(days=max(1, min(90, days)), force_refresh=force)
+        return Response(report)
+
+    @action(detail=False, methods=['get'], url_path='pinterest-callback', permission_classes=[])
+    def pinterest_oauth_callback(self, request):
+        from django.http import HttpResponse
+        from .pinterest_publisher import exchange_pinterest_oauth_code
+
+        code = (request.query_params.get('code') or '').strip()
+        error = (request.query_params.get('error') or '').strip()
+        if error:
+            return HttpResponse(f'<h2>Erro na autorização do Pinterest: {error}</h2>', status=400)
+        if not code:
+            return HttpResponse('<h2>Parâmetro code ausente no callback do Pinterest.</h2>', status=400)
+
+        redirect_uri = request.build_absolute_uri(request.path)
+        res = exchange_pinterest_oauth_code(code=code, redirect_uri=redirect_uri)
+        if res.get('ok'):
+            scope = res.get('data', {}).get('scope', '')
+            return HttpResponse(
+                f'<h2>✅ Pinterest autorizado e salvo no .env com sucesso!</h2>'
+                f'<p>Escopos liberados: <code>{scope}</code></p>'
+                f'<p>Você já pode fechar esta aba.</p>'
+            )
+        return HttpResponse(
+            f'<h2>Falha ao trocar o código OAuth do Pinterest</h2><pre>{res.get("error")}</pre>',
+            status=400,
+        )
+
+    @action(detail=False, methods=['post'], url_path='send-whatsapp-stories')
+    def send_whatsapp_stories_action(self, request):
+        from .card_generator import send_whatsapp_stories_to_group
+
+        try:
+            payload = request.data if isinstance(request.data, dict) else {}
+            target_group = (payload.get('target_group') or 'Estudos wilson').strip()
+            offer_ids = payload.get('offer_ids')
+            if isinstance(offer_ids, str):
+                offer_ids = [offer_ids]
+            result = send_whatsapp_stories_to_group(
+                target_group=target_group,
+                offer_ids=offer_ids,
+            )
+            return Response({'ok': True, **result})
+        except Exception as exc:
+            return Response(
+                {'ok': False, 'error': str(exc)},
+                status=status.HTTP_400_BAD_REQUEST,
             )
 
     @action(detail=False, methods=['get'], url_path='deliveries')

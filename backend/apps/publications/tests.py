@@ -1045,6 +1045,100 @@ class IncomingOfferPersistenceTests(TestCase):
         self.assertIn('50% OFF', msg)
         self.assertIn('https://vt.tiktok.com/ZSY123AbC', msg)
 
+    @override_settings(AFFILIATE_BOT_ENABLED_STORES='mercadolivre,amazon,shopee,tiktok,aliexpress')
+    def test_aliexpress_link_extraction_copy_and_permalink(self):
+        from apps.publications.affiliate_watcher import (
+            build_incoming_offer_message,
+            extract_offer_links,
+        )
+        from apps.publications.product_urls import (
+            STORE_ALIEXPRESS,
+            detect_store_from_url,
+            extract_aliexpress_item_id,
+        )
+
+        text = (
+            'Oferta Ali https://s.click.aliexpress.com/e/_DmK1234 '
+            'e direto https://pt.aliexpress.com/item/1005003091506814.html?spm=a2g0o'
+        )
+        links = extract_offer_links(text)
+        self.assertIn('https://s.click.aliexpress.com/e/_DmK1234', links)
+        self.assertIn('https://pt.aliexpress.com/item/1005003091506814.html', links)
+        self.assertEqual(detect_store_from_url('https://s.click.aliexpress.com/e/_DmK1234'), STORE_ALIEXPRESS)
+        self.assertEqual(
+            extract_aliexpress_item_id('https://pt.aliexpress.com/item/1005003091506814.html'),
+            'ALI1005003091506814',
+        )
+        self.assertTrue(
+            ProductOffer.is_valid_listing_permalink('https://pt.aliexpress.com/item/1005003091506814.html')
+        )
+
+        msg = build_incoming_offer_message(
+            {
+                'title': 'Fone Bluetooth ANC Baseus',
+                'price': 99.90,
+                'original_price': 199.80,
+                'store': STORE_ALIEXPRESS,
+            },
+            '',
+            'https://s.click.aliexpress.com/e/_DmK1234',
+        )
+        self.assertIn('NO ALIEXPRESS', msg)
+        self.assertIn('50% OFF', msg)
+        self.assertIn('https://s.click.aliexpress.com/e/_DmK1234', msg)
+
+    @override_settings(
+        AFFILIATE_BOT_ALIEXPRESS_APP_KEY='568344',
+        AFFILIATE_BOT_ALIEXPRESS_APP_SECRET='supersecret',
+        AFFILIATE_BOT_ALIEXPRESS_TRACKING_ID='garimpo',
+    )
+    def test_aliexpress_open_api_signature_and_parsing(self):
+        import hashlib
+        import hmac
+        from decimal import Decimal
+        from unittest.mock import patch
+        from apps.publications.aliexpress_provider import (
+            _parse_aliexpress_product_node,
+            build_aliexpress_signed_params,
+            generate_aliexpress_affiliate_link,
+            has_aliexpress_api_credentials,
+            validate_aliexpress_affiliate_link,
+        )
+
+        self.assertTrue(has_aliexpress_api_credentials())
+        signed = build_aliexpress_signed_params(
+            'aliexpress.affiliate.link.generate',
+            {'promotion_link_type': '0', 'source_values': 'https://pt.aliexpress.com/item/1005003091506814.html', 'tracking_id': 'garimpo'},
+            timestamp_ms=1700000000000,
+        )
+        raw_params = {k: v for k, v in signed.items() if k != 'sign'}
+        concat = ''.join(f'{k}{v}' for k, v in sorted(raw_params.items()))
+        expected = hmac.new(b'supersecret', concat.encode('utf-8'), hashlib.sha256).hexdigest().upper()
+        self.assertEqual(signed['sign'], expected)
+
+        parsed = _parse_aliexpress_product_node({
+            'product_id': '1005003091506814',
+            'product_title': 'Fone Bluetooth ANC Baseus',
+            'target_sale_price': '99.90',
+            'target_original_price': '199.80',
+            'evaluate_rate': '96.0%',
+            'product_main_image_url': 'https://ae01.alicdn.com/kf/example.jpg',
+            'promotion_link': 'https://s.click.aliexpress.com/e/_DmK1234',
+        })
+        self.assertEqual(parsed['item_id'], 'ALI1005003091506814')
+        self.assertEqual(parsed['price'], Decimal('99.90'))
+        self.assertEqual(parsed['original_price'], Decimal('199.80'))
+        self.assertEqual(parsed['rating'], 4.8)
+        self.assertEqual(parsed['preset_affiliate_url'], 'https://s.click.aliexpress.com/e/_DmK1234')
+
+        with patch(
+            'apps.publications.aliexpress_provider._call_aliexpress_api',
+            return_value={'promotion_links': {'promotion_link': [{'promotion_link': 'https://s.click.aliexpress.com/e/_DmK1234'}]}},
+        ):
+            aff_link = generate_aliexpress_affiliate_link(None, 'https://pt.aliexpress.com/item/1005003091506814.html')
+        self.assertEqual(aff_link, 'https://s.click.aliexpress.com/e/_DmK1234')
+        self.assertTrue(validate_aliexpress_affiliate_link(None, aff_link, 'ALI1005003091506814'))
+
     def test_group_cooldown_and_symbol_normalization(self):
         from apps.publications.affiliate_watcher import (
             _is_group_match,

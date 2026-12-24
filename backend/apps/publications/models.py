@@ -386,6 +386,7 @@ class MonthlyDeliverySummary(models.Model):
     sent_amazon = models.PositiveIntegerField(default=0, verbose_name='Envios Amazon')
     sent_shopee = models.PositiveIntegerField(default=0, verbose_name='Envios Shopee')
     sent_tiktok = models.PositiveIntegerField(default=0, verbose_name='Envios TikTok')
+    sent_aliexpress = models.PositiveIntegerField(default=0, verbose_name='Envios AliExpress')
     failed_deliveries = models.PositiveIntegerField(default=0, verbose_name='Envios que falharam')
     failed_offers = models.PositiveIntegerField(default=0, verbose_name='Links que falharam')
     revenue_mercadolivre = models.DecimalField(
@@ -400,6 +401,9 @@ class MonthlyDeliverySummary(models.Model):
     revenue_tiktok = models.DecimalField(
         max_digits=10, decimal_places=2, default=0, verbose_name='Comissão TikTok (R$)'
     )
+    revenue_aliexpress = models.DecimalField(
+        max_digits=10, decimal_places=2, default=0, verbose_name='Comissão AliExpress (R$)'
+    )
     revenue_other = models.DecimalField(
         max_digits=10, decimal_places=2, default=0, verbose_name='Outras comissões / Low Ticket (R$)'
     )
@@ -412,6 +416,7 @@ class MonthlyDeliverySummary(models.Model):
             + (self.revenue_amazon or 0)
             + (self.revenue_shopee or 0)
             + (self.revenue_tiktok or 0)
+            + (self.revenue_aliexpress or 0)
             + (self.revenue_other or 0)
         )
 
@@ -423,4 +428,61 @@ class MonthlyDeliverySummary(models.Model):
 
     def __str__(self):
         return f'{self.month:02d}/{self.year}: {self.sent_total} enviados, {self.failed_deliveries} falhas'
+
+
+class MetaAdsCampaignMetrics(models.Model):
+    """
+    Acompanhamento dos resultados da campanha paga no Meta Ads (Grupo VIP).
+    """
+    campaign_id = models.CharField(
+        max_length=64,
+        unique=True,
+        default='120252638052040444',
+        verbose_name='ID da campanha Meta Ads',
+    )
+    ad_account_id = models.CharField(
+        max_length=64,
+        default='329830964423869',
+        verbose_name='ID da conta de anúncios',
+    )
+    campaign_name = models.CharField(
+        max_length=160,
+        default='Garimpo de Ofertas - Grupo VIP (Tráfego)',
+        verbose_name='Nome da campanha',
+    )
+    status = models.CharField(
+        max_length=32,
+        default='Em análise',
+        verbose_name='Status no Meta Ads',
+    )
+    budget_total = models.DecimalField(
+        max_digits=10, decimal_places=2, default=49.99, verbose_name='Saldo total investido (R$)'
+    )
+    daily_budget = models.DecimalField(
+        max_digits=10, decimal_places=2, default=10.00, verbose_name='Orçamento diário (R$)'
+    )
+    amount_spent = models.DecimalField(
+        max_digits=10, decimal_places=2, default=0, verbose_name='Valor gasto (R$)'
+    )
+    impressions = models.PositiveIntegerField(default=0, verbose_name='Impressões')
+    reach = models.PositiveIntegerField(default=0, verbose_name='Alcance')
+    link_clicks = models.PositiveIntegerField(default=0, verbose_name='Cliques no link')
+    landing_page_views = models.PositiveIntegerField(default=0, verbose_name='Visualizações /vip')
+    ad1_clicks = models.PositiveIntegerField(default=0, verbose_name='Cliques AD01 (Banner)')
+    ad1_spent = models.DecimalField(
+        max_digits=10, decimal_places=2, default=0, verbose_name='Gasto AD01 (R$)'
+    )
+    ad2_clicks = models.PositiveIntegerField(default=0, verbose_name='Cliques AD02 (Vídeo 9:16)')
+    ad2_spent = models.DecimalField(
+        max_digits=10, decimal_places=2, default=0, verbose_name='Gasto AD02 (R$)'
+    )
+    notes = models.CharField(max_length=255, blank=True, default='', verbose_name='Observações')
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        verbose_name = 'Métricas da Campanha Meta Ads'
+        verbose_name_plural = 'Métricas das Campanhas Meta Ads'
+
+    def __str__(self):
+        return f'{self.campaign_name} ({self.status}) - R$ {self.amount_spent}'
 

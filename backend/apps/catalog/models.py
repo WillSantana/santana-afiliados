@@ -167,6 +167,10 @@ class ProductOffer(models.Model):
             return bool(
                 re.search(r'/(?:view/product|shop/pdp/[^/?#]+|product)/\d{10,24}(?:[/?#]|$)', parsed_url.path, re.IGNORECASE)
             )
+        if hostname in ('aliexpress.com', 'www.aliexpress.com', 'pt.aliexpress.com', 'm.aliexpress.com', 'aliexpress.us', 'www.aliexpress.us') or hostname.endswith('.aliexpress.com') or hostname.endswith('.aliexpress.us'):
+            return bool(
+                re.search(r'/(?:item|i)/\d{8,20}\.html(?:[/?#]|$)', parsed_url.path, re.IGNORECASE)
+            )
         if not (
             hostname == 'mercadolivre.com.br'
             or hostname.endswith('.mercadolivre.com.br')

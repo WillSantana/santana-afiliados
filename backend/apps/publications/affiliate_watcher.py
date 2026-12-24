@@ -21,6 +21,7 @@ from .models import (
     PublicationStatus,
 )
 from .product_urls import (
+    STORE_ALIEXPRESS,
     STORE_AMAZON,
     STORE_MERCADOLIVRE,
     STORE_SHOPEE,
@@ -28,6 +29,7 @@ from .product_urls import (
     detect_store_from_url,
     extract_item_id,
     get_store_headline_suffix,
+    is_aliexpress_url,
     is_amazon_url,
     is_marketplace_url,
     is_shopee_url,
@@ -54,6 +56,10 @@ SHOPEE_LINK_PATTERN = re.compile(
 )
 TIKTOK_LINK_PATTERN = re.compile(
     r'https?://(?:[a-zA-Z0-9.-]+\.)?(?:vt\.tiktok\.com|vm\.tiktok\.com|shop\.tiktok\.com|tiktok\.com)(?:/[^\s<>"]*)?',
+    re.IGNORECASE,
+)
+ALIEXPRESS_LINK_PATTERN = re.compile(
+    r'https?://(?:[a-zA-Z0-9.-]+\.)?(?:s\.click\.aliexpress\.com|a\.aliexpress\.com|aliexpress\.com|aliexpress\.us)(?:/[^\s<>"]*)?',
     re.IGNORECASE,
 )
 MELI_SHORT_LINK_RE = re.compile(
@@ -230,6 +236,31 @@ def extract_tiktok_links(text):
     return links
 
 
+def extract_aliexpress_links(text):
+    """
+    Identifica links curtos (s.click.aliexpress.com, a.aliexpress.com) e links de produto do AliExpress.
+    """
+    if not text:
+        return set()
+    raw_matches = ALIEXPRESS_LINK_PATTERN.findall(text)
+    links = set()
+    for candidate in raw_matches:
+        cleaned = candidate.rstrip('.,;:!?)>]}"\'')
+        if not is_aliexpress_url(cleaned):
+            continue
+        try:
+            parsed = urlsplit(cleaned)
+        except Exception:
+            continue
+        hostname = (parsed.hostname or '').lower()
+        path = (parsed.path or '').rstrip('/')
+        if not path or path == '/':
+            continue
+        normalized = urlunsplit(('https', hostname, path, '', ''))
+        links.add(normalized)
+    return links
+
+
 def extract_offer_links(text):
     enabled = get_enabled_stores()
     links = set()
@@ -241,6 +272,8 @@ def extract_offer_links(text):
         links.update(extract_shopee_links(text))
     if STORE_TIKTOK in enabled:
         links.update(extract_tiktok_links(text))
+    if STORE_ALIEXPRESS in enabled:
+        links.update(extract_aliexpress_links(text))
     return links
 
 
@@ -1427,18 +1460,103 @@ def evaluate_offer_quality(details, coupon=''):
     return True, ''
 
 
+_CONSECUTIVE_WA_NOT_READY = [0]
+
+_KNOWN_CONVERSION_BRANDS = (
+    'samsung', 'apple', 'iphone', 'xiaomi', 'redmi', 'motorola', 'jbl', 'anker', 'soundcore',
+    'philips', 'philco', 'mondial', 'arno', 'oster', 'brinox', 'tramontina', 'electrolux',
+    'consul', 'brastemp', 'lg', 'sony', 'playstation', 'nintendo', 'xbox', 'logitech', 'hyperx',
+    'razer', 'kingston', 'sandisk', 'tp-link', 'intelbras', 'makita', 'bosch', 'vonder',
+    'dewalt', 'wap', 'karcher', 'nike', 'adidas', 'puma', 'olympikus', 'mizuno', 'havaianas',
+    'o boticario', 'boticário', 'natura', 'eudora', 'nivea', 'loreal', "l'oreal", 'cerave',
+    'la roche', 'principia', 'dove', 'omo', 'ariel', 'finish', 'pampers', 'huggies', 'turma da mônica',
+    'stanley', 'coca-cola', 'nescafé', 'nescafe', 'dolce gusto', '3 corações', 'melitta', 'bacio',
+    'whey', 'growth', 'integralmedica', 'max titanium', 'dux',
+)
+
+
+def _is_known_brand_title(title):
+    low = (title or '').lower()
+    return any(brand in low for brand in _KNOWN_CONVERSION_BRANDS)
+
+
+_VIP_BLOCKED_NICHE_KEYWORDS = (
+    'ps4', 'ps5', 'playstation 4', 'playstation 5', 'xbox', 'nintendo switch',
+    'mídia física', 'midia fisica', 'jogo ps', 'controle xbox', 'controle ps5', 'controle ps4',
+    'pokémon tcg', 'pokemon tcg', 'blister duplo', 'funko pop', 'magic the gathering', 'yu-gi-oh',
+    'camisola sexy', 'camisola sensual', 'lingerie sexy', 'sex shop', 'vibrador',
+    'roçadeira', 'rocadeira', 'motosserra',
+)
+
+
+def _is_vip_blocked_niche_title(title):
+    low = (title or '').lower()
+    return any(kw in low for kw in _VIP_BLOCKED_NICHE_KEYWORDS)
+
+
+def _is_vip_conversion_worthy(prod_obj, discount_pct, coupon=''):
+    """
+    Modo Conversão do Grupo VIP:
+    - Bloqueia nichos muito específicos (jogos de console, Pokémon TCG, Funko Pop, lingerie sensual, roçadeira)
+      que expulsam o público geral do Garimpo de Ofertas.
+    - Bloqueia descontos inflados/artificiais (>=75% OFF) em itens genéricos sem marca e sem cupom.
+    - Evita produtos muito caros (> R$ 350) no VIP quando não há cupom nem marca conhecida com desconto forte.
+    - Exige gatilho claro de compra: cupom ativo, marca conhecida ou desconto real >= 28%.
+    Retorna (ok: bool, reason: str).
+    """
+    if prod_obj is None:
+        return True, ''
+    title = getattr(prod_obj, 'title', '') or ''
+    if _is_vip_blocked_niche_title(title):
+        return False, 'VIP Modo Conversão: produto de nicho específico (games/colecionáveis/sensual/agrícola) fora do perfil geral.'
+    price_val = float(getattr(prod_obj, 'price', 0) or 0)
+    has_coupon = bool((coupon or '').strip())
+    known_brand = _is_known_brand_title(title)
+    vip_max_price = float(getattr(settings, 'AFFILIATE_BOT_VIP_MAX_PRICE', 350.0))
+
+    if discount_pct >= 75 and not has_coupon and not known_brand:
+        return False, f'VIP Modo Conversão: desconto artificial ({discount_pct}% OFF) em produto genérico sem cupom.'
+
+    if price_val > vip_max_price and not (has_coupon or (known_brand and discount_pct >= 30)):
+        return (
+            False,
+            f'VIP Modo Conversão: ticket alto (R$ {price_val:.2f} > R$ {vip_max_price:.2f}) sem cupom/desconto forte em marca.',
+        )
+
+    if not has_coupon and not known_brand and discount_pct < 32:
+        return (
+            False,
+            f'VIP Modo Conversão: desconto de {discount_pct}% OFF sem cupom/marca conhecida (mínimo 32% OFF).',
+        )
+
+    return True, ''
+
+
 def _offer_queue_priority(offer):
     score = 0
-    if offer.product_id and getattr(offer.product, 'discount_percentage', 0):
-        score += min(int(offer.product.discount_percentage), 90)
+    prod = offer.product if offer.product_id else None
+    if prod and getattr(prod, 'discount_percentage', 0):
+        disc = int(prod.discount_percentage)
+        # Recompensa descontos reais (25%–65%) e evita priorizar inflados (>80%)
+        score += min(disc, 65) if disc <= 75 else 15
     if (offer.coupon or '').strip():
-        score += 25
+        score += 75
+    if prod:
+        if _is_known_brand_title(getattr(prod, 'title', '')):
+            score += 30
+        price_val = float(getattr(prod, 'price', 0) or 0)
+        if 25.0 <= price_val <= 150.0:
+            score += 28
+        elif 150.0 < price_val <= 250.0:
+            score += 15
+        elif price_val > 500.0:
+            score -= 20
     text = (offer.original_message or '').lower()
     pct_matches = [int(m) for m in re.findall(r'(\d{1,2})\s*%\s*(?:off|de desconto|desconto)?', text)]
     if pct_matches:
-        score += min(max(pct_matches), 80)
+        score += min(max(pct_matches), 60)
     if any(kw in text for kw in ('menor preço', 'menor preco', 'oferta relâmpago', 'oferta relampago', 'imperdível', 'imperdivel', 'baixou', 'cupom')):
-        score += 10
+        score += 12
     return score
 
 
@@ -1809,6 +1927,40 @@ def _message_composer(browser):
     return None
 
 
+def _safe_focus_whatsapp_element(browser, element):
+    """
+    Clica e foca com segurança em um elemento editável do WhatsApp Web,
+    recuperando automaticamente de ElementClickInterceptedException causados
+    por overlays, menus suspensos ou popovers sobre o rodapé.
+    """
+    from selenium.common.exceptions import ElementClickInterceptedException, WebDriverException
+
+    try:
+        element.click()
+        return
+    except (ElementClickInterceptedException, WebDriverException):
+        _dismiss_whatsapp_media_overlay(browser)
+        time.sleep(0.25)
+        try:
+            browser.execute_script(
+                "arguments[0].scrollIntoView({block: 'center', inline: 'nearest'});",
+                element,
+            )
+            element.click()
+            return
+        except (ElementClickInterceptedException, WebDriverException):
+            browser.execute_script(
+                """
+                const el = arguments[0];
+                el.scrollIntoView({block: 'center', inline: 'nearest'});
+                el.focus();
+                try { el.click(); } catch (e) {}
+                """,
+                element,
+            )
+            time.sleep(0.15)
+
+
 def _clear_message_composer(browser):
     from selenium.webdriver.common.keys import Keys
     from selenium.webdriver.support.ui import WebDriverWait
@@ -1816,7 +1968,7 @@ def _clear_message_composer(browser):
     composer = _message_composer(browser)
     if not composer:
         raise AffiliateAutomationError('Campo de mensagem do grupo não encontrado.')
-    composer.click()
+    _safe_focus_whatsapp_element(browser, composer)
     composer.send_keys(Keys.CONTROL, 'a')
     composer.send_keys(Keys.BACKSPACE)
     WebDriverWait(browser, 5).until(
@@ -1882,7 +2034,7 @@ def _insert_text_with_emojis(browser, element, text):
     """
     from selenium.webdriver.common.keys import Keys
 
-    element.click()
+    _safe_focus_whatsapp_element(browser, element)
     time.sleep(0.15)
     lines = (text or '').splitlines()
     for idx, line in enumerate(lines):
@@ -1956,54 +2108,99 @@ def _try_send_visual_card_in_whatsapp(browser, card_image_path, caption, require
         return False
 
     try:
-        # Clica no botão de anexar (+) / clipe no rodapé da conversa para expor o input[type=file]
-        attach_clicked = browser.execute_script(
-            """
-            const footer = document.querySelector('#main footer');
-            if (!footer) return false;
-            const selectors = [
-                'button[aria-label*="Anexar"]',
-                'button[aria-label*="Attach"]',
-                'button[title*="Anexar"]',
-                'button[title*="Attach"]',
-                '[data-icon="plus-rounded"]',
-                '[data-icon="plus"]',
-                '[data-icon="clip"]',
-            ];
-            for (const sel of selectors) {
-                const el = footer.querySelector(sel);
-                if (el) {
-                    (el.closest('button') || el).click();
-                    return true;
+        # Método principal (funciona no WhatsApp Web atual sem depender de input[type=file] oculto):
+        # cola a imagem PNG/JPEG diretamente no compositor via ClipboardEvent('paste') com DataTransfer.
+        import base64
+        import mimetypes
+
+        pasted = False
+        try:
+            comp = _message_composer(browser)
+            if comp:
+                browser.execute_script('arguments[0].focus();', comp)
+                time.sleep(0.25)
+                mime_type = mimetypes.guess_type(card_image_path)[0] or 'image/png'
+                with open(card_image_path, 'rb') as fp:
+                    b64_data = base64.b64encode(fp.read()).decode('ascii')
+                filename = os.path.basename(card_image_path)
+                pasted = bool(
+                    browser.execute_script(
+                        """
+                        const comp = arguments[0];
+                        const b64 = arguments[1];
+                        const filename = arguments[2];
+                        const mime = arguments[3];
+                        const bin = atob(b64);
+                        const bytes = new Uint8Array(bin.length);
+                        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+                        const file = new File([bytes], filename, { type: mime });
+                        const dt = new DataTransfer();
+                        dt.items.add(file);
+                        const ev = new ClipboardEvent('paste', {
+                            bubbles: true,
+                            cancelable: true,
+                            clipboardData: dt,
+                        });
+                        comp.dispatchEvent(ev);
+                        return true;
+                        """,
+                        comp,
+                        b64_data,
+                        filename,
+                        mime_type,
+                    )
+                )
+                if pasted:
+                    time.sleep(1.8)
+        except Exception:
+            pasted = False
+
+        if not pasted:
+            # Fallback clássico: clica em Anexar (+) e envia pelo input[type=file]
+            attach_clicked = browser.execute_script(
+                """
+                const footer = document.querySelector('#main footer');
+                if (!footer) return false;
+                const selectors = [
+                    'button[aria-label*="Anexar"]',
+                    'button[aria-label*="Attach"]',
+                    'button[title*="Anexar"]',
+                    'button[title*="Attach"]',
+                    '[data-icon="plus-rounded"]',
+                    '[data-icon="plus"]',
+                    '[data-icon="clip"]',
+                ];
+                for (const sel of selectors) {
+                    const el = footer.querySelector(sel);
+                    if (el) {
+                        (el.closest('button') || el).click();
+                        return true;
+                    }
                 }
-            }
-            return false;
-            """
-        )
-        if not attach_clicked:
-            return False
-        time.sleep(0.7)
+                return false;
+                """
+            )
+            if not attach_clicked:
+                return False
+            time.sleep(0.7)
 
-        # Seleciona ESPECIFICAMENTE o input de "Fotos e vídeos" (accept contém image E video),
-        # evitando o input de "Nova figurinha" (accept apenas image/*), que abre o editor de figurinhas sem legenda!
-        file_inputs = browser.find_elements(
-            By.CSS_SELECTOR,
-            'input[type="file"][accept*="image"][accept*="video"]',
-        )
-        if not file_inputs:
-            # Fallback: procura input cujo accept mencione image e mp4/video
-            all_inputs = browser.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
-            file_inputs = [
-                el for el in all_inputs
-                if 'image' in (el.get_attribute('accept') or '').lower()
-                and 'video' in (el.get_attribute('accept') or '').lower()
-            ]
-        if not file_inputs:
-            ActionChains(browser).send_keys(Keys.ESCAPE).perform()
-            return False
+            file_inputs = browser.find_elements(
+                By.CSS_SELECTOR,
+                'input[type="file"][accept*="image"][accept*="video"]',
+            )
+            if not file_inputs:
+                all_inputs = browser.find_elements(By.CSS_SELECTOR, 'input[type="file"]')
+                file_inputs = [
+                    el for el in all_inputs
+                    if 'image' in (el.get_attribute('accept') or '').lower()
+                    and 'video' in (el.get_attribute('accept') or '').lower()
+                ]
+            if not file_inputs:
+                ActionChains(browser).send_keys(Keys.ESCAPE).perform()
+                return False
 
-        file_inputs[0].send_keys(os.path.abspath(card_image_path))
-        time.sleep(1.8)
+            file_inputs[0].send_keys(os.path.abspath(card_image_path))
+            time.sleep(1.8)
 
         # Aguarda o botão de envio do overlay de mídia ficar visível
         def _find_media_send_btn(drv):
@@ -2161,7 +2358,7 @@ def _publish_offer_to_group(browser, whatsapp_tab, target_group, message, affili
             _clear_message_composer(browser)
             comp = _message_composer(browser)
             if comp:
-                comp.click()
+                browser.execute_script('arguments[0].focus();', comp)
                 comp.send_keys(affiliate_url, Keys.SPACE)
                 try:
                     WebDriverWait(browser, 8, poll_frequency=0.5).until(_has_link_preview_image)
@@ -2323,15 +2520,17 @@ def select_balanced_target_groups(target_groups, store=None, max_lead=None):
         if g_name not in last_status_by_group:
             last_status_by_group[g_name] = g_status
 
-    # Rotação dinâmica anti-abandono (usando a mesma tabela PublicationDelivery do painel "Posts por Grupo"):
-    # 1º quem recebeu MENOS hoje -> 2º quem tem MENOS publicações no total histórico (grupos zerados primeiro)
-    # -> 3º quem está há MAIS TEMPO sem receber (nunca recebeu vai primeiro)
-    # -> 4º embaralhamento aleatório no empate (em vez de ordem alfabética fixa).
+    # Prioridade máxima para grupos VIP (Garimpo de Ofertas, Finds Club, etc.):
+    # 0º grupos VIP sempre vêm na frente dos grupos abertos -> 1º quem recebeu MENOS hoje
+    # -> 2º quem tem MENOS publicações no total histórico -> 3º quem está há MAIS TEMPO sem receber
+    # -> 4º embaralhamento aleatório no empate.
     from datetime import datetime
     min_dt = timezone.make_aware(datetime(2000, 1, 1)) if timezone.is_aware(now) else datetime(2000, 1, 1)
+    vip_group_name_cfg = (getattr(settings, 'AFFILIATE_BOT_VIP_GROUP_NAME', '') or '').strip()
     ranked = sorted(
         eligible,
         key=lambda item: (
+            0 if _is_vip_target_group(item, vip_group_name_cfg) else 1,
             today_counts.get(item['name'] if isinstance(item, dict) else item, 0),
             total_counts.get(item['name'] if isinstance(item, dict) else item, 0),
             last_sent_map.get(item['name'] if isinstance(item, dict) else item) or min_dt,
@@ -2365,19 +2564,38 @@ def select_balanced_target_groups(target_groups, store=None, max_lead=None):
     return priority_groups, overflow_groups
 
 
-def resolve_whatsapp_dispatch_url(affiliate_url, store, inbox=None, channel=''):
+def resolve_whatsapp_dispatch_url(affiliate_url, store, inbox=None, channel='', group_name=''):
     """
-    Compliance por loja:
+    Compliance e rastreamento por loja:
     - Amazon: roteia para a página individual na Vitrine Pública (https://.../oferta/<id>)
       para que o Referer chegue à Amazon a partir do site público cadastrado.
-    - Mercado Livre / Shopee / TikTok: envia o link direto de afiliado com Sub-ID.
+    - Shopee: quando `group_name` é informado, gera link curto oficial com `subId2` do grupo
+      para saber exatamente qual grupo gerou cada venda (com fallback silencioso para o link padrão).
+    - Mercado Livre / TikTok: envia o link direto de afiliado com Sub-ID.
     """
+    store_norm = (store or '').strip().lower()
+    if store_norm == STORE_SHOPEE and group_name:
+        origin_url = ''
+        if inbox is not None and getattr(inbox, 'product', None):
+            origin_url = (getattr(inbox.product, 'product_url', '') or '').strip()
+        if not origin_url:
+            origin_url = (affiliate_url or '').strip()
+        if origin_url:
+            from .shopee_provider import generate_shopee_group_tracked_link
+            tracked_shopee = generate_shopee_group_tracked_link(
+                origin_url,
+                group_name=group_name,
+                channel=channel,
+            )
+            if tracked_shopee:
+                return tracked_shopee
+
     tracked_url = apply_tracking_subid(
         affiliate_url,
         store=store or STORE_MERCADOLIVRE,
         channel=channel,
     )
-    if (store or '').strip().lower() == STORE_AMAZON and inbox is not None and getattr(inbox, 'id', None):
+    if store_norm == STORE_AMAZON and inbox is not None and getattr(inbox, 'id', None):
         from .vitrine_sync import build_vitrine_offer_url
         vitrine_url = build_vitrine_offer_url(inbox.id)
         if vitrine_url:
@@ -2688,6 +2906,394 @@ def send_scheduled_vip_invite_posts(browser, whatsapp_tab):
     return sent_now
 
 
+_VIP_WEEKLY_POLL_SCHEDULE = {
+    # weekday (0=seg ... 6=dom): (start_hm, end_hm, question, options)
+    1: (
+        (11, 30),
+        (13, 0),
+        'O que vocês mais querem que eu garimpe essa semana? 👇',
+        [
+            '🏠 Casa e Cozinha',
+            '🛒 Mercado e Limpeza',
+            '✨ Beleza e Moda',
+            '📱 Celular e Tecnologia',
+            '👶 Bebê, Pets e Dia a Dia',
+        ],
+    ),
+    3: (
+        (18, 0),
+        (19, 30),
+        'Qual faixa de preço vocês preferem ver mais aqui no Garimpo? 💰',
+        [
+            '💸 Até R$ 50 (achadinhos)',
+            '🛍️ R$ 50 a R$ 150',
+            '⚡ R$ 150 a R$ 350',
+            '🔥 Qualquer valor se for descontão',
+        ],
+    ),
+    6: (
+        (19, 30),
+        (21, 0),
+        'Quem já aproveitou alguma oferta aqui do Garimpo essa semana? 👀',
+        [
+            '✅ Já garanti a minha!',
+            '🛒 Quase comprei, faltou cupom',
+            '🔍 Ainda procurando meu achado',
+            '👋 Cheguei agora!',
+        ],
+    ),
+}
+
+
+def send_whatsapp_poll_in_group(browser, whatsapp_tab, target_group, question, options):
+    """
+    Cria e envia uma Enquete nativa do WhatsApp no grupo informado.
+    """
+    from selenium.webdriver.common.by import By
+
+    if not target_group or not question or not options or len(options) < 2:
+        return False
+
+    browser.switch_to.window(whatsapp_tab)
+    _dismiss_whatsapp_media_overlay(browser)
+    open_whatsapp_group(browser, target_group)
+    if not _is_group_match(_current_group_name(browser), target_group):
+        return False
+    time.sleep(0.6)
+
+    def _find_poll_item():
+        return browser.execute_script("""
+            const items = Array.from(document.querySelectorAll('li, [role="menuitem"], [role="button"], span, div'));
+            for (const el of items) {
+                if (el.offsetParent === null) continue;
+                const t = (el.textContent || '').trim();
+                if (t && t.length <= 28 && /enquete|poll|pesquisa/i.test(t)) {
+                    const target = el.closest('li, [role="menuitem"], [role="button"], button') || el;
+                    return { found: true, target };
+                }
+            }
+            return { found: false };
+        """)
+
+    res = _find_poll_item()
+    if not res.get('found'):
+        attach_btns = browser.find_elements(
+            By.CSS_SELECTOR,
+            '#main footer button[aria-label*="Anexar"], #main footer button[aria-label*="Attach"]',
+        )
+        if not attach_btns:
+            return False
+        attach_btns[0].click()
+        time.sleep(1.0)
+        res = _find_poll_item()
+
+    if not res.get('found'):
+        return False
+
+    browser.execute_script('arguments[0].click();', res['target'])
+    time.sleep(1.2)
+
+    def _get_poll_inputs():
+        return browser.execute_script("""
+            const dialog = document.querySelector('[role="dialog"]') || document.body;
+            return Array.from(dialog.querySelectorAll('div[contenteditable="true"][role="textbox"], div[contenteditable="true"]'))
+                .filter(el => el.offsetParent !== null && !el.closest('#side') && !el.closest('#main footer'));
+        """)
+
+    boxes = _get_poll_inputs()
+    if not boxes:
+        return False
+
+    _insert_text_with_emojis(browser, boxes[0], question)
+    time.sleep(0.5)
+
+    for idx, opt in enumerate(options, start=1):
+        boxes = _get_poll_inputs()
+        if idx >= len(boxes):
+            return False
+        _insert_text_with_emojis(browser, boxes[idx], opt)
+        time.sleep(0.45)
+
+    sent = bool(
+        browser.execute_script("""
+            const dialog = document.querySelector('[role="dialog"]') || document.body;
+            const selectors = [
+                'div[role="button"][aria-label*="Enviar"]',
+                'div[role="button"][aria-label*="Send"]',
+                'button[aria-label*="Enviar"]',
+                'button[aria-label*="Send"]',
+                'span[data-icon="send"]',
+                'span[data-icon="wds-ic-send-filled"]',
+            ];
+            for (const sel of selectors) {
+                const els = Array.from(dialog.querySelectorAll(sel))
+                    .filter(el => el.offsetParent !== null && !el.closest('#main footer'));
+                if (els.length) {
+                    (els[els.length - 1].closest('button, [role="button"]') || els[els.length - 1]).click();
+                    return true;
+                }
+            }
+            return false;
+        """)
+    )
+    if sent:
+        time.sleep(1.8)
+    return sent
+
+
+def send_scheduled_vip_polls(browser, whatsapp_tab):
+    """
+    Dispara automaticamente as enquetes semanais nativas no grupo VIP (Terça 11:30, Quinta 18:00, Domingo 19:30),
+    garantindo no máximo 1 envio por dia via arquivo de marcação.
+    """
+    from pathlib import Path
+
+    local_now = timezone.localtime(timezone.now())
+    spec = _VIP_WEEKLY_POLL_SCHEDULE.get(local_now.weekday())
+    if not spec:
+        return False
+
+    (sh, sm), (eh, em), question, options = spec
+    now_mins = local_now.hour * 60 + local_now.minute
+    if not ((sh * 60 + sm) <= now_mins <= (eh * 60 + em)):
+        return False
+
+    today_key = local_now.date().isoformat()
+    flag_dir = Path(settings.BASE_DIR) / 'media' / 'stories'
+    flag_dir.mkdir(parents=True, exist_ok=True)
+    flag_file = flag_dir / f'.vip_poll_sent_{today_key}.flag'
+    if flag_file.exists():
+        return False
+
+    vip_group_name = (getattr(settings, 'AFFILIATE_BOT_VIP_GROUP_NAME', '') or 'Garimpo de Ofertas').strip()
+    if not vip_group_name:
+        return False
+
+    try:
+        if send_whatsapp_poll_in_group(browser, whatsapp_tab, vip_group_name, question, options):
+            flag_file.write_text(f'{local_now.isoformat()} | {question}\n', encoding='utf-8')
+            return True
+    except Exception:
+        logger.warning('Falha ao enviar enquete semanal no grupo VIP “%s”.', vip_group_name, exc_info=True)
+    return False
+
+
+def _post_single_story_to_whatsapp_my_status(browser, whatsapp_tab, file_path, caption):
+    """
+    Publica 1 imagem Story (1080x1920 PNG) com link na legenda direto em 'Meu status'
+    pelo WhatsApp Web e garante retorno para a aba Conversas ao finalizar.
+    """
+    import base64
+    from selenium.webdriver.common.by import By
+    from selenium.webdriver.support.ui import WebDriverWait
+
+    if not file_path or not os.path.exists(file_path):
+        return False
+
+    def _back_to_chats():
+        try:
+            browser.execute_script("""
+                const btn = Array.from(document.querySelectorAll('button, [role="button"]')).find(el => {
+                    const a = (el.getAttribute('aria-label') || '').toLowerCase();
+                    return a.includes('conversa') || a.includes('chat');
+                });
+                if (btn) btn.click();
+            """)
+            time.sleep(0.6)
+        except Exception:
+            pass
+
+    try:
+        browser.switch_to.window(whatsapp_tab)
+        _dismiss_whatsapp_media_overlay(browser)
+
+        # 1. Abre a aba Status
+        opened_status = bool(browser.execute_script("""
+            const btn = Array.from(document.querySelectorAll('button, [role="button"]')).find(el => {
+                const a = (el.getAttribute('aria-label') || '').toLowerCase();
+                return a === 'status' || a.includes('atualizações de status') || a.includes('status updates');
+            }) || Array.from(document.querySelectorAll('button, [role="button"]')).find(el => {
+                const a = (el.getAttribute('aria-label') || '').toLowerCase();
+                return a.includes('status');
+            });
+            if (!btn) return false;
+            btn.click();
+            return true;
+        """))
+        if not opened_status:
+            return False
+        time.sleep(1.2)
+
+        # 2. Clica em "Adicionar atualização de status" se o menu ainda não estiver aberto
+        browser.execute_script("""
+            const addBtn = Array.from(document.querySelectorAll('button, [role="button"]')).find(el => {
+                const a = (el.getAttribute('aria-label') || '').toLowerCase();
+                return a.includes('adicionar atualização de status') || a.includes('add status');
+            });
+            if (addBtn) addBtn.click();
+        """)
+        time.sleep(0.9)
+
+        # 3. Localiza input[type="file"] de Foto e vídeo (ou clica na opção "Foto e vídeo")
+        file_inputs = browser.find_elements(By.CSS_SELECTOR, 'input[type="file"][accept*="image"]')
+        if not file_inputs:
+            browser.execute_script("""
+                const el = Array.from(document.querySelectorAll('li, button, [role="menuitem"], [role="button"], div, span')).find(n => {
+                    const t = (n.innerText || n.textContent || '').trim().toLowerCase();
+                    return t === 'foto e vídeo' || t === 'fotos e vídeos' || t === 'photos & videos';
+                });
+                if (el) (el.closest('li, button, [role="menuitem"], [role="button"]') || el).click();
+            """)
+            time.sleep(0.8)
+            file_inputs = browser.find_elements(By.CSS_SELECTOR, 'input[type="file"][accept*="image"]')
+
+        if file_inputs:
+            file_inputs[-1].send_keys(os.path.abspath(file_path))
+        else:
+            # Fallback via ClipboardEvent('paste')
+            with open(file_path, 'rb') as fp:
+                b64_data = base64.b64encode(fp.read()).decode('ascii')
+            browser.execute_script(
+                """
+                const bin = atob(arguments[0]);
+                const bytes = new Uint8Array(bin.length);
+                for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+                const file = new File([bytes], arguments[1], { type: 'image/png' });
+                const dt = new DataTransfer();
+                dt.items.add(file);
+                document.body.dispatchEvent(new ClipboardEvent('paste', { bubbles: true, cancelable: true, clipboardData: dt }));
+                """,
+                b64_data,
+                os.path.basename(file_path),
+            )
+        time.sleep(1.8)
+
+        # 4. Preenche legenda com o link
+        caption_box = browser.execute_script("""
+            const boxes = Array.from(document.querySelectorAll('div[contenteditable="true"]'))
+                .filter(el => el.offsetParent !== null && !el.closest('#side'));
+            return boxes.length ? boxes[boxes.length - 1] : null;
+        """)
+        if caption_box and caption:
+            _insert_text_with_emojis(browser, caption_box, caption)
+            time.sleep(0.5)
+
+        # 5. Clica em Enviar
+        def _find_send(drv):
+            for sel in (
+                'div[role="button"][aria-label*="Enviar"]',
+                'div[role="button"][aria-label*="Send"]',
+                'button[aria-label*="Enviar"]',
+                'button[aria-label*="Send"]',
+                'span[data-icon="send"]',
+                'span[data-icon="wds-ic-send-filled"]',
+            ):
+                for el in drv.find_elements(By.CSS_SELECTOR, sel):
+                    if el.is_displayed():
+                        return el
+            return None
+
+        send_btn = WebDriverWait(browser, 8, poll_frequency=0.4).until(_find_send)
+        try:
+            send_btn.click()
+        except Exception:
+            browser.execute_script('arguments[0].click();', send_btn)
+        time.sleep(2.0)
+        return True
+    except Exception:
+        logger.warning('Falha ao postar Story em Meu status no WhatsApp Web.', exc_info=True)
+        _dismiss_whatsapp_media_overlay(browser)
+        return False
+    finally:
+        _back_to_chats()
+
+
+def send_scheduled_daily_stories_to_relay(browser, whatsapp_tab):
+    """
+    Gera e envia automaticamente 1x por dia (a partir das 09:00) os 3 melhores Stories 1080x1920
+    com o link limpo na legenda para:
+    1) O grupo de apoio ('Estudos wilson') — para encaminhar ao Status do grupo/Instagram;
+    2) O seu 'Meu status' pessoal no WhatsApp Web.
+    """
+    import json
+    from pathlib import Path
+
+    local_now = timezone.localtime(timezone.now())
+    if local_now.hour < 9 or local_now.hour >= 22:
+        return 0
+
+    relay_group = (getattr(settings, 'AFFILIATE_BOT_STORIES_RELAY_GROUP', '') or 'Estudos wilson').strip()
+    today_key = local_now.date().isoformat()
+    stories_dir = Path(settings.BASE_DIR) / 'media' / 'stories' / today_key
+    relay_flag = stories_dir / '.stories_relayed.flag'
+    status_flag = stories_dir / '.stories_mystatus.flag'
+
+    need_relay = bool(relay_group and not relay_flag.exists())
+    need_my_status = not status_flag.exists()
+    if not need_relay and not need_my_status:
+        return 0
+
+    manifest_path = stories_dir / 'stories_manifest.json'
+    if not manifest_path.exists():
+        try:
+            from .card_generator import export_daily_whatsapp_stories
+            export_daily_whatsapp_stories(limit=6)
+        except Exception:
+            logger.warning('Falha ao gerar Stories diários para envio automático.', exc_info=True)
+            return 0
+
+    if not manifest_path.exists():
+        return 0
+
+    try:
+        items = json.loads(manifest_path.read_text(encoding='utf-8')) or []
+    except Exception:
+        return 0
+
+    daily_count = max(1, min(6, int(getattr(settings, 'AFFILIATE_BOT_STORIES_DAILY_COUNT', 3))))
+    selected = items[:daily_count]
+    if not selected:
+        return 0
+
+    total_sent = 0
+
+    # 1) Envia para o grupo de apoio ('Estudos wilson')
+    if need_relay:
+        browser.switch_to.window(whatsapp_tab)
+        _dismiss_whatsapp_media_overlay(browser)
+        open_whatsapp_group(browser, relay_group)
+        if _is_group_match(_current_group_name(browser), relay_group):
+            relay_sent = 0
+            for item in selected:
+                file_path = item.get('file_path') or str(stories_dir / (item.get('filename') or ''))
+                link = (item.get('link') or '').strip()
+                if not file_path or not Path(file_path).exists() or not link:
+                    continue
+                if _try_send_visual_card_in_whatsapp(browser, file_path, link, required_url=link):
+                    relay_sent += 1
+                    time.sleep(1.5)
+            if relay_sent > 0:
+                relay_flag.write_text(f'{local_now.isoformat()} | sent={relay_sent} -> {relay_group}\n', encoding='utf-8')
+                total_sent += relay_sent
+
+    # 2) Posta também automaticamente no 'Meu status' do WhatsApp Web
+    if need_my_status:
+        status_sent = 0
+        for item in selected:
+            file_path = item.get('file_path') or str(stories_dir / (item.get('filename') or ''))
+            link = (item.get('link') or '').strip()
+            if not file_path or not Path(file_path).exists() or not link:
+                continue
+            if _post_single_story_to_whatsapp_my_status(browser, whatsapp_tab, file_path, link):
+                status_sent += 1
+                time.sleep(2.0)
+        if status_sent > 0:
+            status_flag.write_text(f'{local_now.isoformat()} | mystatus={status_sent}\n', encoding='utf-8')
+            total_sent += status_sent
+
+    return total_sent
+
+
 def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, affiliate_url, inbox=None, publication=None):
     """
     Publica a oferta nos grupos de destino autorizados, aplicando distribuição equilibrada
@@ -2850,6 +3456,16 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                         ((float(prod_obj.original_price) - float(prod_obj.price)) / float(prod_obj.original_price)) * 100
                     )
 
+                if is_vip_group:
+                    vip_ok, vip_reason = _is_vip_conversion_worthy(
+                        prod_obj,
+                        offer_discount_pct,
+                        coupon=inbox.coupon if inbox else '',
+                    )
+                    if not vip_ok:
+                        logger.info('Grupo VIP “%s” pulou oferta (%s).', group_name, vip_reason)
+                        continue
+
                 use_bait = False
                 tracking_channel = 'garimpo_vip' if is_vip_group else 'grupo_aberto'
                 if (
@@ -2873,6 +3489,7 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                     store=offer_store or STORE_MERCADOLIVRE,
                     inbox=inbox,
                     channel=tracking_channel,
+                    group_name=group_name,
                 )
                 if use_bait and prod_obj is not None:
                     outgoing_message = build_bait_offer_message(
@@ -2923,6 +3540,7 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                     )
                 deliveries_result.append({'group': group_name, 'success': True})
                 batch_success += 1
+                _CONSECUTIVE_WA_NOT_READY[0] = 0
                 _ADMIN_ONLY_SKIP_UNTIL.pop(group_name, None)
                 _UNREACHABLE_GROUP_SKIP_UNTIL.pop(group_name, None)
                 if is_vip_group:
@@ -2969,10 +3587,22 @@ def publish_offer_in_whatsapp(browser, whatsapp_tab, target_groups, message, aff
                 )
                 continue
             except WhatsAppNotReadyError as not_ready_exc:
+                _CONSECUTIVE_WA_NOT_READY[0] += 1
+                backoff_sec = min(60, 15 * _CONSECUTIVE_WA_NOT_READY[0])
                 logger.warning(
-                    'WhatsApp Web indisponível durante o lote (%s); abortando tentativas restantes sem registrar falhas por grupo.',
+                    'WhatsApp Web indisponível durante o lote (%s); tentativa consecutiva #%s — pausando %ss sem registrar falhas por grupo.',
                     not_ready_exc,
+                    _CONSECUTIVE_WA_NOT_READY[0],
+                    backoff_sec,
                 )
+                if _CONSECUTIVE_WA_NOT_READY[0] >= 2:
+                    try:
+                        browser.switch_to.window(whatsapp_tab)
+                        browser.refresh()
+                        logger.info('WhatsApp Web recarregado automaticamente para recuperação da busca.')
+                    except Exception:
+                        pass
+                time.sleep(backoff_sec)
                 raise OfferDeferredForNextWindow(
                     'WhatsApp Web temporariamente indisponível; oferta mantida na fila para próxima tentativa.'
                 ) from not_ready_exc
@@ -3223,30 +3853,33 @@ def build_incoming_offer_message(details, coupon, affiliate_url, original_messag
     store_suffix = get_store_headline_suffix(details.get('store', STORE_MERCADOLIVRE))
     if is_historical_low and discount_pct > 0:
         headline = random.choice([
-            f'📉 *MENOR PREÇO HISTÓRICO — {discount_pct}% OFF {store_suffix}*',
-            f'🚨 *QUEDA REAL DETECTADA — {discount_pct}% OFF {store_suffix}*',
+            f'📉 *Caiu pro menor preço registrado ({discount_pct}% OFF) {store_suffix}:*',
+            f'🚨 *Queda real de preço agora ({discount_pct}% OFF) {store_suffix}:*',
         ])
-    elif discount_pct >= 45:
+    elif coupon and discount_pct >= 25:
         headline = random.choice([
-            f'🚨 *MENOR PREÇO — {discount_pct}% OFF {store_suffix}*',
-            f'💥 *DESCONTÃO DE {discount_pct}% OFF {store_suffix}*',
-            f'🔥 *BAIXOU MUITO — {discount_pct}% OFF {store_suffix}*',
-        ])
-    elif discount_pct >= 25:
-        headline = random.choice([
-            f'🔥 *OPORTUNIDADE — {discount_pct}% OFF {store_suffix}*',
-            f'⚡ *ACHADO DO DIA — {discount_pct}% OFF {store_suffix}*',
-            f'🏷️ *PREÇO BOM AGORA — {discount_pct}% OFF {store_suffix}*',
+            f'🎟️ *Achado com cupom + {discount_pct}% OFF {store_suffix}:*',
+            f'🔥 *Voltou com cupom e {discount_pct}% OFF {store_suffix}:*',
         ])
     elif coupon:
         headline = random.choice([
-            f'🎟️ *CUPOM LIBERADO {store_suffix}*',
-            f'🏷️ *CUPOM ATIVO AGORA {store_suffix}*',
+            f'🎟️ *Cupom liberado agora {store_suffix}:*',
+            f'👀 *Olha esse achado com cupom {store_suffix}:*',
+        ])
+    elif discount_pct >= 45:
+        headline = random.choice([
+            f'🔥 *Baixou muito agora ({discount_pct}% OFF) {store_suffix}:*',
+            f'👀 *Olha esse achado com {discount_pct}% OFF {store_suffix}:*',
+        ])
+    elif discount_pct >= 25:
+        headline = random.choice([
+            f'⚡ *Garimpo bom de verdade ({discount_pct}% OFF) {store_suffix}:*',
+            f'🏷️ *Preço muito abaixo hoje ({discount_pct}% OFF) {store_suffix}:*',
         ])
     else:
         headline = random.choice([
-            f'🔥 *OFERTA VERIFICADA {store_suffix}*',
-            f'⚡ *GARIMPO DO DIA {store_suffix}*',
+            f'👀 *Achadinho verificado {store_suffix}:*',
+            f'⚡ *Garimpo do dia {store_suffix}:*',
         ])
 
     short_title = _shorten_offer_title(details.get('title', ''))
@@ -3256,24 +3889,24 @@ def build_incoming_offer_message(details, coupon, affiliate_url, original_messag
     ]
     if original and discount_pct > 0:
         savings_str = f'{savings:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
-        savings_suffix = f' · _Economize R$ {savings_str}_' if savings >= 5 else ''
+        savings_suffix = f' _(economia de R$ {savings_str})_' if savings >= 5 else ''
         lines.append(f'De ~R$ {original}~ por *R$ {price}*{savings_suffix}')
     else:
         lines.append(f'Por apenas *R$ {price}*')
 
     conditions = []
     if coupon:
-        conditions.append(f'🎟️ *Cupom:* {coupon}')
+        conditions.append(f'🎟️ *Cupom:* {coupon} _(pode esgotar rápido)_')
     orig_low = (original_message or '').lower()
     if 'pix' in orig_low:
-        conditions.append('⚡ *Válido no Pix*')
+        conditions.append('⚡ *No Pix*')
     if any(term in orig_low for term in ('frete grátis', 'frete gratis', 'entrega full', 'prime')):
-        conditions.append('🚚 *Entrega rápida / Frete Grátis*')
+        conditions.append('🚚 *Frete Grátis / Entrega rápida*')
     if conditions:
         lines.append(' · '.join(conditions))
 
-    cta_prefix = random.choice(['👉', '🛒', '🔗', '⚡'])
-    lines.append(f'{cta_prefix} {affiliate_url}')
+    cta_label = random.choice(['👉 Garanta aqui:', '🛒 Conferir oferta:', '🔗 Link direto:'])
+    lines.append(f'{cta_label} {affiliate_url}')
     return '\n'.join(lines)
 
 
@@ -3440,6 +4073,13 @@ def process_offer(inbox, browser, whatsapp_tab, affiliate_tab, target_groups, pu
                         validate_tiktok_affiliate_link,
                     )
                     details = resolve_tiktok_product_page(browser, inbox.source_link, inbox.original_message)
+                elif store == STORE_ALIEXPRESS:
+                    from .aliexpress_provider import (
+                        generate_aliexpress_affiliate_link,
+                        resolve_aliexpress_product_page,
+                        validate_aliexpress_affiliate_link,
+                    )
+                    details = resolve_aliexpress_product_page(browser, inbox.source_link, inbox.original_message)
                 else:
                     details = resolve_product_page(browser, inbox.source_link, inbox.original_message)
                     details.setdefault('store', STORE_MERCADOLIVRE)
@@ -3461,6 +4101,11 @@ def process_offer(inbox, browser, whatsapp_tab, affiliate_tab, target_groups, pu
                 elif store == STORE_TIKTOK:
                     affiliate_url = generate_tiktok_affiliate_link(browser, details['product_url'])
                     validate_tiktok_affiliate_link(browser, affiliate_url, details['item_id'])
+                elif store == STORE_ALIEXPRESS:
+                    affiliate_url = (details.get('preset_affiliate_url') or '').strip()
+                    if not affiliate_url:
+                        affiliate_url = generate_aliexpress_affiliate_link(browser, details['product_url'])
+                    validate_aliexpress_affiliate_link(browser, affiliate_url, details['item_id'])
                 else:
                     affiliate_url = generate_affiliate_link(browser, details['product_url'])
                     validate_affiliate_link(

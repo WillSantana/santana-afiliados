@@ -17,6 +17,7 @@ from .models import (
     PublicationDeliveryStatus,
 )
 from .product_urls import (
+    STORE_ALIEXPRESS,
     STORE_AMAZON,
     STORE_MERCADOLIVRE,
     STORE_SHOPEE,
@@ -68,6 +69,7 @@ def sync_monthly_delivery_summaries():
         'sent_amazon': 0,
         'sent_shopee': 0,
         'sent_tiktok': 0,
+        'sent_aliexpress': 0,
         'failed_deliveries': 0,
         'failed_offers': 0,
     })
@@ -106,6 +108,8 @@ def sync_monthly_delivery_summaries():
                 buckets[key]['sent_shopee'] += count
             elif store_val == STORE_TIKTOK:
                 buckets[key]['sent_tiktok'] += count
+            elif store_val == STORE_ALIEXPRESS:
+                buckets[key]['sent_aliexpress'] += count
         elif status_val == PublicationDeliveryStatus.FAILED:
             buckets[key]['failed_deliveries'] += count
 
@@ -149,12 +153,14 @@ def sync_monthly_delivery_summaries():
             'sent_amazon': item.sent_amazon,
             'sent_shopee': item.sent_shopee,
             'sent_tiktok': item.sent_tiktok,
+            'sent_aliexpress': item.sent_aliexpress,
             'failed_deliveries': item.failed_deliveries,
             'failed_offers': item.failed_offers,
             'revenue_mercadolivre': float(item.revenue_mercadolivre or 0),
             'revenue_amazon': float(item.revenue_amazon or 0),
             'revenue_shopee': float(item.revenue_shopee or 0),
             'revenue_tiktok': float(item.revenue_tiktok or 0),
+            'revenue_aliexpress': float(item.revenue_aliexpress or 0),
             'revenue_other': float(item.revenue_other or 0),
             'revenue_total': float(item.revenue_total or 0),
             'updated_at': item.updated_at.isoformat() if item.updated_at else None,

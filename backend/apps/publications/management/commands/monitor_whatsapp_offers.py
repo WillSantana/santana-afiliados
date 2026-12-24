@@ -367,6 +367,20 @@ class Command(BaseCommand):
                                 self.style.WARNING(f'Aviso no garimpo Shopee Comissão Extra: {s_exc}')
                             )
                         try:
+                            if 'aliexpress' in get_enabled_stores():
+                                from apps.publications.aliexpress_provider import enqueue_aliexpress_high_commission_offers
+                                ali_items = enqueue_aliexpress_high_commission_offers(max_new=5)
+                                if ali_items:
+                                    self.stdout.write(
+                                        self.style.SUCCESS(
+                                            f'AliExpress (API): {len(ali_items)} oferta(s) adicionada(s) à fila.'
+                                        )
+                                    )
+                        except Exception as a_exc:
+                            self.stdout.write(
+                                self.style.WARNING(f'Aviso no garimpo AliExpress (API): {a_exc}')
+                            )
+                        try:
                             from pathlib import Path
                             from django.conf import settings as dj_settings
                             from django.utils import timezone as dj_tz
@@ -435,12 +449,29 @@ class Command(BaseCommand):
                 # Disparo agendado do banner promocional de convite para o grupo VIP (1x por turno)
                 if options['send'] and not options['once']:
                     try:
-                        from apps.publications.affiliate_watcher import send_scheduled_vip_invite_posts
+                        from apps.publications.affiliate_watcher import (
+                            send_scheduled_daily_stories_to_relay,
+                            send_scheduled_vip_invite_posts,
+                            send_scheduled_vip_polls,
+                        )
                         sent_invites = send_scheduled_vip_invite_posts(browser, whatsapp_tab)
                         if sent_invites:
                             self.stdout.write(
                                 self.style.SUCCESS(
                                     f'Banner de convite VIP enviado para {sent_invites} grupo(s) neste turno.'
+                                )
+                            )
+                        if send_scheduled_vip_polls(browser, whatsapp_tab):
+                            self.stdout.write(
+                                self.style.SUCCESS(
+                                    'Enquete semanal automática publicada no grupo VIP.'
+                                )
+                            )
+                        relayed_stories = send_scheduled_daily_stories_to_relay(browser, whatsapp_tab)
+                        if relayed_stories:
+                            self.stdout.write(
+                                self.style.SUCCESS(
+                                    f'Stories diários: {relayed_stories} imagem(ns) + link enviadas automaticamente para Estudos wilson.'
                                 )
                             )
                     except (InvalidSessionIdException, NoSuchWindowException, WebDriverException):

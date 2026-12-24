@@ -663,9 +663,135 @@ def export_daily_whatsapp_stories(limit=6):
 
     manifest_path = out_dir / 'stories_manifest.json'
     manifest_path.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding='utf-8')
+
+    links_lines = []
+    for idx, item in enumerate(items, 1):
+        links_lines.append(f'=== Story {idx:02d} ({item["filename"]}) ===')
+        links_lines.append(item['link'] or '')
+        links_lines.append(f'Produto: {item["title"]}')
+        links_lines.append(f'Preço: {_format_brl(item["price"])}')
+        if item.get('coupon'):
+            links_lines.append(f'Cupom: {item["coupon"]}')
+        links_lines.append('')
+    links_txt_path = out_dir / 'stories_links.txt'
+    links_txt_path.write_text('\n'.join(links_lines).strip() + '\n', encoding='utf-8')
+
     return {
         'date': today_key,
         'generated': len(items),
         'output_dir': str(out_dir),
+        'links_file': str(links_txt_path),
         'items': items,
     }
+
+
+def send_whatsapp_stories_to_group(target_group='Estudos wilson', offer_ids=None, date_key=None):
+    """
+    Envia os Stories PNG gerados (com o link da oferta na legenda) para um grupo
+    específico do WhatsApp Web usando o Chrome de automação (127.0.0.1:9222).
+    """
+    import json
+    import time
+    from django.conf import settings
+    from django.utils import timezone
+    from .affiliate_watcher import (
+        AffiliateAutomationError,
+        _current_group_name,
+        _dismiss_whatsapp_media_overlay,
+        _is_group_match,
+        _is_whatsapp_tab,
+        _try_send_visual_card_in_whatsapp,
+        disconnect_automation_browser,
+        open_automation_browser,
+        open_whatsapp_group,
+    )
+
+    group_name = (target_group or '').strip()
+    if not group_name:
+        raise AffiliateAutomationError('Informe o nome do grupo de destino no WhatsApp.')
+
+    day_key = (date_key or timezone.localdate().isoformat()).strip()
+    manifest_path = Path(settings.BASE_DIR) / 'media' / 'stories' / day_key / 'stories_manifest.json'
+    if not manifest_path.exists():
+        raise AffiliateAutomationError(
+            f'Nenhum Story encontrado para {day_key}. Gere os Stories antes de enviar.'
+        )
+
+    items = json.loads(manifest_path.read_text(encoding='utf-8')) or []
+    if offer_ids:
+        wanted = {str(x).strip() for x in offer_ids if str(x).strip()}
+        items = [
+            it for it in items
+            if str(it.get('offer_id') or '').strip() in wanted
+            or str(it.get('filename') or '').strip() in wanted
+        ]
+
+    if not items:
+        raise AffiliateAutomationError('Nenhum Story correspondente encontrado para envio.')
+
+    browser = None
+    sent = []
+    failed = []
+    try:
+        browser = open_automation_browser()
+        whatsapp_tab = next(
+            (h for h in browser.window_handles if _is_whatsapp_tab(browser, h)),
+            None,
+        )
+        if not whatsapp_tab:
+            raise AffiliateAutomationError(
+                'Aba do WhatsApp Web não encontrada no Chrome de depuração (127.0.0.1:9222).'
+            )
+
+        browser.switch_to.window(whatsapp_tab)
+        _dismiss_whatsapp_media_overlay(browser)
+        open_whatsapp_group(browser, group_name)
+        opened = _current_group_name(browser)
+        if not _is_group_match(opened, group_name):
+            raise AffiliateAutomationError(
+                f'Grupo “{group_name}” não pôde ser confirmado no WhatsApp (aberto: “{opened}”).'
+            )
+
+        for item in items:
+            file_path = item.get('file_path') or str(
+                Path(settings.BASE_DIR) / 'media' / 'stories' / day_key / (item.get('filename') or '')
+            )
+            link = (item.get('link') or '').strip()
+            if not file_path or not Path(file_path).exists():
+                failed.append({'offer_id': item.get('offer_id'), 'error': 'Arquivo PNG não encontrado.'})
+                continue
+            if not link:
+                failed.append({'offer_id': item.get('offer_id'), 'error': 'Oferta sem link salvo.'})
+                continue
+
+            ok = _try_send_visual_card_in_whatsapp(
+                browser,
+                file_path,
+                link,
+                required_url=link,
+            )
+            if ok:
+                sent.append({
+                    'offer_id': item.get('offer_id'),
+                    'filename': item.get('filename'),
+                    'title': item.get('title'),
+                    'link': link,
+                })
+                time.sleep(1.5)
+            else:
+                failed.append({
+                    'offer_id': item.get('offer_id'),
+                    'filename': item.get('filename'),
+                    'error': 'Falha ao enviar imagem com legenda no WhatsApp Web.',
+                })
+
+        return {
+            'target_group': opened or group_name,
+            'date': day_key,
+            'sent_count': len(sent),
+            'failed_count': len(failed),
+            'sent': sent,
+            'failed': failed,
+        }
+    finally:
+        disconnect_automation_browser(browser)

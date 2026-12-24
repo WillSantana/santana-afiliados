@@ -80,15 +80,56 @@ const STORES = [
   { key: 'amazon', label: 'Amazon' },
   { key: 'shopee', label: 'Shopee' },
   { key: 'tiktok', label: 'TikTok Shop' },
+  { key: 'aliexpress', label: 'AliExpress' },
 ];
 
-const CATEGORIES = [
-  { key: 'all', slug: '', label: 'Todos os nichos', title: 'Garimpo de Ofertas — Promoções Verificadas' },
-  { key: 'home', slug: '/casa', label: 'Casa & Cozinha', title: 'Ofertas de Casa, Cozinha e Utilidades | Garimpo de Ofertas' },
-  { key: 'beauty', slug: '/beleza', label: 'Beleza & Skincare', title: 'Ofertas de Beleza, Skincare e Perfumes | Garimpo de Ofertas' },
-  { key: 'technology', slug: '/tech', label: 'Tech & Games', title: 'Ofertas de Tecnologia, Celulares e Games | Garimpo de Ofertas' },
-  { key: 'fashion', slug: '/moda', label: 'Moda', title: 'Ofertas de Moda e Calçados | Garimpo de Ofertas' },
+const GIFT_CATEGORIES = [
+  { key: 'all', slug: '', emoji: '🎄', label: 'Todos os Presentes', short: 'Todos', title: 'Especial de Natal | Garimpo de Ofertas' },
+  { key: 'gift_male', slug: '/presentes-masculinos', emoji: '🎁', label: 'Presente Masculino', short: 'Masculino', title: 'Presentes Masculinos de Natal | Garimpo de Ofertas' },
+  { key: 'gift_female', slug: '/presentes-femininos', emoji: '🎀', label: 'Presente Feminino', short: 'Feminino', title: 'Presentes Femininos de Natal | Garimpo de Ofertas' },
+  { key: 'gift_kids', slug: '/presentes-infantil', emoji: '🧸', label: 'Infantil', short: 'Infantil', title: 'Presentes Infantis de Natal | Garimpo de Ofertas' },
+  { key: 'gift_pet', slug: '/presentes-pet', emoji: '🐾', label: 'Pet', short: 'Pet', title: 'Presentes para Pets de Natal | Garimpo de Ofertas' },
+  { key: 'gift_secret_santa', slug: '/amigo-oculto', emoji: '🎅', label: 'Amigo Oculto (até R$ 80)', short: 'Amigo Oculto', title: 'Presentes para Amigo Oculto até R$ 80 | Garimpo de Ofertas' },
 ];
+
+const EXTRA_CATEGORIES = [
+  { key: 'home', slug: '/casa', label: '🏠 Casa & Cozinha', title: 'Ofertas de Casa, Cozinha e Utilidades | Garimpo de Ofertas' },
+  { key: 'beauty', slug: '/beleza', label: '✨ Beleza & Skincare', title: 'Ofertas de Beleza, Skincare e Perfumes | Garimpo de Ofertas' },
+  { key: 'technology', slug: '/tech', label: '📱 Tech & Games', title: 'Ofertas de Tecnologia, Celulares e Games | Garimpo de Ofertas' },
+  { key: 'fashion', slug: '/moda', label: '👗 Moda', title: 'Ofertas de Moda e Calçados | Garimpo de Ofertas' },
+];
+
+const CATEGORIES = [...GIFT_CATEGORIES, ...EXTRA_CATEGORIES];
+
+function matchesGiftCategory(offer, catKey) {
+  if (catKey === 'all') return true;
+  const title = (offer.title || '').toLowerCase();
+  const cat = (offer.category || 'other').toLowerCase();
+  const price = Number(offer.price || 0);
+
+  if (catKey === 'gift_secret_santa') {
+    return price >= 15 && price <= 80;
+  }
+  if (catKey === 'gift_pet') {
+    return /(pet|c[aã]o|c[aã]es|cachorr|gato|gatos|tapete higi[eê]nico|ra[cç][aã]o|coleira|arranhador|comedouro|petisco|antipulga|caminha)/i.test(title);
+  }
+  if (catKey === 'gift_kids') {
+    return /(infantil|crian[cç]a|beb[eê]|brinquedo|bonec[ao]|carrinho|patinete|pel[uú]cia|lego|dinossauro|escolar|pixel art|fralda|kids|menino|menina)/i.test(title);
+  }
+  if (catKey === 'gift_female') {
+    return (
+      cat === 'beauty'
+      || /(feminin|mulher|vestido|bolsa|maquiagem|batom|body splash|skincare|escova secadora|chapinha|cabelo|sapatilha|sand[aá]lia|salto|saia|colar|brinco|n[eé]cessaire|organizador de maquiagem|kimono|wide leg|blusa|perfume feminino|unha|nail)/i.test(title)
+    );
+  }
+  if (catKey === 'gift_male') {
+    return (
+      cat === 'technology'
+      || /(masculin|homem|barba|barbeador|ferramenta|parafusadeira|furadeira|churrasco|futebol|bermuda|cueca|rel[oó]gio|perfume masculino|azzaro|feromen|gamer|teclado|headset|fone|controle|esmerilhadeira|serra|makita|vonder|chave|carteira|bon[eé]|moletom)/i.test(title)
+    );
+  }
+  return cat === catKey;
+}
 
 function getCategoryFromLocation() {
   const path = window.location.pathname.toLowerCase().replace(/\/+$/, '');
@@ -210,11 +251,20 @@ export default function App() {
     const q = query.trim().toLowerCase();
     return (payload.offers || []).filter((offer) => {
       if (storeFilter !== 'all' && offer.store !== storeFilter) return false;
-      if (categoryFilter !== 'all' && (offer.category || 'other') !== categoryFilter) return false;
+      if (!matchesGiftCategory(offer, categoryFilter)) return false;
       if (q && !(offer.title || '').toLowerCase().includes(q)) return false;
       return true;
     });
   }, [payload.offers, query, storeFilter, categoryFilter]);
+
+  const giftCounts = useMemo(() => {
+    const list = (payload.offers || []).filter((o) => storeFilter === 'all' || o.store === storeFilter);
+    const counts = {};
+    for (const c of GIFT_CATEGORIES) {
+      counts[c.key] = list.filter((o) => matchesGiftCategory(o, c.key)).length;
+    }
+    return counts;
+  }, [payload.offers, storeFilter]);
 
   const selectCategory = (catKey) => {
     setCategoryFilter(catKey);
@@ -253,9 +303,9 @@ export default function App() {
 
   return (
     <>
-      {/* Barra superior discreta para o Grupo VIP */}
-      <div className="vip-banner">
-        <span>Receba ofertas verificadas e cupons ativos no grupo VIP {payload.vip_group_name || 'GARIMPO DE OFERTAS'}</span>
+      {/* Barra superior natalina para o Grupo VIP */}
+      <div className="vip-banner xmas-banner">
+        <span>🎄 Especial de Natal: receba presentes com desconto real e cupons no Grupo VIP {payload.vip_group_name || 'GARIMPO DE OFERTAS'}</span>
         {payload.vip_invite_link && (
           <a
             href={payload.vip_invite_link}
@@ -263,19 +313,19 @@ export default function App() {
             rel="noopener noreferrer"
             className="vip-banner-btn"
           >
-            Entrar no Grupo VIP →
+            🎁 Entrar no Grupo VIP →
           </a>
         )}
       </div>
 
-      {/* Header institucional confiável */}
-      <header className="site-header">
+      {/* Header institucional com toque natalino clássico */}
+      <header className="site-header xmas-header">
         <div className="header-inner">
           <button type="button" className="brand-btn" onClick={goHome}>
             <img src="/favicon.svg" alt="Garimpo de Ofertas" className="brand-logo" />
             <span className="brand-text">
-              <span className="brand-name">GARIMPO <span>DE OFERTAS</span></span>
-              <span className="brand-sub">Curadoria diária em lojas oficiais</span>
+              <span className="brand-name">GARIMPO <span>DE NATAL 🎄</span></span>
+              <span className="brand-sub">Presentes verificados em lojas oficiais</span>
             </span>
           </button>
 
@@ -435,6 +485,31 @@ export default function App() {
               </div>
             )}
 
+            {/* Hero Clássico de Natal + Atalhos de Presentes */}
+            <section className="xmas-hero">
+              <div className="xmas-hero-top">
+                <span className="xmas-pill">✨ ESPECIAL DE NATAL · GUIA DE PRESENTES ✨</span>
+                <h1 className="xmas-hero-title">Presentes de Natal com Desconto Real</h1>
+                <p className="xmas-hero-sub">
+                  Curadoria clássica de Natal para você acertar no presente — Masculino, Feminino, Infantil, Pet e Amigo Oculto direto nas lojas oficiais.
+                </p>
+              </div>
+              <div className="xmas-gift-grid">
+                {GIFT_CATEGORIES.map((cat) => (
+                  <button
+                    key={cat.key}
+                    type="button"
+                    className={`xmas-gift-card ${categoryFilter === cat.key ? 'active' : ''}`}
+                    onClick={() => selectCategory(cat.key)}
+                  >
+                    <span className="xmas-gift-emoji">{cat.emoji}</span>
+                    <span className="xmas-gift-label">{cat.short}</span>
+                    <span className="xmas-gift-count">{giftCounts[cat.key] || 0} ofertas</span>
+                  </button>
+                ))}
+              </div>
+            </section>
+
             {/* Faixa de confiança limpa */}
             <div className="trust-strip">
               <div className="trust-item">
@@ -550,7 +625,7 @@ export default function App() {
               </div>
             </div>
 
-            {/* Micro-Vitrines por Categoria */}
+            {/* Micro-Vitrines por Categoria (Presentes de Natal + Nichos) */}
             <div className="store-pills" style={{ marginBottom: '1.25rem' }}>
               {CATEGORIES.map((cat) => (
                 <button
@@ -559,7 +634,7 @@ export default function App() {
                   className={`store-pill ${categoryFilter === cat.key ? 'active' : ''}`}
                   onClick={() => selectCategory(cat.key)}
                 >
-                  {cat.label}
+                  {cat.emoji ? `${cat.emoji} ${cat.label}` : cat.label}
                 </button>
               ))}
             </div>

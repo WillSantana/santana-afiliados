@@ -14,17 +14,23 @@ TIKTOK_PRODUCT_ID_PATTERN = re.compile(
     r'/(?:view/product|shop/pdp/[^/?#]+|product)/(\d{10,24})(?:[/?#]|$)',
     re.IGNORECASE,
 )
+ALIEXPRESS_PRODUCT_ID_PATTERN = re.compile(
+    r'/(?:item|i)/(\d{8,20})\.html(?:[/?#]|$)',
+    re.IGNORECASE,
+)
 
 STORE_MERCADOLIVRE = 'mercadolivre'
 STORE_AMAZON = 'amazon'
 STORE_SHOPEE = 'shopee'
 STORE_TIKTOK = 'tiktok'
+STORE_ALIEXPRESS = 'aliexpress'
 
 STORE_DISPLAY_NAMES = {
     STORE_MERCADOLIVRE: 'Mercado Livre',
     STORE_AMAZON: 'Amazon',
     STORE_SHOPEE: 'Shopee',
     STORE_TIKTOK: 'TikTok Shop',
+    STORE_ALIEXPRESS: 'AliExpress',
 }
 
 STORE_PREPOSITION_LABELS = {
@@ -32,6 +38,7 @@ STORE_PREPOSITION_LABELS = {
     STORE_AMAZON: 'NA AMAZON',
     STORE_SHOPEE: 'NA SHOPEE',
     STORE_TIKTOK: 'NO TIKTOK SHOP',
+    STORE_ALIEXPRESS: 'NO ALIEXPRESS',
 }
 
 
@@ -190,6 +197,48 @@ def extract_tiktok_item_id(url):
     return f'TTK{prod_id}' if prod_id else None
 
 
+def is_aliexpress_url(url):
+    try:
+        parsed = urlsplit(url)
+    except (ValueError, TypeError):
+        return False
+
+    hostname = (parsed.hostname or '').lower()
+    return parsed.scheme in ('https', 'http') and (
+        hostname in (
+            's.click.aliexpress.com',
+            'a.aliexpress.com',
+            'aliexpress.com',
+            'www.aliexpress.com',
+            'pt.aliexpress.com',
+            'm.aliexpress.com',
+            'aliexpress.us',
+            'www.aliexpress.us',
+        )
+        or hostname.endswith('.aliexpress.com')
+        or hostname.endswith('.aliexpress.us')
+    )
+
+
+def extract_aliexpress_product_id(url):
+    try:
+        parsed = urlsplit(url)
+    except Exception:
+        return None
+    match = ALIEXPRESS_PRODUCT_ID_PATTERN.search(parsed.path or '')
+    if match:
+        return match.group(1)
+    query_match = re.search(r'(?:^|&)(?:productId|itemId|product_id)=(\d{8,20})(?:&|$)', parsed.query or '', re.IGNORECASE)
+    if query_match:
+        return query_match.group(1)
+    return None
+
+
+def extract_aliexpress_item_id(url):
+    prod_id = extract_aliexpress_product_id(url)
+    return f'ALI{prod_id}' if prod_id else None
+
+
 def detect_store_from_url(url):
     if is_marketplace_url(url):
         return STORE_MERCADOLIVRE
@@ -199,6 +248,8 @@ def detect_store_from_url(url):
         return STORE_SHOPEE
     if is_tiktok_url(url):
         return STORE_TIKTOK
+    if is_aliexpress_url(url):
+        return STORE_ALIEXPRESS
     return None
 
 

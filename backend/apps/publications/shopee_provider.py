@@ -159,19 +159,55 @@ def _resolve_shopee_via_open_api(source_link):
     }
 
 
-def _generate_shopee_link_via_open_api(product_url):
+def _sanitize_shopee_sub_id(raw, max_len=28):
+    """Remove acentos, emojis e símbolos deixando apenas [a-z0-9] aceito pela Shopee API."""
+    import unicodedata
+
+    text = unicodedata.normalize('NFKD', str(raw or ''))
+    text = ''.join(ch for ch in text if not unicodedata.combining(ch))
+    cleaned = re.sub(r'[^a-zA-Z0-9]+', '', text).lower()
+    return cleaned[:max_len]
+
+
+def _generate_shopee_link_via_open_api(product_url, sub_ids=None):
     from .affiliate_watcher import AffiliateAutomationError
 
+    clean_subs = [_sanitize_shopee_sub_id(s) for s in (sub_ids or ['garimpodeofertas'])]
+    clean_subs = [s for s in clean_subs if s][:5] or ['garimpodeofertas']
+
     mutation = (
-        'mutation($originUrl: String!) {'
-        ' generateShortLink(input: { originUrl: $originUrl, subIds: ["garimpodeofertas"] }) { shortLink }'
+        'mutation($originUrl: String!, $subIds: [String!]) {'
+        ' generateShortLink(input: { originUrl: $originUrl, subIds: $subIds }) { shortLink }'
         '}'
     )
-    data = _call_shopee_graphql(mutation, {'originUrl': product_url})
+    data = _call_shopee_graphql(mutation, {'originUrl': product_url, 'subIds': clean_subs})
     short_link = ((data.get('generateShortLink') or {}).get('shortLink') or '').strip()
     if not short_link or not is_shopee_url(short_link):
         raise AffiliateAutomationError('Open API da Shopee não retornou um shortLink válido.')
     return short_link
+
+
+def generate_shopee_group_tracked_link(product_url, group_name='', channel=''):
+    """
+    Gera link curto oficial da Shopee com subIds por grupo (ex.: ['garimpodeofertas', 'findsclub', 'garimpovip'])
+    para rastrear exatamente qual grupo gerou cada venda na Shopee. Retorna None em caso de falha (fallback seguro).
+    """
+    if not product_url or not has_shopee_open_api_credentials():
+        return None
+    sub_ids = ['garimpodeofertas']
+    g_slug = _sanitize_shopee_sub_id(group_name, max_len=26)
+    if g_slug and g_slug != 'garimpodeofertas':
+        sub_ids.append(g_slug)
+    elif g_slug == 'garimpodeofertas':
+        sub_ids.append('vipgarimpo')
+    c_slug = _sanitize_shopee_sub_id(channel, max_len=20)
+    if c_slug and c_slug not in sub_ids:
+        sub_ids.append(c_slug)
+    try:
+        return _generate_shopee_link_via_open_api(product_url, sub_ids=sub_ids)
+    except Exception as exc:
+        logger.warning('Fallback para link Shopee padrão (subId grupo "%s" falhou): %s', group_name, exc)
+        return None
 
 
 def _element_text(browser, selectors):
