@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:26:42.329897+00:00",
+  "generated_at": "2026-12-24T19:01:49.330225+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2578,
-    "offers_with_discount": 2459,
+    "total_offers_analyzed": 2581,
+    "offers_with_discount": 2462,
     "avg_discount_pct": 43.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.73
+    "avg_savings_brl": 167.87
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "13231",
+      "item_id": "MLB73681303",
+      "title": "Barber Pro Íntimus Aparador De Pelos A Prova D'água Pro Max Preto",
+      "price": 139.9,
+      "original_price": 360.0,
+      "discount_pct": 61,
+      "coupon": "ECONOMIACOMMELI25",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_959003-MLA113287341391_062026-O.webp",
+      "affiliate_url": "https://meli.la/2pk4A9K",
+      "published_at": "2026-12-24T18:58:38.064953+00:00"
+    },
+    {
+      "id": "13228",
+      "item_id": "SHP1658183207_58262383452",
+      "title": "Caixa de Som Portátil Basike Rad437 120W Graves Potentes Bluetooth 10000mAh IPX6 Luz RGB TWS",
+      "price": 389.0,
+      "original_price": 827.66,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m3-mpdeco903v2876",
+      "affiliate_url": "https://s.shopee.com.br/1Cz5xMEDH",
+      "published_at": "2026-12-24T18:47:03.140362+00:00"
+    },
+    {
+      "id": "13225",
+      "item_id": "MLB46416940",
+      "title": "Cadeira Escritório Hela C214-W Ergonômica Cinza Redragon",
+      "price": 449.91,
+      "original_price": 637.05,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_774713-MLA82401228586_022025-O.webp",
+      "affiliate_url": "https://meli.la/1zLVt24",
+      "published_at": "2026-12-24T18:33:35.741910+00:00"
+    },
     {
       "id": "13205",
       "item_id": "SHP629805123_22396710686",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyv86epysgb9de",
       "affiliate_url": "https://s.shopee.com.br/8AYf0dfXeQ",
       "published_at": "2026-12-23T15:20:46.136143+00:00"
-    },
-    {
-      "id": "12748",
-      "item_id": "SHP1160304604_58216532548",
-      "title": "Sandália Feminina Salto Kitten Heel 6cm Brilho Strass NÓ Ponta Fina Napa Luxo Festa Casamento",
-      "price": 79.45,
-      "original_price": 149.91,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-ms2u92peyv46ca",
-      "affiliate_url": "https://s.shopee.com.br/4fympZ4cjq",
-      "published_at": "2026-12-23T15:17:59.221700+00:00"
-    },
-    {
-      "id": "12788",
-      "item_id": "SHP466410521_58264886852",
-      "title": "Kit camiseta dry fit + bermuda short  2 em 1 masculino Dieé com bolso interno, roupa academia , corrida, treino crossfit",
-      "price": 57.15,
-      "original_price": 79.38,
-      "discount_pct": 28,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lk-mszj3c82whs72b",
-      "affiliate_url": "https://s.shopee.com.br/2gDiRcVtKH",
-      "published_at": "2026-12-23T15:08:31.214979+00:00"
-    },
-    {
-      "id": "12784",
-      "item_id": "SHP1782039369_58258871620",
-      "title": "Cadeira Gamer Reclinável Ergonômica Base Giratória Cadeira Gamer Reclinável Ergonômica Base Giratória cor ：Rosa",
-      "price": 539.0,
-      "original_price": 1996.3,
-      "discount_pct": 73,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mg-muvijmhtrrb577",
-      "affiliate_url": "https://s.shopee.com.br/1qebRU6Ug1",
-      "published_at": "2026-12-23T15:04:34.890924+00:00"
     }
   ]
 }
