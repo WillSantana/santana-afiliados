@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:40:00.958339+00:00",
+  "generated_at": "2026-12-24T21:10:58.866849+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2592,
-    "offers_with_discount": 2473,
+    "total_offers_analyzed": 2595,
+    "offers_with_discount": 2476,
     "avg_discount_pct": 43.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.22
+    "avg_savings_brl": 168.46
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "13295",
+      "item_id": "MLB76231078",
+      "title": "Faqueiro Aurora 24 Peças Aço Inox Cabo Amadeirado Jogo de Talheres Garfo e Faca Completo Mesa Posta Cozinha Alta Qualidade EPM IMPORTS",
+      "price": 54.9,
+      "original_price": 78.9,
+      "discount_pct": 30,
+      "coupon": "ECONOMIZAMAIS30",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_905706-MLA123825378289_122026-O.webp",
+      "affiliate_url": "https://meli.la/2K7JP58",
+      "published_at": "2026-12-24T21:05:10.474204+00:00"
+    },
+    {
+      "id": "13293",
+      "item_id": "SHP1009975506_22998047607",
+      "title": "Máquina de Lavar 14 Kg Philco Preto PLR14B 12 Programas de Lavagem",
+      "price": 1728.26,
+      "original_price": 2743.27,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rfh8-m30yjunizkvbd0",
+      "affiliate_url": "https://s.shopee.com.br/AKdBYVKSDX",
+      "published_at": "2026-12-24T20:57:03.329206+00:00"
+    },
+    {
+      "id": "13281",
+      "item_id": "MLB78766619",
+      "title": "Mascara led facial Skincare led 7 cores EPS-7361 USB Recarregável Branco",
+      "price": 67.9,
+      "original_price": 129.9,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_758025-MLA117018606203_092026-O.webp",
+      "affiliate_url": "https://meli.la/1FK5jq6",
+      "published_at": "2026-12-24T20:52:45.763002+00:00"
+    },
     {
       "id": "13249",
       "item_id": "SHP404648195_20596921951",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_867599-MLA116549290844_092026-O.webp",
       "affiliate_url": "https://meli.la/2SfcvcR",
       "published_at": "2026-12-23T16:37:21.525223+00:00"
-    },
-    {
-      "id": "12837",
-      "item_id": "SHP1175741090_57910563305",
-      "title": "Chinelo Kenner Rakka Verde Água - Masculino",
-      "price": 110.73,
-      "original_price": 201.33,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-822wh-mo9uy5uh38qz11",
-      "affiliate_url": "https://s.shopee.com.br/BWNYot7o2",
-      "published_at": "2026-12-23T16:32:07.970636+00:00"
-    },
-    {
-      "id": "12825",
-      "item_id": "SHP334746453_22095668019",
-      "title": "Sapatilha Mocassim Masculina Couro Legitimo Conforto Total",
-      "price": 72.54,
-      "original_price": 99.37,
-      "discount_pct": 27,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7qukw-lgla01ls89a6d8",
-      "affiliate_url": "https://s.shopee.com.br/8poLrpIpNV",
-      "published_at": "2026-12-23T16:28:54.198615+00:00"
-    },
-    {
-      "id": "12830",
-      "item_id": "MLB66266966",
-      "title": "Perfume Lattafa Yara Árabe Feminino Eau De Parfum",
-      "price": 145.0,
-      "original_price": 199.99,
-      "discount_pct": 27,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_746919-MLA115802237926_092026-O.webp",
-      "affiliate_url": "https://meli.la/2LNryPY",
-      "published_at": "2026-12-23T16:23:40.897643+00:00"
     }
   ]
 }
