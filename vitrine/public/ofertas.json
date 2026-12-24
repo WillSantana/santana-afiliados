@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:16:09.427771+00:00",
+  "generated_at": "2026-12-24T22:47:53.326902+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2600,
-    "offers_with_discount": 2481,
+    "total_offers_analyzed": 2603,
+    "offers_with_discount": 2484,
     "avg_discount_pct": 43.8,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.81
+    "avg_savings_brl": 168.72
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "13324",
+      "item_id": "MLB17932362",
+      "title": "Condicionador Fondant Kérastase Densifique Densité | 200 ml |",
+      "price": 214.5,
+      "original_price": 330.9,
+      "discount_pct": 35,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_920875-MLA99444617194_112025-O.webp",
+      "affiliate_url": "https://meli.la/1unFSoE",
+      "published_at": "2026-12-24T22:38:08.047041+00:00"
+    },
+    {
+      "id": "13309",
+      "item_id": "SHP1593878986_58212076854",
+      "title": "Máquina de Cortar Cabelo Profissional Recarregável com Pentes USB-C Visor LED",
+      "price": 32.99,
+      "original_price": 99.97,
+      "discount_pct": 67,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lt-mp6bfzhfcao004",
+      "affiliate_url": "https://s.shopee.com.br/8Ks7GvcVdh",
+      "published_at": "2026-12-24T22:25:12.954053+00:00"
+    },
+    {
+      "id": "13315",
+      "item_id": "MLB66897965",
+      "title": "Perfume Masculino Midnight Blue Alta Fixação Attracione Feromônios 100ml Essência Blue Lhp",
+      "price": 65.99,
+      "original_price": 159.99,
+      "discount_pct": 59,
+      "coupon": "MELIGARANTE15",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_940948-MLA111305385644_052026-O.webp",
+      "affiliate_url": "https://meli.la/2a3zJqu",
+      "published_at": "2026-12-24T22:21:35.725798+00:00"
+    },
     {
       "id": "13298",
       "item_id": "SHP378597608_58202365722",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ll-mo6hewu3puyp11",
       "affiliate_url": "https://s.shopee.com.br/7VIyLSeQb3",
       "published_at": "2026-12-23T17:21:01.742882+00:00"
-    },
-    {
-      "id": "12823",
-      "item_id": "SHP479629587_55067936436",
-      "title": "Capa PROTETORA COM PORTA OBJETOS Banco Traseiro Carro Pet Cachorro Gato Impermeável Porta Malas 145x160cm",
-      "price": 57.52,
-      "original_price": 79.89,
-      "discount_pct": 28,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lb-mudsr2cg7kld95",
-      "affiliate_url": "https://s.shopee.com.br/5qAkLVtrMk",
-      "published_at": "2026-12-23T17:15:09.694974+00:00"
-    },
-    {
-      "id": "12850",
-      "item_id": "MLB53939058",
-      "title": "Vichy Dercos Anticaspa Cachos Shampoo Espuma De Limpeza",
-      "price": 114.22,
-      "original_price": 153.9,
-      "discount_pct": 26,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_830226-MLA95671061210_102025-O.webp",
-      "affiliate_url": "https://meli.la/2QGES6v",
-      "published_at": "2026-12-23T17:08:18.420456+00:00"
-    },
-    {
-      "id": "12832",
-      "item_id": "SHP1178125772_23393925646",
-      "title": "Chinelo Kenner Red Original Masculino",
-      "price": 94.9,
-      "original_price": 150.63,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lm-moioap6z8kcgdb",
-      "affiliate_url": "https://s.shopee.com.br/3g6FlIH2Hg",
-      "published_at": "2026-12-23T17:02:11.292490+00:00"
     }
   ]
 }
