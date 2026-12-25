@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:50:48.500646+00:00",
+  "generated_at": "2026-12-25T03:22:02.817382+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2643,
-    "offers_with_discount": 2521,
+    "total_offers_analyzed": 2644,
+    "offers_with_discount": 2522,
     "avg_discount_pct": 43.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.65
+    "avg_savings_brl": 168.32
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "13381",
+      "item_id": "MLB36476927",
+      "title": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB",
+      "price": 739.1,
+      "original_price": 1096.78,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-O.webp",
+      "affiliate_url": "https://meli.la/2dRRbHU",
+      "published_at": "2026-12-25T02:51:24.168190+00:00"
+    },
     {
       "id": "13380",
       "item_id": "SHP1382117953_58262380039",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_974226-MLA115118718310_082026-O.webp",
       "affiliate_url": "https://meli.la/1ncvg4g",
       "published_at": "2026-12-24T00:39:13.822978+00:00"
-    },
-    {
-      "id": "13064",
-      "item_id": "SHP366541248_58257797932",
-      "title": "Jogo de Panelas Caçarolas 5 Peças Chocolate  Antiaderente Teflon Panelas Grande",
-      "price": 229.9,
-      "original_price": 370.81,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82630-mmceax6pfbb81a",
-      "affiliate_url": "https://s.shopee.com.br/7fcP1jWoLw",
-      "published_at": "2026-12-24T00:33:34.950988+00:00"
     }
   ]
 }
