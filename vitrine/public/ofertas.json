@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:42:22.663384+00:00",
+  "generated_at": "2026-12-26T12:13:20.201624+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 102,
+  "total": 98,
   "site_analysis": {
     "total_offers_analyzed": 2644,
     "offers_with_discount": 2522,
@@ -1548,66 +1548,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_739453-MLA96993966380_112025-O.webp",
       "affiliate_url": "https://meli.la/2LwSiuB",
       "published_at": "2026-12-24T12:29:27.389224+00:00"
-    },
-    {
-      "id": "13123",
-      "item_id": "SHP610107210_47401223666",
-      "title": "Pixar Carros 3 Relâmpago Mcqueen Brinquedos Mater Modelo Coleção 1 : 55 Veículos Diecast Liga Carro Brinquedo Para Crian",
-      "price": 24.85,
-      "original_price": 41.42,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-821dm-mgyjtweeb7d503",
-      "affiliate_url": "https://s.shopee.com.br/5Av4ofDQAA",
-      "published_at": "2026-12-24T12:07:37.362966+00:00"
-    },
-    {
-      "id": "13118",
-      "item_id": "SHP1855095856_58262774075",
-      "title": "Leave-in Sérum Capilar Para Cabelos Finos Injeção de Massa, Aumenta o Volume em 61%, Elseve Collagen Lifter 100ml",
-      "price": 37.9,
-      "original_price": 61.13,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ly-mpmhu2skuq6905",
-      "affiliate_url": "https://s.shopee.com.br/6L72B96jAc",
-      "published_at": "2026-12-24T12:03:29.055955+00:00"
-    },
-    {
-      "id": "13124",
-      "item_id": "MLB69619959",
-      "title": "Oculos Inteligente Microwear W AI 3 com Câmera 4K e Kit 3 Lentes Intercambiáveis",
-      "price": 281.2,
-      "original_price": 499.0,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_807031-MLA110932727488_052026-O.webp",
-      "affiliate_url": "https://meli.la/25osYv6",
-      "published_at": "2026-12-24T12:00:49.580081+00:00"
-    },
-    {
-      "id": "13121",
-      "item_id": "MLB77341842",
-      "title": "Aparador De Pelos Saco Homem P D'agua Barber Ultra Íntimos Preto 0",
-      "price": 153.22,
-      "original_price": 199.0,
-      "discount_pct": 23,
-      "coupon": "OFERTASELECIONADA25",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_674741-MLA116201059639_082026-O.webp",
-      "affiliate_url": "https://meli.la/2sC4LZ1",
-      "published_at": "2026-12-24T11:53:04.901308+00:00"
     }
   ]
 }
