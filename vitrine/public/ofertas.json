@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:44:18.029276+00:00",
+  "generated_at": "2026-12-26T13:15:13.728662+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 96,
+  "total": 92,
   "site_analysis": {
     "total_offers_analyzed": 2644,
     "offers_with_discount": 2522,
@@ -1458,66 +1458,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_642323-MLA121629086134_122026-O.webp",
       "affiliate_url": "https://meli.la/2uxpE45",
       "published_at": "2026-12-24T13:23:10.169364+00:00"
-    },
-    {
-      "id": "13129",
-      "item_id": "SHP301195728_58272271600",
-      "title": "Máquina de Gelo 12kg Turbo Ice Premium Produção Rápida Turbo Ice Para Casa E Bar",
-      "price": 423.88,
-      "original_price": 718.44,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258u-mv4vpr5ooydk61",
-      "affiliate_url": "https://s.shopee.com.br/9V442YYoRX",
-      "published_at": "2026-12-24T13:13:17.174206+00:00"
-    },
-    {
-      "id": "13125",
-      "item_id": "MLB53330172",
-      "title": "Water Cooler TGT Spartel V2 Preto Rainbow 240mm com TDP 260W",
-      "price": 182.93,
-      "original_price": 299.99,
-      "discount_pct": 39,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_757080-MLA106473970042_022026-O.webp",
-      "affiliate_url": "https://meli.la/2m6DUNW",
-      "published_at": "2026-12-24T13:00:44.757433+00:00"
-    },
-    {
-      "id": "13117",
-      "item_id": "SHP987393610_23098440348",
-      "title": "K12 Mini Caixa de Som Bluetooth Portátil para Karaokê com 1 ou 2 Microfones Sem Fio",
-      "price": 33.99,
-      "original_price": 99.97,
-      "discount_pct": 66,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rff1-m96a3707agyh54",
-      "affiliate_url": "https://s.shopee.com.br/3VmqpsuxrE",
-      "published_at": "2026-12-24T12:56:22.710937+00:00"
-    },
-    {
-      "id": "13134",
-      "item_id": "MLB2120664669",
-      "title": "Metaphor: Refantazio Steelbook Switch 2",
-      "price": 353.0,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "MELI8W",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_899431-MLB123218505225_122026-O.webp",
-      "affiliate_url": "https://meli.la/2jaTZtd",
-      "published_at": "2026-12-24T12:48:35.878794+00:00"
     }
   ]
 }
