@@ -12,7 +12,7 @@ function sanitizePixelId(raw) {
   return /^\d{5,20}$/.test(cleaned) ? cleaned : '';
 }
 
-function renderVipLandingHtml({ groupName, targetUrl, pixelId, origin }) {
+function renderVipLandingHtml({ groupName, targetUrl, pixelId, origin, isPreview = false }) {
   const safeName = escapeHtml(groupName || 'GARIMPO DE OFERTAS');
   const safeUrl = escapeHtml(targetUrl);
   const safeOrigin = escapeHtml(origin);
@@ -150,23 +150,34 @@ function renderVipLandingHtml({ groupName, targetUrl, pixelId, origin }) {
     <a id="vip-cta" class="btn-vip" href="${safeUrl}" rel="noopener noreferrer">
       Entrar no Grupo VIP no WhatsApp →
     </a>
-    <div class="note">Acesso imediato e gratuito pelo WhatsApp oficial.</div>
-    <a class="back-link" href="${safeOrigin}/">Ver vitrine de ofertas do dia</a>
+    <div id="vip-status" class="note">${isPreview ? 'Modo prévia: redirecionamento automático pausado.' : 'Abrindo o WhatsApp automaticamente em instantes...'}</div>
+    ${isPreview ? `<a class="back-link" href="${safeOrigin}/">Ver vitrine de ofertas do dia</a>` : ''}
   </main>
   <script>
     (function() {
       var btn = document.getElementById('vip-cta');
       if (!btn) return;
-      btn.addEventListener('click', function(e) {
-        if (typeof window.fbq === 'function') {
-          e.preventDefault();
-          var target = btn.getAttribute('href');
+      var target = btn.getAttribute('href');
+      var leadFired = false;
+      function fireLeadAndGo() {
+        if (!leadFired && typeof window.fbq === 'function') {
+          leadFired = true;
           try {
             window.fbq('track', 'Lead', { content_name: ${JSON.stringify(groupName || 'GARIMPO DE OFERTAS')} });
           } catch (_) {}
-          setTimeout(function() { window.location.href = target; }, 180);
+        }
+        window.location.href = target;
+      }
+      btn.addEventListener('click', function(e) {
+        if (typeof window.fbq === 'function') {
+          e.preventDefault();
+          setTimeout(fireLeadAndGo, 120);
         }
       });
+      ${isPreview ? '' : `
+      // Redirecionamento automático rápido (~1.1s) após disparo do Pixel PageView para maximizar entradas no WhatsApp
+      setTimeout(fireLeadAndGo, 1100);
+      `}
     })();
   </script>
 </body>
@@ -198,6 +209,7 @@ export default async function handler(req, res) {
               targetUrl: target,
               pixelId,
               origin,
+              isPreview: Boolean(preview),
             })
           );
         }

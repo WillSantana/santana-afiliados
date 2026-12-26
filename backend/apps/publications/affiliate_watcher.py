@@ -3219,7 +3219,7 @@ def send_scheduled_daily_stories_to_relay(browser, whatsapp_tab):
     from pathlib import Path
 
     local_now = timezone.localtime(timezone.now())
-    if local_now.hour < 9 or local_now.hour >= 22:
+    if local_now.hour < 8 or local_now.hour >= 22:
         return 0
 
     relay_group = (getattr(settings, 'AFFILIATE_BOT_STORIES_RELAY_GROUP', '') or 'Estudos wilson').strip()
