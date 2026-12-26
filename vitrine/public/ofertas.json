@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:54:54.362774+00:00",
+  "generated_at": "2026-12-26T02:25:40.699177+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 108,
+  "total": 107,
   "site_analysis": {
     "total_offers_analyzed": 2644,
     "offers_with_discount": 2522,
@@ -1683,21 +1683,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk1vi3v5ips3c8",
       "affiliate_url": "https://s.shopee.com.br/20y2yLjqwr",
       "published_at": "2026-12-24T11:03:07.367386+00:00"
-    },
-    {
-      "id": "13098",
-      "item_id": "MLB81564506",
-      "title": "Water Cooler RGB 3 FAN GStorm Infinite HX700 360mm ARGB 320W Intel AMD AM4 AM5 LGA 1700 1851 Preto Gamer",
-      "price": 272.0,
-      "original_price": 499.98,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_841421-MLA119170677650_112026-O.webp",
-      "affiliate_url": "https://meli.la/1ReHBNg",
-      "published_at": "2026-12-24T02:20:08.619521+00:00"
     }
   ]
 }
