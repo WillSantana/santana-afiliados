@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:54:57.115978+00:00",
+  "generated_at": "2026-12-26T21:28:54.233977+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,35 +8,15 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 95,
+  "total": 94,
   "site_analysis": {
-    "total_offers_analyzed": 2688,
-    "offers_with_discount": 2566,
+    "total_offers_analyzed": 2690,
+    "offers_with_discount": 2568,
     "avg_discount_pct": 43.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.27
+    "avg_savings_brl": 167.24
   },
   "featured_deals": [
-    {
-      "id": "13297",
-      "item_id": "SHP1782039369_58208959208",
-      "title": "Cadeira de Escritório Ergonômica Confortável com Rodas Giratória - Estofado Acolchoado Grosso, Altura Ajustável",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lt-mne00l70y0ow78",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "price": 479.0,
-      "original_price": 1995.83,
-      "discount_pct": 76,
-      "savings_brl": 1516.83,
-      "coupon": "",
-      "deliveries_count": 1,
-      "deal_score": 141.8,
-      "affiliate_url": "https://s.shopee.com.br/80FGn4H8iX",
-      "published_at": "2026-12-24T21:18:23.901878+00:00",
-      "highlight_badge": "OFERTA MAIS GRITANTE",
-      "highlight_reason": "76% OFF (1.7x acima da média do site) · economia de R$ 1.516,83"
-    },
     {
       "id": "13406",
       "item_id": "MLB82656217",
@@ -54,7 +34,7 @@
       "deal_score": 136.4,
       "affiliate_url": "https://meli.la/2vnqsjJ",
       "published_at": "2026-12-26T15:30:29.202309+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_badge": "OFERTA MAIS GRITANTE",
       "highlight_reason": "71% OFF (1.6x acima da média do site) · economia de R$ 193,00"
     },
     {
@@ -76,9 +56,59 @@
       "published_at": "2026-12-26T15:56:20.329951+00:00",
       "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "65% OFF (1.5x acima da média do site) · economia de R$ 872,84"
+    },
+    {
+      "id": "13366",
+      "item_id": "SHP1006215031_45566646935",
+      "title": "Cortador De Unhas Resistente , Conjunto De Ferramentas De Unha Encravada De 5 Peças , Pinça De Cutícula De Aço Inoxidáve",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw1541dmrthj21",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "price": 48.9,
+      "original_price": 222.27,
+      "discount_pct": 78,
+      "savings_brl": 173.37,
+      "coupon": "",
+      "deliveries_count": 0,
+      "deal_score": 135.2,
+      "affiliate_url": "https://s.shopee.com.br/1qediE0wOn",
+      "published_at": "2026-12-25T01:07:22.351039+00:00",
+      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_reason": "78% OFF (1.8x acima da média do site) · economia de R$ 173,37"
     }
   ],
   "offers": [
+    {
+      "id": "13531",
+      "item_id": "MLB21601242",
+      "title": "Shampoo Genesis Bain Nutri Fortifiant Antiquebra Kérastase 250ml",
+      "price": 192.71,
+      "original_price": 259.9,
+      "discount_pct": 26,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_878218-MLA122268406432_122026-O.webp",
+      "affiliate_url": "https://meli.la/1qfB9NW",
+      "published_at": "2026-12-26T21:25:43.373125+00:00"
+    },
+    {
+      "id": "13511",
+      "item_id": "SHP1242046825_22599346132",
+      "title": "Patinete infantil para crianças de 2 a 5 anos--3051",
+      "price": 98.99,
+      "original_price": 299.97,
+      "discount_pct": 67,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8262c-mk9ylsvv55vse8",
+      "affiliate_url": "https://s.shopee.com.br/1qegbwRoO3",
+      "published_at": "2026-12-26T21:03:40.625247+00:00"
+    },
     {
       "id": "13501",
       "item_id": "MLB15269564",
@@ -1458,51 +1488,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzjbijp1vvrp41",
       "affiliate_url": "https://s.shopee.com.br/30qapKANcB",
       "published_at": "2026-12-24T21:35:49.457911+00:00"
-    },
-    {
-      "id": "13297",
-      "item_id": "SHP1782039369_58208959208",
-      "title": "Cadeira de Escritório Ergonômica Confortável com Rodas Giratória - Estofado Acolchoado Grosso, Altura Ajustável",
-      "price": 479.0,
-      "original_price": 1995.83,
-      "discount_pct": 76,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lt-mne00l70y0ow78",
-      "affiliate_url": "https://s.shopee.com.br/80FGn4H8iX",
-      "published_at": "2026-12-24T21:18:23.901878+00:00"
-    },
-    {
-      "id": "13295",
-      "item_id": "MLB76231078",
-      "title": "Faqueiro Aurora 24 Peças Aço Inox Cabo Amadeirado Jogo de Talheres Garfo e Faca Completo Mesa Posta Cozinha Alta Qualidade EPM IMPORTS",
-      "price": 54.9,
-      "original_price": 78.9,
-      "discount_pct": 30,
-      "coupon": "ECONOMIZAMAIS30",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_905706-MLA123825378289_122026-O.webp",
-      "affiliate_url": "https://meli.la/2K7JP58",
-      "published_at": "2026-12-24T21:05:10.474204+00:00"
-    },
-    {
-      "id": "13293",
-      "item_id": "SHP1009975506_22998047607",
-      "title": "Máquina de Lavar 14 Kg Philco Preto PLR14B 12 Programas de Lavagem",
-      "price": 1728.26,
-      "original_price": 2743.27,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rfh8-m30yjunizkvbd0",
-      "affiliate_url": "https://s.shopee.com.br/AKdBYVKSDX",
-      "published_at": "2026-12-24T20:57:03.329206+00:00"
     }
   ]
 }
