@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:13:20.201624+00:00",
+  "generated_at": "2026-12-26T12:44:18.029276+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 98,
+  "total": 96,
   "site_analysis": {
     "total_offers_analyzed": 2644,
     "offers_with_discount": 2522,
@@ -1518,36 +1518,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_899431-MLB123218505225_122026-O.webp",
       "affiliate_url": "https://meli.la/2jaTZtd",
       "published_at": "2026-12-24T12:48:35.878794+00:00"
-    },
-    {
-      "id": "13136",
-      "item_id": "MLB78318143",
-      "title": "Festão Arvore de Natal Cheio Grosso Flexível Decoração De Natal 10 Metros Verde Varal Natalino 5 Peças 2m x 9cm - Petite Flô",
-      "price": 47.97,
-      "original_price": 78.99,
-      "discount_pct": 39,
-      "coupon": "MAISOFERTAS15",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_878687-MLA119070601226_112026-O.webp",
-      "affiliate_url": "https://meli.la/2DreUox",
-      "published_at": "2026-12-24T12:41:18.362933+00:00"
-    },
-    {
-      "id": "13126",
-      "item_id": "MLB61775554",
-      "title": "Fita Led Cob 5 Metros 15w 2700k Branco Quente Cod: ALUT001778 Alut By Avant",
-      "price": 34.9,
-      "original_price": 112.71,
-      "discount_pct": 69,
-      "coupon": "AVANT20OFF",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_739453-MLA96993966380_112025-O.webp",
-      "affiliate_url": "https://meli.la/2LwSiuB",
-      "published_at": "2026-12-24T12:29:27.389224+00:00"
     }
   ]
 }
