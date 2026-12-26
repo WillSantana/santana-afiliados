@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:24:09.653524+00:00",
+  "generated_at": "2026-12-26T01:54:54.362774+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 110,
+  "total": 108,
   "site_analysis": {
     "total_offers_analyzed": 2644,
     "offers_with_discount": 2522,
@@ -1698,36 +1698,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_841421-MLA119170677650_112026-O.webp",
       "affiliate_url": "https://meli.la/1ReHBNg",
       "published_at": "2026-12-24T02:20:08.619521+00:00"
-    },
-    {
-      "id": "13088",
-      "item_id": "SHP373261329_58251474458",
-      "title": "Principia Kit Anti-Manchas Peles Sensíveis c/ GL-03 + Sérum Niacinamida NC-10 + Sérum Mandélico AM-10 + Protetor Solar",
-      "price": 149.9,
-      "original_price": 254.07,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lk-mosp9pp690cl3a",
-      "affiliate_url": "https://s.shopee.com.br/5frKi1gFPT",
-      "published_at": "2026-12-24T01:31:22.511709+00:00"
-    },
-    {
-      "id": "13089",
-      "item_id": "MLB64541949",
-      "title": "Mouse Sem Fio Gamer Base Carregamento 12000dpi Titorion Velar Paw3311 Tri-Mode (Dongle 2,4GHz, Bluetooth e cabo) Branco",
-      "price": 129.9,
-      "original_price": 299.9,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_882374-MLA104702466344_012026-O.webp",
-      "affiliate_url": "https://meli.la/191qMNV",
-      "published_at": "2026-12-24T01:29:17.904645+00:00"
     }
   ]
 }
