@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:59:45.835205+00:00",
+  "generated_at": "2026-12-26T14:31:23.950344+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 90,
+  "total": 93,
   "site_analysis": {
-    "total_offers_analyzed": 2645,
-    "offers_with_discount": 2523,
+    "total_offers_analyzed": 2648,
+    "offers_with_discount": 2526,
     "avg_discount_pct": 43.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.28
+    "avg_savings_brl": 168.15
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "13393",
+      "item_id": "SHP1007370125_19699312388",
+      "title": "Mochila De Hidratação Impermeável C/ Bolsa Dágua Ciclismo 2l",
+      "price": 90.99,
+      "original_price": 129.99,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rdwd-lywggxuy63c2dc",
+      "affiliate_url": "https://s.shopee.com.br/7AgCXLvHI0",
+      "published_at": "2026-12-26T14:25:14.133563+00:00"
+    },
+    {
+      "id": "13396",
+      "item_id": "MLB22742412",
+      "title": "Travesseiro Nasa Anatômico Ortobom De Suporte Cervical",
+      "price": 88.59,
+      "original_price": 169.0,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_613057-MLA114295898637_072026-O.webp",
+      "affiliate_url": "https://meli.la/1nieUpD",
+      "published_at": "2026-12-26T14:17:49.963498+00:00"
+    },
+    {
+      "id": "13385",
+      "item_id": "SHP447199298_23892513387",
+      "title": "KIT 2 ou 3 Bermudas Jeans Masculina Rasgada Shorts Casual Moda Jogador Verão Confortável Premium Qualidade Gold",
+      "price": 38.0,
+      "original_price": 90.48,
+      "discount_pct": 58,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mg-mnefxf4wjv2c64",
+      "affiliate_url": "https://s.shopee.com.br/qm8yDzHov",
+      "published_at": "2026-12-26T14:09:40.119319+00:00"
+    },
     {
       "id": "13391",
       "item_id": "SHP1789538381_23495173233",
