@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:21:17.086738+00:00",
+  "generated_at": "2026-12-26T00:53:14.257381+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 120,
+  "total": 117,
   "site_analysis": {
     "total_offers_analyzed": 2644,
     "offers_with_discount": 2522,
@@ -1833,51 +1833,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_609882-MLA115340112212_082026-O.webp",
       "affiliate_url": "https://meli.la/2MFLiX8",
       "published_at": "2026-12-24T00:56:51.949218+00:00"
-    },
-    {
-      "id": "13075",
-      "item_id": "MLB4036600081",
-      "title": "9 Pçs Acessórios Compatíveis Copo Stanley Material Premium",
-      "price": 42.89,
-      "original_price": 77.99,
-      "discount_pct": 45,
-      "coupon": "ECONOMIZAMAIS30",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_995505-MLB89079918707_072025-O-9-pcs-acessorios-compativeis-copo-stanley-material-premium.webp",
-      "affiliate_url": "https://meli.la/1vL6XmK",
-      "published_at": "2026-12-24T00:46:16.612190+00:00"
-    },
-    {
-      "id": "13070",
-      "item_id": "SHP420347720_52658081539",
-      "title": "Kit 2 Pares Sandália Ortopédica Feminina com Palmilha Massageadora Conforto Total",
-      "price": 79.99,
-      "original_price": 129.02,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l7-mmj1dynxxxc684",
-      "affiliate_url": "https://s.shopee.com.br/8fUwE6XLEn",
-      "published_at": "2026-12-24T00:41:20.710570+00:00"
-    },
-    {
-      "id": "13068",
-      "item_id": "MLB22509770",
-      "title": "Placa Mãe Gigabyte Intel 1700 B760m Aorus Elite 4x Ddr5 Matx Cor Preto",
-      "price": 899.98,
-      "original_price": 1423.55,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_974226-MLA115118718310_082026-O.webp",
-      "affiliate_url": "https://meli.la/1ncvg4g",
-      "published_at": "2026-12-24T00:39:13.822978+00:00"
     }
   ]
 }
