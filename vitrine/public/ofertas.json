@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:10:34.127654+00:00",
+  "generated_at": "2026-12-26T11:42:22.663384+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 106,
+  "total": 102,
   "site_analysis": {
     "total_offers_analyzed": 2644,
     "offers_with_discount": 2522,
@@ -1608,66 +1608,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_674741-MLA116201059639_082026-O.webp",
       "affiliate_url": "https://meli.la/2sC4LZ1",
       "published_at": "2026-12-24T11:53:04.901308+00:00"
-    },
-    {
-      "id": "13114",
-      "item_id": "SHP1284795277_58254359578",
-      "title": "Bolsa Tote Feminina De Grande Capacidade Impermeável Versátil Para O Dia a Dia Bolsa De Ombro",
-      "price": 69.6,
-      "original_price": 131.32,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820md-mrx4zuadje9z90",
-      "affiliate_url": "https://s.shopee.com.br/8VBWkUMxE6",
-      "published_at": "2026-12-24T11:39:20.589248+00:00"
-    },
-    {
-      "id": "13113",
-      "item_id": "SHP1760475382_58270905380",
-      "title": "Ventilador Circulador de Ar de Pedestal JUMLEE Ajustável para Casa e Quarto",
-      "price": 229.99,
-      "original_price": 499.98,
-      "discount_pct": 54,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l5-mve7xifer08wb1",
-      "affiliate_url": "https://s.shopee.com.br/1LiMD6TZZ3",
-      "published_at": "2026-12-24T11:30:02.135157+00:00"
-    },
-    {
-      "id": "13097",
-      "item_id": "SHP344896374_16327626356",
-      "title": "Capa Impermeável para Colchão Solteiro Hospitalar Protetor Cama Protetor Direto da Fábrica Antixixi",
-      "price": 49.98,
-      "original_price": 74.6,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-23020-fz5na0q092nvdd",
-      "affiliate_url": "https://s.shopee.com.br/5qAlXlukrT",
-      "published_at": "2026-12-24T11:26:55.488973+00:00"
-    },
-    {
-      "id": "13111",
-      "item_id": "MLB57743043",
-      "title": "Torneira Gourmet Luxo Flexível Cozinha Bancada 2 Jatos Pia Cor Preto - Marca Camperluz",
-      "price": 34.9,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "MELIGARANTE15",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_604316-MLA95535920196_102025-O.webp",
-      "affiliate_url": "https://meli.la/2jRh5o5",
-      "published_at": "2026-12-24T11:14:40.773407+00:00"
     }
   ]
 }
