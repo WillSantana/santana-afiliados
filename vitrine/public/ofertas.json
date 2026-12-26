@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:20:47.774117+00:00",
+  "generated_at": "2026-12-26T19:52:59.694533+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 101,
+  "total": 98,
   "site_analysis": {
-    "total_offers_analyzed": 2684,
-    "offers_with_discount": 2562,
-    "avg_discount_pct": 43.9,
+    "total_offers_analyzed": 2685,
+    "offers_with_discount": 2563,
+    "avg_discount_pct": 44.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.41
+    "avg_savings_brl": 167.37
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "13473",
+      "item_id": "MLB38455712",
+      "title": "Kit Braé Stages Blonding Shampoo 250ml + Condicionador 250ml",
+      "price": 59.9,
+      "original_price": 127.82,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_706719-MLA119925929090_112026-O.webp",
+      "affiliate_url": "https://meli.la/1DqyLGz",
+      "published_at": "2026-12-26T19:37:09.505828+00:00"
+    },
     {
       "id": "13452",
       "item_id": "SHP1262567595_23494420960",
@@ -1533,66 +1548,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820me-mv5g5g1hu3upd8",
       "affiliate_url": "https://s.shopee.com.br/9fNUh9q1II",
       "published_at": "2026-12-24T20:04:23.968854+00:00"
-    },
-    {
-      "id": "13260",
-      "item_id": "MLB47555577",
-      "title": "Bastão Iluminador Stick Bronzer Pele Madura Le Moritz Tom da Maquiagem Rosê",
-      "price": 73.95,
-      "original_price": 147.0,
-      "discount_pct": 50,
-      "coupon": "ECONOMIZAMAIS25",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_609345-MLA99157295444_112025-O.webp",
-      "affiliate_url": "https://meli.la/2thyQ5C",
-      "published_at": "2026-12-24T19:52:45.763861+00:00"
-    },
-    {
-      "id": "13227",
-      "item_id": "SHP1595276012_58217250032",
-      "title": "Quadro Decorativo Kit 3 Peças Árvore da Vida Dourada Preto e Bege Sala Moderna",
-      "price": 22.99,
-      "original_price": 40.33,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-msiwgyh6ed50a4",
-      "affiliate_url": "https://s.shopee.com.br/BWPMAKZ1w",
-      "published_at": "2026-12-24T19:39:07.529969+00:00"
-    },
-    {
-      "id": "13234",
-      "item_id": "MLB81152079",
-      "title": "Piscina Inflável Redonda Sun Way 4760 Litros 300x76cm Grande Familiar Infantil Adulto Para Jardim Quintal Verão Lazer Diversão Com Borda Inflável",
-      "price": 439.99,
-      "original_price": 599.99,
-      "discount_pct": 27,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_795583-MLA118692948308_102026-O.webp",
-      "affiliate_url": "https://meli.la/1KcsvDJ",
-      "published_at": "2026-12-24T19:30:26.226405+00:00"
-    },
-    {
-      "id": "13229",
-      "item_id": "SHP762919982_51602957428",
-      "title": "Jogo De Panelas 10 Peças Antiaderente Conjunto com Tampas de Vidro e Kit de Utensílios Marfim",
-      "price": 185.24,
-      "original_price": 343.04,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-mpm9dmjg1mgwf2",
-      "affiliate_url": "https://s.shopee.com.br/7fcQGkHq6o",
-      "published_at": "2026-12-24T19:25:47.202885+00:00"
     }
   ]
 }
