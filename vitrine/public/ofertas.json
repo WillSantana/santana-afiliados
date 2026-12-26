@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:28:54.233977+00:00",
+  "generated_at": "2026-12-26T22:00:22.207021+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 94,
+  "total": 93,
   "site_analysis": {
-    "total_offers_analyzed": 2690,
-    "offers_with_discount": 2568,
+    "total_offers_analyzed": 2692,
+    "offers_with_discount": 2570,
     "avg_discount_pct": 43.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.24
+    "avg_savings_brl": 167.18
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "13535",
+      "item_id": "MLB17413393",
+      "title": "Protetor Solar Facial Para Pele Oleosa Neutrogena Sun Fresh Derm Care sem cor FPS 70, 40g",
+      "price": 47.29,
+      "original_price": 83.99,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_614074-MLA116363789038_092026-O.webp",
+      "affiliate_url": "https://meli.la/1ZjXAvY",
+      "published_at": "2026-12-26T21:33:00.547255+00:00"
+    },
+    {
+      "id": "13469",
+      "item_id": "SHP275158536_52804055938",
+      "title": "Climatizador Ventisol Cli0601 6 Litros Branco Cinza 60W",
+      "price": 357.79,
+      "original_price": 496.93,
+      "discount_pct": 28,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj06c2m8m58j9d",
+      "affiliate_url": "https://s.shopee.com.br/4VfRguYSTp",
+      "published_at": "2026-12-26T21:30:01.640786+00:00"
+    },
     {
       "id": "13531",
       "item_id": "MLB21601242",
@@ -1443,51 +1473,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ly-moetaojwnhfr32",
       "affiliate_url": "https://s.shopee.com.br/3BA14HzoHl",
       "published_at": "2026-12-24T22:12:41.549739+00:00"
-    },
-    {
-      "id": "13310",
-      "item_id": "MLB5830339830",
-      "title": "Kit 12 Pares Meias Antiderrapante Bebê Infantil Oferta C/ Nf",
-      "price": 29.9,
-      "original_price": 39.9,
-      "discount_pct": 25,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_609197-MLB115547789173_082026-O-kit-12-pares-meias-antiderrapante-beb-infantil-oferta-c-nf.webp",
-      "affiliate_url": "https://meli.la/1b3S5RL",
-      "published_at": "2026-12-24T22:00:18.740972+00:00"
-    },
-    {
-      "id": "13308",
-      "item_id": "MLB24379441",
-      "title": "Gel de Limpeza Facial Antiacne Pele Oleosa, Acne Control CeraVe, 140g",
-      "price": 51.61,
-      "original_price": 76.9,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_791556-MLU72675265066_112023-O.webp",
-      "affiliate_url": "https://meli.la/1NpsTZt",
-      "published_at": "2026-12-24T21:48:01.891441+00:00"
-    },
-    {
-      "id": "13292",
-      "item_id": "SHP663595534_23197749406",
-      "title": "Kit c/ 4 Capas de Almofada Decorativas Modern Print 42x42 - Natal",
-      "price": 30.9,
-      "original_price": 49.84,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzjbijp1vvrp41",
-      "affiliate_url": "https://s.shopee.com.br/30qapKANcB",
-      "published_at": "2026-12-24T21:35:49.457911+00:00"
     }
   ]
 }
