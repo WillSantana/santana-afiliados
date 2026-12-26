@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:52:59.694533+00:00",
+  "generated_at": "2026-12-26T20:24:02.034327+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 98,
+  "total": 97,
   "site_analysis": {
-    "total_offers_analyzed": 2685,
-    "offers_with_discount": 2563,
-    "avg_discount_pct": 44.0,
+    "total_offers_analyzed": 2687,
+    "offers_with_discount": 2565,
+    "avg_discount_pct": 43.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.37
+    "avg_savings_brl": 167.29
   },
   "featured_deals": [
     {
@@ -38,26 +38,6 @@
       "highlight_reason": "76% OFF (1.7x acima da média do site) · economia de R$ 1.516,83"
     },
     {
-      "id": "13257",
-      "item_id": "SHP1782039369_58258873025",
-      "title": "Cadeira de Escritório Giratória Ergonômica com Apoio Lombar — Couro Marrom, 360°, Altura Ajustável, Compacta",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820me-mv5g5g1hu3upd8",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "price": 469.37,
-      "original_price": 1514.1,
-      "discount_pct": 69,
-      "savings_brl": 1044.73,
-      "coupon": "",
-      "deliveries_count": 8,
-      "deal_score": 140.8,
-      "affiliate_url": "https://s.shopee.com.br/9fNUh9q1II",
-      "published_at": "2026-12-24T20:04:23.968854+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
-      "highlight_reason": "69% OFF (1.6x acima da média do site) · economia de R$ 1.044,73"
-    },
-    {
       "id": "13406",
       "item_id": "MLB82656217",
       "title": "Webcam Camera 4k Full Hd Zoom 1080p 30fps C/AF,Embutido Microfone Tripé,Usb 2.0,Lente Grande Angular 100°,Rotação 360°,Tampa De Privacidade Para Pc E Notebook,Play Videoconferência E Streamcam,Preto",
@@ -76,9 +56,59 @@
       "published_at": "2026-12-26T15:30:29.202309+00:00",
       "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "71% OFF (1.6x acima da média do site) · economia de R$ 193,00"
+    },
+    {
+      "id": "13404",
+      "item_id": "SHP1452762497_54308194635",
+      "title": "Bicicleta Bike Ergometrica Spinning Academia Casa Fitness Profissional Portátil Rodinhas 150kg",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l9-mw9280kbk2dc4d",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "price": 469.99,
+      "original_price": 1342.83,
+      "discount_pct": 65,
+      "savings_brl": 872.84,
+      "coupon": "",
+      "deliveries_count": 26,
+      "deal_score": 135.8,
+      "affiliate_url": "https://s.shopee.com.br/70MmR0INOe",
+      "published_at": "2026-12-26T15:56:20.329951+00:00",
+      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_reason": "65% OFF (1.5x acima da média do site) · economia de R$ 872,84"
     }
   ],
   "offers": [
+    {
+      "id": "13490",
+      "item_id": "MLB82530369",
+      "title": "Varal De Chão Grande De Roupas 3 Andares Dobrável Vertical Com Rodinhas Reforçado Cabideiro Casa Apartamento Retrátil",
+      "price": 78.29,
+      "original_price": 109.9,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_936074-MLA122332717863_112026-O.webp",
+      "affiliate_url": "https://meli.la/1wasBnq",
+      "published_at": "2026-12-26T20:20:28.211613+00:00"
+    },
+    {
+      "id": "13485",
+      "item_id": "MLB5448214332",
+      "title": "Attack Shark X Ajazz Ak820 Teclado Mecânico Com Fio",
+      "price": 220.79,
+      "original_price": 319.99,
+      "discount_pct": 31,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_871150-MLB118648310268_102026-O-attack-shark-x-ajazz-ak820-teclado-mecnico-com-fio.webp",
+      "affiliate_url": "https://meli.la/2jZZ5KS",
+      "published_at": "2026-12-26T19:59:13.414124+00:00"
+    },
     {
       "id": "13473",
       "item_id": "MLB38455712",
@@ -1503,51 +1533,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_981096-MLA106591710934_022026-O.webp",
       "affiliate_url": "https://meli.la/2QrSsj9",
       "published_at": "2026-12-24T20:30:55.622394+00:00"
-    },
-    {
-      "id": "13275",
-      "item_id": "SHP992612253_50818003608",
-      "title": "Caixa de Som Sem Fio Basike Ba-MD337A 160W Bluetooth 5.4 RGB Bateria 10000mAh TWS IPX6",
-      "price": 445.99,
-      "original_price": 991.09,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lb-mtab9b3akvszdc",
-      "affiliate_url": "https://s.shopee.com.br/70MjXiCDIn",
-      "published_at": "2026-12-24T20:17:47.706752+00:00"
-    },
-    {
-      "id": "13248",
-      "item_id": "MLB73658293",
-      "title": "Estojo Box Grande Escolar De Lápis Triplo Simples Cor Preto Liso",
-      "price": 26.89,
-      "original_price": 49.9,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_682508-MLA113254048317_062026-O.webp",
-      "affiliate_url": "https://meli.la/1iZPVTR",
-      "published_at": "2026-12-24T20:13:57.264758+00:00"
-    },
-    {
-      "id": "13257",
-      "item_id": "SHP1782039369_58258873025",
-      "title": "Cadeira de Escritório Giratória Ergonômica com Apoio Lombar — Couro Marrom, 360°, Altura Ajustável, Compacta",
-      "price": 469.37,
-      "original_price": 1514.1,
-      "discount_pct": 69,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820me-mv5g5g1hu3upd8",
-      "affiliate_url": "https://s.shopee.com.br/9fNUh9q1II",
-      "published_at": "2026-12-24T20:04:23.968854+00:00"
     }
   ]
 }
