@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:31:23.007744+00:00",
+  "generated_at": "2026-12-26T23:03:05.625843+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 91,
+  "total": 88,
   "site_analysis": {
     "total_offers_analyzed": 2693,
     "offers_with_discount": 2571,
@@ -1398,51 +1398,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-81zuc-mif7px0ejjlye5",
       "affiliate_url": "https://s.shopee.com.br/30qaxvwvBR",
       "published_at": "2026-12-24T23:07:38.339468+00:00"
-    },
-    {
-      "id": "13329",
-      "item_id": "MLB76009656",
-      "title": "Sifão Copo de Metal Dami 1.1/2 Cromado para Pia e Lavatório",
-      "price": 99.87,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "PRECOSPECIALML30",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_663183-MLA117053935478_102026-O.webp",
-      "affiliate_url": "https://meli.la/1YeWPDN",
-      "published_at": "2026-12-24T23:02:27.860557+00:00"
-    },
-    {
-      "id": "13307",
-      "item_id": "SHP1175743084_58257998192",
-      "title": "Cafeteira Elétrica Cápsulas Espresso e Lungo 110V 1400W Automática Compacta IDALI LIFE",
-      "price": 419.96,
-      "original_price": 807.62,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mf-mwt6rqwh3fupd9",
-      "affiliate_url": "https://s.shopee.com.br/9V44gCwFDm",
-      "published_at": "2026-12-24T22:50:17.567483+00:00"
-    },
-    {
-      "id": "13324",
-      "item_id": "MLB17932362",
-      "title": "Condicionador Fondant Kérastase Densifique Densité | 200 ml |",
-      "price": 214.5,
-      "original_price": 330.9,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_920875-MLA99444617194_112025-O.webp",
-      "affiliate_url": "https://meli.la/1unFSoE",
-      "published_at": "2026-12-24T22:38:08.047041+00:00"
     }
   ]
 }
