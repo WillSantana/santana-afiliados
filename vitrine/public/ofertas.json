@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:53:14.257381+00:00",
+  "generated_at": "2026-12-26T01:24:09.653524+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 117,
+  "total": 110,
   "site_analysis": {
     "total_offers_analyzed": 2644,
     "offers_with_discount": 2522,
@@ -17,26 +17,6 @@
     "avg_savings_brl": 168.32
   },
   "featured_deals": [
-    {
-      "id": "3626",
-      "item_id": "SHP1930167691_58218141043",
-      "title": "Kit Natal Maca Power Koryanna 7 Produtos Cronograma Capilar Máscara 500g Shampoo 1L Condicionador 1L Reparador 50ml",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mf-mwq1s5dposn554",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "price": 65.0,
-      "original_price": 541.67,
-      "discount_pct": 88,
-      "savings_brl": 476.67,
-      "coupon": "",
-      "deliveries_count": 0,
-      "deal_score": 154.6,
-      "affiliate_url": "https://s.shopee.com.br/8AYffZNRi6",
-      "published_at": "2026-12-24T01:16:04.730490+00:00",
-      "highlight_badge": "OFERTA MAIS GRITANTE",
-      "highlight_reason": "88% OFF (2.0x acima da média do site) · economia de R$ 476,67"
-    },
     {
       "id": "13297",
       "item_id": "SHP1782039369_58208959208",
@@ -54,7 +34,7 @@
       "deal_score": 141.8,
       "affiliate_url": "https://s.shopee.com.br/80FGn4H8iX",
       "published_at": "2026-12-24T21:18:23.901878+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_badge": "OFERTA MAIS GRITANTE",
       "highlight_reason": "76% OFF (1.7x acima da média do site) · economia de R$ 1.516,83"
     },
     {
@@ -76,6 +56,26 @@
       "published_at": "2026-12-24T20:04:23.968854+00:00",
       "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "69% OFF (1.6x acima da média do site) · economia de R$ 1.044,73"
+    },
+    {
+      "id": "13366",
+      "item_id": "SHP1006215031_45566646935",
+      "title": "Cortador De Unhas Resistente , Conjunto De Ferramentas De Unha Encravada De 5 Peças , Pinça De Cutícula De Aço Inoxidáve",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw1541dmrthj21",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "price": 48.9,
+      "original_price": 222.27,
+      "discount_pct": 78,
+      "savings_brl": 173.37,
+      "coupon": "",
+      "deliveries_count": 0,
+      "deal_score": 135.2,
+      "affiliate_url": "https://s.shopee.com.br/1qediE0wOn",
+      "published_at": "2026-12-25T01:07:22.351039+00:00",
+      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_reason": "78% OFF (1.8x acima da média do site) · economia de R$ 173,37"
     }
   ],
   "offers": [
@@ -1728,111 +1728,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_882374-MLA104702466344_012026-O.webp",
       "affiliate_url": "https://meli.la/191qMNV",
       "published_at": "2026-12-24T01:29:17.904645+00:00"
-    },
-    {
-      "id": "13087",
-      "item_id": "SHP1598048048_58213558682",
-      "title": "Cobre Leito Percal 300 Fios Toque de Pluma Dupla Face Bold Bicolor 03 Peças",
-      "price": 146.9,
-      "original_price": 209.86,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lq-muxuqqht3vnk95",
-      "affiliate_url": "https://s.shopee.com.br/7KzYgRlf1f",
-      "published_at": "2026-12-24T01:22:00.852490+00:00"
-    },
-    {
-      "id": "13086",
-      "item_id": "SHP1547311235_58213466960",
-      "title": "Sorveteira Elétrica para Sorvete Natural de Frutas Cremoso e Vegano",
-      "price": 223.99,
-      "original_price": 386.19,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825ba-mq42poqbngukd2",
-      "affiliate_url": "https://s.shopee.com.br/2BHSWoDMhK",
-      "published_at": "2026-12-24T01:19:55.948723+00:00"
-    },
-    {
-      "id": "3626",
-      "item_id": "SHP1930167691_58218141043",
-      "title": "Kit Natal Maca Power Koryanna 7 Produtos Cronograma Capilar Máscara 500g Shampoo 1L Condicionador 1L Reparador 50ml",
-      "price": 65.0,
-      "original_price": 541.67,
-      "discount_pct": 88,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mf-mwq1s5dposn554",
-      "affiliate_url": "https://s.shopee.com.br/8AYffZNRi6",
-      "published_at": "2026-12-24T01:16:04.730490+00:00"
-    },
-    {
-      "id": "13081",
-      "item_id": "SHP332059670_51153073463",
-      "title": "Jogo 6 Copos Baixos Diamond 300ml Vidro Grosso Diamante Luxo",
-      "price": 29.03,
-      "original_price": 80.64,
-      "discount_pct": 64,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-822zh-mi8us36e795425",
-      "affiliate_url": "https://s.shopee.com.br/8VBW3ul7iO",
-      "published_at": "2026-12-24T01:12:09.922518+00:00"
-    },
-    {
-      "id": "13080",
-      "item_id": "SHP1917630066_53969240274",
-      "title": "Kit 3 Garrafas Vinhos Suaves Espumante ou Frisante Serra Gaúcha Escolha seu Kit",
-      "price": 74.9,
-      "original_price": 122.79,
-      "discount_pct": 39,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l6-mx1fu1y6jitccc",
-      "affiliate_url": "https://s.shopee.com.br/115V7Ruxjv",
-      "published_at": "2026-12-24T01:02:14.322740+00:00"
-    },
-    {
-      "id": "13077",
-      "item_id": "SHP1178125772_50804344235",
-      "title": "Mochila Escolar Bagaggio T-Cross Reforçada Para Notebook - Preto",
-      "price": 79.9,
-      "original_price": 159.8,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8261o-mj8v8bgg9tz954",
-      "affiliate_url": "https://s.shopee.com.br/8Ks5qhLqSA",
-      "published_at": "2026-12-24T00:58:55.553665+00:00"
-    },
-    {
-      "id": "13079",
-      "item_id": "MLB78380303",
-      "title": "Placa-mãe Gigabyte B550m H Argb Am4 Ddr4 3200mhz preta",
-      "price": 574.0,
-      "original_price": 883.0,
-      "discount_pct": 35,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_609882-MLA115340112212_082026-O.webp",
-      "affiliate_url": "https://meli.la/2MFLiX8",
-      "published_at": "2026-12-24T00:56:51.949218+00:00"
     }
   ]
 }
