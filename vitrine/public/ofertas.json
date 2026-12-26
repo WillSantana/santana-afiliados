@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:09:10.454759+00:00",
+  "generated_at": "2026-12-26T18:48:12.518854+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 99,
+  "total": 102,
   "site_analysis": {
-    "total_offers_analyzed": 2676,
-    "offers_with_discount": 2554,
+    "total_offers_analyzed": 2682,
+    "offers_with_discount": 2560,
     "avg_discount_pct": 43.9,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.71
+    "avg_savings_brl": 167.52
   },
   "featured_deals": [
     {
@@ -79,6 +79,96 @@
     }
   ],
   "offers": [
+    {
+      "id": "13459",
+      "item_id": "SHP352016224_10871394647",
+      "title": "Varal Retratil Parede Recolhível Retrátil Roupa 30mt + Ganchos",
+      "price": 49.9,
+      "original_price": 70.28,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ma-muhyfb9o80ea19",
+      "affiliate_url": "https://s.shopee.com.br/BWSUL1WtV",
+      "published_at": "2026-12-26T18:44:57.564883+00:00"
+    },
+    {
+      "id": "13462",
+      "item_id": "MLB31010970",
+      "title": "Brae Kit Divine Shampoo 250ml + Condicionador 250ml",
+      "price": 89.9,
+      "original_price": 212.55,
+      "discount_pct": 58,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_643849-MLA99934079455_112025-O.webp",
+      "affiliate_url": "https://meli.la/1k8rh52",
+      "published_at": "2026-12-26T18:37:42.680782+00:00"
+    },
+    {
+      "id": "13463",
+      "item_id": "SHP327707556_23493741730",
+      "title": "Ração para Gatos Adultos Good Friends Premium Gold 10,1KG Frango",
+      "price": 79.9,
+      "original_price": 170.0,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ma-mt19hoe8d0jq44",
+      "affiliate_url": "https://s.shopee.com.br/30qdqfywdU",
+      "published_at": "2026-12-26T18:32:35.741250+00:00"
+    },
+    {
+      "id": "13461",
+      "item_id": "MLB50722875",
+      "title": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 Preto",
+      "price": 109.99,
+      "original_price": 199.0,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_696266-MLA97205822349_112025-O.webp",
+      "affiliate_url": "https://meli.la/1nPNdsZ",
+      "published_at": "2026-12-26T18:25:08.477122+00:00"
+    },
+    {
+      "id": "13460",
+      "item_id": "SHP300779622_22992945609",
+      "title": "Capa Para Colchão Impermeavel Matelado Com Elastico",
+      "price": 30.9,
+      "original_price": 49.84,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltwjwwwq5uudff",
+      "affiliate_url": "https://s.shopee.com.br/1D2GFBsBS",
+      "published_at": "2026-12-26T18:18:21.347889+00:00"
+    },
+    {
+      "id": "13453",
+      "item_id": "MLB74862661",
+      "title": "Teclado Mecânico Sem Fio Tri-Mode USB-C/2.4G BT RGB Switch Vermelho Silencioso Hot-Swap 96 Teclas Compacto com Teclado Numérico Bateria 4000mAh AntiGhost Para PC Gamer Escritório Mac Windows Linux",
+      "price": 280.0,
+      "original_price": 460.0,
+      "discount_pct": 39,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_976760-MLA114100706359_072026-O.webp",
+      "affiliate_url": "https://meli.la/2dTgtqx",
+      "published_at": "2026-12-26T18:11:50.764922+00:00"
+    },
     {
       "id": "13440",
       "item_id": "SHP1558981582_58271487763",
@@ -1518,51 +1608,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_959003-MLA113287341391_062026-O.webp",
       "affiliate_url": "https://meli.la/2pk4A9K",
       "published_at": "2026-12-24T18:58:38.064953+00:00"
-    },
-    {
-      "id": "13228",
-      "item_id": "SHP1658183207_58262383452",
-      "title": "Caixa de Som Portátil Basike Rad437 120W Graves Potentes Bluetooth 10000mAh IPX6 Luz RGB TWS",
-      "price": 389.0,
-      "original_price": 827.66,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m3-mpdeco903v2876",
-      "affiliate_url": "https://s.shopee.com.br/1Cz5xMEDH",
-      "published_at": "2026-12-24T18:47:03.140362+00:00"
-    },
-    {
-      "id": "13225",
-      "item_id": "MLB46416940",
-      "title": "Cadeira Escritório Hela C214-W Ergonômica Cinza Redragon",
-      "price": 449.91,
-      "original_price": 637.05,
-      "discount_pct": 29,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_774713-MLA82401228586_022025-O.webp",
-      "affiliate_url": "https://meli.la/1zLVt24",
-      "published_at": "2026-12-24T18:33:35.741910+00:00"
-    },
-    {
-      "id": "13205",
-      "item_id": "SHP629805123_22396710686",
-      "title": "Carrinho Organizador Móvel Facil Montar 4 andares Multiuso - Prateleira Carrinho 4 camadas P, M, G",
-      "price": 34.99,
-      "original_price": 99.97,
-      "discount_pct": 65,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7ntzxcbzyxg63",
-      "affiliate_url": "https://s.shopee.com.br/1Cz49izXX",
-      "published_at": "2026-12-24T18:23:11.133180+00:00"
     }
   ]
 }
