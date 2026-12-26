@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:39:43.497870+00:00",
+  "generated_at": "2026-12-26T11:10:34.127654+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 107,
+  "total": 106,
   "site_analysis": {
     "total_offers_analyzed": 2644,
     "offers_with_discount": 2522,
@@ -1668,21 +1668,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_604316-MLA95535920196_102025-O.webp",
       "affiliate_url": "https://meli.la/2jRh5o5",
       "published_at": "2026-12-24T11:14:40.773407+00:00"
-    },
-    {
-      "id": "13091",
-      "item_id": "SHP1635038676_58254268933",
-      "title": "Projetor AOC 4K Lente selada 12.000 lúmens resolução 1080p, foco automático e correção trapezoidal,  Wi-Fi/Bluetooth",
-      "price": 629.0,
-      "original_price": 1397.78,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk1vi3v5ips3c8",
-      "affiliate_url": "https://s.shopee.com.br/20y2yLjqwr",
-      "published_at": "2026-12-24T11:03:07.367386+00:00"
     }
   ]
 }
