@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:44:32.231298+00:00",
+  "generated_at": "2026-12-27T14:21:34.649245+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 64,
+  "total": 67,
   "site_analysis": {
-    "total_offers_analyzed": 2708,
-    "offers_with_discount": 2586,
+    "total_offers_analyzed": 2711,
+    "offers_with_discount": 2589,
     "avg_discount_pct": 44.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.87
+    "avg_savings_brl": 166.74
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "13647",
+      "item_id": "MLB21513898",
+      "title": "Sabonete Facial Detox Payot Vitamina C Hidratação e Luminosidade 220ml",
+      "price": 31.18,
+      "original_price": 49.9,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_916451-MLA84472480409_052025-O.webp",
+      "affiliate_url": "https://meli.la/2dsy1Zf",
+      "published_at": "2026-12-27T14:18:09.207222+00:00"
+    },
+    {
+      "id": "13641",
+      "item_id": "SHP1242067486_58263115788",
+      "title": "Kit Nebulizador Portátil Inalador + Termometro Digital Infravermelho Sem Contato Adulto E Criança",
+      "price": 59.9,
+      "original_price": 108.91,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m6-mqysh5tqddl216",
+      "affiliate_url": "https://s.shopee.com.br/9fNZ55LMYG",
+      "published_at": "2026-12-27T14:06:51.555703+00:00"
+    },
+    {
+      "id": "13590",
+      "item_id": "MLB85390984",
+      "title": "Fritadeira Air Fryer Fmaxx Smart Fry 3,5 Litros",
+      "price": 189.9,
+      "original_price": 299.0,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_798842-MLA121095625986_122026-O.webp",
+      "affiliate_url": "https://meli.la/2gHMGr3",
+      "published_at": "2026-12-27T13:52:23.932850+00:00"
+    },
     {
       "id": "13626",
       "item_id": "SHP1633015334_58212738157",
