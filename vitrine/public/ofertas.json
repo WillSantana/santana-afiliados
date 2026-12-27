@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:11:49.989681+00:00",
+  "generated_at": "2026-12-27T02:43:04.764624+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 54,
+  "total": 53,
   "site_analysis": {
     "total_offers_analyzed": 2696,
     "offers_with_discount": 2574,
@@ -873,21 +873,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-O.webp",
       "affiliate_url": "https://meli.la/2dRRbHU",
       "published_at": "2026-12-25T02:51:24.168190+00:00"
-    },
-    {
-      "id": "13380",
-      "item_id": "SHP1382117953_58262380039",
-      "title": "Forma de Silicone Coração 23,5x23x4cm Antiaderente Air Fryer Forno Assadeira Fritadeira Elétrica Vermelha Cinza Clink",
-      "price": 20.99,
-      "original_price": 40.37,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lu-mpd040zyse1191",
-      "affiliate_url": "https://s.shopee.com.br/1gLDadTE4A",
-      "published_at": "2026-12-25T02:16:02.911075+00:00"
     }
   ]
 }
