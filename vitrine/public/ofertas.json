@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:53:41.508063+00:00",
+  "generated_at": "2026-12-27T18:25:03.128457+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 95,
+  "total": 97,
   "site_analysis": {
-    "total_offers_analyzed": 2739,
-    "offers_with_discount": 2617,
+    "total_offers_analyzed": 2741,
+    "offers_with_discount": 2619,
     "avg_discount_pct": 44.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.33
+    "avg_savings_brl": 166.8
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "13696",
+      "item_id": "SHP1009975506_52118993857",
+      "title": "Smart Tv Toshiba 50\" Qled Full Hd 60hz Vidaa com Wi-fi Dual Band e Bluetooth 50V45SS Bivolt",
+      "price": 1944.57,
+      "original_price": 3411.53,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m1-mui0shs68qv788",
+      "affiliate_url": "https://s.shopee.com.br/4VfTCUZK81",
+      "published_at": "2026-12-27T18:20:27.560792+00:00"
+    },
+    {
+      "id": "13699",
+      "item_id": "SHP1190598971_22199698523",
+      "title": "Bolsa Maternidade Menino e Menina Kit 3 Peças Trocador Conjunto Mamãe Bebê Bolsas Mala Saída Maternidade C/ Detalhe Urso",
+      "price": 87.56,
+      "original_price": 199.0,
+      "discount_pct": 56,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lk-mqvxn2h31w5h10",
+      "affiliate_url": "https://s.shopee.com.br/5qAqlRod21",
+      "published_at": "2026-12-27T17:58:25.826757+00:00"
+    },
     {
       "id": "13691",
       "item_id": "SHP1623463733_19899889814",
