@@ -215,6 +215,15 @@ YOUTUBE_SHORTS_PRIVACY = os.getenv('YOUTUBE_SHORTS_PRIVACY', 'public').strip() o
 YOUTUBE_CLIENT_SECRET_PATH = os.getenv('YOUTUBE_CLIENT_SECRET_PATH', '').strip()
 YOUTUBE_TOKEN_PATH = os.getenv('YOUTUBE_TOKEN_PATH', '').strip()
 
+# TikTok automático (Content Posting API v2 - OAuth 2.0)
+TIKTOK_AUTOPOST_ENABLED = os.getenv('TIKTOK_AUTOPOST_ENABLED', 'False').lower() in ('true', '1', 'yes', 'on')
+TIKTOK_DAILY_LIMIT = int(os.getenv('TIKTOK_DAILY_LIMIT', '3'))
+TIKTOK_POST_MODE = os.getenv('TIKTOK_POST_MODE', 'inbox').strip().lower() or 'inbox'
+TIKTOK_CLIENT_KEY = os.getenv('TIKTOK_CLIENT_KEY', '').strip()
+TIKTOK_CLIENT_SECRET = os.getenv('TIKTOK_CLIENT_SECRET', '').strip()
+TIKTOK_ACCESS_TOKEN = os.getenv('TIKTOK_ACCESS_TOKEN', '').strip()
+TIKTOK_REFRESH_TOKEN = os.getenv('TIKTOK_REFRESH_TOKEN', '').strip()
+
 # Integração Telegram (Telethon - API oficial MTProto)
 TELEGRAM_ENABLED = os.getenv('TELEGRAM_ENABLED', 'True').lower() in ('true', '1', 'yes', 'on')
 TELEGRAM_API_ID = os.getenv('TELEGRAM_API_ID', '').strip()

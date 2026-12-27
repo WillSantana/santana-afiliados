@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:56:44.717144+00:00",
+  "generated_at": "2026-12-27T19:04:26.056533+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 98,
+  "total": 99,
   "site_analysis": {
-    "total_offers_analyzed": 2742,
-    "offers_with_discount": 2620,
+    "total_offers_analyzed": 2743,
+    "offers_with_discount": 2621,
     "avg_discount_pct": 44.0,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.78
+    "avg_savings_brl": 166.74
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "13708",
+      "item_id": "SHP1344304961_58256996998",
+      "title": "Tamanco Feminino Salto Baixo Bico Quadrado Laço Conforto Elegante Sandália Casual Dia a Dia Fashion",
+      "price": 54.9,
+      "original_price": 109.8,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-mojzxln1crnqb7",
+      "affiliate_url": "https://s.shopee.com.br/8KsBoWPC9h",
+      "published_at": "2026-12-27T19:04:25.978675+00:00"
+    },
     {
       "id": "13706",
       "item_id": "SHP939446263_52768536168",

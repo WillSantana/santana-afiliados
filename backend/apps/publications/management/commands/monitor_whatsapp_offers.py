@@ -435,6 +435,19 @@ class Command(BaseCommand):
                                                 f'YouTube Shorts: {yt_res["uploaded"]} vídeo(s) publicado(s) automaticamente.'
                                             )
                                         )
+                                from apps.publications.tiktok_publisher import (
+                                    has_tiktok_api_credentials,
+                                    is_tiktok_autopost_enabled,
+                                    publish_pending_daily_tiktok_videos,
+                                )
+                                if is_tiktok_autopost_enabled() and has_tiktok_api_credentials():
+                                    tt_res = publish_pending_daily_tiktok_videos(max_uploads=3)
+                                    if tt_res.get('uploaded'):
+                                        self.stdout.write(
+                                            self.style.SUCCESS(
+                                                f'TikTok API: {tt_res["uploaded"]} vídeo(s) enviado(s) automaticamente.'
+                                            )
+                                        )
                         except Exception as m_exc:
                             self.stdout.write(
                                 self.style.WARNING(f'Aviso na exportação diária de Pins/Vídeos: {m_exc}')
