@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:43:04.764624+00:00",
+  "generated_at": "2026-12-27T03:14:26.642730+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 53,
+  "total": 52,
   "site_analysis": {
     "total_offers_analyzed": 2696,
     "offers_with_discount": 2574,
@@ -858,21 +858,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lu-msie8hzfe5ty65",
       "affiliate_url": "https://s.shopee.com.br/2qXBYlh39m",
       "published_at": "2026-12-26T13:55:53.207847+00:00"
-    },
-    {
-      "id": "13381",
-      "item_id": "MLB36476927",
-      "title": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB",
-      "price": 739.1,
-      "original_price": 1096.78,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-O.webp",
-      "affiliate_url": "https://meli.la/2dRRbHU",
-      "published_at": "2026-12-25T02:51:24.168190+00:00"
     }
   ]
 }
