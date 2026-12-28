@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:38:15.540900+00:00",
+  "generated_at": "2026-12-28T18:09:17.986571+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2824,
-    "offers_with_discount": 2702,
+    "total_offers_analyzed": 2825,
+    "offers_with_discount": 2703,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.27
+    "avg_savings_brl": 168.21
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14055",
+      "item_id": "MLB4305014585",
+      "title": "Kit 3 Potes Herméticos 460ml | Porta Alho, Geladeira",
+      "price": 59.9,
+      "original_price": 79.9,
+      "discount_pct": 25,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_660028-MLB98248752133_112025-O-kit-3-potes-hermeticos-460ml-porta-alho-geladeira.webp",
+      "affiliate_url": "https://meli.la/2AF65c6",
+      "published_at": "2026-12-28T17:56:31.038821+00:00"
+    },
     {
       "id": "14008",
       "item_id": "MLB38195036",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2cfc1oc5oj503",
       "affiliate_url": "https://s.shopee.com.br/A00PR6wndR",
       "published_at": "2026-12-27T13:20:21.440364+00:00"
-    },
-    {
-      "id": "13633",
-      "item_id": "MLB5097414138",
-      "title": "Corretivo Natura Una Cobertura Extrema 24h",
-      "price": 39.62,
-      "original_price": 62.9,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_994849-MLB120725420905_112026-O-corretivo-natura-una-cobertura-extrema-24h.webp",
-      "affiliate_url": "https://meli.la/22Yi3R7",
-      "published_at": "2026-12-27T13:14:44.053596+00:00"
     }
   ]
 }
