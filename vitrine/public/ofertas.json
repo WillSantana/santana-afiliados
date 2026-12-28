@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:22:13.441289+00:00",
+  "generated_at": "2026-12-28T21:53:38.413002+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2827,
-    "offers_with_discount": 2705,
+    "total_offers_analyzed": 2828,
+    "offers_with_discount": 2706,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.15
+    "avg_savings_brl": 168.1
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14144",
+      "item_id": "SHP444300037_13090457705",
+      "title": "Máscara de Dormir Tapa Olho Musical com Som Bluetooth Fone de Ouvido",
+      "price": 38.99,
+      "original_price": 79.57,
+      "discount_pct": 51,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-22120-ycc1fzn9axkvcc",
+      "affiliate_url": "https://s.shopee.com.br/gSmPnaLPc",
+      "published_at": "2026-12-28T21:35:28.307419+00:00"
+    },
     {
       "id": "14073",
       "item_id": "MLB32639432",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_798842-MLA121095625986_122026-O.webp",
       "affiliate_url": "https://meli.la/2gHMGr3",
       "published_at": "2026-12-27T13:52:23.932850+00:00"
-    },
-    {
-      "id": "13626",
-      "item_id": "SHP1633015334_58212738157",
-      "title": "Relógio Feminino+ Kit Colar Brincos Pulseira Folheado A Ouro",
-      "price": 27.9,
-      "original_price": 79.71,
-      "discount_pct": 65,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m7-mvbuqin5q03kd5",
-      "affiliate_url": "https://s.shopee.com.br/1qehiv2TXh",
-      "published_at": "2026-12-27T13:40:54.185314+00:00"
     }
   ]
 }
