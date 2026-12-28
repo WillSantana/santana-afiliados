@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:58:41.359687+00:00",
+  "generated_at": "2026-12-28T23:31:10.643441+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2830,
-    "offers_with_discount": 2708,
+    "total_offers_analyzed": 2831,
+    "offers_with_discount": 2709,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.37
+    "avg_savings_brl": 168.32
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14178",
+      "item_id": "MLB59182549",
+      "title": "Teclado Mecânico 60% Vinik Anihi Red Switch RGB ABNT2 USB Preto",
+      "price": 99.99,
+      "original_price": 148.9,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_777365-MLA99950759315_112025-O.webp",
+      "affiliate_url": "https://meli.la/1yUAo7S",
+      "published_at": "2026-12-28T23:09:39.577111+00:00"
+    },
     {
       "id": "14172",
       "item_id": "SHP279269613_58206740519",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdv5jshece0wa9",
       "affiliate_url": "https://s.shopee.com.br/BWTnOdUXx",
       "published_at": "2026-12-27T14:32:04.943783+00:00"
-    },
-    {
-      "id": "13647",
-      "item_id": "MLB21513898",
-      "title": "Sabonete Facial Detox Payot Vitamina C Hidratação e Luminosidade 220ml",
-      "price": 31.18,
-      "original_price": 49.9,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_916451-MLA84472480409_052025-O.webp",
-      "affiliate_url": "https://meli.la/2dsy1Zf",
-      "published_at": "2026-12-27T14:18:09.207222+00:00"
     }
   ]
 }
