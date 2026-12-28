@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:20:26.978271+00:00",
+  "generated_at": "2026-12-28T01:52:48.477047+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2777,
-    "offers_with_discount": 2655,
+    "total_offers_analyzed": 2778,
+    "offers_with_discount": 2656,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.46
+    "avg_savings_brl": 166.63
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "13884",
+      "item_id": "MLB32636500",
+      "title": "Brinox - Jogo De Panelas Antiaderente Ceramic Life 6 Peças Easy - Carbono Cinza-escuro",
+      "price": 299.99,
+      "original_price": 899.99,
+      "discount_pct": 67,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_960612-MLB119916775423_102026-O.webp",
+      "affiliate_url": "https://meli.la/11Nu2vw",
+      "published_at": "2026-12-28T01:49:08.283077+00:00"
+    },
     {
       "id": "13877",
       "item_id": "SHP1006215031_47963703520",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_654254-MLB114261953615_072026-O-suporte-controle-para-ps5-ps4-playstation-duplo-gamer-slim.webp",
       "affiliate_url": "https://meli.la/2RvY8cb",
       "published_at": "2026-12-26T16:04:06.382578+00:00"
-    },
-    {
-      "id": "13412",
-      "item_id": "SHP385263649_20071814810",
-      "title": "Cama de gato suspensa uso na janela com ventosas Rede elevada pet para janela de apartamento",
-      "price": 39.99,
-      "original_price": 90.89,
-      "discount_pct": 56,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820li-mu1fgb2m0ao199",
-      "affiliate_url": "https://s.shopee.com.br/6fjw3Bqmm2",
-      "published_at": "2026-12-26T15:59:05.910676+00:00"
     }
   ]
 }
