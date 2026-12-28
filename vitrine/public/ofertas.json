@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:59:55.924184+00:00",
+  "generated_at": "2026-12-28T16:33:57.679546+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2819,
-    "offers_with_discount": 2697,
+    "total_offers_analyzed": 2821,
+    "offers_with_discount": 2699,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.66
+    "avg_savings_brl": 168.41
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "14010",
+      "item_id": "MLB69679300",
+      "title": "Cabo Paralelo Ecopack 2x2,5mm2 50mts Sellerex",
+      "price": 46.56,
+      "original_price": 69.5,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_805024-MLA110742209364_052026-O.webp",
+      "affiliate_url": "https://meli.la/18R1Nyw",
+      "published_at": "2026-12-28T16:29:57.090519+00:00"
+    },
+    {
+      "id": "13992",
+      "item_id": "SHP1258556175_23197974712",
+      "title": "Espremedor Elétrico Laranja Limão Frutas Fazer Sucos Recarregável usb",
+      "price": 61.97,
+      "original_price": 131.85,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825ax-mwasny4xrv9q8b",
+      "affiliate_url": "https://s.shopee.com.br/9V4AbnhMy4",
+      "published_at": "2026-12-28T16:08:45.571929+00:00"
+    },
     {
       "id": "13985",
       "item_id": "SHP273003762_23197429051",
@@ -1538,9 +1568,9 @@
       "id": "13676",
       "item_id": "SHP1316514850_19599371681",
       "title": "Piscina Estrutural 4678L Circular Deluxe + Filtro 110V ou 220V + Capa + Forro Bestway",
-      "price": 1099.0,
-      "original_price": 2289.58,
-      "discount_pct": 52,
+      "price": 1299.0,
+      "original_price": 2278.95,
+      "discount_pct": 43,
       "coupon": "",
       "store": "shopee",
       "store_label": "Shopee",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lb-mujb331c9og0e9",
       "affiliate_url": "https://s.shopee.com.br/20y7sqmuLJ",
       "published_at": "2026-12-27T12:56:29.395959+00:00"
-    },
-    {
-      "id": "13624",
-      "item_id": "MLB42623479",
-      "title": "Perfume Masculino Eternity Eau De Toilette 50ml Calvin Klein",
-      "price": 278.69,
-      "original_price": 578.85,
-      "discount_pct": 52,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_985113-MLA108909937536_032026-O.webp",
-      "affiliate_url": "https://meli.la/2rsm8S3",
-      "published_at": "2026-12-27T12:52:04.084355+00:00"
-    },
-    {
-      "id": "13625",
-      "item_id": "MLB61077207",
-      "title": "Mop Flat Lava E Seca Electrolux Com Refil 2 Microfibra Cor Cinza",
-      "price": 137.99,
-      "original_price": 319.0,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_715112-MLA99901206819_112025-O.webp",
-      "affiliate_url": "https://meli.la/2hQWzKY",
-      "published_at": "2026-12-27T12:48:47.470826+00:00"
     }
   ]
 }
