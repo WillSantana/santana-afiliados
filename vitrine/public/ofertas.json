@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:53:38.413002+00:00",
+  "generated_at": "2026-12-28T22:27:22.488798+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2828,
-    "offers_with_discount": 2706,
+    "total_offers_analyzed": 2830,
+    "offers_with_discount": 2708,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.1
+    "avg_savings_brl": 168.37
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "14172",
+      "item_id": "SHP279269613_58206740519",
+      "title": "Bolsa Para Cólica De bebê Buba Térmica gel Instantânea Reutilizável Alívio Dor Febre Original buba",
+      "price": 27.9,
+      "original_price": 55.8,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825zz-mlp9cfmkit4yab",
+      "affiliate_url": "https://s.shopee.com.br/1gLJiAeSVN",
+      "published_at": "2026-12-28T22:23:28.898920+00:00"
+    },
+    {
+      "id": "14169",
+      "item_id": "MLB62802757",
+      "title": "Headset Gamer 2.4GHz 5.3GHz com Microfone Fone de Ouvido Bluetooth Sem Fio PS5 PC XBOX Adaptador Receptor 7.1 LED RGB Olafvi Captain 780",
+      "price": 278.26,
+      "original_price": 1312.93,
+      "discount_pct": 79,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_723362-MLA100493402087_122025-O.webp",
+      "affiliate_url": "https://meli.la/1XW7GUA",
+      "published_at": "2026-12-28T22:20:33.932900+00:00"
+    },
     {
       "id": "14144",
       "item_id": "SHP444300037_13090457705",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_916451-MLA84472480409_052025-O.webp",
       "affiliate_url": "https://meli.la/2dsy1Zf",
       "published_at": "2026-12-27T14:18:09.207222+00:00"
-    },
-    {
-      "id": "13641",
-      "item_id": "SHP1242067486_58263115788",
-      "title": "Kit Nebulizador Portátil Inalador + Termometro Digital Infravermelho Sem Contato Adulto E Criança",
-      "price": 59.9,
-      "original_price": 108.91,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m6-mqysh5tqddl216",
-      "affiliate_url": "https://s.shopee.com.br/9fNZ55LMYG",
-      "published_at": "2026-12-27T14:06:51.555703+00:00"
-    },
-    {
-      "id": "13590",
-      "item_id": "MLB85390984",
-      "title": "Fritadeira Air Fryer Fmaxx Smart Fry 3,5 Litros",
-      "price": 189.9,
-      "original_price": 299.0,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_798842-MLA121095625986_122026-O.webp",
-      "affiliate_url": "https://meli.la/2gHMGr3",
-      "published_at": "2026-12-27T13:52:23.932850+00:00"
     }
   ]
 }
