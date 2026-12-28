@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:05:38.065942+00:00",
+  "generated_at": "2026-12-28T17:38:15.540900+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2822,
-    "offers_with_discount": 2700,
+    "total_offers_analyzed": 2824,
+    "offers_with_discount": 2702,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.36
+    "avg_savings_brl": 168.27
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "14008",
+      "item_id": "MLB38195036",
+      "title": "Bomba Periférica Água Eurobombas Qb60 1/2cv Monofasica",
+      "price": 124.9,
+      "original_price": 179.9,
+      "discount_pct": 31,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_717448-MLA108579513403_032026-O.webp",
+      "affiliate_url": "https://meli.la/1j89uUo",
+      "published_at": "2026-12-28T17:34:35.018100+00:00"
+    },
+    {
+      "id": "14026",
+      "item_id": "MLB66089613",
+      "title": "Kit Lava Roupas Coala 3L + 1 Amaciante The Queen",
+      "price": 52.9,
+      "original_price": 72.8,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_953274-MLA107868792041_022026-O.webp",
+      "affiliate_url": "https://meli.la/34bSHeb",
+      "published_at": "2026-12-28T17:13:31.970554+00:00"
+    },
     {
       "id": "14012",
       "item_id": "MLB54934723",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_994849-MLB120725420905_112026-O-corretivo-natura-una-cobertura-extrema-24h.webp",
       "affiliate_url": "https://meli.la/22Yi3R7",
       "published_at": "2026-12-27T13:14:44.053596+00:00"
-    },
-    {
-      "id": "13599",
-      "item_id": "SHP712742634_22492965043",
-      "title": "Mochila Escolar Faculdade Notebook Reforçada Espaçosa",
-      "price": 69.9,
-      "original_price": 148.72,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu51grh6q844ba",
-      "affiliate_url": "https://s.shopee.com.br/3g6LsWn4d7",
-      "published_at": "2026-12-27T13:09:27.434270+00:00"
-    },
-    {
-      "id": "13628",
-      "item_id": "MLB16211422",
-      "title": "Mouse Ótico para Jogos Logitech G203 LIGHTSYNC Preto",
-      "price": 120.6,
-      "original_price": 189.9,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_957206-MLA99870256007_112025-O.webp",
-      "affiliate_url": "https://meli.la/24JF9LM",
-      "published_at": "2026-12-27T13:00:58.962874+00:00"
     }
   ]
 }
