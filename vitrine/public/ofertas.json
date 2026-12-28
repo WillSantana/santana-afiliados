@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:33:57.679546+00:00",
+  "generated_at": "2026-12-28T17:05:38.065942+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2821,
-    "offers_with_discount": 2699,
+    "total_offers_analyzed": 2822,
+    "offers_with_discount": 2700,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.41
+    "avg_savings_brl": 168.36
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14012",
+      "item_id": "MLB54934723",
+      "title": "Extensão Elétrica Two Lef de 30 Metros com 3 Tomadas e 20A Bivolt",
+      "price": 65.99,
+      "original_price": 99.89,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_641159-MLA117859946629_092026-O.webp",
+      "affiliate_url": "https://meli.la/18Kuxby",
+      "published_at": "2026-12-28T16:51:55.352663+00:00"
+    },
     {
       "id": "14010",
       "item_id": "MLB69679300",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_957206-MLA99870256007_112025-O.webp",
       "affiliate_url": "https://meli.la/24JF9LM",
       "published_at": "2026-12-27T13:00:58.962874+00:00"
-    },
-    {
-      "id": "13603",
-      "item_id": "SHP296363855_11449531351",
-      "title": "Tapete Sala 2,00 x 2,50 / 2,00 x 1,50 / 1,00 x 1,50 / 2,00 x 0,60 / 1,00 x 0,60 Peludo 4 Cm De Altura Shaggy Promoção",
-      "price": 36.9,
-      "original_price": 54.26,
-      "discount_pct": 32,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lb-mujb331c9og0e9",
-      "affiliate_url": "https://s.shopee.com.br/20y7sqmuLJ",
-      "published_at": "2026-12-27T12:56:29.395959+00:00"
     }
   ]
 }
