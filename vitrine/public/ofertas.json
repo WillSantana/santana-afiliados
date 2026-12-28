@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:09:17.986571+00:00",
+  "generated_at": "2026-12-28T18:43:21.078916+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2825,
-    "offers_with_discount": 2703,
+    "total_offers_analyzed": 2827,
+    "offers_with_discount": 2705,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.21
+    "avg_savings_brl": 168.15
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "14073",
+      "item_id": "MLB32639432",
+      "title": "The Knight Witch: Edição Deluxe - Xsx",
+      "price": 99.99,
+      "original_price": 151.86,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_910504-MLA99975766551_112025-O.webp",
+      "affiliate_url": "https://meli.la/2iCxd7i",
+      "published_at": "2026-12-28T18:39:58.466430+00:00"
+    },
+    {
+      "id": "14070",
+      "item_id": "MLB62310676",
+      "title": "Roteador Mercusys MR30G AC1200 Wi-Fi Gigabit Banda Dupla com 4 Antenas",
+      "price": 126.21,
+      "original_price": 239.9,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_623070-MLA98306832946_112025-O.webp",
+      "affiliate_url": "https://meli.la/2NvRJkw",
+      "published_at": "2026-12-28T18:18:38.545237+00:00"
+    },
     {
       "id": "14055",
       "item_id": "MLB4305014585",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m7-mvbuqin5q03kd5",
       "affiliate_url": "https://s.shopee.com.br/1qehiv2TXh",
       "published_at": "2026-12-27T13:40:54.185314+00:00"
-    },
-    {
-      "id": "13637",
-      "item_id": "MLB29763273",
-      "title": "Pipoqueira Elétrica Vermelha Sem Óleo 1200W Compacta",
-      "price": 78.99,
-      "original_price": 124.15,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_710297-MLA117936820516_102026-O.webp",
-      "affiliate_url": "https://meli.la/12wUNSV",
-      "published_at": "2026-12-27T13:26:34.750807+00:00"
-    },
-    {
-      "id": "13631",
-      "item_id": "SHP883941882_21999322451",
-      "title": "Caixa De Som Portátil Bluetooth Rádio Fm Usb Sd Controle Remoto Microfone Torre",
-      "price": 128.78,
-      "original_price": 495.31,
-      "discount_pct": 74,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2cfc1oc5oj503",
-      "affiliate_url": "https://s.shopee.com.br/A00PR6wndR",
-      "published_at": "2026-12-27T13:20:21.440364+00:00"
     }
   ]
 }
