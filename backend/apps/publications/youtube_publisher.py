@@ -236,15 +236,31 @@ def _build_first_comment_text(item):
             lines.append(f'🔥 Curte achadinhos e cupons reais todo dia (Shopee, Mercado Livre e Amazon)? Entra grátis no nosso Grupo VIP: {vip_url}')
         return '\n\n'.join(lines)
 
-    if str(item.get('offer_id') or '').startswith('top3_'):
-        # Extrai as linhas "#1 ...", "#2 ...", "#3 ..." já formatadas com preço e link da vitrine
-        offer_lines = [ln.strip() for ln in caption.splitlines() if ln.strip().startswith(('#1 ', '#2 ', '#3 '))]
+    offer_id_str = str(item.get('offer_id') or '')
+    if offer_id_str.startswith(('top3_', 'top5_')):
+        offer_lines = [
+            ln.strip() for ln in caption.splitlines()
+            if ln.strip().startswith(('#1 ', '#2 ', '#3 ', '#4 ', '#5 '))
+        ]
         lines = ['✅ Ofertas verificadas hoje no Garimpo de Ofertas (preços conferidos no momento da postagem):']
         if offer_lines:
             lines.append('\n'.join(offer_lines))
         if vip_url:
             lines.append(f'🔥 Grupo VIP grátis (cupons e alertas antes de acabar): {vip_url}')
-        lines.append('👇 Qual desses 3 você compraria hoje? Comenta 1, 2 ou 3!')
+        lines.append('👇 Qual você compraria hoje? Comenta o número e se inscreve pra não perder os achados de amanhã!')
+        return '\n\n'.join(lines)
+
+    if offer_id_str.startswith('battle_'):
+        offer_lines = [
+            ln.strip() for ln in caption.splitlines()
+            if ln.strip().startswith(('🅰️', '🅱️'))
+        ]
+        lines = ['⚔️ Duelo de ofertas verificadas hoje no Garimpo de Ofertas:']
+        if offer_lines:
+            lines.append('\n'.join(offer_lines))
+        if vip_url:
+            lines.append(f'🔥 Grupo VIP grátis: {vip_url}')
+        lines.append('👇 Qual venceu hoje: A ou B? Comenta aqui e já se inscreve pro duelo de amanhã!')
         return '\n\n'.join(lines)
 
     lines = ['✅ Oferta verificada hoje no Garimpo de Ofertas!']
@@ -256,10 +272,22 @@ def _build_first_comment_text(item):
     return '\n\n'.join(lines)
 
 
-def publish_daily_shorts(date_key=None, limit=None, privacy_status=None):
+def _is_scheduled_slot_due(item):
+    sched = (item.get('scheduled_time') or '').strip()
+    if not sched or ':' not in sched:
+        return True
+    try:
+        sh, sm = [int(x) for x in sched.split(':', 1)]
+        local_now = timezone.localtime(timezone.now())
+        return (local_now.hour * 60 + local_now.minute) >= (sh * 60 + sm)
+    except ValueError:
+        return True
+
+
+def publish_daily_shorts(date_key=None, limit=None, privacy_status=None, respect_schedule=True):
     """
-    Sobe até `limit` vídeos do `videos_manifest.json` do dia que ainda não tenham `youtube_video_id`.
-    Atualiza o manifest em disco após cada upload para garantir idempotência.
+    Sobe até `limit` vídeos do `videos_manifest.json` do dia que ainda não tenham `youtube_video_id`,
+    respeitando o horário de pico (`scheduled_time`: 11:30, 18:30, 21:00) para espaçar o alcance.
     """
     if not is_youtube_shorts_enabled():
         return {'uploaded': 0, 'skipped': 0, 'items': [], 'reason': 'not_configured'}
@@ -281,6 +309,9 @@ def publish_daily_shorts(date_key=None, limit=None, privacy_status=None):
     skipped = 0
     for item in items:
         if item.get('youtube_video_id'):
+            skipped += 1
+            continue
+        if respect_schedule and not _is_scheduled_slot_due(item):
             skipped += 1
             continue
         if len(uploaded_results) >= remaining:

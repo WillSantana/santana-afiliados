@@ -129,7 +129,7 @@ def _probe_audio_duration(ffmpeg_exe, audio_path):
     return 0.0
 
 
-def _generate_voiceover_mp3(script_text, out_mp3_path):
+def _generate_voiceover_mp3(script_text, out_mp3_path, rate='+12%'):
     """Gera narração neural em PT-BR com edge-tts (custo zero)."""
     try:
         import edge_tts
@@ -137,7 +137,7 @@ def _generate_voiceover_mp3(script_text, out_mp3_path):
         voice = random.choice(PT_BR_VOICES)
 
         async def _run():
-            comm = edge_tts.Communicate(script_text, voice=voice, rate='+12%')
+            comm = edge_tts.Communicate(script_text, voice=voice, rate=rate)
             await comm.save(str(out_mp3_path))
 
         try:
@@ -633,7 +633,7 @@ def generate_top3_engagement_video(
         f'Número três: {loaded[2]["title"]}, por apenas {_price_spoken(loaded[2]["price"])}!',
         f'Número dois: {loaded[1]["title"]}, saindo por {_price_spoken(loaded[1]["price"])}!',
         f'E em primeiro lugar: {loaded[0]["title"]}, por só {_price_spoken(loaded[0]["price"])}!',
-        'Qual dos três você levaria? Comenta um, dois ou três aqui embaixo e pega os links no grupo VIP da descrição!',
+        'Qual dos três você levaria? Comenta um, dois ou três aqui embaixo e já segue o perfil pra não perder os achados de amanhã!',
     ]
     script_text = ' '.join(script_parts)
 
@@ -1634,6 +1634,551 @@ def generate_clean_gameplay_short_video(
             tmp_audio.unlink(missing_ok=True)
 
 
+def _get_daily_episode_number():
+    """Retorna número sequencial de episódio da série diária (ex.: Episódio #27)."""
+    today = timezone.localdate()
+    try:
+        from datetime import date
+        delta = (today - date(2026, 12, 1)).days + 1
+        return max(1, delta)
+    except Exception:
+        return 1
+
+
+def _build_clean_tiktok_caption(headline, question, extra_tags=''):
+    """
+    Monta legenda limpa e otimizada para o TikTok:
+    - Sem URLs externas (links não são clicáveis no TikTok e derrubam alcance)
+    - Pergunta direta para comentários + aviso de link na bio + 4-5 hashtags nichadas
+    """
+    tags_raw = f'#achadinhos #ofertas #promocao #garimpodeofertas {extra_tags}'.split()
+    unique_tags = []
+    for t in tags_raw:
+        if t.startswith('#') and t.lower() not in {x.lower() for x in unique_tags}:
+            unique_tags.append(t)
+    tags_str = ' '.join(unique_tags[:6])
+    return (
+        f'{headline}\n'
+        f'{question}\n'
+        f'🔗 Todos os links verificados estão no link da bio!\n'
+        f'👉 Segue o perfil para ver os achados reais de amanhã.\n\n'
+        f'{tags_str}'
+    )
+
+
+def _prepare_offer_visual_item(off):
+    from PIL import Image
+
+    raw_bytes = _download_image_bytes(off.get('thumbnail') or '')
+    if not raw_bytes:
+        return None
+    try:
+        img = Image.open(io.BytesIO(raw_bytes)).convert('RGBA')
+    except Exception:
+        return None
+    price_val = float(off.get('price') or 0)
+    orig_val = float(off.get('original_price') or 0) if off.get('original_price') else None
+    disc = int(off.get('discount_pct') or 0)
+    if not disc and orig_val and orig_val > price_val > 0:
+        disc = round(((orig_val - price_val) / orig_val) * 100)
+    savings = (orig_val - price_val) if (orig_val and orig_val > price_val) else 0
+    return {
+        'id': str(off.get('id') or ''),
+        'img': img,
+        'title': _clean_short_product_name(off.get('title') or '', max_len=48),
+        'price': price_val,
+        'orig': orig_val,
+        'disc': disc,
+        'savings': savings,
+        'store': (off.get('store_label') or '').strip(),
+        'coupon': (off.get('coupon') or '').strip(),
+        'category': (off.get('category') or 'other').strip().lower(),
+    }
+
+
+def _make_blurred_bg(pil_rgba, width=1080, height=1920, overlay_alpha=178):
+    from PIL import Image, ImageFilter, ImageOps
+
+    rgb_full = Image.new('RGB', pil_rgba.size, (18, 24, 38))
+    rgb_full.paste(pil_rgba, mask=pil_rgba.split()[3])
+    bg = ImageOps.fit(rgb_full, (width, height), method=Image.Resampling.LANCZOS)
+    bg = bg.filter(ImageFilter.GaussianBlur(radius=58)).convert('RGBA')
+    ov = Image.new('RGBA', (width, height), (10, 14, 26, overlay_alpha))
+    return Image.alpha_composite(bg, ov).convert('RGB')
+
+
+def _make_rounded_product_card(pil_rgba, size=620, radius=40):
+    from PIL import Image, ImageDraw, ImageOps
+
+    box = Image.new('RGB', (size, size), (255, 255, 255))
+    cp = pil_rgba.copy()
+    cp.thumbnail((size - 48, size - 48), Image.Resampling.LANCZOS)
+    box.paste(cp, ((size - cp.width) // 2, (size - cp.height) // 2), cp)
+    mask = Image.new('L', (size, size), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, size, size], radius=radius, fill=255)
+    return box, mask
+
+
+def generate_battle_comparison_video(
+    offer_a,
+    offer_b,
+    brand_name='GARIMPO DE OFERTAS',
+    output_dir=None,
+    filename_prefix='battle_1v1',
+    fps=20,
+    enable_voice=True,
+):
+    """
+    Gera vídeo curto 1080x1920 (~20-26s) no formato BATALHA 1v1 ("A vs B — Qual vale mais?"):
+    - 100% nicho de achadinhos/economia (sem Minecraft), focado em comentários e novos seguidores.
+    - Ato 1: Duelo A vs B (sem revelar preços ainda — segura retenção!)
+    - Ato 2: Revelação Opção A (preço antigo -> novo + economia)
+    - Ato 3: Revelação Opção B (preço antigo -> novo + economia)
+    - Ato 4: Comparativo lado a lado + CTA de comentário ("Comenta A ou B") + Seguir o perfil!
+    """
+    ffmpeg_exe = _get_ffmpeg_executable()
+    if not ffmpeg_exe or not offer_a or not offer_b:
+        return None
+    try:
+        from PIL import Image, ImageDraw
+    except ImportError:
+        return None
+
+    item_a = _prepare_offer_visual_item(offer_a)
+    item_b = _prepare_offer_visual_item(offer_b)
+    if not item_a or not item_b:
+        return None
+
+    sav_a_txt = f' com economia de {_price_spoken(item_a["savings"])}' if item_a['savings'] >= 15 else ''
+    sav_b_txt = f' economizando {_price_spoken(item_b["savings"])}' if item_b['savings'] >= 15 else ''
+    script_text = (
+        'Duelo de achadinhos de hoje! Qual desses dois vale mais a pena pelo preço? '
+        f'Na opção A: {item_a["title"]}, saindo por apenas {_price_spoken(item_a["price"])}{sav_a_txt}! '
+        f'E na opção B: {item_b["title"]}, por apenas {_price_spoken(item_b["price"])}{sav_b_txt}! '
+        'Se você só pudesse levar um hoje, qual escolhia? Comenta A ou B aqui embaixo e já segue o perfil pra não perder o duelo de amanhã!'
+    )
+
+    duration_sec = 21.0
+    tmp_audio = None
+    has_audio = False
+    if enable_voice:
+        try:
+            tmp_dir = Path(tempfile.gettempdir()) / 'santana_shorts_tts'
+            tmp_dir.mkdir(parents=True, exist_ok=True)
+            adig = hashlib.md5(script_text.encode('utf-8')).hexdigest()[:10]
+            tmp_audio = tmp_dir / f'battle_voice_{adig}.mp3'
+            if _generate_voiceover_mp3(script_text, tmp_audio, rate='+8%'):
+                adur = _probe_audio_duration(ffmpeg_exe, tmp_audio)
+                if adur > 4.0:
+                    duration_sec = max(18.0, min(30.0, adur + 0.7))
+                    has_audio = True
+        except Exception:
+            has_audio = False
+
+    W, H = 1080, 1920
+    total_frames = int(duration_sec * fps)
+    t_intro = duration_sec * 0.19
+    t_a = duration_sec * 0.48
+    t_b = duration_sec * 0.77
+
+    bg_a = _make_blurred_bg(item_a['img'], W, H)
+    bg_b = _make_blurred_bg(item_b['img'], W, H)
+    card_a, mask_a = _make_rounded_product_card(item_a['img'], size=620, radius=40)
+    card_b, mask_b = _make_rounded_product_card(item_b['img'], size=620, radius=40)
+    mini_a, mini_mask_a = _make_rounded_product_card(item_a['img'], size=420, radius=32)
+    mini_b, mini_mask_b = _make_rounded_product_card(item_b['img'], size=420, radius=32)
+
+    font_big = _load_font(58, bold=True)
+    font_vs = _load_font(74, bold=True)
+    font_hook = _load_font(44, bold=True)
+    font_title = _load_font(42, bold=True)
+    font_old = _load_font(38, bold=False)
+    font_now = _load_font(96, bold=True)
+    font_mini_price = _load_font(54, bold=True)
+    font_save = _load_font(34, bold=True)
+    font_cta = _load_font(36, bold=True)
+    font_sub = _load_font(28, bold=True)
+
+    digest = hashlib.md5(f'battle_v1|{item_a["id"]}|{item_b["id"]}'.encode('utf-8')).hexdigest()[:12]
+    out_base = Path(output_dir) if output_dir else Path(settings.BASE_DIR) / 'media' / 'videos'
+    out_base.mkdir(parents=True, exist_ok=True)
+    out_path = out_base / f'{filename_prefix}_{digest}.mp4'
+
+    cmd = [
+        ffmpeg_exe, '-y', '-loglevel', 'error',
+        '-f', 'rawvideo', '-vcodec', 'rawvideo', '-s', f'{W}x{H}',
+        '-pix_fmt', 'rgb24', '-r', str(fps), '-i', '-',
+    ]
+    if has_audio and tmp_audio and tmp_audio.exists():
+        cmd += ['-i', str(tmp_audio), '-c:a', 'aac', '-b:a', '128k', '-shortest']
+    else:
+        cmd += ['-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100', '-c:a', 'aac', '-b:a', '96k', '-shortest']
+    cmd += ['-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'veryfast', '-crf', '23', '-movflags', '+faststart', str(out_path)]
+
+    def _draw_centered(draw, text, y, font, fill=(255, 255, 255)):
+        bbox = draw.textbbox((0, 0), text, font=font)
+        tw = bbox[2] - bbox[0]
+        draw.text(((W - tw) // 2, y), text, font=font, fill=fill)
+
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    try:
+        for f_idx in range(total_frames):
+            t = f_idx / float(fps)
+            if t < t_intro or t >= t_b:
+                frame = bg_a.copy()
+                draw = ImageDraw.Draw(frame)
+                is_final = t >= t_b
+                header_bg = (16, 185, 129) if is_final else (234, 88, 12)
+                draw.rounded_rectangle([70, 95, W - 70, 195], radius=28, fill=header_bg)
+                _draw_centered(
+                    draw,
+                    'QUAL VOCÊ LEVARIA? A OU B 👇' if is_final else 'DUELO DE ACHADINHOS 🔥',
+                    118,
+                    font_hook,
+                    (255, 255, 255),
+                )
+
+                # Card A (esquerda) e Card B (direita)
+                ax, ay = 80, 290
+                bx, by = W - 80 - 420, 290
+                draw.rounded_rectangle([ax - 10, ay - 10, ax + 430, ay + 430], radius=38, fill=(59, 130, 246))
+                frame.paste(mini_a, (ax, ay), mini_mask_a)
+                draw.rounded_rectangle([bx - 10, by - 10, bx + 430, by + 430], radius=38, fill=(245, 158, 11))
+                frame.paste(mini_b, (bx, by), mini_mask_b)
+
+                # Etiquetas A e B
+                draw.rounded_rectangle([ax + 120, ay + 455, ax + 300, ay + 520], radius=22, fill=(37, 99, 235))
+                draw.text((ax + 145, ay + 468), 'OPÇÃO A', font=font_sub, fill=(255, 255, 255))
+                draw.rounded_rectangle([bx + 120, by + 455, bx + 300, by + 520], radius=22, fill=(217, 119, 6))
+                draw.text((bx + 145, by + 468), 'OPÇÃO B', font=font_sub, fill=(255, 255, 255))
+
+                # Selo VS central
+                draw.ellipse([W // 2 - 68, 430, W // 2 + 68, 566], fill=(220, 38, 38), outline=(255, 255, 255), width=6)
+                _draw_centered(draw, 'VS', 456, font_vs, (255, 255, 255))
+
+                if is_final:
+                    draw.text((ax + 40, 860), _format_brl(item_a['price']), font=font_mini_price, fill=(147, 197, 253))
+                    draw.text((bx + 40, 860), _format_brl(item_b['price']), font=font_mini_price, fill=(253, 224, 71))
+                    for line_idx, ln in enumerate(textwrap.wrap(item_a['title'], 19)[:2]):
+                        draw.text((ax + 10, 945 + line_idx * 38), ln, font=font_sub, fill=(226, 232, 240))
+                    for line_idx, ln in enumerate(textwrap.wrap(item_b['title'], 19)[:2]):
+                        draw.text((bx + 10, 945 + line_idx * 38), ln, font=font_sub, fill=(226, 232, 240))
+
+                    draw.rounded_rectangle([70, 1160, W - 70, 1460], radius=32, fill=(15, 23, 42), outline=(16, 185, 129), width=5)
+                    _draw_centered(draw, 'COMENTA "A" OU "B" AQUI 👇', 1205, font_hook, (255, 255, 255))
+                    _draw_centered(draw, '👉 SEGUE O PERFIL PRO DUELO DE AMANHÃ!', 1295, font_cta, (52, 211, 153))
+                    _draw_centered(draw, 'Links verificados na bio · ' + brand_name.upper(), 1380, font_sub, (203, 213, 225))
+                else:
+                    _draw_centered(draw, 'QUAL VALE MAIS A PENA?', 930, font_big, (255, 255, 255))
+                    _draw_centered(draw, 'Espera ver os preços agora 👀', 1030, font_hook, (253, 224, 71))
+            else:
+                is_a = t < t_a
+                cur = item_a if is_a else item_b
+                frame = (bg_a if is_a else bg_b).copy()
+                card_img, card_mask = (card_a, mask_a) if is_a else (card_b, mask_b)
+                accent = (37, 99, 235) if is_a else (217, 119, 6)
+                badge_txt = 'OPÇÃO A' if is_a else 'OPÇÃO B'
+                draw = ImageDraw.Draw(frame)
+
+                draw.rounded_rectangle([280, 95, W - 280, 185], radius=28, fill=accent)
+                _draw_centered(draw, badge_txt, 112, font_big, (255, 255, 255))
+
+                cx, cy = (W - 620) // 2, 245
+                draw.rounded_rectangle([cx - 12, cy - 12, cx + 632, cy + 632], radius=48, fill=accent)
+                frame.paste(card_img, (cx, cy), card_mask)
+
+                if cur['disc'] > 0:
+                    draw.rounded_rectangle([cx + 24, cy + 24, cx + 250, cy + 98], radius=18, fill=(220, 38, 38))
+                    draw.text((cx + 46, cy + 38), f'-{cur["disc"]}% OFF', font=font_cta, fill=(255, 255, 255))
+
+                y_txt = 925
+                for ln in textwrap.wrap(cur['title'], 28)[:2]:
+                    _draw_centered(draw, ln, y_txt, font_title, (255, 255, 255))
+                    y_txt += 56
+
+                if cur['orig'] and cur['orig'] > cur['price']:
+                    old_str = f'De {_format_brl(cur["orig"])}'
+                    _draw_centered(draw, old_str, y_txt + 20, font_old, (203, 213, 225))
+                    y_txt += 72
+
+                _draw_centered(draw, _format_brl(cur['price']), y_txt + 10, font_now, (52, 211, 153))
+                y_txt += 130
+
+                if cur['savings'] >= 10:
+                    draw.rounded_rectangle([180, y_txt, W - 180, y_txt + 72], radius=20, fill=(6, 95, 70))
+                    _draw_centered(draw, f'Economia real de {_format_brl(cur["savings"])}', y_txt + 16, font_save, (255, 255, 255))
+
+                if cur['store']:
+                    _draw_centered(draw, f'Loja verificada: {cur["store"]}', 1540, font_sub, (203, 213, 225))
+
+            # Barra de progresso no topo
+            prog_w = int((f_idx / max(1, total_frames - 1)) * W)
+            draw.rectangle([0, 0, prog_w, 12], fill=(16, 185, 129))
+            proc.stdin.write(frame.tobytes())
+    finally:
+        if proc.stdin:
+            proc.stdin.close()
+        proc.wait(timeout=180)
+
+    if out_path.exists() and out_path.stat().st_size > 10000:
+        return str(out_path)
+    return None
+
+
+def generate_monetizable_top5_video(
+    offers_list,
+    episode_num=1,
+    brand_name='GARIMPO DE OFERTAS',
+    output_dir=None,
+    filename_prefix='top5_monetize',
+    fps=18,
+    enable_voice=True,
+):
+    """
+    Gera vídeo ORIGINAL vertical 1080x1920 com duração GARANTIDA acima de 61 segundos (62-75s),
+    pronto para monetização no TikTok Creator Rewards Program (>60s) e YouTube:
+    - Série numerada ("GARIMPO REAL · EPISÓDIO #N") para construir hábito e seguidores
+    - Contagem regressiva #5 -> #4 -> #3 -> #2 -> #1 com análise real de economia e legenda dinâmica
+    - Sem gameplay reciclado (100% conteúdo original de curadoria e análise de preços)
+    """
+    ffmpeg_exe = _get_ffmpeg_executable()
+    if not ffmpeg_exe or not offers_list or len(offers_list) < 5:
+        return None
+    try:
+        from PIL import Image, ImageDraw
+    except ImportError:
+        return None
+
+    loaded = []
+    for off in offers_list:
+        it = _prepare_offer_visual_item(off)
+        if it:
+            loaded.append(it)
+        if len(loaded) >= 5:
+            break
+    if len(loaded) < 5:
+        return None
+
+    # Ordem regressiva #5 -> #1 (o maior destaque fica pro final!)
+    countdown = [(5, loaded[4]), (4, loaded[3]), (3, loaded[2]), (2, loaded[1]), (1, loaded[0])]
+    max_disc = max(it['disc'] for it in loaded)
+    total_savings = sum(it['savings'] for it in loaded if it['savings'] > 0)
+
+    # Roteiro completo e conversacional (~62-72 segundos em ritmo natural)
+    spoken_blocks = [
+        (
+            f'Garimpo Real, episódio {episode_num}! Eu separei hoje cinco achados com desconto de verdade, '
+            f'chegando até {max_disc} por cento de desconto, e o primeiro lugar tá inacreditável. Fica até o final!'
+        )
+    ]
+    for rank, it in countdown:
+        store_part = f' {_store_prep(it["store"])}' if it['store'] else ''
+        if it['orig'] and it['savings'] >= 15:
+            price_detail = (
+                f'Ele estava saindo por {_price_spoken(it["orig"])}, mas hoje caiu para apenas '
+                f'{_price_spoken(it["price"])}. Isso dá uma economia real de {_price_spoken(it["savings"])} no seu bolso!'
+            )
+        else:
+            price_detail = f'Hoje está saindo por apenas {_price_spoken(it["price"])}, um excelente custo-benefício!'
+        coupon_detail = f' E usando o cupom {it["coupon"]} fica ainda melhor.' if it['coupon'] else ''
+        rank_intro = {
+            5: 'Começando pelo número cinco:',
+            4: 'Em quarto lugar da nossa lista:',
+            3: 'Abrindo o pódio em terceiro lugar:',
+            2: 'Em segundo lugar, quase no topo:',
+            1: 'E em primeiro lugar, o maior achado de hoje:',
+        }[rank]
+        spoken_blocks.append(f'{rank_intro} {it["title"]}{store_part}. {price_detail}{coupon_detail}')
+
+    closing_savings = (
+        f' Somando os cinco produtos, são mais de {_price_spoken(total_savings)} em economia real!'
+        if total_savings >= 100 else ''
+    )
+    spoken_blocks.append(
+        f'Esse foi o Top cinco do episódio {episode_num}!{closing_savings} '
+        f'Qual desses cinco você levaria pra casa hoje? Comenta o número aqui embaixo, '
+        f'confere os links verificados na bio e já segue o perfil pra não perder o episódio {episode_num + 1} amanhã!'
+    )
+
+    full_script = ' '.join(spoken_blocks)
+
+    # Duração mínima garantida de 62.5 segundos (requisito >60s do TikTok Creator Rewards)
+    duration_sec = 63.0
+    tmp_audio = None
+    has_audio = False
+    if enable_voice:
+        try:
+            tmp_dir = Path(tempfile.gettempdir()) / 'santana_shorts_tts'
+            tmp_dir.mkdir(parents=True, exist_ok=True)
+            adig = hashlib.md5(full_script.encode('utf-8')).hexdigest()[:10]
+            tmp_audio = tmp_dir / f'top5_voice_{adig}.mp3'
+            if _generate_voiceover_mp3(full_script, tmp_audio, rate='+2%'):
+                adur = _probe_audio_duration(ffmpeg_exe, tmp_audio)
+                if adur > 15.0:
+                    duration_sec = max(62.5, min(85.0, adur + 1.2))
+                    has_audio = True
+        except Exception:
+            has_audio = False
+
+    W, H = 1080, 1920
+    total_frames = int(duration_sec * fps)
+
+    # Divisão proporcional dos 7 atos: Intro (10%) + 5 itens (15.5% cada) + Encerramento (12.5%)
+    t_intro_end = duration_sec * 0.10
+    item_span = duration_sec * 0.155
+    t_closing_start = t_intro_end + item_span * 5
+
+    bgs = [_make_blurred_bg(it['img'], W, H) for it in loaded]
+    cards = [_make_rounded_product_card(it['img'], size=620, radius=42) for it in loaded]
+    minis = [_make_rounded_product_card(it['img'], size=240, radius=24) for it in loaded]
+
+    font_ep = _load_font(34, bold=True)
+    font_big = _load_font(58, bold=True)
+    font_rank = _load_font(54, bold=True)
+    font_title = _load_font(44, bold=True)
+    font_old = _load_font(40, bold=False)
+    font_now = _load_font(102, bold=True)
+    font_save = _load_font(36, bold=True)
+    font_sub_box = _load_font(32, bold=True)
+    font_mini = _load_font(28, bold=True)
+
+    digest = hashlib.md5(
+        f'top5_v1|ep{episode_num}|{"|".join(it["id"] for it in loaded)}'.encode('utf-8')
+    ).hexdigest()[:12]
+    out_base = Path(output_dir) if output_dir else Path(settings.BASE_DIR) / 'media' / 'videos'
+    out_base.mkdir(parents=True, exist_ok=True)
+    out_path = out_base / f'{filename_prefix}_{digest}.mp4'
+
+    cmd = [
+        ffmpeg_exe, '-y', '-loglevel', 'error',
+        '-f', 'rawvideo', '-vcodec', 'rawvideo', '-s', f'{W}x{H}',
+        '-pix_fmt', 'rgb24', '-r', str(fps), '-i', '-',
+    ]
+    if has_audio and tmp_audio and tmp_audio.exists():
+        # apad garante que o áudio nunca corte o vídeo antes dos 62.5s mínimos
+        cmd += ['-i', str(tmp_audio), '-af', 'apad', '-c:a', 'aac', '-b:a', '128k', '-shortest']
+    else:
+        cmd += ['-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100', '-c:a', 'aac', '-b:a', '96k', '-shortest']
+    cmd += ['-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'veryfast', '-crf', '24', '-movflags', '+faststart', str(out_path)]
+
+    def _draw_centered(draw, text, y, font, fill=(255, 255, 255)):
+        bbox = draw.textbbox((0, 0), text, font=font)
+        tw = bbox[2] - bbox[0]
+        draw.text(((W - tw) // 2, y), text, font=font, fill=fill)
+
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    try:
+        for f_idx in range(total_frames):
+            t = f_idx / float(fps)
+            if t < t_intro_end or t >= t_closing_start:
+                is_closing = t >= t_closing_start
+                frame = bgs[0].copy()
+                draw = ImageDraw.Draw(frame)
+
+                draw.rounded_rectangle([160, 95, W - 160, 170], radius=24, fill=(234, 88, 12))
+                _draw_centered(draw, f'GARIMPO REAL · EPISÓDIO #{episode_num}', 112, font_ep, (255, 255, 255))
+
+                _draw_centered(
+                    draw,
+                    'QUAL DO TOP 5 VOCÊ LEVARIA?' if is_closing else 'TOP 5 ACHADOS DE HOJE 🔥',
+                    215,
+                    font_big,
+                    (255, 255, 255),
+                )
+                if not is_closing and max_disc > 0:
+                    _draw_centered(draw, f'Descontos reais de até -{max_disc}% OFF 👇', 295, font_save, (253, 224, 71))
+
+                # Grade 3 em cima + 2 embaixo com as 5 miniaturas
+                positions = [
+                    (90, 400), (420, 400), (750, 400),
+                    (255, 760), (585, 760),
+                ]
+                for idx_m, (mx, my) in enumerate(positions):
+                    m_img, m_mask = minis[idx_m]
+                    border_col = (245, 158, 11) if idx_m == 0 else (226, 232, 240)
+                    draw.rounded_rectangle([mx - 8, my - 8, mx + 248, my + 248], radius=30, fill=border_col)
+                    frame.paste(m_img, (mx, my), m_mask)
+                    draw.rounded_rectangle([mx + 8, my + 8, mx + 82, my + 56], radius=12, fill=(15, 23, 42))
+                    draw.text((mx + 22, my + 16), f'#{idx_m + 1}', font=font_mini, fill=(253, 224, 71))
+                    if is_closing:
+                        p_str = _format_brl(loaded[idx_m]['price'])
+                        draw.rounded_rectangle([mx + 10, my + 258, mx + 230, my + 306], radius=12, fill=(6, 95, 70))
+                        draw.text((mx + 34, my + 266), p_str, font=font_mini, fill=(255, 255, 255))
+
+                draw.rounded_rectangle([65, 1170, W - 65, 1510], radius=32, fill=(15, 23, 42), outline=(16, 185, 129), width=5)
+                if is_closing:
+                    _draw_centered(draw, 'COMENTA 1, 2, 3, 4 OU 5 AQUI 👇', 1215, font_title, (255, 255, 255))
+                    _draw_centered(draw, f'👉 SEGUE PRO EPISÓDIO #{episode_num + 1} AMANHÃ!', 1305, font_save, (52, 211, 153))
+                    _draw_centered(draw, 'Links verificados no link da bio', 1405, font_sub_box, (203, 213, 225))
+                else:
+                    _draw_centered(draw, 'O #1 TÁ ABSURDO DE BARATO 😱', 1240, font_title, (52, 211, 153))
+                    _draw_centered(draw, 'Análise real de preço e economia · Fica até o final!', 1345, font_sub_box, (226, 232, 240))
+            else:
+                slot = min(4, max(0, int((t - t_intro_end) / item_span)))
+                rank_num, cur = countdown[slot]
+                orig_idx = 5 - rank_num
+                frame = bgs[orig_idx].copy()
+                card_img, card_mask = cards[orig_idx]
+                draw = ImageDraw.Draw(frame)
+
+                # Cabeçalho da série + posição no ranking
+                draw.rounded_rectangle([60, 70, 560, 140], radius=20, fill=(15, 23, 42))
+                draw.text((88, 86), f'GARIMPO REAL · EP. #{episode_num}', font=font_mini, fill=(226, 232, 240))
+
+                badge_col = (245, 158, 11) if rank_num == 1 else (37, 99, 235)
+                draw.rounded_rectangle([W - 320, 62, W - 60, 148], radius=24, fill=badge_col)
+                draw.text((W - 285, 76), f'TOP #{rank_num}', font=font_rank, fill=(255, 255, 255))
+
+                cx, cy = (W - 620) // 2, 210
+                draw.rounded_rectangle([cx - 12, cy - 12, cx + 632, cy + 632], radius=48, fill=badge_col)
+                frame.paste(card_img, (cx, cy), card_mask)
+
+                if cur['disc'] > 0:
+                    draw.rounded_rectangle([cx + 24, cy + 24, cx + 255, cy + 98], radius=18, fill=(220, 38, 38))
+                    draw.text((cx + 46, cy + 38), f'-{cur["disc"]}% OFF', font=font_save, fill=(255, 255, 255))
+
+                y_txt = 885
+                for ln in textwrap.wrap(cur['title'], 27)[:2]:
+                    _draw_centered(draw, ln, y_txt, font_title, (255, 255, 255))
+                    y_txt += 58
+
+                local_t = (t - t_intro_end) - (slot * item_span)
+                # Revela preço após 2.0s de curiosidade em cada item
+                if local_t >= 2.0:
+                    if cur['orig'] and cur['orig'] > cur['price']:
+                        _draw_centered(draw, f'De {_format_brl(cur["orig"])}', y_txt + 16, font_old, (203, 213, 225))
+                        y_txt += 66
+                    _draw_centered(draw, _format_brl(cur['price']), y_txt + 6, font_now, (52, 211, 153))
+                    y_txt += 130
+                    if cur['savings'] >= 10:
+                        draw.rounded_rectangle([150, y_txt, W - 150, y_txt + 72], radius=20, fill=(6, 95, 70))
+                        _draw_centered(draw, f'Economia real de {_format_brl(cur["savings"])}', y_txt + 16, font_save, (255, 255, 255))
+                else:
+                    draw.rounded_rectangle([180, y_txt + 40, W - 180, y_txt + 135], radius=24, fill=(30, 41, 59))
+                    _draw_centered(draw, 'QUANTO VOCÊ ACHA QUE CUSTA? 👀', y_txt + 68, font_sub_box, (253, 224, 71))
+
+                # Legenda dinâmica no rodapé
+                sub_phrase = (
+                    f'Loja verificada: {cur["store"]} · Link na bio'
+                    if cur['store'] else 'Link verificado na bio · ' + brand_name
+                )
+                draw.rounded_rectangle([70, 1520, W - 70, 1610], radius=22, fill=(15, 23, 42))
+                _draw_centered(draw, sub_phrase, 1546, font_sub_box, (226, 232, 240))
+
+            # Barra de progresso no topo
+            prog_w = int((f_idx / max(1, total_frames - 1)) * W)
+            draw.rectangle([0, 0, prog_w, 12], fill=(16, 185, 129))
+            proc.stdin.write(frame.tobytes())
+    finally:
+        if proc.stdin:
+            proc.stdin.close()
+        proc.wait(timeout=300)
+
+    if out_path.exists() and out_path.stat().st_size > 20000:
+        return str(out_path)
+    return None
+
+
 def export_daily_short_videos(limit=3):
     """
     Gera vídeos curtos 1080x1920 MP4 (com narração PT-BR e visual em 3 atos)
@@ -1749,6 +2294,8 @@ def export_daily_short_videos(limit=3):
             )
             manifest.append({
                 'offer_id': f'top3_{"_".join(str(o["id"]) for o in top3_offers)}',
+                'format': 'top3_themed',
+                'scheduled_time': '11:30',
                 'title': top3_title,
                 'short_title': top3_title,
                 'store': f'Top 3 {cat_label}' if cat_label else 'Top 3 Ofertas',
@@ -1758,105 +2305,138 @@ def export_daily_short_videos(limit=3):
                 'vitrine_url': base_url or '',
                 'vip_url': vip_url,
                 'caption': top3_caption,
+                'tiktok_caption': _build_clean_tiktok_caption(
+                    top3_title,
+                    'Qual dos 3 você compraria hoje? Comenta 1, 2 ou 3 aqui embaixo 👇',
+                    extra_tags=f'#top3 {cat_tags}',
+                ),
                 'pinned_comment_suggestion': f'Qual desses 3 você compraria hoje: 1, 2 ou 3? 👇 (Todos os links estão na descrição e no Grupo VIP: {vip_url})',
             })
 
-    gameplay_clips = list_gameplay_clips()
-    if len(gameplay_clips) < 2:
-        try:
-            sync_pixabay_gameplay_clips(max_clips=6, min_existing=2)
-            sync_pexels_gameplay_clips(max_clips=6, min_existing=2)
-            sync_archive_gameplay_clips(max_clips=4, clip_duration=25, min_existing=2)
-            gameplay_clips = list_gameplay_clips()
-        except Exception:
-            pass
-    # Reserva 1 vaga para Gameplay Tela Cheia Limpa (alcance/inscritos) quando limit >= 3 e há clipes
-    reserve_clean_gp = 1 if (limit >= 3 and gameplay_clips) else 0
-    indiv_limit = max(0, limit - len(manifest) - reserve_clean_gp)
-    for idx, offer in enumerate(candidates[:indiv_limit], 1):
-        offer_url = build_vitrine_offer_url(offer['id']) or offer.get('affiliate_url', '')
-        mp4_path = None
-        if gameplay_clips:
-            chosen_clip = gameplay_clips[(idx - 1) % len(gameplay_clips)]
-            mp4_path = generate_gameplay_split_short_video(
-                title=offer['title'],
-                price=offer['price'],
-                original_price=offer.get('original_price'),
-                discount_pct=offer.get('discount_pct', 0),
-                store_label=offer.get('store_label', ''),
-                thumbnail_url=offer.get('thumbnail', ''),
-                coupon=offer.get('coupon', ''),
-                brand_name=brand,
-                gameplay_clip_path=chosen_clip,
-                output_dir=out_dir,
-                filename_prefix=f'{idx:02d}_split_{offer["id"]}',
-            )
-        if not mp4_path:
-            mp4_path = generate_short_offer_video(
-                title=offer['title'],
-                price=offer['price'],
-                original_price=offer.get('original_price'),
-                discount_pct=offer.get('discount_pct', 0),
-                store_label=offer.get('store_label', ''),
-                thumbnail_url=offer.get('thumbnail', ''),
-                coupon=offer.get('coupon', ''),
-                brand_name=brand,
-                output_dir=out_dir,
-                filename_prefix=f'{idx:02d}_short_{offer["id"]}',
-            )
-        if not mp4_path:
-            continue
+    # Vídeo #2 do dia (18:30): BATALHA 1v1 ("Qual vale mais a pena: A ou B?") — sem Minecraft, 100% engajamento/seguidores
+    used_ids = {str(o.get('id') or '') for o in top3_offers}
+    battle_pool = [it for it in fresh_eligible if str(it.get('id') or '') not in used_ids]
+    if len(battle_pool) < 2:
+        battle_pool = [it for it in ranked if it.get('thumbnail') and str(it.get('id') or '') not in used_ids]
+    if len(battle_pool) < 2 and len(ranked) >= 2:
+        battle_pool = [it for it in ranked if it.get('thumbnail')][:2]
 
-        disc = offer.get('discount_pct', 0)
-        price_str = _format_brl(offer['price'])
-        short_title = _build_engaging_short_title(offer)
-        caption = (
-            f'{short_title}\n'
-            f'Você compraria por {price_str}? Comenta "QUERO" aqui embaixo 👇\n'
-            f'🛒 Link verificado na vitrine: {offer_url}\n'
-            f'🔥 Entre grátis no Grupo VIP de ofertas: {vip_url}\n'
-            f'#Shorts #achadinhos #ofertas #promocao #desconto #garimpodeofertas'
-        )
-        manifest.append({
-            'offer_id': offer['id'],
-            'title': offer['title'],
-            'short_title': short_title,
-            'store': offer.get('store_label', ''),
-            'price': offer.get('price', 0),
-            'discount_pct': disc,
-            'mp4_path': mp4_path,
-            'vitrine_url': offer_url,
-            'vip_url': vip_url,
-            'caption': caption,
-        })
+    if limit >= 2 and len(manifest) < limit and len(battle_pool) >= 2:
+        # Tenta parear 2 itens da mesma categoria; se não houver, pega os 2 mais bem pontuados
+        offer_a, offer_b = battle_pool[0], battle_pool[1]
+        for idx_a, cand_a in enumerate(battle_pool[:8]):
+            cat_a = (cand_a.get('category') or '').strip().lower()
+            if not cat_a or cat_a == 'other':
+                continue
+            partner = next(
+                (c for c in battle_pool[idx_a + 1:15] if (c.get('category') or '').strip().lower() == cat_a),
+                None,
+            )
+            if partner:
+                offer_a, offer_b = cand_a, partner
+                break
 
-    # Vídeo #3 do dia: Gameplay Tela Cheia Limpa (100% Minecraft Parkour + pergunta viral PT-BR)
-    if reserve_clean_gp and len(manifest) < limit:
-        gp_res = generate_clean_gameplay_short_video(
-            gameplay_clip_path=random.choice(gameplay_clips),
+        battle_mp4 = generate_battle_comparison_video(
+            offer_a=offer_a,
+            offer_b=offer_b,
+            brand_name=brand,
             output_dir=out_dir,
-            filename_prefix=f'03_gameplay_{today_str.replace("-", "")}',
+            filename_prefix=f'02_battle_{today_str.replace("-", "")}',
         )
-        if gp_res and gp_res.get('mp4_path'):
-            gp_title = gp_res['title']
-            gp_caption = (
-                f'{gp_title}\n'
-                f'Deixa sua resposta nos comentários! 👇\n\n'
-                f'🔥 Curte achadinhos e descontos reais todo dia? Entre grátis no nosso Grupo VIP: {vip_url}\n'
-                f'#Shorts #minecraft #gameplay #parkour #games #gamer #brasil'
+        if battle_mp4:
+            used_ids.add(str(offer_a.get('id') or ''))
+            used_ids.add(str(offer_b.get('id') or ''))
+            name_a = _clean_short_product_name(offer_a.get('title') or '', 34)
+            name_b = _clean_short_product_name(offer_b.get('title') or '', 34)
+            battle_title = f'Duelo de hoje: {name_a} ou {name_b}? Comenta A ou B 👇'
+            if len(battle_title) > 90:
+                battle_title = 'Duelo de achadinhos hoje! Qual vale mais a pena: A ou B? 👇'
+            url_a = build_vitrine_offer_url(offer_a['id']) or offer_a.get('affiliate_url', '')
+            url_b = build_vitrine_offer_url(offer_b['id']) or offer_b.get('affiliate_url', '')
+            battle_caption = (
+                f'{battle_title}\n'
+                f'Se só pudesse levar UM hoje, qual escolheria? Comenta A ou B 👇\n\n'
+                f'🅰️ {name_a} ({_format_brl(offer_a["price"])}): {url_a}\n'
+                f'🅱️ {name_b} ({_format_brl(offer_b["price"])}): {url_b}\n\n'
+                f'🔥 Grupo VIP grátis: {vip_url}\n'
+                f'#Shorts #achadinhos #duelo #ofertas #promocao #garimpodeofertas'
             )
             manifest.append({
-                'offer_id': f'gameplay_{today_str}',
-                'title': gp_title,
-                'short_title': gp_title,
-                'store': 'Gameplay',
-                'price': 0,
-                'discount_pct': 0,
-                'mp4_path': gp_res['mp4_path'],
+                'offer_id': f'battle_{offer_a["id"]}_{offer_b["id"]}',
+                'format': 'battle_1v1',
+                'scheduled_time': '18:30',
+                'title': battle_title,
+                'short_title': battle_title,
+                'store': 'Duelo A vs B',
+                'price': min(float(offer_a.get('price') or 0), float(offer_b.get('price') or 0)),
+                'discount_pct': max(int(offer_a.get('discount_pct') or 0), int(offer_b.get('discount_pct') or 0)),
+                'mp4_path': battle_mp4,
                 'vitrine_url': base_url or '',
                 'vip_url': vip_url,
-                'caption': gp_caption,
+                'caption': battle_caption,
+                'tiktok_caption': _build_clean_tiktok_caption(
+                    battle_title,
+                    'Qual desses dois você levaria hoje? Comenta A ou B aqui embaixo 👇',
+                    extra_tags='#duelo #comparativo',
+                ),
+                'pinned_comment_suggestion': f'Qual você levaria hoje: A ({_format_brl(offer_a["price"])}) ou B ({_format_brl(offer_b["price"])})? Comenta aqui! 👇',
             })
+
+    # Vídeo #3 do dia (21:00): TOP 5 MONETIZÁVEL (62-75s, 100% original p/ TikTok Creator Rewards >60s)
+    if limit >= 3 and len(manifest) < limit:
+        ep_num = _get_daily_episode_number()
+        top5_pool = []
+        seen_t5 = set()
+        for it in [*fresh_eligible, *ranked]:
+            oid = str(it.get('id') or '')
+            if not oid or oid in seen_t5 or not it.get('thumbnail'):
+                continue
+            seen_t5.add(oid)
+            top5_pool.append(it)
+            if len(top5_pool) >= 5:
+                break
+
+        if len(top5_pool) >= 5:
+            top5_mp4 = generate_monetizable_top5_video(
+                offers_list=top5_pool,
+                episode_num=ep_num,
+                brand_name=brand,
+                output_dir=out_dir,
+                filename_prefix=f'03_top5_ep{ep_num}_{today_str.replace("-", "")}',
+            )
+            if top5_mp4:
+                top5_title = f'Garimpo Real Ep. #{ep_num}: Top 5 maiores descontos de hoje! 🔥'
+                links_t5 = '\n'.join(
+                    f'#{i_t5} {_clean_short_product_name(o["title"], 44)} ({_format_brl(o["price"])}): {build_vitrine_offer_url(o["id"]) or o.get("affiliate_url", "")}'
+                    for i_t5, o in enumerate(top5_pool, 1)
+                )
+                top5_caption = (
+                    f'{top5_title}\n'
+                    f'Qual dos 5 salvou seu bolso hoje? Comenta 1, 2, 3, 4 ou 5 👇\n\n'
+                    f'{links_t5}\n\n'
+                    f'🔥 Entre grátis no Grupo VIP de ofertas: {vip_url}\n'
+                    f'#Shorts #garimporeal #top5 #achadinhos #ofertas #promocao #garimpodeofertas'
+                )
+                manifest.append({
+                    'offer_id': f'top5_ep{ep_num}_{"_".join(str(o["id"]) for o in top5_pool)}',
+                    'format': 'top5_monetize_60s',
+                    'scheduled_time': '21:00',
+                    'title': top5_title,
+                    'short_title': top5_title,
+                    'store': f'Top 5 Ep. #{ep_num}',
+                    'price': top5_pool[0].get('price', 0),
+                    'discount_pct': max(int(o.get('discount_pct') or 0) for o in top5_pool),
+                    'mp4_path': top5_mp4,
+                    'vitrine_url': base_url or '',
+                    'vip_url': vip_url,
+                    'caption': top5_caption,
+                    'tiktok_caption': _build_clean_tiktok_caption(
+                        top5_title,
+                        f'Qual dos 5 você levaria hoje? Comenta o número e segue pro Ep. #{ep_num + 1} amanhã! 👇',
+                        extra_tags='#top5 #garimporeal',
+                    ),
+                    'pinned_comment_suggestion': f'Qual desses 5 você compraria hoje (1 a 5)? 👇 Segue o canal pro Episódio #{ep_num + 1} amanhã!',
+                })
 
     manifest_path = out_dir / 'videos_manifest.json'
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')

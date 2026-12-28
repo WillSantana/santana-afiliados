@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:42:16.366666+00:00",
+  "generated_at": "2026-12-28T12:59:04.211221+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2799,
-    "offers_with_discount": 2677,
+    "total_offers_analyzed": 2802,
+    "offers_with_discount": 2680,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.06
+    "avg_savings_brl": 168.02
   },
   "featured_deals": [
     {
@@ -58,27 +58,72 @@
       "highlight_reason": "83% OFF (1.9x acima da média do site) · economia de R$ 321,75"
     },
     {
-      "id": "13674",
-      "item_id": "MLB5645687652",
-      "title": "Sunga Boxer Lateral Alta Adulto Masculino Praia Acqua Rio",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_971679-MLB118125965297_092026-O-sunga-boxer-lateral-alta-adulto-masculino-praia-acqua-rio.webp",
+      "id": "13936",
+      "item_id": "MLB4788732145",
+      "title": "Tênis Vans Ultrarange Vr3 Neo True White Unissex",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_712152-MLB113397433771_062026-O-tnis-vans-ultrarange-vr3-neo-true-white-unissex.webp",
       "store": "mercadolivre",
       "store_label": "Mercado Livre",
-      "category": "other",
-      "price": 22.54,
-      "original_price": 112.71,
-      "discount_pct": 80,
-      "savings_brl": 90.17,
+      "category": "fashion",
+      "price": 108.99,
+      "original_price": 431.0,
+      "discount_pct": 75,
+      "savings_brl": 322.01,
       "coupon": "",
-      "deliveries_count": 11,
-      "deal_score": 144.2,
-      "affiliate_url": "https://meli.la/32q8ccn",
-      "published_at": "2026-12-27T15:41:46.142042+00:00",
-      "highlight_badge": "DESCONTO AGRESSIVO",
-      "highlight_reason": "80% OFF (1.8x acima da média do site) · economia de R$ 90,17"
+      "deliveries_count": 15,
+      "deal_score": 144.8,
+      "affiliate_url": "https://meli.la/2xbmMwh",
+      "published_at": "2026-12-28T12:49:38.862794+00:00",
+      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_reason": "75% OFF (1.7x acima da média do site) · economia de R$ 322,01"
     }
   ],
   "offers": [
+    {
+      "id": "13935",
+      "item_id": "SHP420347720_52658081539",
+      "title": "Kit 2 Pares Sandália Ortopédica Feminina com Palmilha Massageadora Conforto Total",
+      "price": 79.99,
+      "original_price": 129.02,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l7-mmj1dynxxxc684",
+      "affiliate_url": "https://s.shopee.com.br/2gDqH1rr3L",
+      "published_at": "2026-12-28T12:59:03.898703+00:00"
+    },
+    {
+      "id": "13929",
+      "item_id": "SHP1587077181_58203275161",
+      "title": "Vestido Feminino Longo Camadas Serena Tecido Duna Tendencia Lançamento 2026",
+      "price": 59.8,
+      "original_price": 99.67,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ll-mx3c6zkuvta955",
+      "affiliate_url": "https://s.shopee.com.br/9ph0m3W2N7",
+      "published_at": "2026-12-28T12:52:48.047231+00:00"
+    },
+    {
+      "id": "13936",
+      "item_id": "MLB4788732145",
+      "title": "Tênis Vans Ultrarange Vr3 Neo True White Unissex",
+      "price": 108.99,
+      "original_price": 431.0,
+      "discount_pct": 75,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_712152-MLB113397433771_062026-O-tnis-vans-ultrarange-vr3-neo-true-white-unissex.webp",
+      "affiliate_url": "https://meli.la/2xbmMwh",
+      "published_at": "2026-12-28T12:49:38.862794+00:00"
+    },
     {
       "id": "13934",
       "item_id": "MLB62775498",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/9651f054ec1ef60933fd1c8a651d290e",
       "affiliate_url": "https://s.shopee.com.br/907r13uy4E",
       "published_at": "2026-12-26T18:53:58.199003+00:00"
-    },
-    {
-      "id": "13459",
-      "item_id": "SHP352016224_10871394647",
-      "title": "Varal Retratil Parede Recolhível Retrátil Roupa 30mt + Ganchos",
-      "price": 49.9,
-      "original_price": 70.28,
-      "discount_pct": 29,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ma-muhyfb9o80ea19",
-      "affiliate_url": "https://s.shopee.com.br/BWSUL1WtV",
-      "published_at": "2026-12-26T18:44:57.564883+00:00"
-    },
-    {
-      "id": "13462",
-      "item_id": "MLB31010970",
-      "title": "Brae Kit Divine Shampoo 250ml + Condicionador 250ml",
-      "price": 89.9,
-      "original_price": 212.55,
-      "discount_pct": 58,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_643849-MLA99934079455_112025-O.webp",
-      "affiliate_url": "https://meli.la/1k8rh52",
-      "published_at": "2026-12-26T18:37:42.680782+00:00"
-    },
-    {
-      "id": "13463",
-      "item_id": "SHP327707556_23493741730",
-      "title": "Ração para Gatos Adultos Good Friends Premium Gold 10,1KG Frango",
-      "price": 79.9,
-      "original_price": 170.0,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ma-mt19hoe8d0jq44",
-      "affiliate_url": "https://s.shopee.com.br/30qdqfywdU",
-      "published_at": "2026-12-26T18:32:35.741250+00:00"
     }
   ]
 }

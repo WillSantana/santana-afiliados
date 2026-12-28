@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import MainLayout from './layouts/MainLayout';
 import DashboardPage from './pages/DashboardPage';
+import OrdersClicksPage from './pages/OrdersClicksPage';
 import CatalogPage from './pages/CatalogPage';
 import AutomationPage from './pages/AutomationPage';
 import AffiliateLinksPage from './pages/AffiliateLinksPage';
@@ -29,6 +30,8 @@ function MainApp() {
       {activeTab === 'dashboard' && (
         <DashboardPage onNavigateTab={setActiveTab} />
       )}
+
+      {activeTab === 'orders' && <OrdersClicksPage />}
 
       {activeTab === 'automation' && <AutomationPage />}
 

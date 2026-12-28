@@ -934,11 +934,146 @@ class PublicationViewSet(viewsets.ModelViewSet):
 
     @action(detail=False, methods=['get'], url_path='sales-report')
     def sales_report_action(self, request):
+        from datetime import timedelta
         from .click_sync import fetch_shopee_sales_report
+        from .models import StoreClickStats
+        from .product_urls import (
+            STORE_AMAZON,
+            STORE_MERCADOLIVRE,
+            STORE_SHOPEE,
+            STORE_TIKTOK,
+            get_store_display_name,
+        )
 
         force = str(request.query_params.get('refresh') or '').strip().lower() in ('1', 'true', 'yes')
-        days = int(request.query_params.get('days') or 60)
-        report = fetch_shopee_sales_report(days=max(1, min(90, days)), force_refresh=force)
+        try:
+            days = max(1, min(90, int(request.query_params.get('days') or 60)))
+        except (TypeError, ValueError):
+            days = 60
+
+        report = dict(fetch_shopee_sales_report(days=days, force_refresh=force))
+
+        # Resumo oficial de cliques e pedidos por loja (StoreClickStats)
+        stats_map = {row.store: row for row in StoreClickStats.objects.all()}
+        store_totals = []
+        total_clicks_all = 0
+        total_orders_all = 0
+        panel_urls = {
+            STORE_MERCADOLIVRE: 'https://www.mercadolivre.com.br/afiliados/hub#hub',
+            STORE_AMAZON: 'https://associados.amazon.com.br/home',
+            STORE_SHOPEE: 'https://affiliate.shopee.com.br/report/conversion_report',
+            STORE_TIKTOK: 'https://affiliate.tiktok.com/',
+        }
+        for s_key in (STORE_MERCADOLIVRE, STORE_SHOPEE, STORE_AMAZON, STORE_TIKTOK):
+            row = stats_map.get(s_key)
+            clicks_val = int(row.clicks_month) if row else 0
+            orders_val = int(row.orders_month) if row else 0
+            if s_key == STORE_SHOPEE and report.get('total_orders', 0) > orders_val:
+                orders_val = int(report['total_orders'])
+            total_clicks_all += clicks_val
+            total_orders_all += orders_val
+            store_totals.append({
+                'store': s_key,
+                'label': get_store_display_name(s_key),
+                'clicks_month': clicks_val,
+                'orders_month': orders_val,
+                'last_synced_at': row.last_synced_at.isoformat() if (row and row.last_synced_at) else None,
+                'panel_url': panel_urls.get(s_key, ''),
+                'has_item_level_api': s_key == STORE_SHOPEE,
+            })
+
+        # Ranking dos produtos mais clicados / mais clicáveis no período
+        cutoff = timezone.now() - timedelta(days=days)
+        pub_qs = (
+            IncomingAffiliateOffer.objects.filter(
+                status=IncomingOfferStatus.PUBLISHED,
+                product__isnull=False,
+                published_at__gte=cutoff,
+            )
+            .select_related('product', 'publication')
+            .annotate(
+                deliveries_count=Count(
+                    'deliveries',
+                    filter=Q(deliveries__status=PublicationDeliveryStatus.SUCCESS),
+                )
+            )
+            .order_by('-published_at', '-id')[:250]
+        )
+
+        most_clickable = []
+        seen_items = set()
+        for offer in pub_qs:
+            prod = offer.product
+            if not prod:
+                continue
+            item_key = prod.item_id or f'offer-{offer.id}'
+            if item_key in seen_items:
+                continue
+            seen_items.add(item_key)
+
+            price_val = float(prod.price) if prod.price is not None else 0.0
+            orig_val = float(prod.original_price) if prod.original_price is not None else None
+            disc = 0
+            savings = 0.0
+            if orig_val and orig_val > price_val > 0:
+                disc = round(((orig_val - price_val) / orig_val) * 100)
+                if disc > 95:
+                    disc = 0
+                    orig_val = None
+                else:
+                    savings = round(orig_val - price_val, 2)
+
+            pub_clicks = int(getattr(offer.publication, 'clicks_count', 0) or 0) if offer.publication else 0
+            aff_clicks = 0
+            try:
+                aff_clicks = int(getattr(prod.affiliate_entry, 'clicks', 0) or 0)
+            except Exception:
+                aff_clicks = 0
+            tracked_clicks = pub_clicks + aff_clicks
+            deliv = int(getattr(offer, 'deliveries_count', 0) or 0)
+
+            # Índice de clicabilidade: prioriza cliques rastreados reais + alcance nos grupos + desconto + faixa impulsiva
+            impulse_bonus = 12 if 0 < price_val <= 150 else (6 if price_val <= 300 else 0)
+            click_score = round(tracked_clicks * 25 + deliv * 2.2 + disc * 1.1 + impulse_bonus, 1)
+
+            if tracked_clicks > 0:
+                badge = f'{tracked_clicks} clique(s) rastreado(s)'
+            elif deliv >= 15 and disc >= 40:
+                badge = 'Campeão de alcance + desconto'
+            elif disc >= 50:
+                badge = f'Super desconto (-{disc}%)'
+            else:
+                badge = f'Enviado em {deliv} grupo(s)'
+
+            store_key = offer.store or prod.store or STORE_MERCADOLIVRE
+            most_clickable.append({
+                'id': offer.id,
+                'title': prod.title,
+                'thumbnail': prod.thumbnail or '',
+                'store': store_key,
+                'store_label': get_store_display_name(store_key),
+                'price': round(price_val, 2),
+                'original_price': round(orig_val, 2) if orig_val else None,
+                'discount_pct': disc,
+                'savings_brl': savings,
+                'tracked_clicks': tracked_clicks,
+                'deliveries_count': deliv,
+                'click_score': click_score,
+                'badge': badge,
+                'affiliate_url': offer.affiliate_url or prod.affiliate_url or prod.product_url,
+                'published_at': offer.published_at.isoformat() if offer.published_at else None,
+            })
+
+        most_clickable.sort(
+            key=lambda x: (x['tracked_clicks'], x['click_score'], x['deliveries_count'], x['discount_pct']),
+            reverse=True,
+        )
+
+        report['days'] = days
+        report['total_clicks_all'] = total_clicks_all
+        report['total_orders_all'] = total_orders_all
+        report['store_totals'] = store_totals
+        report['most_clickable_offers'] = most_clickable[:25]
         return Response(report)
 
     @action(detail=False, methods=['get'], url_path='pinterest-callback', permission_classes=[])

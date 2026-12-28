@@ -220,10 +220,24 @@ def upload_video_to_tiktok(mp4_path, caption='', mode=None, privacy_level='PUBLI
     }
 
 
-def publish_pending_daily_tiktok_videos(max_uploads=3):
+def _is_scheduled_slot_due(item):
+    """Retorna True se o horário de pico do vídeo (ex.: '11:30', '18:30', '21:00') já chegou."""
+    sched = (item.get('scheduled_time') or '').strip()
+    if not sched or ':' not in sched:
+        return True
+    try:
+        sh, sm = [int(x) for x in sched.split(':', 1)]
+        local_now = timezone.localtime(timezone.now())
+        return (local_now.hour * 60 + local_now.minute) >= (sh * 60 + sm)
+    except ValueError:
+        return True
+
+
+def publish_pending_daily_tiktok_videos(max_uploads=3, respect_schedule=True):
     """
     Lê backend/media/videos/<YYYY-MM-DD>/videos_manifest.json e envia automaticamente
-    os vídeos ainda não enviados ao TikTok (respeitando limite diário e marcação no manifesto).
+    os vídeos ainda não enviados ao TikTok, respeitando o horário de pico de cada vídeo
+    (ex.: 11:30, 18:30, 21:00) para evitar canibalização de alcance.
     """
     if not is_tiktok_autopost_enabled() or not has_tiktok_api_credentials():
         return {'uploaded': 0, 'skipped': True, 'reason': 'TikTok Content Posting API não habilitada/configurada.'}
@@ -251,11 +265,19 @@ def publish_pending_daily_tiktok_videos(max_uploads=3):
             break
         if item.get('tiktok_publish_id'):
             continue
+        if respect_schedule and not _is_scheduled_slot_due(item):
+            continue
         mp4_path = (item.get('mp4_path') or '').strip()
         if not mp4_path or not Path(mp4_path).exists():
             continue
 
-        caption = (item.get('caption') or item.get('short_title') or item.get('title') or '').strip()
+        caption = (
+            item.get('tiktok_caption')
+            or item.get('caption')
+            or item.get('short_title')
+            or item.get('title')
+            or ''
+        ).strip()
         res = upload_video_to_tiktok(mp4_path, caption=caption)
         if res.get('ok'):
             item['tiktok_publish_id'] = res.get('publish_id') or 'uploaded'

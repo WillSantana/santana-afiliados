@@ -4,6 +4,7 @@ import { Icon } from '../components/Icons';
 
 const SIDEBAR_ITEMS = [
   { id: 'dashboard', label: 'Início', icon: 'zap' },
+  { id: 'orders', label: 'Pedidos e cliques', icon: 'chart' },
   { id: 'automation', label: 'Enviar ofertas', icon: 'automation' },
   { id: 'publications', label: 'Grupos e envios', icon: 'whatsapp' },
   { id: 'affiliates', label: 'Links afiliados', icon: 'link' },
