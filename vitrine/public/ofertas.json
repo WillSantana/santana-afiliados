@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:36:02.258394+00:00",
+  "generated_at": "2026-12-28T12:11:01.883194+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2792,
-    "offers_with_discount": 2670,
+    "total_offers_analyzed": 2795,
+    "offers_with_discount": 2673,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.82
+    "avg_savings_brl": 168.06
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "13925",
+      "item_id": "MLB88954883",
+      "title": "Teclado Mecânico Gamer New Sunny NS61PRO 60% RGB Preto com Ç",
+      "price": 145.49,
+      "original_price": 199.99,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_941076-MLA122118133892_122026-O.webp",
+      "affiliate_url": "https://meli.la/1aP3hxx",
+      "published_at": "2026-12-28T12:09:44.458028+00:00"
+    },
+    {
+      "id": "13923",
+      "item_id": "SHP1009975506_22998047607",
+      "title": "Máquina de Lavar 14 Kg Philco Preto PLR14B 12 Programas de Lavagem",
+      "price": 1728.26,
+      "original_price": 2743.27,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rfh8-m30yjunizkvbd0",
+      "affiliate_url": "https://s.shopee.com.br/BWVDhjKy0",
+      "published_at": "2026-12-28T11:47:18.067239+00:00"
+    },
+    {
+      "id": "13919",
+      "item_id": "SHP1420454053_23094872785",
+      "title": "Mochila Notebook  Masculina Impermeável  Capacidade Escolar Trabalho Faculdade",
+      "price": 39.99,
+      "original_price": 99.98,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lt-mlgzs3qs6epxd0",
+      "affiliate_url": "https://s.shopee.com.br/2VuPzS5r85",
+      "published_at": "2026-12-28T11:40:16.895069+00:00"
+    },
     {
       "id": "13902",
       "item_id": "SHP1009975506_47268644650",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825af-mus58wv3d1jb48",
       "affiliate_url": "https://s.shopee.com.br/qm9Bj4MPL",
       "published_at": "2026-12-26T18:05:14.388091+00:00"
-    },
-    {
-      "id": "13450",
-      "item_id": "MLB18927373",
-      "title": "Cafeteira elétrica Electrolux inox filtro permanente removivel corta pingos capacidade 600ml 15 xicaras função manter aquecido sistema ECM10",
-      "price": 121.9,
-      "original_price": 223.84,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_923263-MLA99474168604_112025-O.webp",
-      "affiliate_url": "https://meli.la/218W4UC",
-      "published_at": "2026-12-26T17:50:26.978007+00:00"
-    },
-    {
-      "id": "13443",
-      "item_id": "MLB84681543",
-      "title": "Mochila Preta para Notebook de até 17 Polegadas, com 4 Bolsos, Bolsos Laterais para Garrafa, Alças Ajustáveis e Acolchoadas, Fechamento em Zíper, Nylon e Poliéster, para Trabalho e Faculdade",
-      "price": 33.85,
-      "original_price": 78.9,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_989832-MLA122657076613_112026-O.webp",
-      "affiliate_url": "https://meli.la/2VehULR",
-      "published_at": "2026-12-26T17:38:29.541767+00:00"
-    },
-    {
-      "id": "13445",
-      "item_id": "MLB22343829",
-      "title": "Wella Professionals Condicionador Fusion 200ml",
-      "price": 79.9,
-      "original_price": 152.87,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_654818-MLA113247510456_072026-O.webp",
-      "affiliate_url": "https://meli.la/1qSNqiH",
-      "published_at": "2026-12-26T17:24:42.598551+00:00"
     }
   ]
 }
