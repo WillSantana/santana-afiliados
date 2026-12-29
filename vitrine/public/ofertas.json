@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:24:43.321360+00:00",
+  "generated_at": "2026-12-29T18:57:45.427389+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2911,
-    "offers_with_discount": 2785,
+    "total_offers_analyzed": 2912,
+    "offers_with_discount": 2786,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.92
+    "avg_savings_brl": 166.89
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14431",
+      "item_id": "MLB74159344",
+      "title": "Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico",
+      "price": 124.9,
+      "original_price": 219.9,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_610931-MLA121520695252_122026-O.webp",
+      "affiliate_url": "https://meli.la/2oBnFef",
+      "published_at": "2026-12-29T18:41:02.816296+00:00"
+    },
     {
       "id": "14445",
       "item_id": "MLB80259268",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lt-mlgzs3qs6epxd0",
       "affiliate_url": "https://s.shopee.com.br/2VuPzS5r85",
       "published_at": "2026-12-28T11:40:16.895069+00:00"
-    },
-    {
-      "id": "13902",
-      "item_id": "SHP1009975506_47268644650",
-      "title": "Ar Condicionado Split Hi-wall Hisense Eco Plus Ii 9000 Btus Frio As-09tw2rurck00 Inverter 220v",
-      "price": 1619.57,
-      "original_price": 3239.14,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258g-mtqxqzkqa1hk31",
-      "affiliate_url": "https://s.shopee.com.br/50bkxeoMme",
-      "published_at": "2026-12-28T11:32:52.467094+00:00"
     }
   ]
 }
