@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:51:49.788513+00:00",
+  "generated_at": "2026-12-29T18:24:43.321360+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2909,
-    "offers_with_discount": 2783,
+    "total_offers_analyzed": 2911,
+    "offers_with_discount": 2785,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 166.96
+    "avg_savings_brl": 166.92
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "14445",
+      "item_id": "MLB80259268",
+      "title": "Chaleira Elétrica Evolufix de Inox 1.8 Litros com Desligamento Automático e Base Giratória Aquecimento Rápido Alça Ergonômica Para Escritório Casa Cozinha Viagem Fervedor De Água Moderno",
+      "price": 42.99,
+      "original_price": 64.9,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_745140-MLA117225740014_102026-O.webp",
+      "affiliate_url": "https://meli.la/2XpRooL",
+      "published_at": "2026-12-29T18:18:23.105315+00:00"
+    },
+    {
+      "id": "14433",
+      "item_id": "MLB74429716",
+      "title": "Adaptador Videogame M15 Hdmi 2 Controles Players Branco Bivolt Stick Usb",
+      "price": 180.9,
+      "original_price": 399.8,
+      "discount_pct": 55,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_868388-MLA113676332731_062026-O.webp",
+      "affiliate_url": "https://meli.la/21PBVw1",
+      "published_at": "2026-12-29T17:56:30.408396+00:00"
+    },
     {
       "id": "14422",
       "item_id": "MLB32640024",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258g-mtqxqzkqa1hk31",
       "affiliate_url": "https://s.shopee.com.br/50bkxeoMme",
       "published_at": "2026-12-28T11:32:52.467094+00:00"
-    },
-    {
-      "id": "13908",
-      "item_id": "SHP1186779187_21199205245",
-      "title": "Secador De Cabelo Taiff Style Profissional Original 2000W",
-      "price": 249.99,
-      "original_price": 423.71,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82608-ml7dpgvbti4j34",
-      "affiliate_url": "https://s.shopee.com.br/9ARJv4wIbu",
-      "published_at": "2026-12-28T11:30:33.322919+00:00"
-    },
-    {
-      "id": "13909",
-      "item_id": "SHP1078551010_23694347564",
-      "title": "GOKOCO Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional De Alta Velocidade Dupla voltagem 110V-240V",
-      "price": 459.0,
-      "original_price": 997.83,
-      "discount_pct": 54,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
-      "affiliate_url": "https://s.shopee.com.br/1W1smn3SCO",
-      "published_at": "2026-12-28T11:27:04.899482+00:00"
     }
   ]
 }
