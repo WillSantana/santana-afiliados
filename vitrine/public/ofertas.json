@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:47:44.279753+00:00",
+  "generated_at": "2026-12-29T17:19:37.181202+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2906,
-    "offers_with_discount": 2780,
+    "total_offers_analyzed": 2908,
+    "offers_with_discount": 2782,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.06
+    "avg_savings_brl": 167.0
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "14358",
+      "item_id": "SHP1578655398_23594375973",
+      "title": "Guarda-Chuva de Cabeça 77cm Impermeável Anti-UV UPF50+, Dupla Camada Resistente ao Vento, Ideal para Pesca, Trilha",
+      "price": 33.9,
+      "original_price": 80.71,
+      "discount_pct": 58,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820la-mv1luqqupssi3f",
+      "affiliate_url": "https://s.shopee.com.br/7VJ7qAmbCf",
+      "published_at": "2026-12-29T17:13:18.244153+00:00"
+    },
+    {
+      "id": "14398",
+      "item_id": "MLB45004005",
+      "title": "Resident Evil 3 Ps5 Midia Fisica",
+      "price": 149.99,
+      "original_price": 278.44,
+      "discount_pct": 46,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_950311-MLA100001958467_112025-O.webp",
+      "affiliate_url": "https://meli.la/2GzsAb7",
+      "published_at": "2026-12-29T16:52:08.760190+00:00"
+    },
     {
       "id": "14384",
       "item_id": "MLB2137978012",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lm-mvoclyzde32ac0",
       "affiliate_url": "https://s.shopee.com.br/1W1smV2Giz",
       "published_at": "2026-12-28T11:24:10.966705+00:00"
-    },
-    {
-      "id": "13911",
-      "item_id": "SHP554629856_23193245146",
-      "title": "Geladeira Side By Side Philco Eco Inverter Prf535id Frost Free Smart Cooling Inox 434l Inox",
-      "price": 3999.9,
-      "original_price": 6349.05,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rdwj-lzjd0u33vd0qda",
-      "affiliate_url": "https://s.shopee.com.br/4LM49SbCRO",
-      "published_at": "2026-12-28T11:19:57.076580+00:00"
-    },
-    {
-      "id": "13914",
-      "item_id": "SHP1007379684_23193574821",
-      "title": "24 Pcs LouçA De Aço InoxidáVel Colher De Sobremesa Dourada/ Prateado/ Luxuoso",
-      "price": 43.99,
-      "original_price": 99.98,
-      "discount_pct": 56,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259k-muudruvyjuo9cf",
-      "affiliate_url": "https://s.shopee.com.br/7fcW7H1O5M",
-      "published_at": "2026-12-28T11:16:20.274204+00:00"
     }
   ]
 }
