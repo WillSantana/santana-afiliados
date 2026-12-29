@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:30:03.198929+00:00",
+  "generated_at": "2026-12-29T20:02:08.073564+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -38,26 +38,6 @@
       "highlight_reason": "89% OFF (2.0x acima da média do site) · economia de R$ 849,91"
     },
     {
-      "id": "13735",
-      "item_id": "SHP1258087913_21899706277",
-      "title": "Pendente Lustre Moderno 8 Lampadas para sala salão cozinha quarto e comercio",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgdl85m8zxfpfe",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "price": 65.9,
-      "original_price": 387.65,
-      "discount_pct": 83,
-      "savings_brl": 321.75,
-      "coupon": "",
-      "deliveries_count": 12,
-      "deal_score": 155.6,
-      "affiliate_url": "https://s.shopee.com.br/40jCg67JS1",
-      "published_at": "2026-12-27T19:47:51.125502+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
-      "highlight_reason": "83% OFF (1.9x acima da média do site) · economia de R$ 321,75"
-    },
-    {
       "id": "14336",
       "item_id": "SHP432628853_58222982380",
       "title": "Regador Minimalista 1,5 L Bico Longo Inox com Escala e Chuveirinho para Plantas Vasos Jardim Varanda",
@@ -76,6 +56,26 @@
       "published_at": "2026-12-29T14:54:42.940619+00:00",
       "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "84% OFF (1.9x acima da média do site) · economia de R$ 209,95"
+    },
+    {
+      "id": "13936",
+      "item_id": "MLB4788732145",
+      "title": "Tênis Vans Ultrarange Vr3 Neo True White Unissex",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_712152-MLB113397433771_062026-O-tnis-vans-ultrarange-vr3-neo-true-white-unissex.webp",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "price": 108.99,
+      "original_price": 431.0,
+      "discount_pct": 75,
+      "savings_brl": 322.01,
+      "coupon": "",
+      "deliveries_count": 15,
+      "deal_score": 144.8,
+      "affiliate_url": "https://meli.la/2xbmMwh",
+      "published_at": "2026-12-28T12:49:38.862794+00:00",
+      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_reason": "75% OFF (1.7x acima da média do site) · economia de R$ 322,01"
     }
   ],
   "offers": [
