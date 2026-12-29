@@ -872,77 +872,77 @@ button {
 }
 
 /* ==========================================================================
-   Tema Clássico de Natal (Vermelho Natalino, Verde Pinheiro, Dourado e Creme)
+   Tema Especial de Ano Novo / Virada 2027 (Azul Meia-Noite, Dourado Champagne & Esmeralda)
    ========================================================================== */
 :root {
-  --bg: #faf6ef;
+  --bg: #f6f8fc;
   --surface: #ffffff;
-  --surface-2: #f4ece0;
-  --border: #e6dac6;
-  --cta: #166534;
-  --cta-hover: #14532d;
+  --surface-2: #eef2f9;
+  --border: #dce3f0;
+  --cta: #059669;
+  --cta-hover: #047857;
   --cta-soft: #ecfdf5;
   --accent: #b45309;
-  --danger: #991b1b;
-  --xmas-red: #8f1d1d;
-  --xmas-red-dark: #6b1111;
-  --xmas-green: #14532d;
-  --xmas-gold: #d4af37;
+  --danger: #dc2626;
+  --ny-navy: #0b132b;
+  --ny-indigo: #1b2a52;
+  --ny-gold: #d4af37;
+  --ny-gold-bright: #f5c542;
 }
 
 [data-theme='dark'] {
-  --bg: #0c1410;
-  --surface: #132019;
-  --surface-2: #1a2c23;
-  --border: #243b2f;
-  --cta: #15803d;
-  --cta-hover: #166534;
-  --cta-soft: rgba(21, 128, 61, 0.2);
-  --danger: #b91c1c;
+  --bg: #070b14;
+  --surface: #0f172a;
+  --surface-2: #162038;
+  --border: #243252;
+  --cta: #10b981;
+  --cta-hover: #059669;
+  --cta-soft: rgba(16, 185, 129, 0.16);
+  --danger: #ef4444;
 }
 
-.xmas-banner {
-  background: linear-gradient(90deg, #6b1111 0%, #991b1b 50%, #6b1111 100%);
+.newyear-banner {
+  background: linear-gradient(90deg, #070c1c 0%, #16264d 50%, #070c1c 100%);
   border-bottom: 2px solid #d4af37;
   color: #fffbeb;
 }
 
-.xmas-banner .vip-banner-btn {
-  background: #d4af37;
-  color: #1f1304;
+.newyear-banner .vip-banner-btn {
+  background: linear-gradient(135deg, #f5c542 0%, #d4af37 100%);
+  color: #0b132b;
 }
 
-.xmas-banner .vip-banner-btn:hover {
-  background: #eab308;
+.newyear-banner .vip-banner-btn:hover {
+  filter: brightness(1.06);
 }
 
-.xmas-header {
+.newyear-header {
   border-bottom: 1px solid var(--border);
-  box-shadow: 0 2px 10px rgba(143, 29, 29, 0.06);
+  box-shadow: 0 2px 12px rgba(11, 19, 43, 0.06);
 }
 
-.xmas-header .brand-name span {
-  color: #991b1b;
+.newyear-header .brand-name span {
+  color: #b45309;
 }
 
-[data-theme='dark'] .xmas-header .brand-name span {
-  color: #facc15;
+[data-theme='dark'] .newyear-header .brand-name span {
+  color: #f5c542;
 }
 
-.xmas-hero {
+.newyear-hero {
   position: relative;
   overflow: hidden;
   border-radius: 18px;
   padding: 1.5rem 1.35rem 1.35rem;
   margin-bottom: 1.15rem;
-  background: linear-gradient(135deg, #7f1d1d 0%, #991b1b 48%, #14532d 100%);
+  background: linear-gradient(135deg, #0b132b 0%, #1b2a52 52%, #064e3b 100%);
   border: 1.5px solid rgba(212, 175, 55, 0.65);
-  box-shadow: 0 12px 28px rgba(127, 29, 29, 0.18);
-  color: #fffdf7;
+  box-shadow: 0 14px 32px rgba(11, 19, 43, 0.22);
+  color: #f8fafc;
 }
 
-.xmas-hero::before {
-  content: '❄   ✦   ❄   ✦   ❄   ✦   ❄   ✦   ❄';
+.newyear-hero::before {
+  content: '✦   ★   ✦   ★   ✦   ★   ✦   ★   ✦';
   position: absolute;
   top: 8px;
   left: 0;
@@ -950,65 +950,66 @@ button {
   text-align: center;
   font-size: 0.72rem;
   letter-spacing: 0.9rem;
-  color: rgba(254, 243, 199, 0.26);
+  color: rgba(245, 197, 66, 0.32);
   pointer-events: none;
   white-space: nowrap;
 }
 
-.xmas-hero-top {
+.newyear-hero-top {
   text-align: center;
   max-width: 720px;
   margin: 0 auto 1.15rem;
 }
 
-.xmas-pill {
+.newyear-pill {
   display: inline-block;
   padding: 0.28rem 0.85rem;
   border-radius: 999px;
-  background: rgba(212, 175, 55, 0.2);
-  border: 1px solid rgba(250, 204, 21, 0.55);
-  color: #fef08a;
+  background: rgba(245, 197, 66, 0.16);
+  border: 1px solid rgba(245, 197, 66, 0.55);
+  color: #fde68a;
   font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   margin-bottom: 0.55rem;
 }
 
-.xmas-hero-title {
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: clamp(1.35rem, 3.2vw, 2rem);
+.newyear-hero-title {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: clamp(1.38rem, 3.2vw, 2.02rem);
   font-weight: 800;
+  letter-spacing: -0.025em;
   line-height: 1.18;
   color: #ffffff;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
 }
 
-.xmas-hero-sub {
+.newyear-hero-sub {
   font-size: 0.84rem;
-  color: rgba(255, 251, 235, 0.9);
+  color: rgba(241, 245, 249, 0.9);
   margin-top: 0.45rem;
   line-height: 1.45;
 }
 
-.xmas-gift-grid {
+.newyear-gift-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 0.55rem;
 }
 
 @media (min-width: 640px) {
-  .xmas-gift-grid {
+  .newyear-gift-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 }
 
 @media (min-width: 960px) {
-  .xmas-gift-grid {
+  .newyear-gift-grid {
     grid-template-columns: repeat(6, 1fr);
   }
 }
 
-.xmas-gift-card {
+.newyear-gift-card {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1016,52 +1017,58 @@ button {
   gap: 0.2rem;
   padding: 0.7rem 0.5rem;
   border-radius: 13px;
-  background: rgba(255, 253, 247, 0.12);
-  border: 1px solid rgba(254, 243, 199, 0.28);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(245, 197, 66, 0.28);
   color: #ffffff;
   backdrop-filter: blur(4px);
   transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
 }
 
-.xmas-gift-card:hover {
+.newyear-gift-card:hover {
   transform: translateY(-2px);
-  background: rgba(255, 253, 247, 0.22);
-  border-color: #facc15;
+  background: rgba(255, 255, 255, 0.18);
+  border-color: #f5c542;
 }
 
-.xmas-gift-card.active {
-  background: #fffdf7;
-  color: #7f1d1d;
+.newyear-gift-card.active {
+  background: #ffffff;
+  color: #0b132b;
   border-color: #d4af37;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
 }
 
-.xmas-gift-emoji {
+.newyear-gift-emoji {
   font-size: 1.3rem;
   line-height: 1;
 }
 
-.xmas-gift-label {
+.newyear-gift-label {
   font-size: 0.78rem;
   font-weight: 800;
   text-align: center;
 }
 
-.xmas-gift-count {
+.newyear-gift-count {
   font-size: 0.67rem;
   font-weight: 600;
   opacity: 0.85;
 }
 
 .store-pill.active {
-  background: #8f1d1d !important;
-  border-color: #8f1d1d !important;
+  background: #0b132b !important;
+  border-color: #0b132b !important;
   color: #ffffff !important;
 }
 
+[data-theme='dark'] .store-pill.active {
+  background: #f5c542 !important;
+  border-color: #f5c542 !important;
+  color: #0b132b !important;
+}
+
 .discount-badge {
-  background: #991b1b !important;
-  border: 1px solid rgba(250, 204, 21, 0.65);
+  background: #dc2626 !important;
+  border: 1px solid rgba(245, 197, 66, 0.65);
 }
 
 .offer-card {

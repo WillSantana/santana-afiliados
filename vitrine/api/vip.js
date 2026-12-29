@@ -39,8 +39,8 @@ function renderVipLandingHtml({ groupName, targetUrl, pixelId, origin, isPreview
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Grupo VIP ${safeName} — Ofertas Verificadas</title>
-  <meta name="description" content="Entre gratuitamente no Grupo VIP ${safeName} e receba ofertas verificadas com até 60% OFF antes de esgotar." />
+  <title>Grupo VIP ${safeName} — Ofertas da Virada 2027</title>
+  <meta name="description" content="Entre gratuitamente no Grupo VIP ${safeName} e receba ofertas verificadas da Virada 2027 com até 60% OFF antes de esgotar." />
   <meta name="robots" content="noindex, nofollow" />
   ${pixelScript}
   <style>
@@ -49,61 +49,50 @@ function renderVipLandingHtml({ groupName, targetUrl, pixelId, origin, isPreview
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: linear-gradient(160deg, #0f172a 0%, #1e293b 55%, #064e3b 100%);
+      background: radial-gradient(circle at top, #1e3a8a 0%, #0b132b 52%, #050814 100%);
       color: #f8fafc;
-      min-height: 100vh;
+      min-height: 100dvh;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 1.25rem;
+      padding: 0.9rem;
     }
     .card {
       width: 100%;
-      max-width: 440px;
+      max-width: 420px;
       background: #ffffff;
       color: #0f172a;
       border-radius: 20px;
-      padding: 2rem 1.5rem;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      padding: 1.45rem 1.25rem 1.35rem;
+      border: 1.5px solid rgba(212, 175, 55, 0.55);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
       text-align: center;
     }
     .badge {
       display: inline-block;
-      background: #dcfce7;
-      color: #166534;
-      font-weight: 700;
-      font-size: 0.78rem;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fcd34d;
+      font-weight: 800;
+      font-size: 0.72rem;
       letter-spacing: 0.04em;
-      padding: 0.35rem 0.75rem;
+      padding: 0.3rem 0.7rem;
       border-radius: 999px;
       text-transform: uppercase;
-      margin-bottom: 0.9rem;
+      margin-bottom: 0.65rem;
     }
     h1 {
-      margin: 0 0 0.65rem 0;
-      font-size: 1.5rem;
-      line-height: 1.25;
-      color: #0f172a;
+      margin: 0 0 0.4rem 0;
+      font-size: 1.38rem;
+      line-height: 1.2;
+      color: #0b132b;
+      letter-spacing: -0.02em;
     }
     .subtitle {
-      margin: 0 0 1.25rem 0;
-      font-size: 0.95rem;
-      color: #475569;
-      line-height: 1.45;
-    }
-    .perks {
-      list-style: none;
-      padding: 0;
-      margin: 0 0 1.5rem 0;
-      text-align: left;
-      display: grid;
-      gap: 0.55rem;
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 12px;
-      padding: 0.95rem 1rem;
+      margin: 0 0 1rem 0;
       font-size: 0.88rem;
-      color: #1e293b;
+      color: #475569;
+      line-height: 1.4;
     }
     .btn-vip {
       display: inline-flex;
@@ -111,26 +100,45 @@ function renderVipLandingHtml({ groupName, targetUrl, pixelId, origin, isPreview
       justify-content: center;
       gap: 0.5rem;
       width: 100%;
-      padding: 1rem 1.25rem;
-      border-radius: 12px;
-      background: #16a34a;
+      padding: 1.05rem 1.15rem;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #16a34a 0%, #059669 100%);
       color: #ffffff;
       font-weight: 800;
-      font-size: 1.02rem;
+      font-size: 1.04rem;
       text-decoration: none;
-      box-shadow: 0 10px 24px rgba(22, 163, 74, 0.35);
-      transition: transform 0.12s ease, background 0.15s ease;
+      box-shadow: 0 12px 28px rgba(22, 163, 74, 0.42);
+      transition: transform 0.12s ease, filter 0.15s ease;
+      animation: pulseCta 1.8s infinite;
     }
-    .btn-vip:hover { background: #15803d; transform: translateY(-1px); }
+    .btn-vip:hover { filter: brightness(1.06); transform: translateY(-1px); }
+    @keyframes pulseCta {
+      0%, 100% { box-shadow: 0 10px 26px rgba(22, 163, 74, 0.38); }
+      50% { box-shadow: 0 12px 34px rgba(22, 163, 74, 0.62); }
+    }
     .note {
-      margin-top: 1rem;
+      margin: 0.7rem 0 1rem;
       font-size: 0.78rem;
-      color: #64748b;
+      font-weight: 600;
+      color: #047857;
+    }
+    .perks {
+      list-style: none;
+      padding: 0.8rem 0.9rem;
+      margin: 0;
+      text-align: left;
+      display: grid;
+      gap: 0.45rem;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      color: #1e293b;
     }
     .back-link {
       display: inline-block;
       margin-top: 0.85rem;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: #0284c7;
       text-decoration: none;
       font-weight: 600;
@@ -139,18 +147,18 @@ function renderVipLandingHtml({ groupName, targetUrl, pixelId, origin, isPreview
 </head>
 <body>
   <main class="card">
-    <span class="badge">Grupo VIP 100% Gratuito</span>
+    <span class="badge">🥂 Especial 2027 · 100% Gratuito</span>
     <h1>${safeName}</h1>
-    <p class="subtitle">Receba diariamente os maiores achados e cupons verificados do Mercado Livre, Shopee e Amazon antes de esgotar.</p>
-    <ul class="perks">
-      <li>✅ Links 100% diretos para lojas oficiais</li>
-      <li>✅ Descontos reais verificados (sem spam e sem chat travado)</li>
-      <li>✅ Você pode sair quando quiser com 1 clique</li>
-    </ul>
+    <p class="subtitle">Toque no botão abaixo para entrar no WhatsApp e receber os maiores descontos reais da Shopee, Mercado Livre e Amazon.</p>
     <a id="vip-cta" class="btn-vip" href="${safeUrl}" rel="noopener noreferrer">
       Entrar no Grupo VIP no WhatsApp →
     </a>
-    <div id="vip-status" class="note">${isPreview ? 'Modo prévia: redirecionamento automático pausado.' : 'Abrindo o WhatsApp automaticamente em instantes...'}</div>
+    <div id="vip-status" class="note">${isPreview ? 'Modo prévia: redirecionamento automático pausado.' : '⚡ Abrindo o WhatsApp... se não abrir, toque no botão verde acima.'}</div>
+    <ul class="perks">
+      <li>✅ Só as 8 melhores ofertas reais do dia (zero spam)</li>
+      <li>✅ Links 100% diretos para lojas oficiais verificadas</li>
+      <li>✅ Gratuito para sempre — saia quando quiser com 1 clique</li>
+    </ul>
     ${isPreview ? `<a class="back-link" href="${safeOrigin}/">Ver vitrine de ofertas do dia</a>` : ''}
   </main>
   <script>
@@ -171,12 +179,12 @@ function renderVipLandingHtml({ groupName, targetUrl, pixelId, origin, isPreview
       btn.addEventListener('click', function(e) {
         if (typeof window.fbq === 'function') {
           e.preventDefault();
-          setTimeout(fireLeadAndGo, 120);
+          setTimeout(fireLeadAndGo, 100);
         }
       });
       ${isPreview ? '' : `
-      // Redirecionamento automático rápido (~1.1s) após disparo do Pixel PageView para maximizar entradas no WhatsApp
-      setTimeout(fireLeadAndGo, 1100);
+      // Redirecionamento automático rápido (~850ms) após disparo do Pixel PageView
+      setTimeout(fireLeadAndGo, 850);
       `}
     })();
   </script>

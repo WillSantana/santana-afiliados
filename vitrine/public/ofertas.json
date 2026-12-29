@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:15:18.360861+00:00",
+  "generated_at": "2026-12-29T13:24:27.492857+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2883,
-    "offers_with_discount": 2760,
+    "total_offers_analyzed": 2884,
+    "offers_with_discount": 2761,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.64
+    "avg_savings_brl": 167.6
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14317",
+      "item_id": "MLB4004455537",
+      "title": "Kit 3 Regatas Masculinas Dry Fit Camisa Lisa Academia Treino",
+      "price": 62.99,
+      "original_price": 105.99,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_782026-MLB122233214823_112026-O-kit-3-regatas-masculinas-dry-fit-camisa-lisa-academia-treino.webp",
+      "affiliate_url": "https://meli.la/1qRtNgY",
+      "published_at": "2026-12-29T13:24:27.357299+00:00"
+    },
     {
       "id": "14300",
       "item_id": "SHP1106677221_23298379066",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8dw2i3av6cx68",
       "affiliate_url": "https://s.shopee.com.br/9pgzywcnYW",
       "published_at": "2026-12-28T00:28:42.650009+00:00"
-    },
-    {
-      "id": "13837",
-      "item_id": "MLB65110105",
-      "title": "Fonte Redragon Charge 650w 80+ Bronze Frc-650 Preto",
-      "price": 278.91,
-      "original_price": 397.08,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_851523-MLA105599734506_012026-O.webp",
-      "affiliate_url": "https://meli.la/18FVeBt",
-      "published_at": "2026-12-28T00:26:35.945423+00:00"
     }
   ]
 }

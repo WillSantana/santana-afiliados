@@ -84,12 +84,12 @@ const STORES = [
 ];
 
 const GIFT_CATEGORIES = [
-  { key: 'all', slug: '', emoji: '🎄', label: 'Todos os Presentes', short: 'Todos', title: 'Especial de Natal | Garimpo de Ofertas' },
-  { key: 'gift_male', slug: '/presentes-masculinos', emoji: '🎁', label: 'Presente Masculino', short: 'Masculino', title: 'Presentes Masculinos de Natal | Garimpo de Ofertas' },
-  { key: 'gift_female', slug: '/presentes-femininos', emoji: '🎀', label: 'Presente Feminino', short: 'Feminino', title: 'Presentes Femininos de Natal | Garimpo de Ofertas' },
-  { key: 'gift_kids', slug: '/presentes-infantil', emoji: '🧸', label: 'Infantil', short: 'Infantil', title: 'Presentes Infantis de Natal | Garimpo de Ofertas' },
-  { key: 'gift_pet', slug: '/presentes-pet', emoji: '🐾', label: 'Pet', short: 'Pet', title: 'Presentes para Pets de Natal | Garimpo de Ofertas' },
-  { key: 'gift_secret_santa', slug: '/amigo-oculto', emoji: '🎅', label: 'Amigo Oculto (até R$ 80)', short: 'Amigo Oculto', title: 'Presentes para Amigo Oculto até R$ 80 | Garimpo de Ofertas' },
+  { key: 'all', slug: '', emoji: '🥂', label: 'Todas as Ofertas', short: 'Todas', title: 'Especial de Ano Novo 2027 | Garimpo de Ofertas' },
+  { key: 'gift_male', slug: '/presentes-masculinos', emoji: '👔', label: 'Masculino', short: 'Masculino', title: 'Ofertas Masculinas de Ano Novo | Garimpo de Ofertas' },
+  { key: 'gift_female', slug: '/presentes-femininos', emoji: '✨', label: 'Feminino', short: 'Feminino', title: 'Ofertas Femininas de Ano Novo | Garimpo de Ofertas' },
+  { key: 'gift_kids', slug: '/presentes-infantil', emoji: '🧸', label: 'Infantil', short: 'Infantil', title: 'Ofertas Infantis de Ano Novo | Garimpo de Ofertas' },
+  { key: 'gift_pet', slug: '/presentes-pet', emoji: '🐾', label: 'Pet', short: 'Pet', title: 'Ofertas Pet de Ano Novo | Garimpo de Ofertas' },
+  { key: 'gift_secret_santa', slug: '/amigo-oculto', emoji: '💸', label: 'Achados até R$ 80', short: 'Até R$ 80', title: 'Achados de Ano Novo até R$ 80 | Garimpo de Ofertas' },
 ];
 
 const EXTRA_CATEGORIES = [
@@ -303,29 +303,30 @@ export default function App() {
 
   return (
     <>
-      {/* Barra superior natalina para o Grupo VIP */}
-      <div className="vip-banner xmas-banner">
-        <span>🎄 Especial de Natal: receba presentes com desconto real e cupons no Grupo VIP {payload.vip_group_name || 'GARIMPO DE OFERTAS'}</span>
+      {/* Barra superior Ano Novo 2027 para o Grupo VIP */}
+      <div className="vip-banner newyear-banner">
+        <span>🥂 Especial de Ano Novo 2027: receba ofertas da Virada com desconto real no Grupo VIP {payload.vip_group_name || 'GARIMPO DE OFERTAS'}</span>
         {payload.vip_invite_link && (
           <a
-            href={payload.vip_invite_link}
+            href="/vip"
             target="_blank"
             rel="noopener noreferrer"
             className="vip-banner-btn"
+            onClick={() => trackMetaEvent('Lead', { content_name: payload.vip_group_name || 'GARIMPO DE OFERTAS' })}
           >
-            🎁 Entrar no Grupo VIP →
+            ✨ Entrar no Grupo VIP →
           </a>
         )}
       </div>
 
-      {/* Header institucional com toque natalino clássico */}
-      <header className="site-header xmas-header">
+      {/* Header institucional com toque elegante de Ano Novo 2027 */}
+      <header className="site-header newyear-header">
         <div className="header-inner">
           <button type="button" className="brand-btn" onClick={goHome}>
             <img src="/favicon.svg" alt="Garimpo de Ofertas" className="brand-logo" />
             <span className="brand-text">
-              <span className="brand-name">GARIMPO <span>DE NATAL 🎄</span></span>
-              <span className="brand-sub">Presentes verificados em lojas oficiais</span>
+              <span className="brand-name">GARIMPO <span>2027 ✨</span></span>
+              <span className="brand-sub">Ofertas da Virada em lojas oficiais</span>
             </span>
           </button>
 
@@ -485,26 +486,26 @@ export default function App() {
               </div>
             )}
 
-            {/* Hero Clássico de Natal + Atalhos de Presentes */}
-            <section className="xmas-hero">
-              <div className="xmas-hero-top">
-                <span className="xmas-pill">✨ ESPECIAL DE NATAL · GUIA DE PRESENTES ✨</span>
-                <h1 className="xmas-hero-title">Presentes de Natal com Desconto Real</h1>
-                <p className="xmas-hero-sub">
-                  Curadoria clássica de Natal para você acertar no presente — Masculino, Feminino, Infantil, Pet e Amigo Oculto direto nas lojas oficiais.
+            {/* Hero Ano Novo 2027 + Atalhos da Virada */}
+            <section className="newyear-hero">
+              <div className="newyear-hero-top">
+                <span className="newyear-pill">🥂 ESPECIAL DE ANO NOVO · VIRADA 2027 ✨</span>
+                <h1 className="newyear-hero-title">Ofertas da Virada com Desconto Real</h1>
+                <p className="newyear-hero-sub">
+                  Comece 2027 economizando de verdade — achados verificados na Shopee, Mercado Livre e Amazon com links diretos para as lojas oficiais.
                 </p>
               </div>
-              <div className="xmas-gift-grid">
+              <div className="newyear-gift-grid">
                 {GIFT_CATEGORIES.map((cat) => (
                   <button
                     key={cat.key}
                     type="button"
-                    className={`xmas-gift-card ${categoryFilter === cat.key ? 'active' : ''}`}
+                    className={`newyear-gift-card ${categoryFilter === cat.key ? 'active' : ''}`}
                     onClick={() => selectCategory(cat.key)}
                   >
-                    <span className="xmas-gift-emoji">{cat.emoji}</span>
-                    <span className="xmas-gift-label">{cat.short}</span>
-                    <span className="xmas-gift-count">{giftCounts[cat.key] || 0} ofertas</span>
+                    <span className="newyear-gift-emoji">{cat.emoji}</span>
+                    <span className="newyear-gift-label">{cat.short}</span>
+                    <span className="newyear-gift-count">{giftCounts[cat.key] || 0} ofertas</span>
                   </button>
                 ))}
               </div>
