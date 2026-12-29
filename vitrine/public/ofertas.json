@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:33:04.657974+00:00",
+  "generated_at": "2026-12-29T22:05:19.312504+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2923,
-    "offers_with_discount": 2797,
+    "total_offers_analyzed": 2924,
+    "offers_with_discount": 2798,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.58
+    "avg_savings_brl": 167.53
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14525",
+      "item_id": "SHP720527191_42334074087",
+      "title": "Potes Herméticos Vidro 370ml Com Tampa Para Alimentos Mantimentos Marmita Fitness Organização",
+      "price": 28.9,
+      "original_price": 48.98,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lk-mszm54432whw99",
+      "affiliate_url": "https://s.shopee.com.br/5AvDRJXi3N",
+      "published_at": "2026-12-29T21:56:09.335329+00:00"
+    },
     {
       "id": "14522",
       "item_id": "SHP1624221060_18598354828",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgqecifsm0hx39",
       "affiliate_url": "https://s.shopee.com.br/70MpSoVNUI",
       "published_at": "2026-12-28T13:31:24.686140+00:00"
-    },
-    {
-      "id": "13933",
-      "item_id": "SHP582386382_21398674525",
-      "title": "Cadeira Gamer Xtreme Maximum Orion Conforto Ergonômico e Design Premium para Gamers de Alta Performance",
-      "price": 314.9,
-      "original_price": 1015.81,
-      "discount_pct": 69,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mb-mwufcfcbeosi46",
-      "affiliate_url": "https://s.shopee.com.br/40jDsJwdjz",
-      "published_at": "2026-12-28T13:19:27.067945+00:00"
     }
   ]
 }
