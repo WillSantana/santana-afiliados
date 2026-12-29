@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:01:33.307934+00:00",
+  "generated_at": "2026-12-29T21:33:04.657974+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2922,
-    "offers_with_discount": 2796,
+    "total_offers_analyzed": 2923,
+    "offers_with_discount": 2797,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.55
+    "avg_savings_brl": 167.58
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14522",
+      "item_id": "SHP1624221060_18598354828",
+      "title": "Guelph Kit Mochila Escolar Infantil de Rodinhas 3 Peças Rosa com Lancheira Térmica e Estojo 31L",
+      "price": 339.9,
+      "original_price": 596.32,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ld-mwrkk5tzflz4c8",
+      "affiliate_url": "https://s.shopee.com.br/70Mrb5MiwP",
+      "published_at": "2026-12-29T21:31:43.296214+00:00"
+    },
     {
       "id": "14493",
       "item_id": "SHP1107644568_22193849980",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mb-mwufcfcbeosi46",
       "affiliate_url": "https://s.shopee.com.br/40jDsJwdjz",
       "published_at": "2026-12-28T13:19:27.067945+00:00"
-    },
-    {
-      "id": "13944",
-      "item_id": "SHP695401829_22995887563",
-      "title": "Roupão Plush Microfibra Adulto Extra Macio Unissex Várias Cores Tamanho Único Luxo",
-      "price": 49.9,
-      "original_price": 118.81,
-      "discount_pct": 58,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lu-mqf4se61klq883",
-      "affiliate_url": "https://s.shopee.com.br/50bl3jhPEO",
-      "published_at": "2026-12-28T13:05:10.704581+00:00"
     }
   ]
 }
