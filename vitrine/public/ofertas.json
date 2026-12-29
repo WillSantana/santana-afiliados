@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:22:21.938257+00:00",
+  "generated_at": "2026-12-29T01:56:31.045026+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2862,
-    "offers_with_discount": 2740,
+    "total_offers_analyzed": 2865,
+    "offers_with_discount": 2743,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.38
+    "avg_savings_brl": 168.27
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "14251",
+      "item_id": "SHP1426423897_23599671693",
+      "title": "Kit 3 ou 6 Tapete De Banheiro 45x70cm Pezinho Piso Luxo Atoalhado 100% Algodão Premium",
+      "price": 29.9,
+      "original_price": 69.53,
+      "discount_pct": 57,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-820lf-mue1ofvyqghs42",
+      "affiliate_url": "https://s.shopee.com.br/5LEcI2NP4N",
+      "published_at": "2026-12-29T01:33:49.120249+00:00"
+    },
+    {
+      "id": "14250",
+      "item_id": "SHP408715442_22499247158",
+      "title": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
+      "price": 31.99,
+      "original_price": 58.16,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mik9ovwbhszk62",
+      "affiliate_url": "https://s.shopee.com.br/1BP3KElABD",
+      "published_at": "2026-12-29T01:31:43.978984+00:00"
+    },
+    {
+      "id": "14249",
+      "item_id": "SHP1245807039_43181423633",
+      "title": "Body modelador feminino colombiano com 9 barbatanas |         Cinta de Alta Compressão com Controle Abdominal Duplo CQ2P",
+      "price": 116.66,
+      "original_price": 233.32,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-823ps-moy1powl0rgr29",
+      "affiliate_url": "https://s.shopee.com.br/gSmirgqdn",
+      "published_at": "2026-12-29T01:25:09.763837+00:00"
+    },
     {
       "id": "14248",
       "item_id": "SHP1117817997_22498546310",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_908342-MLA109134570338_042026-O.webp",
       "affiliate_url": "https://meli.la/1R2ASoF",
       "published_at": "2026-12-27T21:35:46.979439+00:00"
-    },
-    {
-      "id": "13735",
-      "item_id": "SHP1258087913_21899706277",
-      "title": "Pendente Lustre Moderno 8 Lampadas para sala salão cozinha quarto e comercio",
-      "price": 65.9,
-      "original_price": 387.65,
-      "discount_pct": 83,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgdl85m8zxfpfe",
-      "affiliate_url": "https://s.shopee.com.br/40jCg67JS1",
-      "published_at": "2026-12-27T19:47:51.125502+00:00"
-    },
-    {
-      "id": "13736",
-      "item_id": "MLB65461162",
-      "title": "Fone De Ouvido Para Capacete Moto Bluetooth Motoboy Headset Rgb Sem Fio Comunicador Woosh",
-      "price": 40.99,
-      "original_price": 155.0,
-      "discount_pct": 74,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_705624-MLA120956340977_112026-O.webp",
-      "affiliate_url": "https://meli.la/1bNTbiX",
-      "published_at": "2026-12-27T19:26:38.315953+00:00"
-    },
-    {
-      "id": "13708",
-      "item_id": "SHP1344304961_58256996998",
-      "title": "Tamanco Feminino Salto Baixo Bico Quadrado Laço Conforto Elegante Sandália Casual Dia a Dia Fashion",
-      "price": 54.9,
-      "original_price": 109.8,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-mojzxln1crnqb7",
-      "affiliate_url": "https://s.shopee.com.br/8KsBoWPC9h",
-      "published_at": "2026-12-27T19:04:25.978675+00:00"
     }
   ]
 }
