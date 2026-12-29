@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:51:05.137614+00:00",
+  "generated_at": "2026-12-29T11:24:32.634307+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2866,
-    "offers_with_discount": 2744,
+    "total_offers_analyzed": 2869,
+    "offers_with_discount": 2747,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.21
+    "avg_savings_brl": 168.12
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "14262",
+      "item_id": "SHP316461367_23593055811",
+      "title": "Tapete 2,00 x 1,50 Felpudo Sala Quarto Varias Cores",
+      "price": 72.9,
+      "original_price": 155.11,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rd63-lvx6rfwgt5d049",
+      "affiliate_url": "https://s.shopee.com.br/6VQaKFID82",
+      "published_at": "2026-12-29T11:20:48.691444+00:00"
+    },
+    {
+      "id": "14282",
+      "item_id": "MLB50969758",
+      "title": "Kit Nível A Laser Verde 12 Linhas Esquadro + Suporte + Tripé Recarregavel Profissional Prumo Autonivelante Nano Bateria",
+      "price": 197.98,
+      "original_price": 329.97,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_609947-MLA100070739765_122025-O.webp",
+      "affiliate_url": "https://meli.la/1epzhCD",
+      "published_at": "2026-12-29T11:15:05.059717+00:00"
+    },
+    {
+      "id": "14264",
+      "item_id": "SHP1516580439_58271128123",
+      "title": "Vestido Feminino Curto Canelado Tubinho Justo Alcinha Ribana Premium Colado ao Corpo Moda Blogueira Verão",
+      "price": 33.99,
+      "original_price": 69.37,
+      "discount_pct": 51,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ld-mw73ngu3v3syde",
+      "affiliate_url": "https://s.shopee.com.br/qmDYlDzWy",
+      "published_at": "2026-12-29T11:07:32.915309+00:00"
+    },
     {
       "id": "14254",
       "item_id": "SHP1833054169_22495009049",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_632620-MLA99984578001_112025-O.webp",
       "affiliate_url": "https://meli.la/2nuxYNd",
       "published_at": "2026-12-27T23:11:22.647638+00:00"
-    },
-    {
-      "id": "13800",
-      "item_id": "SHP528145017_23697635134",
-      "title": "Porta Toalha Suporte Toalheiro Banheiro Duplo Aço Inox Premium Retratil 90° Sem adesivos, precisa fazer furos",
-      "price": 63.99,
-      "original_price": 199.97,
-      "discount_pct": 68,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxo6z02vyelyb6",
-      "affiliate_url": "https://s.shopee.com.br/1qeiJlv4sO",
-      "published_at": "2026-12-27T22:25:57.805385+00:00"
-    },
-    {
-      "id": "13814",
-      "item_id": "MLB22923007",
-      "title": "Jogo Puyo Puyo Tetris para Nintendo Switch Mídia Física",
-      "price": 99.99,
-      "original_price": 949.9,
-      "discount_pct": 89,
-      "coupon": "MILIKBS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_930017-MLA100360458784_122025-O.webp",
-      "affiliate_url": "https://meli.la/2sX2ruy",
-      "published_at": "2026-12-27T22:23:16.129177+00:00"
-    },
-    {
-      "id": "13803",
-      "item_id": "MLB79317765",
-      "title": "Stellar Blade Complete Steelbook Edition Switch 2 Midia Fisica",
-      "price": 449.99,
-      "original_price": 670.85,
-      "discount_pct": 33,
-      "coupon": "VADSJYE",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_636753-MLA116165641870_092026-O.webp",
-      "affiliate_url": "https://meli.la/1xqm8rC",
-      "published_at": "2026-12-27T22:20:54.890462+00:00"
     }
   ]
 }
