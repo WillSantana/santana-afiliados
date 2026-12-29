@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:19:37.181202+00:00",
+  "generated_at": "2026-12-29T17:51:49.788513+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2908,
-    "offers_with_discount": 2782,
+    "total_offers_analyzed": 2909,
+    "offers_with_discount": 2783,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.0
+    "avg_savings_brl": 166.96
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14422",
+      "item_id": "MLB32640024",
+      "title": "Ducha Higiênica Completa Quadrada 1/4 de Volta Metal Cromado com Suporte e Mangueira 120cm - SOFTINOX",
+      "price": 78.9,
+      "original_price": 131.9,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_802918-MLA95845916167_102025-O.webp",
+      "affiliate_url": "https://meli.la/1HFycmL",
+      "published_at": "2026-12-29T17:34:14.754697+00:00"
+    },
     {
       "id": "14358",
       "item_id": "SHP1578655398_23594375973",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
       "affiliate_url": "https://s.shopee.com.br/1W1smn3SCO",
       "published_at": "2026-12-28T11:27:04.899482+00:00"
-    },
-    {
-      "id": "13917",
-      "item_id": "SHP1906331353_58273372635",
-      "title": "Banquinho Dobrável Portátil com Bolsa de Alça de Ombro, Banco Camping Pesca Suporta 120kg",
-      "price": 52.9,
-      "original_price": 80.15,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lm-mvoclyzde32ac0",
-      "affiliate_url": "https://s.shopee.com.br/1W1smV2Giz",
-      "published_at": "2026-12-28T11:24:10.966705+00:00"
     }
   ]
 }
