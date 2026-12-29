@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:06:06.899188+00:00",
+  "generated_at": "2026-12-29T12:38:07.233618+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2877,
-    "offers_with_discount": 2755,
+    "total_offers_analyzed": 2879,
+    "offers_with_discount": 2756,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.8
+    "avg_savings_brl": 167.75
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "14294",
+      "item_id": "SHP1720970864_45968344708",
+      "title": "Posterzine SupeN - Zelda: Ocarina of Time - 50cm x 70cm",
+      "price": 29.9,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "4FFD3Z3MBR0",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258y-mtgoj5ssvhtz0d",
+      "affiliate_url": "https://s.shopee.com.br/5AvCoH3nRX",
+      "published_at": "2026-12-29T12:29:29.977344+00:00"
+    },
+    {
+      "id": "14268",
+      "item_id": "SHP1545872929_22498717260",
+      "title": "Máquina Para Fazer Redonda/Coração/Donuts Waffles Em Forma Rosquinhas Pequena Portátil 350w Mini Elétrico110V e 220V",
+      "price": 49.0,
+      "original_price": 79.03,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc25dypyo813f0",
+      "affiliate_url": "https://s.shopee.com.br/2Lb1PqRc9u",
+      "published_at": "2026-12-29T12:16:55.709091+00:00"
+    },
     {
       "id": "14271",
       "item_id": "SHP667672441_58258190467",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_997926-MLB117973927506_102026-O.webp",
       "affiliate_url": "https://meli.la/2qamSbk",
       "published_at": "2026-12-28T00:17:54.128317+00:00"
-    },
-    {
-      "id": "13860",
-      "item_id": "SHP696927401_53567246660",
-      "title": "Pijama família Adulto e Infantil Natal e Ano novo Combinadinhos",
-      "price": 54.95,
-      "original_price": 99.91,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259f-msngsg6trz7pcb",
-      "affiliate_url": "https://s.shopee.com.br/1D4FyIuZL",
-      "published_at": "2026-12-28T00:15:34.187174+00:00"
-    },
-    {
-      "id": "13827",
-      "item_id": "MLB20961949",
-      "title": "No Man's Sky Nintendo Switch Físico Legendado PT",
-      "price": 198.26,
-      "original_price": 305.02,
-      "discount_pct": 35,
-      "coupon": "MILIKBS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_840579-MLA99925133063_112025-O.webp",
-      "affiliate_url": "https://meli.la/2cPszx4",
-      "published_at": "2026-12-28T00:13:24.987263+00:00"
     }
   ]
 }
