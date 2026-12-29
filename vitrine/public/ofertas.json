@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:11:20.535544+00:00",
+  "generated_at": "2026-12-29T15:43:22.313623+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2899,
-    "offers_with_discount": 2773,
+    "total_offers_analyzed": 2902,
+    "offers_with_discount": 2776,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.13
+    "avg_savings_brl": 167.15
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "14354",
+      "item_id": "MLB2085859759",
+      "title": "Kit Hidrabene Linha Clareadora Sabonete Serum E Protetor 70",
+      "price": 68.53,
+      "original_price": 219.49,
+      "discount_pct": 69,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "beauty",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_874695-MLB117658328489_092026-O.webp",
+      "affiliate_url": "https://meli.la/1vtraMY",
+      "published_at": "2026-12-29T15:36:58.166678+00:00"
+    },
+    {
+      "id": "14353",
+      "item_id": "MLB65604524",
+      "title": "Monitor Gamer Acer 27 KA272 Full HD 144Hz VA 1ms FreeSync",
+      "price": 657.0,
+      "original_price": 989.98,
+      "discount_pct": 34,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_844283-MLA118251872361_092026-O.webp",
+      "affiliate_url": "https://meli.la/2xnA28A",
+      "published_at": "2026-12-29T15:32:32.337210+00:00"
+    },
+    {
+      "id": "14263",
+      "item_id": "SHP1603816379_58251122703",
+      "title": "INOVA Caixa de Som Estéreo Portátil 16W Som Poderoso LED RGB FM Festa Ao Ar Livre Envio Imediato",
+      "price": 99.6,
+      "original_price": 166.0,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m1-mulkha0n6kg1ed",
+      "affiliate_url": "https://s.shopee.com.br/5AvCzkkZI2",
+      "published_at": "2026-12-29T15:24:15.859639+00:00"
+    },
     {
       "id": "14265",
       "item_id": "SHP1203365876_58263608664",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_630108-MLA109105516805_032026-O.webp",
       "affiliate_url": "https://meli.la/2vZL3q9",
       "published_at": "2026-12-28T02:59:24.293912+00:00"
-    },
-    {
-      "id": "13891",
-      "item_id": "SHP1855468372_58265041953",
-      "title": "Tapete Higiênico para Caixa de Areia de Gatos Anti Sujeira Coletor De Areia EVA 55x75 cm",
-      "price": 42.0,
-      "original_price": 100.0,
-      "discount_pct": 58,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259g-mr57ho9hi0hx60",
-      "affiliate_url": "https://s.shopee.com.br/2LazCsUYZG",
-      "published_at": "2026-12-28T02:50:11.115686+00:00"
-    },
-    {
-      "id": "13889",
-      "item_id": "SHP863590407_23499422626",
-      "title": "Kit Churrasco 9 peças Personalizado Estojo Tábua Faca Garfo Nome Time Logo",
-      "price": 187.43,
-      "original_price": 249.91,
-      "discount_pct": 25,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lh-mppfnenpi60y4d",
-      "affiliate_url": "https://s.shopee.com.br/9ARJIedEAR",
-      "published_at": "2026-12-28T02:09:40.872917+00:00"
-    },
-    {
-      "id": "13888",
-      "item_id": "SHP300674140_58257239451",
-      "title": "Pijama Baby Doll Malha Fria Tecido Fresquinho Roupa De Dormir Lingerie Confortável  Molinho  Sensual Renda",
-      "price": 28.99,
-      "original_price": 54.7,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m6-mm0pqa1jtx4w80",
-      "affiliate_url": "https://s.shopee.com.br/9fNZtKz7UD",
-      "published_at": "2026-12-28T02:06:15.539708+00:00"
     }
   ]
 }
