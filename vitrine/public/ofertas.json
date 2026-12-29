@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:38:07.233618+00:00",
+  "generated_at": "2026-12-29T13:15:18.360861+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2879,
-    "offers_with_discount": 2756,
+    "total_offers_analyzed": 2883,
+    "offers_with_discount": 2760,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.75
+    "avg_savings_brl": 167.64
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "14300",
+      "item_id": "SHP1106677221_23298379066",
+      "title": "Tênis Masculino Oldsen original caminhada esportivo confortável corrida barato promoção varias cores",
+      "price": 59.9,
+      "original_price": 99.83,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m86o1xj19ptda1",
+      "affiliate_url": "https://s.shopee.com.br/Lpx5wxUtA",
+      "published_at": "2026-12-29T13:11:40.946350+00:00"
+    },
+    {
+      "id": "14306",
+      "item_id": "SHP277532736_21397416329",
+      "title": "6 Gelox Placa De Gelo Reutilizável Bolsa Térmica Cooler Caixa Térmica Gel 200ml",
+      "price": 26.87,
+      "original_price": 48.85,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3dnfys3ehx435",
+      "affiliate_url": "https://s.shopee.com.br/3g6P3UQDjm",
+      "published_at": "2026-12-29T12:57:30.274286+00:00"
+    },
+    {
+      "id": "14302",
+      "item_id": "SHP1227111494_58271179931",
+      "title": "Calçadeira Recamier Baú Estofada 100cm para cama Solteiro",
+      "price": 299.9,
+      "original_price": 599.8,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8258z-muifi7svhs78e9",
+      "affiliate_url": "https://s.shopee.com.br/BWWskl9S7",
+      "published_at": "2026-12-29T12:49:07.677072+00:00"
+    },
+    {
+      "id": "14292",
+      "item_id": "SHP1588651056_22399253143",
+      "title": "Widi Care Kit Jubinha Efeito Levinho Infantil Totalmente Liberado",
+      "price": 67.43,
+      "original_price": 96.33,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-81zts-miq0llj5zbwo30",
+      "affiliate_url": "https://s.shopee.com.br/80FOBEyelv",
+      "published_at": "2026-12-29T12:44:37.598732+00:00"
+    },
     {
       "id": "14294",
       "item_id": "SHP1720970864_45968344708",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_851523-MLA105599734506_012026-O.webp",
       "affiliate_url": "https://meli.la/18FVeBt",
       "published_at": "2026-12-28T00:26:35.945423+00:00"
-    },
-    {
-      "id": "13846",
-      "item_id": "SHP437029525_57461433604",
-      "title": "Óleo Corporal Beijável Sabores Morango Vanilla Amarula Hidratante Para Massagem 120ml",
-      "price": 28.97,
-      "original_price": 48.28,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-823qo-mownljk8nhfmb0",
-      "affiliate_url": "https://s.shopee.com.br/2qXFdlomOB",
-      "published_at": "2026-12-28T00:24:12.760499+00:00"
-    },
-    {
-      "id": "13788",
-      "item_id": "MLB4930586574",
-      "title": "Bermuda Masculina Tactel Short Academia Treino Plus Size G3",
-      "price": 35.13,
-      "original_price": 54.9,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "fashion",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_923390-MLB118933210475_102026-O-bermuda-masculina-tactel-short-academia-treino-plus-size-g3.webp",
-      "affiliate_url": "https://meli.la/13GVLRy",
-      "published_at": "2026-12-28T00:22:03.225652+00:00"
-    },
-    {
-      "id": "13851",
-      "item_id": "SHP1628489722_23099139868",
-      "title": "Vestido Feminino Moda Kids Bebe Com laço Charmoso Babado Duplo Vestido Infantil Para Meninas",
-      "price": 55.9,
-      "original_price": 118.94,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lh-mqf5gkg7pfy937",
-      "affiliate_url": "https://s.shopee.com.br/6VQY0DrEbx",
-      "published_at": "2026-12-28T00:20:01.349594+00:00"
-    },
-    {
-      "id": "13825",
-      "item_id": "MLB2113519257",
-      "title": "Jogo Classic Sonic Collection Switch Midia Fisica",
-      "price": 284.97,
-      "original_price": 379.71,
-      "discount_pct": 25,
-      "coupon": "MILIKBS",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_997926-MLB117973927506_102026-O.webp",
-      "affiliate_url": "https://meli.la/2qamSbk",
-      "published_at": "2026-12-28T00:17:54.128317+00:00"
     }
   ]
 }
