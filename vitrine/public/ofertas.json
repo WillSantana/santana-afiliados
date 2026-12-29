@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:48:10.981406+00:00",
+  "generated_at": "2026-12-29T14:26:23.008232+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2886,
-    "offers_with_discount": 2761,
+    "total_offers_analyzed": 2891,
+    "offers_with_discount": 2765,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.6
+    "avg_savings_brl": 167.46
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "14299",
+      "item_id": "SHP1103633550_21599233144",
+      "title": "Torneira Para Cozinha Gourmet Misturador Monocomando Em Aço Inox Escovado",
+      "price": 79.99,
+      "original_price": 242.39,
+      "discount_pct": 67,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwv90pr4diqf9d",
+      "affiliate_url": "https://s.shopee.com.br/2BHbMekTKU",
+      "published_at": "2026-12-29T14:22:41.841660+00:00"
+    },
+    {
+      "id": "14324",
+      "item_id": "SHP1392831928_23393614142",
+      "title": "55-65cm Sports Yoga Pilates Fitness Ball com bomba grátis cor enviada aleatoriamente",
+      "price": 39.99,
+      "original_price": 99.98,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m4-mm1hblss66tje4",
+      "affiliate_url": "https://s.shopee.com.br/8fV569xR59",
+      "published_at": "2026-12-29T14:15:04.777044+00:00"
+    },
+    {
+      "id": "14314",
+      "item_id": "SHP401520312_21350063820",
+      "title": "Kit 10 Calcinhas de Algodão Fio Dental Lingerie Feminina Adulto",
+      "price": 35.9,
+      "original_price": 70.39,
+      "discount_pct": 49,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhmh9ne3n4zl46",
+      "affiliate_url": "https://s.shopee.com.br/1W1uYWjET0",
+      "published_at": "2026-12-29T14:08:43.933406+00:00"
+    },
+    {
+      "id": "14308",
+      "item_id": "SHP1744107276_58256329472",
+      "title": "Caminhão Grande Caçamba Basculante Brinquedo 66CM Brinquedo Infantil Menino Criança Caminhoneiro",
+      "price": 29.99,
+      "original_price": 57.67,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-mmde780dophib7",
+      "affiliate_url": "https://s.shopee.com.br/60UJrKHkAi",
+      "published_at": "2026-12-29T14:02:12.617532+00:00"
+    },
+    {
+      "id": "14311",
+      "item_id": "SHP1609735381_58222714954",
+      "title": "Metaphor ReFantazio Steelbook Edition Switch 2",
+      "price": 329.97,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "4FFD3Z3MBR0",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259o-mvdn0kied81t21",
+      "affiliate_url": "https://s.shopee.com.br/7pvy4gVoll",
+      "published_at": "2026-12-29T13:55:04.889864+00:00"
+    },
     {
       "id": "14315",
       "item_id": "SHP1609735381_58276509493",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_976553-MLB82456116250_022025-O.webp",
       "affiliate_url": "https://meli.la/2AHpRBF",
       "published_at": "2026-12-28T00:44:36.173085+00:00"
-    },
-    {
-      "id": "13838",
-      "item_id": "SHP1211235121_19298143260",
-      "title": "Cinta Modeladora Shorts Alta Compressão Discreta com 4 Barbatanas Não Enrola Empina Bumbum",
-      "price": 25.99,
-      "original_price": 49.98,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l9-msfwvnedhtdzb9",
-      "affiliate_url": "https://s.shopee.com.br/30qfrJjmad",
-      "published_at": "2026-12-28T00:42:16.244332+00:00"
-    },
-    {
-      "id": "13862",
-      "item_id": "MLB6198134734",
-      "title": "Conjunto Fitness Bicolor Feminino Academia Suplex Premium",
-      "price": 66.25,
-      "original_price": 149.9,
-      "discount_pct": 56,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_937356-MLB105238435700_012026-O-conjunto-fitness-bicolor-feminino-academia-suplex-premium.webp",
-      "affiliate_url": "https://meli.la/2Pg87Cr",
-      "published_at": "2026-12-28T00:40:08.186202+00:00"
-    },
-    {
-      "id": "13841",
-      "item_id": "SHP1077858993_58256079456",
-      "title": "Conjunto de Gelo 64 Unidades Duas Camadas | Gelo na Hora, Produz e Armazena Tudo em Um Kit",
-      "price": 32.99,
-      "original_price": 59.98,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m5-mlc7ex7cvhtz83",
-      "affiliate_url": "https://s.shopee.com.br/115bTKHDCa",
-      "published_at": "2026-12-28T00:37:39.502557+00:00"
-    },
-    {
-      "id": "13866",
-      "item_id": "MLB4523229626",
-      "title": "Esmerilhadeira Lixadeira Angular Dewalt 800w + acessórios",
-      "price": 443.94,
-      "original_price": 739.9,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_912430-MLB118813432356_102026-O-esmerilhadeira-lixadeira-angular-dewalt-800wacessorios.webp",
-      "affiliate_url": "https://meli.la/2gZvbPg",
-      "published_at": "2026-12-28T00:35:35.614150+00:00"
-    },
-    {
-      "id": "13842",
-      "item_id": "SHP1648674691_54367737970",
-      "title": "Dois ou Um Calça DUNA Social Pantalona Cintura Alta Elegante PROMOCAO",
-      "price": 32.86,
-      "original_price": 64.43,
-      "discount_pct": 49,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m8-muuwrrgiuw3n38",
-      "affiliate_url": "https://s.shopee.com.br/60UHQD1S9l",
-      "published_at": "2026-12-28T00:33:12.755752+00:00"
     }
   ]
 }
