@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:24:27.492857+00:00",
+  "generated_at": "2026-12-29T13:48:10.981406+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,7 +10,7 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2884,
+    "total_offers_analyzed": 2886,
     "offers_with_discount": 2761,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "14315",
+      "item_id": "SHP1609735381_58276509493",
+      "title": "Avatar Frontiers of Pandora From the Ashes Edition PS5 Midia Fisica",
+      "price": 149.97,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "4FFD3Z3MBR0",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8257y-mxa38ppictueed",
+      "affiliate_url": "https://s.shopee.com.br/1BP47u8WmS",
+      "published_at": "2026-12-29T13:40:36.493571+00:00"
+    },
+    {
+      "id": "14312",
+      "item_id": "SHP594422693_41535287404",
+      "title": "Assassins Creed Shadows Limited Edition PS5 Midia Fisica",
+      "price": 189.97,
+      "original_price": null,
+      "discount_pct": 0,
+      "coupon": "4FFD3Z3MBR0",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259b-muhzhoa0b0nc72",
+      "affiliate_url": "https://s.shopee.com.br/4qIMTNMDcA",
+      "published_at": "2026-12-29T13:32:56.311863+00:00"
+    },
     {
       "id": "14317",
       "item_id": "MLB4004455537",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m8-muuwrrgiuw3n38",
       "affiliate_url": "https://s.shopee.com.br/60UHQD1S9l",
       "published_at": "2026-12-28T00:33:12.755752+00:00"
-    },
-    {
-      "id": "13867",
-      "item_id": "MLB49590553",
-      "title": "Cafeína 200mg 120 Comprimidos Growth Supplements",
-      "price": 54.9,
-      "original_price": 89.9,
-      "discount_pct": 39,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_723182-MLA111876996205_052026-O.webp",
-      "affiliate_url": "https://meli.la/2ahnRUr",
-      "published_at": "2026-12-28T00:31:05.849746+00:00"
-    },
-    {
-      "id": "13844",
-      "item_id": "SHP386229377_20797806056",
-      "title": "Devocional 365 dias Priorize Deus 2025 | Capa Dura | Michel Simplício",
-      "price": 34.9,
-      "original_price": 49.86,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8dw2i3av6cx68",
-      "affiliate_url": "https://s.shopee.com.br/9pgzywcnYW",
-      "published_at": "2026-12-28T00:28:42.650009+00:00"
     }
   ]
 }
