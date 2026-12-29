@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:56:31.045026+00:00",
+  "generated_at": "2026-12-29T02:32:03.373730+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2865,
-    "offers_with_discount": 2743,
+    "total_offers_analyzed": 2866,
+    "offers_with_discount": 2744,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.27
+    "avg_savings_brl": 168.21
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14254",
+      "item_id": "SHP1833054169_22495009049",
+      "title": "Alicates Profissionais CR-V Eletricista, Pliers, Crimping Tool e Cutting Wire Stripper",
+      "price": 29.99,
+      "original_price": 56.58,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l6-mp8z93aijgg1d3",
+      "affiliate_url": "https://s.shopee.com.br/4fyvXjwLpx",
+      "published_at": "2026-12-29T02:16:27.010947+00:00"
+    },
     {
       "id": "14251",
       "item_id": "SHP1426423897_23599671693",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_636753-MLA116165641870_092026-O.webp",
       "affiliate_url": "https://meli.la/1xqm8rC",
       "published_at": "2026-12-27T22:20:54.890462+00:00"
-    },
-    {
-      "id": "13760",
-      "item_id": "MLB67534408",
-      "title": "Copo Térmico Inox Garrafa Café Com Display Digital Temperatura Para Quente E Frio",
-      "price": 41.95,
-      "original_price": 84.9,
-      "discount_pct": 51,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_908342-MLA109134570338_042026-O.webp",
-      "affiliate_url": "https://meli.la/1R2ASoF",
-      "published_at": "2026-12-27T21:35:46.979439+00:00"
     }
   ]
 }
