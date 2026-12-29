@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:43:22.313623+00:00",
+  "generated_at": "2026-12-29T16:15:22.712726+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2902,
-    "offers_with_discount": 2776,
+    "total_offers_analyzed": 2905,
+    "offers_with_discount": 2779,
     "avg_discount_pct": 44.1,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.15
+    "avg_savings_brl": 167.05
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "14346",
+      "item_id": "SHP785541033_58265642958",
+      "title": "Botina feminina masculina bordada estilo e conforto",
+      "price": 48.9,
+      "original_price": 90.56,
+      "discount_pct": 46,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820li-mujjhyo3wu8369",
+      "affiliate_url": "https://s.shopee.com.br/40jFckvb0n",
+      "published_at": "2026-12-29T16:07:43.866384+00:00"
+    },
+    {
+      "id": "14357",
+      "item_id": "MLB80245753",
+      "title": "Mochila Reforçada Jiesipote Para Viagem Com Compartimento Para Notebook 15.6 E À Prova D'água Preto Liso",
+      "price": 78.99,
+      "original_price": 269.0,
+      "discount_pct": 71,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_680341-MLA118784298481_102026-O.webp",
+      "affiliate_url": "https://meli.la/32Xpttv",
+      "published_at": "2026-12-29T15:50:53.260183+00:00"
+    },
+    {
+      "id": "14350",
+      "item_id": "MLB5102919153",
+      "title": "Macaquinho Infantil Uv 50+ Praia Proteção Solar Neon",
+      "price": 56.99,
+      "original_price": 75.99,
+      "discount_pct": 25,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_834369-MLB117064200992_102026-O-macaquinho-infantil-uv-50-praia-proteco-solar-neon.webp",
+      "affiliate_url": "https://meli.la/1KDt5tR",
+      "published_at": "2026-12-29T15:45:40.911292+00:00"
+    },
     {
       "id": "14354",
       "item_id": "MLB2085859759",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_882068-MLA115908784974_092026-O.webp",
       "affiliate_url": "https://meli.la/1ZmDH4U",
       "published_at": "2026-12-28T11:11:46.726019+00:00"
-    },
-    {
-      "id": "13906",
-      "item_id": "MLB40583845",
-      "title": "Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável",
-      "price": 329.0,
-      "original_price": 480.71,
-      "discount_pct": 32,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_746691-MLA118789821329_102026-O.webp",
-      "affiliate_url": "https://meli.la/1TphX2R",
-      "published_at": "2026-12-28T11:06:56.022540+00:00"
-    },
-    {
-      "id": "13907",
-      "item_id": "SHP1855095856_58219972030",
-      "title": "Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profunda e Anti-Frizz",
-      "price": 69.9,
-      "original_price": 114.59,
-      "discount_pct": 39,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ly-mw64h30g6cchb9",
-      "affiliate_url": "https://s.shopee.com.br/9ARJtAmll5",
-      "published_at": "2026-12-28T11:04:11.836499+00:00"
-    },
-    {
-      "id": "13895",
-      "item_id": "MLB66906185",
-      "title": "Teclado magnético com fio Attack Shark R85 He 75% de 8 kHz, precisão Rt de 0,005 mm, teclas Pbt de 79 teclas, teclado mecânico para jogadores com caixa de luz, trocável a quente, branco",
-      "price": 379.99,
-      "original_price": 798.0,
-      "discount_pct": 52,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_630108-MLA109105516805_032026-O.webp",
-      "affiliate_url": "https://meli.la/2vZL3q9",
-      "published_at": "2026-12-28T02:59:24.293912+00:00"
     }
   ]
 }
