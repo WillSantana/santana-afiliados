@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:15:46.167039+00:00",
+  "generated_at": "2026-12-30T18:47:33.951812+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2985,
-    "offers_with_discount": 2854,
+    "total_offers_analyzed": 2986,
+    "offers_with_discount": 2855,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.69
+    "avg_savings_brl": 167.73
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14711",
+      "item_id": "MLB75625868",
+      "title": "Panela de Pressão Cerâmica Dinda Home Premium Antiaderente Elétricos, Gás, Halógenas, Indução",
+      "price": 159.8,
+      "original_price": 439.9,
+      "discount_pct": 64,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_902933-MLA120312617777_102026-O.webp",
+      "affiliate_url": "https://meli.la/1rvzHg8",
+      "published_at": "2026-12-30T18:33:00.733994+00:00"
+    },
     {
       "id": "14703",
       "item_id": "SHP455880821_58273350703",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ld-mw73ngu3v3syde",
       "affiliate_url": "https://s.shopee.com.br/qmDYlDzWy",
       "published_at": "2026-12-29T11:07:32.915309+00:00"
-    },
-    {
-      "id": "14254",
-      "item_id": "SHP1833054169_22495009049",
-      "title": "Alicates Profissionais CR-V Eletricista, Pliers, Crimping Tool e Cutting Wire Stripper",
-      "price": 29.99,
-      "original_price": 56.58,
-      "discount_pct": 47,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l6-mp8z93aijgg1d3",
-      "affiliate_url": "https://s.shopee.com.br/4fyvXjwLpx",
-      "published_at": "2026-12-29T02:16:27.010947+00:00"
     }
   ]
 }
