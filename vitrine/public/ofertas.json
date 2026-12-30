@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:18:22.385588+00:00",
+  "generated_at": "2026-12-30T13:58:11.327945+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2963,
-    "offers_with_discount": 2832,
+    "total_offers_analyzed": 2966,
+    "offers_with_discount": 2835,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.53
+    "avg_savings_brl": 168.48
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "14590",
+      "item_id": "SHP446854418_22293490848",
+      "title": "Carrinho Dobrável Camping Praia Pesca Multiuso Carga 100kg Preto",
+      "price": 220.0,
+      "original_price": 385.96,
+      "discount_pct": 43,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825au-mr1l47c6juo60b",
+      "affiliate_url": "https://s.shopee.com.br/1BP5hYe4Rc",
+      "published_at": "2026-12-30T13:54:40.282206+00:00"
+    },
+    {
+      "id": "14627",
+      "item_id": "MLB49964166",
+      "title": "Headset Gamer Redragon Luce H888 Sem Fio Bluetooth 40mm Cor Preto",
+      "price": 299.0,
+      "original_price": 404.17,
+      "discount_pct": 26,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_943466-MLA84365477518_052025-O.webp",
+      "affiliate_url": "https://meli.la/2UeP4iH",
+      "published_at": "2026-12-30T13:41:51.797725+00:00"
+    },
+    {
+      "id": "14623",
+      "item_id": "MLB4894332183",
+      "title": "Tênis Masculino Puma Court Classic Clean Bdp",
+      "price": 239.0,
+      "original_price": 329.99,
+      "discount_pct": 28,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_639711-MLB114548222349_072026-O-tnis-masculino-puma-court-classic-clean-bdp.webp",
+      "affiliate_url": "https://meli.la/2sCt9p4",
+      "published_at": "2026-12-30T13:27:26.765762+00:00"
+    },
     {
       "id": "14621",
       "item_id": "SHP482840775_23197638654",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-mnye7f2kvk766b",
       "affiliate_url": "https://s.shopee.com.br/40jEdAJt5b",
       "published_at": "2026-12-29T00:29:26.541611+00:00"
-    },
-    {
-      "id": "14225",
-      "item_id": "SHP1838885343_22299557807",
-      "title": "Puxa Saco de Parede EM Mdf Organizador De Sacolas Cozinha Flork",
-      "price": 25.85,
-      "original_price": 49.71,
-      "discount_pct": 48,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m4-mtk88h8drls193",
-      "affiliate_url": "https://s.shopee.com.br/gSmetRkzO",
-      "published_at": "2026-12-29T00:27:18.627977+00:00"
-    },
-    {
-      "id": "13994",
-      "item_id": "SHP1356114739_22794253210",
-      "title": "Cinto Country Couro Muladeiro Masculino e Feminino Envio Imediato",
-      "price": 21.99,
-      "original_price": 39.98,
-      "discount_pct": 45,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134201-820m3-mqxwk1zmou11a8",
-      "affiliate_url": "https://s.shopee.com.br/6L78rDbWHa",
-      "published_at": "2026-12-29T00:25:11.793856+00:00"
-    },
-    {
-      "id": "14006",
-      "item_id": "SHP1316514850_19599371681",
-      "title": "Piscina Estrutural 4678L Circular Deluxe + Filtro 110V ou 220V + Capa + Forro Bestway",
-      "price": 1299.0,
-      "original_price": 2278.95,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820li-muj8b9q7hreq23",
-      "affiliate_url": "https://s.shopee.com.br/7KzeQIw43m",
-      "published_at": "2026-12-29T00:22:11.911414+00:00"
     }
   ]
 }
