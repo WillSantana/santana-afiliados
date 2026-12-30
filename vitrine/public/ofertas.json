@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:19:29.111070+00:00",
+  "generated_at": "2026-12-30T00:51:26.592081+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2946,
-    "offers_with_discount": 2816,
+    "total_offers_analyzed": 2948,
+    "offers_with_discount": 2818,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.79
+    "avg_savings_brl": 167.7
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "14574",
+      "item_id": "SHP872424585_22491618254",
+      "title": "Fone Bluetooth Sem Fio De Ouvido  P9 TWS Macaron Headphone Fone de Ouvido  Envio Imediato",
+      "price": 22.99,
+      "original_price": 58.95,
+      "discount_pct": 61,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lomqjeb9ouk2cc",
+      "affiliate_url": "https://s.shopee.com.br/AAJtaEoz4b",
+      "published_at": "2026-12-30T00:46:34.155383+00:00"
+    },
+    {
+      "id": "14569",
+      "item_id": "SHP426378412_47558503116",
+      "title": "Barbie™ X Lovito Kids Conjunto de Saia Plissada Botões Primavera/Verão Menina KSBL4PAD034",
+      "price": 50.36,
+      "original_price": 85.36,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825bd-mqlfy7mm1mvg1d",
+      "affiliate_url": "https://s.shopee.com.br/AUwjxOsvgG",
+      "published_at": "2026-12-30T00:22:27.336092+00:00"
+    },
     {
       "id": "14564",
       "item_id": "SHP426378412_50468566087",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_723362-MLA100493402087_122025-O.webp",
       "affiliate_url": "https://meli.la/1XW7GUA",
       "published_at": "2026-12-28T22:20:33.932900+00:00"
-    },
-    {
-      "id": "14144",
-      "item_id": "SHP444300037_13090457705",
-      "title": "Máscara de Dormir Tapa Olho Musical com Som Bluetooth Fone de Ouvido",
-      "price": 38.99,
-      "original_price": 79.57,
-      "discount_pct": 51,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-22120-ycc1fzn9axkvcc",
-      "affiliate_url": "https://s.shopee.com.br/gSmPnaLPc",
-      "published_at": "2026-12-28T21:35:28.307419+00:00"
-    },
-    {
-      "id": "14073",
-      "item_id": "MLB32639432",
-      "title": "The Knight Witch: Edição Deluxe - Xsx",
-      "price": 99.99,
-      "original_price": 151.86,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_910504-MLA99975766551_112025-O.webp",
-      "affiliate_url": "https://meli.la/2iCxd7i",
-      "published_at": "2026-12-28T18:39:58.466430+00:00"
     }
   ]
 }
