@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:10:20.641078+00:00",
+  "generated_at": "2026-12-30T17:41:43.971827+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2982,
-    "offers_with_discount": 2851,
+    "total_offers_analyzed": 2983,
+    "offers_with_discount": 2852,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.82
+    "avg_savings_brl": 167.76
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14655",
+      "item_id": "SHP1898674153_58214888953",
+      "title": "Kit Vaso Jarro Decoração Enfeite Painel Sala Escritório Quarto Rack Planta Artificial",
+      "price": 25.95,
+      "original_price": 47.18,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lm-mr20mf8kjhmv11",
+      "affiliate_url": "https://s.shopee.com.br/20yCsfWumP",
+      "published_at": "2026-12-30T17:29:05.645605+00:00"
+    },
     {
       "id": "14674",
       "item_id": "MLB18725403",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mik9ovwbhszk62",
       "affiliate_url": "https://s.shopee.com.br/1BP3KElABD",
       "published_at": "2026-12-29T01:31:43.978984+00:00"
-    },
-    {
-      "id": "14249",
-      "item_id": "SHP1245807039_43181423633",
-      "title": "Body modelador feminino colombiano com 9 barbatanas |         Cinta de Alta Compressão com Controle Abdominal Duplo CQ2P",
-      "price": 116.66,
-      "original_price": 233.32,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-823ps-moy1powl0rgr29",
-      "affiliate_url": "https://s.shopee.com.br/gSmirgqdn",
-      "published_at": "2026-12-29T01:25:09.763837+00:00"
     }
   ]
 }
