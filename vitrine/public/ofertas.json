@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:38:51.799941+00:00",
+  "generated_at": "2026-12-30T17:10:20.641078+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2980,
-    "offers_with_discount": 2849,
+    "total_offers_analyzed": 2982,
+    "offers_with_discount": 2851,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.9
+    "avg_savings_brl": 167.82
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "14674",
+      "item_id": "MLB18725403",
+      "title": "Proteína Growth Supplements Basic Whey em pó sabor Chocolate x 1kg",
+      "price": 69.99,
+      "original_price": 104.9,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_819000-MLA101180020755_122025-O.webp",
+      "affiliate_url": "https://meli.la/2ps2QRg",
+      "published_at": "2026-12-30T17:06:51.502033+00:00"
+    },
+    {
+      "id": "14672",
+      "item_id": "MLB52110462",
+      "title": "Ômega 3 Tg Ultra Concentrado Vitamina E - 60 Caps Bodyaction Sabor Sem sabor",
+      "price": 48.99,
+      "original_price": 117.33,
+      "discount_pct": 58,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_882546-MLA106680272794_022026-O.webp",
+      "affiliate_url": "https://meli.la/1mDfaU5",
+      "published_at": "2026-12-30T16:45:38.120929+00:00"
+    },
     {
       "id": "14662",
       "item_id": "MLB67563205",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-823ps-moy1powl0rgr29",
       "affiliate_url": "https://s.shopee.com.br/gSmirgqdn",
       "published_at": "2026-12-29T01:25:09.763837+00:00"
-    },
-    {
-      "id": "14248",
-      "item_id": "SHP1117817997_22498546310",
-      "title": "Frigideira Alta de Ferro Resistente Anti Aderente Com Tampa e Cabo de Madeira 28cm",
-      "price": 157.42,
-      "original_price": 249.87,
-      "discount_pct": 37,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rav1-ma8rpra9z4o587",
-      "affiliate_url": "https://s.shopee.com.br/2BHaUoQbZM",
-      "published_at": "2026-12-29T01:13:21.499311+00:00"
-    },
-    {
-      "id": "14247",
-      "item_id": "MLB52429969",
-      "title": "Cadeira De Escritorio Ergonomica Nr17 Presidente Arcanis Marqs Home 180kg Resistente Reclinavel Giratoria Com Tecido Respirável Mesh Suporte Lombar Apoio Cabeça Confortavel Para Home Office Preta",
-      "price": 459.9,
-      "original_price": 799.9,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_898184-MLA109323596810_042026-O.webp",
-      "affiliate_url": "https://meli.la/1cZvcZh",
-      "published_at": "2026-12-29T01:11:14.631092+00:00"
     }
   ]
 }
