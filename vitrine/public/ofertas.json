@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:51:26.592081+00:00",
+  "generated_at": "2026-12-30T01:22:55.598899+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2948,
-    "offers_with_discount": 2818,
+    "total_offers_analyzed": 2949,
+    "offers_with_discount": 2819,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 167.7
+    "avg_savings_brl": 167.72
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14576",
+      "item_id": "SHP408715442_22792399382",
+      "title": "Ventilador de Coluna TYF 47cm-127cm ajuste de altura livremente, ventilador de pé 110v/220v",
+      "price": 168.99,
+      "original_price": 393.0,
+      "discount_pct": 57,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98r-llozo06hixo6b4",
+      "affiliate_url": "https://s.shopee.com.br/7KziDahEUk",
+      "published_at": "2026-12-30T01:00:13.742376+00:00"
+    },
     {
       "id": "14574",
       "item_id": "SHP872424585_22491618254",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825zz-mlp9cfmkit4yab",
       "affiliate_url": "https://s.shopee.com.br/1gLJiAeSVN",
       "published_at": "2026-12-28T22:23:28.898920+00:00"
-    },
-    {
-      "id": "14169",
-      "item_id": "MLB62802757",
-      "title": "Headset Gamer 2.4GHz 5.3GHz com Microfone Fone de Ouvido Bluetooth Sem Fio PS5 PC XBOX Adaptador Receptor 7.1 LED RGB Olafvi Captain 780",
-      "price": 278.26,
-      "original_price": 1312.93,
-      "discount_pct": 79,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_723362-MLA100493402087_122025-O.webp",
-      "affiliate_url": "https://meli.la/1XW7GUA",
-      "published_at": "2026-12-28T22:20:33.932900+00:00"
     }
   ]
 }
