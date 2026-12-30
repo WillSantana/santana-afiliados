@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:30:30.155999+00:00",
+  "generated_at": "2026-12-30T23:01:46.565619+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2989,
-    "offers_with_discount": 2858,
+    "total_offers_analyzed": 2990,
+    "offers_with_discount": 2859,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.09
+    "avg_savings_brl": 168.06
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14714",
+      "item_id": "MLB78808060",
+      "title": "Controle sem fio EasySMX X05 Pro, botões silenciosos, sensor Hall, bateria de 1000mAh, 3 modos para Switch/PC/celular, Preto",
+      "price": 189.0,
+      "original_price": 279.0,
+      "discount_pct": 32,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_608505-MLA117060589643_092026-O.webp",
+      "affiliate_url": "https://meli.la/1d9pnq2",
+      "published_at": "2026-12-30T22:31:59.963810+00:00"
+    },
     {
       "id": "14790",
       "item_id": "MLB73588329",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ly-mwc5gjd4jn5uac",
       "affiliate_url": "https://s.shopee.com.br/1qekmbdMKL",
       "published_at": "2026-12-29T11:34:23.904111+00:00"
-    },
-    {
-      "id": "14280",
-      "item_id": "MLB4689433023",
-      "title": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
-      "price": 58.53,
-      "original_price": 99.99,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "fashion",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_811713-MLB111942331663_052026-O-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
-      "affiliate_url": "https://meli.la/24Se3F5",
-      "published_at": "2026-12-29T11:28:34.214320+00:00"
     }
   ]
 }
