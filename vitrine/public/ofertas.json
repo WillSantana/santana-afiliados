@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:58:11.327945+00:00",
+  "generated_at": "2026-12-30T14:37:27.306300+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2966,
-    "offers_with_discount": 2835,
+    "total_offers_analyzed": 2969,
+    "offers_with_discount": 2838,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.48
+    "avg_savings_brl": 168.35
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "14639",
+      "item_id": "MLB65806827",
+      "title": "Kit Cobre Leito Colcha King 3 Peças Boutis Dupla Face Porta Travesseiro Aba Americana - Sofia Rose",
+      "price": 117.89,
+      "original_price": 187.9,
+      "discount_pct": 37,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "home",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_600929-MLA107442530491_022026-O.webp",
+      "affiliate_url": "https://meli.la/2TJicGp",
+      "published_at": "2026-12-30T14:33:54.771510+00:00"
+    },
+    {
+      "id": "14630",
+      "item_id": "SHP271521717_22293167740",
+      "title": "Gaveteiro Duplo Em Plástico Tipo Porta 32/40 Ovos Com Diversas Cores Para Cozinha Geladeira",
+      "price": 37.95,
+      "original_price": 65.43,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxvibcpbhosf12",
+      "affiliate_url": "https://s.shopee.com.br/40jH7UeDFe",
+      "published_at": "2026-12-30T14:20:26.916925+00:00"
+    },
+    {
+      "id": "14632",
+      "item_id": "MLB2089034145",
+      "title": "Kit Chaves Fenda Phillips 6 Peças Para Manutenção E Casa",
+      "price": 21.0,
+      "original_price": 49.8,
+      "discount_pct": 58,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_726419-MLB114379778087_072026-O.webp",
+      "affiliate_url": "https://meli.la/1HBdnSe",
+      "published_at": "2026-12-30T14:08:14.100731+00:00"
+    },
     {
       "id": "14590",
       "item_id": "SHP446854418_22293490848",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134201-820lg-mqyemhwtko3o9e",
       "affiliate_url": "https://s.shopee.com.br/2qXHFT8xi3",
       "published_at": "2026-12-29T00:35:56.478728+00:00"
-    },
-    {
-      "id": "14212",
-      "item_id": "SHP1314813681_48556647660",
-      "title": "YESOP Vaso Sanitário Inteligente Automático 127V/220V Com Sensor De Pé Aquecimento E Espuma Anti-respingo",
-      "price": 1999.0,
-      "original_price": 3998.0,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m9-mlbfwwjrkvlw0b",
-      "affiliate_url": "https://s.shopee.com.br/BWW4PaQDt",
-      "published_at": "2026-12-29T00:33:40.339160+00:00"
-    },
-    {
-      "id": "14218",
-      "item_id": "SHP464824627_21997222833",
-      "title": "Tênis Meia Feminino Calce Fácil Botinha Ortopédico Esportivo Sneaker Slip On Casual confortável Academia",
-      "price": 39.9,
-      "original_price": 59.55,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ma-mnx8czipq39ea6",
-      "affiliate_url": "https://s.shopee.com.br/20yAFdSg5v",
-      "published_at": "2026-12-29T00:31:32.498378+00:00"
-    },
-    {
-      "id": "14222",
-      "item_id": "SHP1371172129_22498138978",
-      "title": "Urso de Pelúcia Grande 90cm 1,10 Metros Gigante Com Laço Ursinho Teddy Soft Antialérgico",
-      "price": 99.9,
-      "original_price": 135.0,
-      "discount_pct": 26,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-mnye7f2kvk766b",
-      "affiliate_url": "https://s.shopee.com.br/40jEdAJt5b",
-      "published_at": "2026-12-29T00:29:26.541611+00:00"
     }
   ]
 }
