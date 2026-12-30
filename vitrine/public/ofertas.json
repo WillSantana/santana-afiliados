@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:53:07.075464+00:00",
+  "generated_at": "2026-12-30T20:54:57.917111+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,7 +8,7 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 121,
+  "total": 120,
   "site_analysis": {
     "total_offers_analyzed": 2987,
     "offers_with_discount": 2856,
@@ -79,21 +79,6 @@
     }
   ],
   "offers": [
-    {
-      "id": "14773",
-      "item_id": "AMZNB0FDX5NC1G",
-      "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
-      "price": 995.86,
-      "original_price": 2399.0,
-      "discount_pct": 58,
-      "coupon": "",
-      "store": "amazon",
-      "store_label": "Amazon",
-      "category": "technology",
-      "thumbnail": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61zc3QnQvcL._AC_SL1500_.jpg",
-      "affiliate_url": "https://www.amazon.com.br/dp/B0FDX5NC1G?tag=santanaafilia-20",
-      "published_at": "2026-12-30T20:53:06.987018+00:00"
-    },
     {
       "id": "14721",
       "item_id": "SHP342086228_51608731933",
