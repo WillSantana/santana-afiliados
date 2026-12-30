@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:22:04.184513+00:00",
+  "generated_at": "2026-12-30T16:06:58.452482+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 2975,
-    "offers_with_discount": 2844,
+    "total_offers_analyzed": 2979,
+    "offers_with_discount": 2848,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 168.09
+    "avg_savings_brl": 167.89
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "14624",
+      "item_id": "SHP338130568_18599183991",
+      "title": "Flat Feminina Chinelo Sandália Plataforma Confortável",
+      "price": 59.9,
+      "original_price": 79.87,
+      "discount_pct": 25,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxsnadc2t66q58",
+      "affiliate_url": "https://s.shopee.com.br/6fk2O9dykM",
+      "published_at": "2026-12-30T16:03:26.880386+00:00"
+    },
+    {
+      "id": "14657",
+      "item_id": "SHP406969593_22798317554",
+      "title": "Conjunto Cortador De Legumes 14/15/16 Em 1 Multifuncional Fatiador De Vegetais",
+      "price": 46.99,
+      "original_price": 79.64,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mau0bpvh8nm79c",
+      "affiliate_url": "https://s.shopee.com.br/907xCjHfDr",
+      "published_at": "2026-12-30T15:54:35.089230+00:00"
+    },
+    {
+      "id": "14656",
+      "item_id": "SHP1534000949_58206038991",
+      "title": "1.5L Marmita Elétrica Veicular Bivolt P/ Carro Casa Taxi Uber Caminhão 12V 24V 110V 220V C",
+      "price": 51.99,
+      "original_price": 99.98,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-mla8xi3ffuo7ab",
+      "affiliate_url": "https://s.shopee.com.br/50boQdTPEM",
+      "published_at": "2026-12-30T15:51:50.514068+00:00"
+    },
+    {
+      "id": "14649",
+      "item_id": "MLB19089070",
+      "title": "Azeite De Oliva Extra Virgem Cocinero 500ml",
+      "price": 26.79,
+      "original_price": 37.99,
+      "discount_pct": 29,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_905581-MLA99442314910_112025-O.webp",
+      "affiliate_url": "https://meli.la/1qeUj2v",
+      "published_at": "2026-12-30T15:39:25.155972+00:00"
+    },
     {
       "id": "14642",
       "item_id": "SHP408612142_58209809442",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82607-mkjkxuz9ktmo6f",
       "affiliate_url": "https://s.shopee.com.br/1LiTUYhUDx",
       "published_at": "2026-12-29T01:02:49.714724+00:00"
-    },
-    {
-      "id": "14244",
-      "item_id": "SHP453420996_29042426965",
-      "title": "Vestido Midi Linho Feminino Elegante Casual Alfaiataria Bolsos Laterais Atemporal",
-      "price": 73.99,
-      "original_price": 99.99,
-      "discount_pct": 26,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lm-mnn3ubx5q1og78",
-      "affiliate_url": "https://s.shopee.com.br/9Kkl17CGce",
-      "published_at": "2026-12-29T01:00:43.173229+00:00"
-    },
-    {
-      "id": "14243",
-      "item_id": "SHP1749663940_23599870318",
-      "title": "Conjunto De Maiô Biquíni Feminina Saida de Praia Na Barra Três Peças Roupa Banho Babado",
-      "price": 79.99,
-      "original_price": 199.98,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-muh93mo8hjb7fc",
-      "affiliate_url": "https://s.shopee.com.br/7VJ6pZ61Qc",
-      "published_at": "2026-12-29T00:58:04.597466+00:00"
-    },
-    {
-      "id": "14240",
-      "item_id": "SHP408653169_48852424107",
-      "title": "Jogo De Taças De Vidro Diamond Cristal 330 ml 6 Peças",
-      "price": 29.99,
-      "original_price": 59.98,
-      "discount_pct": 50,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lg-mr201woae6thda",
-      "affiliate_url": "https://s.shopee.com.br/gSmgjLRSo",
-      "published_at": "2026-12-29T00:54:03.156450+00:00"
-    },
-    {
-      "id": "14241",
-      "item_id": "MLB50031189",
-      "title": "Coqueteleira / Shaker Branca - Academia 600ml - 3vs Nutrition",
-      "price": 20.99,
-      "original_price": 27.99,
-      "discount_pct": 25,
-      "coupon": "OFERTAS35",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_916633-MLA105178513722_012026-O.webp",
-      "affiliate_url": "https://meli.la/2DJTdPG",
-      "published_at": "2026-12-29T00:51:54.902125+00:00"
     }
   ]
 }
