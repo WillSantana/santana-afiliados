@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:13:32.746789+00:00",
+  "generated_at": "2026-12-31T01:45:35.672467+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3012,
-    "offers_with_discount": 2881,
+    "total_offers_analyzed": 3016,
+    "offers_with_discount": 2885,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 170.18
+    "avg_savings_brl": 170.04
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "14870",
+      "item_id": "SHP1204184347_22494661085",
+      "title": "Calça Jeans Feminina Wide Leg Sobretinto 100% Algodão Marmorizada Cintura Alta Pantalona Linha Premium  Levanta Bumbum",
+      "price": 55.9,
+      "original_price": 99.82,
+      "discount_pct": 44,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-ms4pofee7g9248",
+      "affiliate_url": "https://s.shopee.com.br/2BHdiGSzM9",
+      "published_at": "2026-12-31T01:37:44.264110+00:00"
+    },
+    {
+      "id": "14871",
+      "item_id": "SHP1438539497_19999756951",
+      "title": "Kit 5 Regata Canelada Feminina Lisa Blusa Básica Camiseta Casual",
+      "price": 78.08,
+      "original_price": 169.74,
+      "discount_pct": 54,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9rv53hodhc2c5",
+      "affiliate_url": "https://s.shopee.com.br/9fNedu4U7L",
+      "published_at": "2026-12-31T01:35:38.332492+00:00"
+    },
+    {
+      "id": "14869",
+      "item_id": "SHP844543106_29530707091",
+      "title": "Tênis infantil Sapatos infantis casuais para meninos Bebê 1-10 Anos Moda tênis de corrida para meninas Leve e macio",
+      "price": 58.15,
+      "original_price": 135.23,
+      "discount_pct": 57,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m7qq51zprhzc3c",
+      "affiliate_url": "https://s.shopee.com.br/6q3TGYIUhZ",
+      "published_at": "2026-12-31T01:33:32.334090+00:00"
+    },
+    {
+      "id": "14868",
+      "item_id": "SHP544013230_58255460131",
+      "title": "Ducha Higiênica Cromada com Registro Duplo | Kit Completo para Banheiro| Fácil Instalação",
+      "price": 49.99,
+      "original_price": 106.36,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l8-mr7ch46ef9j848",
+      "affiliate_url": "https://s.shopee.com.br/9ARO1Uv9fN",
+      "published_at": "2026-12-31T01:13:59.281736+00:00"
+    },
     {
       "id": "14867",
       "item_id": "SHP457864097_25611821032",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ll-msz12y24lwjr02",
       "affiliate_url": "https://s.shopee.com.br/7VJ7l9tVEi",
       "published_at": "2026-12-29T15:02:02.885606+00:00"
-    },
-    {
-      "id": "14336",
-      "item_id": "SHP432628853_58222982380",
-      "title": "Regador Minimalista 1,5 L Bico Longo Inox com Escala e Chuveirinho para Plantas Vasos Jardim Varanda",
-      "price": 39.99,
-      "original_price": 249.94,
-      "discount_pct": 84,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lq-mvhhaiwfhh4zeb",
-      "affiliate_url": "https://s.shopee.com.br/9ph2X95Yzh",
-      "published_at": "2026-12-29T14:54:42.940619+00:00"
-    },
-    {
-      "id": "14343",
-      "item_id": "SHP1006215031_52015555223",
-      "title": "Manta de resfriamento certificada OEKO-TEX – Arc-Chill Q-Max 0,5 – Dupla face em spandex – Para pessoas calorosas e",
-      "price": 85.18,
-      "original_price": 127.13,
-      "discount_pct": 33,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134253-82586-mraldr83pcsh2d",
-      "affiliate_url": "https://s.shopee.com.br/7AgHLhl32s",
-      "published_at": "2026-12-29T14:50:12.734435+00:00"
-    },
-    {
-      "id": "14340",
-      "item_id": "SHP1325702682_58216656330",
-      "title": "Base Com Rodízios Para Máquina De Lavar Geladeira Antivibração Ajustável",
-      "price": 75.99,
-      "original_price": 131.02,
-      "discount_pct": 42,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "beauty",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825a3-ms58vwl5lzi845",
-      "affiliate_url": "https://s.shopee.com.br/6fk0kMSehu",
-      "published_at": "2026-12-29T14:42:25.853221+00:00"
-    },
-    {
-      "id": "14298",
-      "item_id": "SHP1603824634_58268460259",
-      "title": "Vestido curto femenino tomara que caia  com latex ajustavel no busto casual, estampado 2026 rapida entrega",
-      "price": 31.99,
-      "original_price": 49.98,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lr-mta9d7lxs8oz01",
-      "affiliate_url": "https://s.shopee.com.br/2gDry4ne3P",
-      "published_at": "2026-12-29T14:36:14.864703+00:00"
     }
   ]
 }
