@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:14:58.408627+00:00",
+  "generated_at": "2026-12-31T11:55:24.377479+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3023,
-    "offers_with_discount": 2892,
+    "total_offers_analyzed": 3028,
+    "offers_with_discount": 2897,
     "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 169.78
+    "avg_savings_brl": 169.86
   },
   "featured_deals": [
     {
@@ -79,6 +79,81 @@
     }
   ],
   "offers": [
+    {
+      "id": "14898",
+      "item_id": "SHP1468001620_48865600019",
+      "title": "Caixa Caixinha De Som Bluetooth Pendrive Fm Sd Portátil 50w Preto Ipx4",
+      "price": 59.9,
+      "original_price": 89.4,
+      "discount_pct": 33,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lm-mrkjuicep53b42",
+      "affiliate_url": "https://s.shopee.com.br/60UMxaGKC8",
+      "published_at": "2026-12-31T11:53:59.804125+00:00"
+    },
+    {
+      "id": "14887",
+      "item_id": "SHP829012010_58215579449",
+      "title": "Console Nintendo Switch OLED + Super Mario Bros + 3 Meses NSO",
+      "price": 1999.0,
+      "original_price": 2701.35,
+      "discount_pct": 26,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ld-mrhncjeix1jae6",
+      "affiliate_url": "https://s.shopee.com.br/3BABaCrgw0",
+      "published_at": "2026-12-31T11:51:08.520569+00:00"
+    },
+    {
+      "id": "14903",
+      "item_id": "SHP816024645_44211759486",
+      "title": "Kit Colcha Cobre Leito 3 Peças Itália Dupla Face  Aba Americana King Queen Casal Solteiro",
+      "price": 69.9,
+      "original_price": 162.56,
+      "discount_pct": 57,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-7rdy3-md3e4f8c3f95e0",
+      "affiliate_url": "https://s.shopee.com.br/8fV87akOU1",
+      "published_at": "2026-12-31T11:48:39.537030+00:00"
+    },
+    {
+      "id": "14886",
+      "item_id": "SHP1023651899_58204033687",
+      "title": "85cm Escorredor De Louça Suspenso Boutique   Kitchen Rack Aço Inoxidável Organizador Louça  Qualidade Pra Cozinha",
+      "price": 159.0,
+      "original_price": 397.5,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8262j-mjx7hh8t1wjk66",
+      "affiliate_url": "https://s.shopee.com.br/6q3TvFpDAM",
+      "published_at": "2026-12-31T11:38:13.923707+00:00"
+    },
+    {
+      "id": "14901",
+      "item_id": "SHP1321752074_20397975790",
+      "title": "Jogo De Talheres 24 /48 / 72 Peças Aço Inox  Facas Garfos De Mesa  Colheres E  Colheres De Sobremes",
+      "price": 28.9,
+      "original_price": 49.83,
+      "discount_pct": 42,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lg-mm8cwvlgg8p0b6",
+      "affiliate_url": "https://s.shopee.com.br/6VQdVmTY28",
+      "published_at": "2026-12-31T11:24:06.958007+00:00"
+    },
     {
       "id": "14899",
       "item_id": "SHP1820416640_46969364273",
@@ -1803,81 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_802918-MLA95845916167_102025-O.webp",
       "affiliate_url": "https://meli.la/1HFycmL",
       "published_at": "2026-12-29T17:34:14.754697+00:00"
-    },
-    {
-      "id": "14358",
-      "item_id": "SHP1578655398_23594375973",
-      "title": "Guarda-Chuva de Cabeça 77cm Impermeável Anti-UV UPF50+, Dupla Camada Resistente ao Vento, Ideal para Pesca, Trilha",
-      "price": 33.9,
-      "original_price": 80.71,
-      "discount_pct": 58,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820la-mv1luqqupssi3f",
-      "affiliate_url": "https://s.shopee.com.br/7VJ7qAmbCf",
-      "published_at": "2026-12-29T17:13:18.244153+00:00"
-    },
-    {
-      "id": "14398",
-      "item_id": "MLB45004005",
-      "title": "Resident Evil 3 Ps5 Midia Fisica",
-      "price": 149.99,
-      "original_price": 278.44,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_950311-MLA100001958467_112025-O.webp",
-      "affiliate_url": "https://meli.la/2GzsAb7",
-      "published_at": "2026-12-29T16:52:08.760190+00:00"
-    },
-    {
-      "id": "14384",
-      "item_id": "MLB2137978012",
-      "title": "Beyond A Steel Sky Steelbook Editon Xbox One/séries X Físico",
-      "price": 139.99,
-      "original_price": 316.42,
-      "discount_pct": 56,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_981905-MLA122944450021_122026-O.webp",
-      "affiliate_url": "https://meli.la/1qrZYXe",
-      "published_at": "2026-12-29T16:29:43.297247+00:00"
-    },
-    {
-      "id": "14346",
-      "item_id": "SHP785541033_58265642958",
-      "title": "Botina feminina masculina bordada estilo e conforto",
-      "price": 48.9,
-      "original_price": 90.56,
-      "discount_pct": 46,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820li-mujjhyo3wu8369",
-      "affiliate_url": "https://s.shopee.com.br/40jFckvb0n",
-      "published_at": "2026-12-29T16:07:43.866384+00:00"
-    },
-    {
-      "id": "14357",
-      "item_id": "MLB80245753",
-      "title": "Mochila Reforçada Jiesipote Para Viagem Com Compartimento Para Notebook 15.6 E À Prova D'água Preto Liso",
-      "price": 78.99,
-      "original_price": 269.0,
-      "discount_pct": 71,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_680341-MLA118784298481_102026-O.webp",
-      "affiliate_url": "https://meli.la/32Xpttv",
-      "published_at": "2026-12-29T15:50:53.260183+00:00"
     }
   ]
 }
