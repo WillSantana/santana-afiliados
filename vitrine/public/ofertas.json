@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:26:39.035412+00:00",
+  "generated_at": "2026-12-31T13:05:38.644254+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3028,
-    "offers_with_discount": 2897,
-    "avg_discount_pct": 44.2,
+    "total_offers_analyzed": 3031,
+    "offers_with_discount": 2900,
+    "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 169.86
+    "avg_savings_brl": 169.76
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "14913",
+      "item_id": "MLB66772381",
+      "title": "Goodnight Universe - Playstation 5",
+      "price": 99.99,
+      "original_price": 284.36,
+      "discount_pct": 65,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_980072-MLA108105312472_032026-O.webp",
+      "affiliate_url": "https://meli.la/17YEsoY",
+      "published_at": "2026-12-31T13:01:54.154550+00:00"
+    },
+    {
+      "id": "14910",
+      "item_id": "SHP341167297_41518716769",
+      "title": "Escolha Seu Vestido 3 Marias Roupas de Menina Infantil 100% Algodão Vestido de Criança Confortável l12",
+      "price": 22.9,
+      "original_price": 49.78,
+      "discount_pct": 54,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mieptagf0n414e",
+      "affiliate_url": "https://s.shopee.com.br/4VfZE0m7VB",
+      "published_at": "2026-12-31T12:47:47.750304+00:00"
+    },
+    {
+      "id": "14909",
+      "item_id": "SHP871392240_23193620740",
+      "title": "Quebrador Sol Painel Guarda Sol Proteção Solar Uv Para-brisa Carro Painel Protetor Universal",
+      "price": 21.8,
+      "original_price": 41.92,
+      "discount_pct": 48,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4rts49xy2m9e1",
+      "affiliate_url": "https://s.shopee.com.br/1gLNqYKYVM",
+      "published_at": "2026-12-31T12:37:37.321996+00:00"
+    },
     {
       "id": "14898",
       "item_id": "SHP1468001620_48865600019",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_610931-MLA121520695252_122026-O.webp",
       "affiliate_url": "https://meli.la/2oBnFef",
       "published_at": "2026-12-29T18:41:02.816296+00:00"
-    },
-    {
-      "id": "14445",
-      "item_id": "MLB80259268",
-      "title": "Chaleira Elétrica Evolufix de Inox 1.8 Litros com Desligamento Automático e Base Giratória Aquecimento Rápido Alça Ergonômica Para Escritório Casa Cozinha Viagem Fervedor De Água Moderno",
-      "price": 42.99,
-      "original_price": 64.9,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_745140-MLA117225740014_102026-O.webp",
-      "affiliate_url": "https://meli.la/2XpRooL",
-      "published_at": "2026-12-29T18:18:23.105315+00:00"
-    },
-    {
-      "id": "14433",
-      "item_id": "MLB74429716",
-      "title": "Adaptador Videogame M15 Hdmi 2 Controles Players Branco Bivolt Stick Usb",
-      "price": 180.9,
-      "original_price": 399.8,
-      "discount_pct": 55,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_868388-MLA113676332731_062026-O.webp",
-      "affiliate_url": "https://meli.la/21PBVw1",
-      "published_at": "2026-12-29T17:56:30.408396+00:00"
-    },
-    {
-      "id": "14422",
-      "item_id": "MLB32640024",
-      "title": "Ducha Higiênica Completa Quadrada 1/4 de Volta Metal Cromado com Suporte e Mangueira 120cm - SOFTINOX",
-      "price": 78.9,
-      "original_price": 131.9,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_802918-MLA95845916167_102025-O.webp",
-      "affiliate_url": "https://meli.la/1HFycmL",
-      "published_at": "2026-12-29T17:34:14.754697+00:00"
     }
   ]
 }
