@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:41:43.052521+00:00",
+  "generated_at": "2026-12-31T11:14:58.408627+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3022,
-    "offers_with_discount": 2891,
-    "avg_discount_pct": 44.3,
+    "total_offers_analyzed": 3023,
+    "offers_with_discount": 2892,
+    "avg_discount_pct": 44.2,
     "max_discount_pct": 90,
-    "avg_savings_brl": 169.83
+    "avg_savings_brl": 169.78
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14899",
+      "item_id": "SHP1820416640_46969364273",
+      "title": "Sapateira Dobrável Flexível Organizador De Sapatos Colmeia 5 Nichos 5 Pares Plástico Para Guarda Roupa Armário Closet",
+      "price": 20.9,
+      "original_price": 28.63,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m1-mudesbgl6ubmb4",
+      "affiliate_url": "https://s.shopee.com.br/3qPsK23vE2",
+      "published_at": "2026-12-31T11:10:35.177883+00:00"
+    },
     {
       "id": "14882",
       "item_id": "SHP1552946520_58217929529",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_680341-MLA118784298481_102026-O.webp",
       "affiliate_url": "https://meli.la/32Xpttv",
       "published_at": "2026-12-29T15:50:53.260183+00:00"
-    },
-    {
-      "id": "14350",
-      "item_id": "MLB5102919153",
-      "title": "Macaquinho Infantil Uv 50+ Praia Proteção Solar Neon",
-      "price": 56.99,
-      "original_price": 75.99,
-      "discount_pct": 25,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_834369-MLB117064200992_102026-O-macaquinho-infantil-uv-50-praia-proteco-solar-neon.webp",
-      "affiliate_url": "https://meli.la/1KDt5tR",
-      "published_at": "2026-12-29T15:45:40.911292+00:00"
     }
   ]
 }
