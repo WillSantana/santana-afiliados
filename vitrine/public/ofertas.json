@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:47:08.222028+00:00",
+  "generated_at": "2026-12-31T19:19:18.531632+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3061,
-    "offers_with_discount": 2927,
+    "total_offers_analyzed": 3062,
+    "offers_with_discount": 2928,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 170.32
+    "avg_savings_brl": 170.27
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14979",
+      "item_id": "MLB5648205698",
+      "title": "Kit 2 Shorts Linho Masculina Bermuda Estilo Mauricinho Leve",
+      "price": 45.9,
+      "original_price": 75.9,
+      "discount_pct": 40,
+      "coupon": "VANTAGEMMELI",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "fashion",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_825326-MLB90813277558_082025-O-kit-2-shorts-linho-masculina-bermuda-estilo-mauricinho-leve.webp",
+      "affiliate_url": "https://meli.la/2Wf4vLg",
+      "published_at": "2026-12-31T19:04:58.571989+00:00"
+    },
     {
       "id": "14968",
       "item_id": "SHP387348115_23393830955",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lg-msebl3khid5157",
       "affiliate_url": "https://s.shopee.com.br/AAJtXoERHS",
       "published_at": "2026-12-30T00:08:20.136350+00:00"
-    },
-    {
-      "id": "14558",
-      "item_id": "SHP666651291_19297636913",
-      "title": "Sapatenis Masculino Casual Confort Ajustavél Acessórios de brinde Relógio e Carteira",
-      "price": 77.9,
-      "original_price": 139.11,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsqw1z3ei1vx59",
-      "affiliate_url": "https://s.shopee.com.br/8KsFM0oKuX",
-      "published_at": "2026-12-30T00:02:24.237901+00:00"
     }
   ]
 }
