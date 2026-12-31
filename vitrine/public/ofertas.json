@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:16:47.717247+00:00",
+  "generated_at": "2026-12-31T02:47:58.882907+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3020,
-    "offers_with_discount": 2889,
+    "total_offers_analyzed": 3021,
+    "offers_with_discount": 2890,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 169.91
+    "avg_savings_brl": 169.89
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14879",
+      "item_id": "SHP407776125_22797683667",
+      "title": "Kit 6 quadros decorativo moldura fotográfica 10x15 cm com paspatur moldura decoração elegante",
+      "price": 149.99,
+      "original_price": 254.22,
+      "discount_pct": 41,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820mf-mofk8icn591cca",
+      "affiliate_url": "https://s.shopee.com.br/30qklawxfs",
+      "published_at": "2026-12-31T02:33:03.658064+00:00"
+    },
     {
       "id": "14877",
       "item_id": "MLB40568693",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_874695-MLB117658328489_092026-O.webp",
       "affiliate_url": "https://meli.la/1vtraMY",
       "published_at": "2026-12-29T15:36:58.166678+00:00"
-    },
-    {
-      "id": "14353",
-      "item_id": "MLB65604524",
-      "title": "Monitor Gamer Acer 27 KA272 Full HD 144Hz VA 1ms FreeSync",
-      "price": 657.0,
-      "original_price": 989.98,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "technology",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_844283-MLA118251872361_092026-O.webp",
-      "affiliate_url": "https://meli.la/2xnA28A",
-      "published_at": "2026-12-29T15:32:32.337210+00:00"
     }
   ]
 }
