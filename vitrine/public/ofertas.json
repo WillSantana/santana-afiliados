@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:30:49.565108+00:00",
+  "generated_at": "2026-12-31T23:06:05.037841+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3064,
-    "offers_with_discount": 2930,
+    "total_offers_analyzed": 3065,
+    "offers_with_discount": 2931,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 170.27
+    "avg_savings_brl": 170.23
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "15009",
+      "item_id": "MLB52366442",
+      "title": "Carregador de Bateria Automotivo Trafotron CV5AH para Carro e Moto 12V , com Voltímetro Digital e Carga Flutuante",
+      "price": 74.39,
+      "original_price": 119.99,
+      "discount_pct": 38,
+      "coupon": "PAGUEMENOS",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_831859-MLA99362460488_112025-O.webp",
+      "affiliate_url": "https://meli.la/2R9Hv2U",
+      "published_at": "2026-12-31T23:02:26.291838+00:00"
+    },
     {
       "id": "15017",
       "item_id": "SHP1541348350_19098205730",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825a0-mw6uufjc41e76b",
       "affiliate_url": "https://s.shopee.com.br/6L7AzVk84U",
       "published_at": "2026-12-30T00:17:57.919018+00:00"
-    },
-    {
-      "id": "14566",
-      "item_id": "SHP1713793508_58265610177",
-      "title": "110/220V Plastificadora Nova Laminadora Refiladora A4 A5 A6 3x1 Quente Frio Mecolour",
-      "price": 169.0,
-      "original_price": 393.02,
-      "discount_pct": 57,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82590-mri6ftygevpd95",
-      "affiliate_url": "https://s.shopee.com.br/3qPq0d5BEk",
-      "published_at": "2026-12-30T00:15:17.182986+00:00"
     }
   ]
 }
