@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:36:13.098878+00:00",
+  "generated_at": "2026-12-31T17:08:44.528965+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 119,
   "site_analysis": {
-    "total_offers_analyzed": 3053,
-    "offers_with_discount": 2919,
+    "total_offers_analyzed": 3056,
+    "offers_with_discount": 2922,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 169.28
+    "avg_savings_brl": 170.48
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "14965",
+      "item_id": "SHP250218329_20398293218",
+      "title": "Apple iPhone 17 Pro 17 Pro Max 256GB 512GB 1TB 6.9\" Novo Desbloqueado",
+      "price": 8999.0,
+      "original_price": 12855.71,
+      "discount_pct": 30,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "technology",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m9-mufpv4ewqku8a2",
+      "affiliate_url": "https://s.shopee.com.br/80FRgCPYIc",
+      "published_at": "2026-12-31T16:59:03.052566+00:00"
+    },
+    {
+      "id": "14962",
+      "item_id": "SHP917214515_22298555807",
+      "title": "Vestido Feminino Costa Nua com Bojo Longo Soltinho Decote Elegante Sensual",
+      "price": 54.9,
+      "original_price": 148.38,
+      "discount_pct": 63,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820li-mu6gtv0qojr549",
+      "affiliate_url": "https://s.shopee.com.br/9V4FSCq62X",
+      "published_at": "2026-12-31T16:56:07.147286+00:00"
+    },
+    {
+      "id": "14961",
+      "item_id": "SHP1080919365_20899841081",
+      "title": "Lixeira Automática 14L Recarregável USB Sensor Inteligente Abre e Fecha Sem Toque + Cabo",
+      "price": 98.79,
+      "original_price": 179.62,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbzil1p2k9t3b6",
+      "affiliate_url": "https://s.shopee.com.br/80FRet9sPB",
+      "published_at": "2026-12-31T16:45:16.116107+00:00"
+    },
     {
       "id": "14944",
       "item_id": "MLB27160615",
@@ -1818,51 +1863,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82594-mss8z67r91qe96",
       "affiliate_url": "https://s.shopee.com.br/907w7oQ9MI",
       "published_at": "2026-12-29T23:40:40.246769+00:00"
-    },
-    {
-      "id": "14549",
-      "item_id": "SHP305942764_56906290246",
-      "title": "Kit 10 Potes Marmita 800ml com Trava Plástico BPA Free Fitness Freezer e Microondas",
-      "price": 27.99,
-      "original_price": 49.11,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lh-mvyk3y7v8ni820",
-      "affiliate_url": "https://s.shopee.com.br/7AgHvx9yq3",
-      "published_at": "2026-12-29T23:35:40.294017+00:00"
-    },
-    {
-      "id": "14551",
-      "item_id": "SHP382713673_58257255422",
-      "title": "Porta Fraldas Lenço Umedecido Pomada Portátil Bebê Organizador Bolsa Menino Menina",
-      "price": 20.97,
-      "original_price": 49.93,
-      "discount_pct": 58,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820l6-mr9iuekq6adj72",
-      "affiliate_url": "https://s.shopee.com.br/9fNcuMMZ97",
-      "published_at": "2026-12-29T23:30:18.584162+00:00"
-    },
-    {
-      "id": "14550",
-      "item_id": "SHP1609735381_23295420681",
-      "title": "Yu Gi Oh Tag Force GX Switch 2",
-      "price": 319.97,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "4FFD3Z3MBR0",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-8259z-mxbk2ggdqu4gb6",
-      "affiliate_url": "https://s.shopee.com.br/60UKXOtn92",
-      "published_at": "2026-12-29T23:27:33.683620+00:00"
     }
   ]
 }
