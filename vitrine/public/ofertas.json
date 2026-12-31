@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:05:38.644254+00:00",
+  "generated_at": "2026-12-31T13:45:07.409791+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3031,
-    "offers_with_discount": 2900,
+    "total_offers_analyzed": 3034,
+    "offers_with_discount": 2903,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 169.76
+    "avg_savings_brl": 169.8
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "14918",
+      "item_id": "MLB38283967",
+      "title": "Teenage Mutant Ninja Turtles Wrath of the Mutants Nintendo Switch",
+      "price": 99.99,
+      "original_price": 316.42,
+      "discount_pct": 68,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_828573-MLA99475408358_112025-O.webp",
+      "affiliate_url": "https://meli.la/1LcvX7Z",
+      "published_at": "2026-12-31T13:41:22.316469+00:00"
+    },
+    {
+      "id": "14919",
+      "item_id": "MLB29355608",
+      "title": "Werewolf The Apocalypse Heart Of The Forest Switch Midia Fisica",
+      "price": 99.99,
+      "original_price": 227.81,
+      "discount_pct": 56,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_889494-MLA100045212593_122025-O.webp",
+      "affiliate_url": "https://meli.la/1w6PWb8",
+      "published_at": "2026-12-31T13:28:01.933234+00:00"
+    },
+    {
+      "id": "14912",
+      "item_id": "MLB28415024",
+      "title": "Jogo Ps5 Persona 5 Tactica Fisico",
+      "price": 99.99,
+      "original_price": 379.71,
+      "discount_pct": 74,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_712193-MLA99955535899_112025-O.webp",
+      "affiliate_url": "https://meli.la/2HheHWC",
+      "published_at": "2026-12-31T13:14:23.301043+00:00"
+    },
     {
       "id": "14913",
       "item_id": "MLB66772381",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-823qr-mor5xh4vt0r3f9",
       "affiliate_url": "https://s.shopee.com.br/5VY3kTJNtk",
       "published_at": "2026-12-29T20:32:59.144337+00:00"
-    },
-    {
-      "id": "14500",
-      "item_id": "SHP1180920205_22398378426",
-      "title": "Tablet 12GB RAM +512GB HD 10,1 Polegadas Tela Grande PC pad Android Dual SIM Card Câmera 30MP e 13MP WIFI 5G 8000mAh",
-      "price": 1080.0,
-      "original_price": 4000.0,
-      "discount_pct": 73,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m7-mpvp9btz22gx7a",
-      "affiliate_url": "https://s.shopee.com.br/2BHbm1iYL8",
-      "published_at": "2026-12-29T20:29:27.490465+00:00"
-    },
-    {
-      "id": "14455",
-      "item_id": "SHP1502862522_58211596691",
-      "title": "Regata Feminina Laforet Forrada Avulsa ou Kit com 2 Blusa Social Casual Elegante Trabalho",
-      "price": 26.12,
-      "original_price": 90.07,
-      "discount_pct": 71,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lw-mw79ai01dpmo10",
-      "affiliate_url": "https://s.shopee.com.br/50bn26erPi",
-      "published_at": "2026-12-29T20:18:50.622464+00:00"
-    },
-    {
-      "id": "14431",
-      "item_id": "MLB74159344",
-      "title": "Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico",
-      "price": 124.9,
-      "original_price": 219.9,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_610931-MLA121520695252_122026-O.webp",
-      "affiliate_url": "https://meli.la/2oBnFef",
-      "published_at": "2026-12-29T18:41:02.816296+00:00"
     }
   ]
 }
