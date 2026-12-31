@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:27:30.559321+00:00",
+  "generated_at": "2026-12-31T21:58:27.123878+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,8 +10,8 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3062,
-    "offers_with_discount": 2928,
+    "total_offers_analyzed": 3063,
+    "offers_with_discount": 2929,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
     "avg_savings_brl": 170.27
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14978",
+      "item_id": "MLB65460379",
+      "title": "Vídeo Porteiro Campainha Com Áudio Monitor Sem Fio Interfone Bidirecional Wireless Hd Cor Cinza-escuro Casa Segura Vlx 127/220v Regarregavel Camera Porteiro Seguranca Residencial Sem Wi-fi 2027lançame",
+      "price": 229.98,
+      "original_price": 369.9,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_826427-MLA113005179246_072026-O.webp",
+      "affiliate_url": "https://meli.la/2KDH9US",
+      "published_at": "2026-12-31T21:30:42.501367+00:00"
+    },
     {
       "id": "14979",
       "item_id": "MLB5648205698",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mfnu0tr5f3f1d4",
       "affiliate_url": "https://s.shopee.com.br/6Ankmj9bH3",
       "published_at": "2026-12-30T00:11:05.854844+00:00"
-    },
-    {
-      "id": "14565",
-      "item_id": "SHP329503701_45715976017",
-      "title": "Kit 4 Camiseta Masculina Algodão Básicas Várias Cores Lisa Gola Redonda",
-      "price": 59.9,
-      "original_price": 149.75,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lg-msebl3khid5157",
-      "affiliate_url": "https://s.shopee.com.br/AAJtXoERHS",
-      "published_at": "2026-12-30T00:08:20.136350+00:00"
     }
   ]
 }
