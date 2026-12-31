@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:10:17.135582+00:00",
+  "generated_at": "2026-12-31T15:45:23.172520+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 119,
   "site_analysis": {
-    "total_offers_analyzed": 3044,
-    "offers_with_discount": 2910,
+    "total_offers_analyzed": 3047,
+    "offers_with_discount": 2913,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 169.51
+    "avg_savings_brl": 169.45
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "14947",
+      "item_id": "MLB27324371",
+      "title": "Jogo Switch Neon White Fisico",
+      "price": 99.99,
+      "original_price": 214.43,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_883997-MLA99508052066_112025-O.webp",
+      "affiliate_url": "https://meli.la/33nPK4j",
+      "published_at": "2026-12-31T15:41:50.024875+00:00"
+    },
+    {
+      "id": "14942",
+      "item_id": "MLB78136166",
+      "title": "Luva De Látex Descartável Branca Com Pó Tamanho G Caixa 100 Unid",
+      "price": 27.7,
+      "original_price": 69.9,
+      "discount_pct": 60,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_995499-MLA115445220864_082026-O.webp",
+      "affiliate_url": "https://meli.la/2XvEDi6",
+      "published_at": "2026-12-31T15:27:12.569861+00:00"
+    },
+    {
+      "id": "14938",
+      "item_id": "SHP1550289860_57252203971",
+      "title": "Conjunto De Maquiagem Infantil Lavável De 32 Peças Com Estojo De Treinamento Para Meninas",
+      "price": 78.99,
+      "original_price": 239.36,
+      "discount_pct": 67,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mqzn0xk0pi4ka6",
+      "affiliate_url": "https://s.shopee.com.br/2Lb4oZCF08",
+      "published_at": "2026-12-31T15:14:37.057437+00:00"
+    },
     {
       "id": "14936",
       "item_id": "SHP1377313479_58211808253",
@@ -1818,51 +1863,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m0-mt5rd02n007ae9",
       "affiliate_url": "https://s.shopee.com.br/AUwjpgFAsg",
       "published_at": "2026-12-29T22:36:11.919265+00:00"
-    },
-    {
-      "id": "14533",
-      "item_id": "SHP322387387_19399663917",
-      "title": "Jogo Toalha de Banho 4 Peças 100% Algodão Grossa Felpuda Super Macia Excelente Absorção New Premier Habitat",
-      "price": 74.9,
-      "original_price": 99.87,
-      "discount_pct": 25,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82581-mr7bu143p9mqe3",
-      "affiliate_url": "https://s.shopee.com.br/6VQb46ZiHg",
-      "published_at": "2026-12-29T22:26:07.510706+00:00"
-    },
-    {
-      "id": "14532",
-      "item_id": "MLB18309809",
-      "title": "Nutella Creme de Avelã 1 uni 650g",
-      "price": 37.75,
-      "original_price": 79.9,
-      "discount_pct": 53,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "beauty",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_963576-MLA121994477586_122026-O.webp",
-      "affiliate_url": "https://meli.la/1de5buT",
-      "published_at": "2026-12-29T22:22:50.642227+00:00"
-    },
-    {
-      "id": "14529",
-      "item_id": "MLB75925816",
-      "title": "Porta Temperos Vidro Bambu Hermético Kit 12 Itens: 10 Potes 300ml, Etiquetas E Caneta - Porta Condimentos Cozinha, Alimentos E Pote Overnight Ame Cozinha",
-      "price": 74.25,
-      "original_price": 119.99,
-      "discount_pct": 38,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_999597-MLA121074035714_122026-O.webp",
-      "affiliate_url": "https://meli.la/2vziFER",
-      "published_at": "2026-12-29T22:10:45.571029+00:00"
     }
   ]
 }
