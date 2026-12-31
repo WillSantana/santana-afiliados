@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:14:07.572147+00:00",
+  "generated_at": "2026-12-31T18:47:08.222028+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -8,13 +8,13 @@
   ],
   "meta_pixel_id": "2353071765513038",
   "low_ticket_offer": null,
-  "total": 119,
+  "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3059,
-    "offers_with_discount": 2925,
+    "total_offers_analyzed": 3061,
+    "offers_with_discount": 2927,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 170.4
+    "avg_savings_brl": 170.32
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "14968",
+      "item_id": "SHP387348115_23393830955",
+      "title": "Sapato GiGiL Feminino Scarpin Slingback Bico Fino Salto Fino Verniz Onça Clássico Elegante",
+      "price": 84.19,
+      "original_price": 153.07,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7i033ybk7642d",
+      "affiliate_url": "https://s.shopee.com.br/1gLOEUxOr9",
+      "published_at": "2026-12-31T18:43:17.295679+00:00"
+    },
+    {
+      "id": "14963",
+      "item_id": "SHP1539155066_22098776044",
+      "title": "Chinelo Modare Ultra Conforto Ortopedico Feminino Esporão - Original - 7208.101",
+      "price": 94.9,
+      "original_price": 130.0,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820me-mpxqkqpbzrb498",
+      "affiliate_url": "https://s.shopee.com.br/70MuUYkeJS",
+      "published_at": "2026-12-31T18:22:26.481641+00:00"
+    },
     {
       "id": "14970",
       "item_id": "MLB24814274",
@@ -1848,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsqw1z3ei1vx59",
       "affiliate_url": "https://s.shopee.com.br/8KsFM0oKuX",
       "published_at": "2026-12-30T00:02:24.237901+00:00"
-    },
-    {
-      "id": "14553",
-      "item_id": "SHP1609735381_58276611147",
-      "title": "Yu Gi Oh Tag Force GX Switch Midia Fisica",
-      "price": 319.97,
-      "original_price": null,
-      "discount_pct": 0,
-      "coupon": "4FFD3Z3MBR0",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825b5-mxbk2o8aj4lg02",
-      "affiliate_url": "https://s.shopee.com.br/8VBfWm0595",
-      "published_at": "2026-12-29T23:58:08.136071+00:00"
     }
   ]
 }
