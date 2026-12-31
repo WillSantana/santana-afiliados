@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:33:12.851350+00:00",
+  "generated_at": "2026-12-31T15:10:17.135582+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,33 +10,13 @@
   "low_ticket_offer": null,
   "total": 119,
   "site_analysis": {
-    "total_offers_analyzed": 3042,
-    "offers_with_discount": 2908,
+    "total_offers_analyzed": 3044,
+    "offers_with_discount": 2910,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 169.6
+    "avg_savings_brl": 169.51
   },
   "featured_deals": [
-    {
-      "id": "14336",
-      "item_id": "SHP432628853_58222982380",
-      "title": "Regador Minimalista 1,5 L Bico Longo Inox com Escala e Chuveirinho para Plantas Vasos Jardim Varanda",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lq-mvhhaiwfhh4zeb",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "price": 39.99,
-      "original_price": 249.94,
-      "discount_pct": 84,
-      "savings_brl": 209.95,
-      "coupon": "",
-      "deliveries_count": 1,
-      "deal_score": 145.6,
-      "affiliate_url": "https://s.shopee.com.br/9ph2X95Yzh",
-      "published_at": "2026-12-29T14:54:42.940619+00:00",
-      "highlight_badge": "OFERTA MAIS GRITANTE",
-      "highlight_reason": "84% OFF (1.9x acima da média do site) · economia de R$ 209,95"
-    },
     {
       "id": "14596",
       "item_id": "SHP1388709282_58206314946",
@@ -54,7 +34,7 @@
       "deal_score": 145.2,
       "affiliate_url": "https://s.shopee.com.br/qmFEwZvRb",
       "published_at": "2026-12-30T12:27:13.262676+00:00",
-      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_badge": "OFERTA MAIS GRITANTE",
       "highlight_reason": "72% OFF (1.6x acima da média do site) · economia de R$ 3.602,80"
     },
     {
@@ -76,9 +56,59 @@
       "published_at": "2026-12-30T23:20:57.413546+00:00",
       "highlight_badge": "MEGA ECONOMIA",
       "highlight_reason": "79% OFF (1.8x acima da média do site) · economia de R$ 1.033,67"
+    },
+    {
+      "id": "14912",
+      "item_id": "MLB28415024",
+      "title": "Jogo Ps5 Persona 5 Tactica Fisico",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_712193-MLA99955535899_112025-O.webp",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "price": 99.99,
+      "original_price": 379.71,
+      "discount_pct": 74,
+      "savings_brl": 279.72,
+      "coupon": "",
+      "deliveries_count": 23,
+      "deal_score": 142.6,
+      "affiliate_url": "https://meli.la/2HheHWC",
+      "published_at": "2026-12-31T13:14:23.301043+00:00",
+      "highlight_badge": "MEGA ECONOMIA",
+      "highlight_reason": "74% OFF (1.7x acima da média do site) · economia de R$ 279,72"
     }
   ],
   "offers": [
+    {
+      "id": "14936",
+      "item_id": "SHP1377313479_58211808253",
+      "title": "Papete GABRIELLE Brilhante Feminina Plataforma Confortável Leve Antiderrapante",
+      "price": 59.94,
+      "original_price": 99.9,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m0-mudpzc9975dscb",
+      "affiliate_url": "https://s.shopee.com.br/7VJAwZGs4U",
+      "published_at": "2026-12-31T14:53:41.113980+00:00"
+    },
+    {
+      "id": "14937",
+      "item_id": "SHP1871873057_58218628269",
+      "title": "Conjunto Feminino de Academia Calça Legging + Top com Alta Compressão e Zero Transparência",
+      "price": 54.9,
+      "original_price": 99.82,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825bd-mte1g2nbmtxd8e",
+      "affiliate_url": "https://s.shopee.com.br/7VJAvqzW1D",
+      "published_at": "2026-12-31T14:49:17.501010+00:00"
+    },
     {
       "id": "14915",
       "item_id": "SHP1420454053_19099716532",
@@ -1833,36 +1863,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_999597-MLA121074035714_122026-O.webp",
       "affiliate_url": "https://meli.la/2vziFER",
       "published_at": "2026-12-29T22:10:45.571029+00:00"
-    },
-    {
-      "id": "14525",
-      "item_id": "SHP720527191_42334074087",
-      "title": "Potes Herméticos Vidro 370ml Com Tampa Para Alimentos Mantimentos Marmita Fitness Organização",
-      "price": 28.9,
-      "original_price": 48.98,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lk-mszm54432whw99",
-      "affiliate_url": "https://s.shopee.com.br/5AvDRJXi3N",
-      "published_at": "2026-12-29T21:56:09.335329+00:00"
-    },
-    {
-      "id": "14522",
-      "item_id": "SHP1624221060_18598354828",
-      "title": "Guelph Kit Mochila Escolar Infantil de Rodinhas 3 Peças Rosa com Lancheira Térmica e Estojo 31L",
-      "price": 339.9,
-      "original_price": 596.32,
-      "discount_pct": 43,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "fashion",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ld-mwrkk5tzflz4c8",
-      "affiliate_url": "https://s.shopee.com.br/70Mrb5MiwP",
-      "published_at": "2026-12-29T21:31:43.296214+00:00"
     }
   ]
 }
