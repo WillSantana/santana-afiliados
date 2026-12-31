@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:42:06.914229+00:00",
+  "generated_at": "2026-12-31T18:14:07.572147+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 119,
   "site_analysis": {
-    "total_offers_analyzed": 3058,
-    "offers_with_discount": 2924,
+    "total_offers_analyzed": 3059,
+    "offers_with_discount": 2925,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 170.43
+    "avg_savings_brl": 170.4
   },
   "featured_deals": [
     {
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "14970",
+      "item_id": "MLB24814274",
+      "title": "Headphone Fone de Ouvido Havit H630BT Bluetooth 5.3 On-ear 3d, 55h Reprodução, Dobrável, Cor Branco",
+      "price": 137.31,
+      "original_price": 199.0,
+      "discount_pct": 31,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_906266-MLA99523577464_122025-O.webp",
+      "affiliate_url": "https://meli.la/26BA2PW",
+      "published_at": "2026-12-31T18:00:48.889854+00:00"
+    },
     {
       "id": "14967",
       "item_id": "SHP690193229_51209021690",
@@ -1848,21 +1863,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825b5-mxbk2o8aj4lg02",
       "affiliate_url": "https://s.shopee.com.br/8VBfWm0595",
       "published_at": "2026-12-29T23:58:08.136071+00:00"
-    },
-    {
-      "id": "14556",
-      "item_id": "SHP1001665622_23794485886",
-      "title": "Street Fighter 6 - Playstation 4",
-      "price": 119.9,
-      "original_price": 299.75,
-      "discount_pct": 60,
-      "coupon": "4FFD3Z3MBR0",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-824hk-mfoev145lseg46",
-      "affiliate_url": "https://s.shopee.com.br/qmEPMclmN",
-      "published_at": "2026-12-29T23:50:30.749815+00:00"
     }
   ]
 }
