@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:45:35.672467+00:00",
+  "generated_at": "2026-12-31T02:16:47.717247+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3016,
-    "offers_with_discount": 2885,
+    "total_offers_analyzed": 3020,
+    "offers_with_discount": 2889,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 170.04
+    "avg_savings_brl": 169.91
   },
   "featured_deals": [
     {
@@ -79,6 +79,66 @@
     }
   ],
   "offers": [
+    {
+      "id": "14877",
+      "item_id": "MLB40568693",
+      "title": "Mouse Gamer sem fio Logitech G309 LIGHTSPEED com Switches LIGHTFORCE, Sensor HERO 25K, 6 botões programáveis - Branco",
+      "price": 366.35,
+      "original_price": 499.9,
+      "discount_pct": 27,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_707519-MLA99501049632_112025-O.webp",
+      "affiliate_url": "https://meli.la/2o8JkwZ",
+      "published_at": "2026-12-31T02:14:24.937472+00:00"
+    },
+    {
+      "id": "14876",
+      "item_id": "SHP408653169_18475048407",
+      "title": "Kit 2 Varal Portátil Apartamento Retrátil Janela e Parede",
+      "price": 49.99,
+      "original_price": 99.98,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m3-mszzgignwjyced",
+      "affiliate_url": "https://s.shopee.com.br/7AgJhCsjc5",
+      "published_at": "2026-12-31T02:03:15.801744+00:00"
+    },
+    {
+      "id": "14874",
+      "item_id": "SHP754144273_22392783083",
+      "title": "Forma de Bolo Antiaderente Assadeira Para Bolo e Torta Forno Cozinha Confeitaria Fácil de Desenformar",
+      "price": 31.99,
+      "original_price": 49.98,
+      "discount_pct": 36,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lo-mrl2va87jtomb5",
+      "affiliate_url": "https://s.shopee.com.br/5VY5hj9ePL",
+      "published_at": "2026-12-31T01:57:12.208396+00:00"
+    },
+    {
+      "id": "14873",
+      "item_id": "MLB81121493",
+      "title": "Delux M200 Gaming Mouse Ergonômico Sem Fio Paw3311 Cor Preto M900 Mouse Gamer Docker Mouse Recarregável Bluetooth Wireless Ergonômico Notebook Pc Tablet Smartphone Blackbom",
+      "price": 99.5,
+      "original_price": 199.0,
+      "discount_pct": 50,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "technology",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_806834-MLA120347712871_102026-O.webp",
+      "affiliate_url": "https://meli.la/1SiZTH5",
+      "published_at": "2026-12-31T01:50:13.313336+00:00"
+    },
     {
       "id": "14870",
       "item_id": "SHP1204184347_22494661085",
@@ -1818,66 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_844283-MLA118251872361_092026-O.webp",
       "affiliate_url": "https://meli.la/2xnA28A",
       "published_at": "2026-12-29T15:32:32.337210+00:00"
-    },
-    {
-      "id": "14263",
-      "item_id": "SHP1603816379_58251122703",
-      "title": "INOVA Caixa de Som Estéreo Portátil 16W Som Poderoso LED RGB FM Festa Ao Ar Livre Envio Imediato",
-      "price": 99.6,
-      "original_price": 166.0,
-      "discount_pct": 40,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m1-mulkha0n6kg1ed",
-      "affiliate_url": "https://s.shopee.com.br/5AvCzkkZI2",
-      "published_at": "2026-12-29T15:24:15.859639+00:00"
-    },
-    {
-      "id": "14265",
-      "item_id": "SHP1203365876_58263608664",
-      "title": "Conector De Extensão Portátil 3 Universal Plug Carregador Rápido 2 Usb 1 Tipe-C Transformador Conversor De Tomada,",
-      "price": 26.99,
-      "original_price": 48.2,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "technology",
-      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-825ad-mq71s4wdnzf187",
-      "affiliate_url": "https://s.shopee.com.br/7VJ7lsO7tL",
-      "published_at": "2026-12-29T15:07:33.249581+00:00"
-    },
-    {
-      "id": "14293",
-      "item_id": "SHP1670389998_58266576136",
-      "title": "Portável 304 Garrafa Térmica 800ml Aço Inox Grande Capacidade Robusto e Durável Aplicável Para Viagens e Desporto",
-      "price": 34.95,
-      "original_price": 59.24,
-      "discount_pct": 41,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "home",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ln-msdurfd91vr8e7",
-      "affiliate_url": "https://s.shopee.com.br/A00SkGB3rT",
-      "published_at": "2026-12-29T15:05:01.441159+00:00"
-    },
-    {
-      "id": "14296",
-      "item_id": "SHP1804062665_22499517242",
-      "title": "Kit Faca e Espátula para Bolo em Aço Inox Conjunto para Cortar e Servir Bolos e Sobremesas",
-      "price": 22.99,
-      "original_price": 57.48,
-      "discount_pct": 60,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820ll-msz12y24lwjr02",
-      "affiliate_url": "https://s.shopee.com.br/7VJ7l9tVEi",
-      "published_at": "2026-12-29T15:02:02.885606+00:00"
     }
   ]
 }
