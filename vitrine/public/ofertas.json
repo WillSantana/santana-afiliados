@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:58:27.123878+00:00",
+  "generated_at": "2026-12-31T22:30:49.565108+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,8 +10,8 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3063,
-    "offers_with_discount": 2929,
+    "total_offers_analyzed": 3064,
+    "offers_with_discount": 2930,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
     "avg_savings_brl": 170.27
@@ -79,6 +79,21 @@
     }
   ],
   "offers": [
+    {
+      "id": "15017",
+      "item_id": "SHP1541348350_19098205730",
+      "title": "Gaabor Aspirador de pó portátil 2 em 1 com fio e haste de pressão sucção forte de 16000Pa dust off GVCW-M15A",
+      "price": 169.0,
+      "original_price": 359.57,
+      "discount_pct": 53,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "home",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc1qxfiwwjvrbd",
+      "affiliate_url": "https://s.shopee.com.br/5LEgo9YG8S",
+      "published_at": "2026-12-31T22:16:02.973543+00:00"
+    },
     {
       "id": "14978",
       "item_id": "MLB65460379",
@@ -1863,21 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-82590-mri6ftygevpd95",
       "affiliate_url": "https://s.shopee.com.br/3qPq0d5BEk",
       "published_at": "2026-12-30T00:15:17.182986+00:00"
-    },
-    {
-      "id": "14563",
-      "item_id": "SHP1022889520_42473180082",
-      "title": "Lenovo RS103 Fones De Ouvido Bluetooth IPX5 À Prova D'água HIFI Qualidade De Som Confortável Durante O Exercício",
-      "price": 64.9,
-      "original_price": 231.79,
-      "discount_pct": 72,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/cn-11134207-820l4-mfnu0tr5f3f1d4",
-      "affiliate_url": "https://s.shopee.com.br/6Ankmj9bH3",
-      "published_at": "2026-12-30T00:11:05.854844+00:00"
     }
   ]
 }
