@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:09:55.849889+00:00",
+  "generated_at": "2027-01-01T00:41:52.037078+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3071,
-    "offers_with_discount": 2937,
+    "total_offers_analyzed": 3074,
+    "offers_with_discount": 2940,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 170.92
+    "avg_savings_brl": 170.79
   },
   "featured_deals": [
     {
@@ -79,6 +79,51 @@
     }
   ],
   "offers": [
+    {
+      "id": "15044",
+      "item_id": "MLB27146487",
+      "title": "Kit 10 Potes 1 Litro Transparente Marmita Fitness Bpa Free Tampa Hermética Reutilizável Micro E Freezer Mantimentos ponte lar utilidades",
+      "price": 29.9,
+      "original_price": 55.9,
+      "discount_pct": 47,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_748154-MLA114700023633_072026-O.webp",
+      "affiliate_url": "https://meli.la/2zYrtC1",
+      "published_at": "2027-01-01T00:34:37.492032+00:00"
+    },
+    {
+      "id": "15043",
+      "item_id": "MLB15029805",
+      "title": "Pilha Alcalina Aa Pequena Duracell Com 4 Unidades",
+      "price": 24.82,
+      "original_price": 44.9,
+      "discount_pct": 45,
+      "coupon": "",
+      "store": "mercadolivre",
+      "store_label": "Mercado Livre",
+      "category": "other",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_745614-MLA116755340171_082026-O.webp",
+      "affiliate_url": "https://meli.la/22R5X4p",
+      "published_at": "2027-01-01T00:30:03.751427+00:00"
+    },
+    {
+      "id": "15042",
+      "item_id": "SHP304750264_3351500420",
+      "title": "Natura Kaiak Tradicional Masculino Deo Colônia 100ml",
+      "price": 114.99,
+      "original_price": 185.47,
+      "discount_pct": 38,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "other",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-7qukw-lfjqp0vb2saja8",
+      "affiliate_url": "https://s.shopee.com.br/80FSA3Yjcf",
+      "published_at": "2027-01-01T00:13:02.587754+00:00"
+    },
     {
       "id": "15038",
       "item_id": "SHP1558253504_44434726303",
@@ -1833,51 +1878,6 @@
       "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m9-mvmm1xzwe9kzcf",
       "affiliate_url": "https://s.shopee.com.br/2gDtOnVii3",
       "published_at": "2026-12-30T11:59:15.119764+00:00"
-    },
-    {
-      "id": "14616",
-      "item_id": "MLB57798932",
-      "title": "Maleta Porta Joias Grande Rosa Couro Sintético Organizador 2 Gavetas",
-      "price": 77.22,
-      "original_price": 137.9,
-      "discount_pct": 44,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "home",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_618485-MLA95406848634_102025-O.webp",
-      "affiliate_url": "https://meli.la/1fysD1V",
-      "published_at": "2026-12-30T11:54:35.505334+00:00"
-    },
-    {
-      "id": "14599",
-      "item_id": "MLB43551637",
-      "title": "Controle Gamesir T4 Nova Lite Sem Fio Para Pc Switch Android Ios Steam Hall Effect Cor Cinza",
-      "price": 192.0,
-      "original_price": 299.0,
-      "discount_pct": 36,
-      "coupon": "",
-      "store": "mercadolivre",
-      "store_label": "Mercado Livre",
-      "category": "other",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_760031-MLA99539107038_122025-O.webp",
-      "affiliate_url": "https://meli.la/2fj47QE",
-      "published_at": "2026-12-30T11:45:57.493098+00:00"
-    },
-    {
-      "id": "14580",
-      "item_id": "SHP412441057_20799591984",
-      "title": "Caderno De Caligrafia Infantil Letra Cursiva c/ 308 Atividades",
-      "price": 29.98,
-      "original_price": 42.83,
-      "discount_pct": 30,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mig4kwph8v0ic8",
-      "affiliate_url": "https://s.shopee.com.br/qmEUUbq0k",
-      "published_at": "2026-12-30T11:39:25.046299+00:00"
     }
   ]
 }
