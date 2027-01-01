@@ -16,11 +16,83 @@ from .product_urls import STORE_AMAZON, STORE_MERCADOLIVRE, STORE_SHOPEE, STORE_
 logger = logging.getLogger(__name__)
 
 PURE_INT_LINE_RE = re.compile(r'^\d[\d.,]*$')
+BRL_AMOUNT_RE = re.compile(r'(?:R\$\s*)?(\d{1,3}(?:\.\d{3})*,\d{2}|\d+,\d{2}|\d+(?:\.\d{2})?)')
 
 
 def _parse_int(raw):
     digits = re.sub(r'[^\d]', '', str(raw or ''))
     return int(digits) if digits else None
+
+
+def _parse_brl_decimal(raw):
+    from decimal import Decimal, InvalidOperation
+    text = str(raw or '').strip()
+    if not text:
+        return None
+    m = BRL_AMOUNT_RE.search(text)
+    if not m:
+        return None
+    num = m.group(1)
+    if ',' in num:
+        num = num.replace('.', '').replace(',', '.')
+    try:
+        val = Decimal(num)
+        return val if val >= 0 else None
+    except InvalidOperation:
+        return None
+
+
+def _extract_brl_after_label(lines, labels, after_section=None):
+    from decimal import Decimal, InvalidOperation
+    start_idx = 0
+    if after_section:
+        needle = after_section.lower()
+        for idx, line in enumerate(lines):
+            if needle in line.lower():
+                start_idx = idx
+                break
+
+    normalized_labels = {lbl.lower().rstrip(':') for lbl in labels}
+    for idx in range(start_idx, len(lines)):
+        current = lines[idx].lower().rstrip(':').strip()
+        # Valor na mesma linha ("Ganho estimado: R$ 41,72")
+        for lbl in normalized_labels:
+            if current.startswith(lbl) and ('r$' in current or re.search(r'\d+,\d{2}', current)):
+                val = _parse_brl_decimal(lines[idx][len(lbl):])
+                if val is not None:
+                    return val
+        # Valor nas linhas seguintes (suporta Andes Money do ML: "R$", "41", "72" ou "R$ 41" + "72" ou "R$ 41,72")
+        if current in normalized_labels and idx + 1 < len(lines):
+            window = [lines[j].strip() for j in range(idx + 1, min(len(lines), idx + 5))]
+            # Caso 1: formato padrão com vírgula já na linha seguinte ("R$ 41,72" ou "41,72")
+            if window and ('r$' in window[0].lower() or ',' in window[0]):
+                if ',' in window[0]:
+                    val = _parse_brl_decimal(window[0])
+                    if val is not None:
+                        return val
+            # Caso 2: Andes Money sobrescrito do Mercado Livre ("R$", "41", "72" ou "R$ 41", "72" ou "R$", "41", ",", "72")
+            joined = ' '.join(window)
+            m_ml = re.match(
+                r'^(?:R\$\s*)?(\d{1,3}(?:\.\d{3})*|\d+)(?:\s*,\s*|\s+)(\d{2})(?!\d)',
+                joined,
+                re.IGNORECASE,
+            )
+            if m_ml and ('r$' in joined.lower() or window[0].lower() == 'r$'):
+                reais = m_ml.group(1).replace('.', '')
+                centavos = m_ml.group(2)
+                try:
+                    return Decimal(f'{reais}.{centavos}')
+                except InvalidOperation:
+                    pass
+            # Caso 3: valor inteiro em R$ sem centavos ("R$ 41" ou "R$" + "41")
+            m_int = re.match(r'^R\$\s*(\d{1,3}(?:\.\d{3})*|\d+)\b', joined, re.IGNORECASE)
+            if m_int:
+                reais = m_int.group(1).replace('.', '')
+                try:
+                    return Decimal(f'{reais}.00')
+                except InvalidOperation:
+                    pass
+    return None
 
 
 def _clean_lines(text):
@@ -67,6 +139,17 @@ def _extract_clicks_from_text(text, after_section=None):
 
 
 def _sync_mercadolivre_clicks(browser):
+    from .models import MonthlyDeliverySummary
+    local_now = timezone.localtime(timezone.now())
+    try:
+        ml_report = fetch_mercadolivre_sales_report(force_refresh=True, browser=browser)
+        clicks = ml_report.get('clicks_month')
+        orders = ml_report.get('orders_month')
+        if clicks is not None:
+            return clicks, orders, ''
+    except Exception as exc:
+        logger.warning('Fallback para /afiliados/hub ao sincronizar ML: %s', exc)
+
     browser.get('https://www.mercadolivre.com.br/afiliados/hub#hub')
     time.sleep(5)
     text = browser.execute_script('return document.body ? document.body.innerText : ""') or ''
@@ -75,6 +158,32 @@ def _sync_mercadolivre_clicks(browser):
     if clicks is None:
         clicks = _extract_clicks_from_text(text)
     orders = _extract_value_after_label(lines, ('pedidos', 'orders'), after_section='ir para métricas')
+
+    ml_comm_labels = (
+        'ganho estimado',
+        'ganhos estimados',
+        'comissões estimadas',
+        'comissão estimada',
+        'comissões',
+        'comissão',
+        'ganhos',
+        'ganho',
+        'receita estimada',
+        'estimated earnings',
+        'earnings',
+        'commission',
+    )
+    ml_comm = _extract_brl_after_label(lines, ml_comm_labels, after_section='ir para métricas')
+    if ml_comm is None:
+        ml_comm = _extract_brl_after_label(lines, ml_comm_labels)
+    if ml_comm is not None:
+        summary, _ = MonthlyDeliverySummary.objects.get_or_create(
+            year=local_now.year,
+            month=local_now.month,
+        )
+        summary.revenue_mercadolivre = ml_comm.quantize(summary.revenue_mercadolivre.__class__('0.01')) if hasattr(summary.revenue_mercadolivre, '__class__') else ml_comm
+        summary.save(update_fields=['revenue_mercadolivre', 'updated_at'])
+
     if clicks is None:
         return None, None, 'Não foi possível localizar o contador de cliques no painel do Mercado Livre (confira o login).'
     return clicks, orders, ''
@@ -304,6 +413,389 @@ def fetch_shopee_sales_report(days=60, force_refresh=False):
     _SALES_REPORT_CACHE['ts'] = now_mono
     _SALES_REPORT_CACHE['data'] = result
     return result
+
+
+ML_MONTH_ABBR = {
+    'jan': 1, 'fev': 2, 'mar': 3, 'abr': 4, 'mai': 5, 'jun': 6,
+    'jul': 7, 'ago': 8, 'set': 9, 'out': 10, 'nov': 11, 'dez': 12,
+}
+ML_DATE_LINE_RE = re.compile(r'^(\d{1,2})/([a-zç]{3})$', re.IGNORECASE)
+ML_ORDER_LINE_RE = re.compile(r'^#(\d{6,})$')
+
+
+def _ml_sales_cache_path():
+    import os
+    base = getattr(settings, 'MEDIA_ROOT', None) or os.path.join(settings.BASE_DIR, 'media')
+    os.makedirs(base, exist_ok=True)
+    return os.path.join(base, 'ml_sales_cache.json')
+
+
+def _load_ml_sales_cache():
+    import json
+    import os
+    path = _ml_sales_cache_path()
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path, 'r', encoding='utf-8') as fh:
+            return json.load(fh)
+    except Exception:
+        return None
+
+
+def _save_ml_sales_cache(payload):
+    import json
+    path = _ml_sales_cache_path()
+    try:
+        with open(path, 'w', encoding='utf-8') as fh:
+            json.dump(payload, fh, ensure_ascii=False, indent=2)
+    except Exception as exc:
+        logger.warning('Falha ao salvar cache de vendas do Mercado Livre: %s', exc)
+
+
+def _extract_ml_metric_int(lines, header_label):
+    needle = header_label.lower()
+    for idx, line in enumerate(lines):
+        if line.lower().strip() == needle:
+            for j in range(idx + 1, min(len(lines), idx + 5)):
+                if PURE_INT_LINE_RE.fullmatch(lines[j].strip()):
+                    return _parse_int(lines[j])
+    return None
+
+
+def _extract_ml_metric_brl(lines, header_label):
+    from decimal import Decimal, InvalidOperation
+    needle = header_label.lower()
+    for idx, line in enumerate(lines):
+        if line.lower().strip() == needle:
+            # Procura "R$" nas próximas 5 linhas
+            for j in range(idx + 1, min(len(lines), idx + 6)):
+                if 'r$' in lines[j].lower():
+                    joined = ' '.join(lines[j:min(len(lines), j + 5)])
+                    m = re.match(
+                        r'^R\$\s*(\d{1,3}(?:\.\d{3})*|\d+)(?:\s*,\s*(\d{2}))?',
+                        joined,
+                        re.IGNORECASE,
+                    )
+                    if m:
+                        reais = m.group(1).replace('.', '')
+                        cent = m.group(2) or '00'
+                        try:
+                            return Decimal(f'{reais}.{cent}')
+                        except InvalidOperation:
+                            pass
+    return None
+
+
+def _extract_brl_sequence(lines, start_idx, end_idx):
+    """Encontra todas as ocorrências de R$ ... dentro de lines[start_idx:end_idx]."""
+    from decimal import Decimal, InvalidOperation
+    found = []
+    i = start_idx
+    while i < end_idx:
+        if lines[i].strip().lower().startswith('r$'):
+            joined = ' '.join(lines[i:min(end_idx, i + 5)])
+            m = re.match(
+                r'^R\$\s*(\d{1,3}(?:\.\d{3})*|\d+)(?:\s*,\s*(\d{2}))?',
+                joined,
+                re.IGNORECASE,
+            )
+            if m:
+                reais = m.group(1).replace('.', '')
+                cent = m.group(2) or '00'
+                try:
+                    found.append(Decimal(f'{reais}.{cent}'))
+                except InvalidOperation:
+                    pass
+                i += 2
+                continue
+        i += 1
+    return found
+
+
+def _match_ml_product_origin(product_name, sale_type, recent_deliveries):
+    """
+    Tenta cruzar o produto vendido no Mercado Livre com envios recentes nos grupos
+    (WhatsApp/Telegram) para identificar onde a venda aconteceu.
+    """
+    sale_low = (sale_type or '').lower()
+    if 'indireta' in sale_low:
+        return 'Mercado Livre', 'Venda indireta (outro item no carrinho)'
+
+    stop = {'para', 'com', 'sem', 'kit', 'preto', 'branco', 'azul', 'masculina', 'masculino', 'feminina', 'feminino'}
+    words = [
+        w for w in re.findall(r'[a-z0-9]{3,}', (product_name or '').lower())
+        if w not in stop
+    ]
+    if words and recent_deliveries:
+        best_score = 0
+        best_match = None
+        for d_title, d_channel, d_group in recent_deliveries:
+            hits = sum(1 for w in words[:8] if w in d_title)
+            if hits > best_score:
+                best_score = hits
+                best_match = (d_channel, d_group)
+        if best_match and best_score >= max(2, min(3, len(words) // 2)):
+            return best_match
+
+    return 'Mercado Livre', 'Link direto / Afiliado'
+
+
+def _parse_ml_dashboard_sales(text, ref_now):
+    import datetime
+    from decimal import Decimal
+    from .models import PublicationDelivery, PublicationDeliveryStatus
+
+    lines = _clean_lines(text)
+    clicks_month = _extract_ml_metric_int(lines, 'Cliques totais')
+    orders_month = _extract_ml_metric_int(lines, 'Ordens estimadas')
+    comm_month = _extract_ml_metric_brl(lines, 'Ganho estimado')
+
+    # Carrega envios recentes do Mercado Livre para cruzar origem por grupo
+    cutoff = ref_now - datetime.timedelta(days=45)
+    recent_deliveries = []
+    try:
+        deliv_qs = (
+            PublicationDelivery.objects.filter(
+                status=PublicationDeliveryStatus.SUCCESS,
+                sent_at__gte=cutoff,
+                incoming_offer__store=STORE_MERCADOLIVRE,
+            )
+            .select_related('incoming_offer__product', 'group')
+            .order_by('-sent_at')[:300]
+        )
+        for d in deliv_qs:
+            title = (getattr(getattr(d.incoming_offer, 'product', None), 'title', '') or '').lower()
+            gname = getattr(d.group, 'name', '') or ''
+            if title and gname:
+                ch = 'Telegram' if '[telegram]' in gname.lower() else 'WhatsApp'
+                recent_deliveries.append((title, ch, gname))
+    except Exception:
+        pass
+
+    # Localiza cada bloco de venda (data dd/mmm + #order_id)
+    block_starts = []
+    for i in range(len(lines) - 1):
+        if ML_DATE_LINE_RE.fullmatch(lines[i]) and ML_ORDER_LINE_RE.fullmatch(lines[i + 1]):
+            block_starts.append(i)
+
+    items = []
+    for idx_b, start in enumerate(block_starts):
+        end = block_starts[idx_b + 1] if idx_b + 1 < len(block_starts) else min(len(lines), start + 18)
+        # Interrompe ao encontrar rodapé
+        for k in range(start, end):
+            if lines[k].lower() in ('anterior', 'seguinte', 'mais informações'):
+                end = k
+                break
+
+        m_date = ML_DATE_LINE_RE.fullmatch(lines[start])
+        day_num = int(m_date.group(1))
+        mon_num = ML_MONTH_ABBR.get(m_date.group(2).lower(), ref_now.month)
+        yr_num = ref_now.year if mon_num <= ref_now.month else ref_now.year - 1
+        try:
+            dt_obj = timezone.make_aware(datetime.datetime(yr_num, mon_num, day_num, 12, 0))
+        except Exception:
+            dt_obj = ref_now
+
+        order_id = lines[start + 1].lstrip('#')
+        product_name = lines[start + 2] if start + 2 < end else 'Pedido Mercado Livre'
+        sale_type = ''
+        raw_status = 'EM REVISÃO'
+        for k in range(start + 2, end):
+            low = lines[k].lower()
+            if 'venda direta' in low or 'venda indireta' in low:
+                sale_type = lines[k]
+            elif low in ('em revisão', 'em revisao', 'aprovada', 'aprovado', 'concluída', 'concluida', 'cancelada', 'pendente'):
+                raw_status = lines[k].upper()
+
+        amounts = _extract_brl_sequence(lines, start + 2, end)
+        order_value = float(amounts[0]) if len(amounts) >= 1 else 0.0
+        commission = float(amounts[1]) if len(amounts) >= 2 else 0.0
+
+        if any(tok in raw_status for tok in ('CANCEL', 'RECUS')):
+            continue
+        status_label = 'Concluída' if any(tok in raw_status for tok in ('APROV', 'CONCLU')) else 'Pendente'
+        origin_channel, origin_group = _match_ml_product_origin(product_name, sale_type, recent_deliveries)
+
+        items.append({
+            'conversion_id': f'ml-{order_id}-{idx_b}',
+            'date': dt_obj.strftime('%d/%m/%Y'),
+            'timestamp': int(dt_obj.timestamp()) - idx_b,
+            'store': 'Mercado Livre',
+            'product_name': product_name,
+            'order_value': order_value,
+            'commission': commission,
+            'status': status_label,
+            'status_raw': raw_status,
+            'origin_channel': origin_channel,
+            'origin_group': f'{origin_group} ({sale_type})' if sale_type and 'indireta' not in origin_group.lower() else origin_group,
+            'utm_content': sale_type,
+        })
+
+    return {
+        'clicks_month': clicks_month,
+        'orders_month': orders_month if orders_month is not None else len(items),
+        'total_commission': float(comm_month) if comm_month is not None else round(sum(it['commission'] for it in items), 2),
+        'items': items,
+        'updated_at': ref_now.strftime('%d/%m/%Y %H:%M'),
+        'updated_ts': time.time(),
+        'error': '',
+    }
+
+
+def fetch_mercadolivre_sales_report(force_refresh=False, browser=None):
+    """
+    Lê as vendas reais do mês inteiro direto de mercadolivre.com.br/afiliados/dashboard
+    (com cache em disco para carregamento instantâneo).
+    """
+    import datetime
+    from decimal import Decimal
+    from urllib.parse import quote
+    from .models import MonthlyDeliverySummary
+
+    cached = _load_ml_sales_cache()
+    if not force_refresh and cached:
+        return cached
+
+    local_now = timezone.localtime(timezone.now())
+    month_start = local_now.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+    next_day = (local_now + datetime.timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+    start_iso = month_start.strftime('%Y-%m-%dT00:00:00.000-03:00')
+    end_iso = next_day.strftime('%Y-%m-%dT00:00:00.000-03:00')
+    url = f'https://www.mercadolivre.com.br/afiliados/dashboard?filter_time_range={quote(start_iso)}--{quote(end_iso)}#hub'
+
+    owns_browser = browser is None
+    temp_tab = None
+    orig_tab = None
+    try:
+        if owns_browser:
+            from selenium import webdriver
+            from selenium.webdriver.chrome.options import Options
+            debugger_address = getattr(settings, 'AFFILIATE_BOT_CHROME_DEBUGGER_ADDRESS', '127.0.0.1:9222')
+            opts = Options()
+            opts.debugger_address = debugger_address
+            browser = webdriver.Chrome(options=opts)
+            orig_tab = browser.current_window_handle
+            browser.switch_to.new_window('tab')
+            temp_tab = browser.current_window_handle
+
+        browser.get(url)
+        time.sleep(6)
+        text = browser.execute_script('return document.body ? document.body.innerText : ""') or ''
+        parsed = _parse_ml_dashboard_sales(text, local_now)
+
+        # Atualiza banco (StoreClickStats e MonthlyDeliverySummary) com totais reais do mês
+        if parsed.get('clicks_month') is not None:
+            st_obj, _ = StoreClickStats.objects.get_or_create(store=STORE_MERCADOLIVRE)
+            st_obj.clicks_month = int(parsed['clicks_month'])
+            if parsed.get('orders_month') is not None:
+                st_obj.orders_month = int(parsed['orders_month'])
+            st_obj.sync_error = ''
+            st_obj.last_synced_at = timezone.now()
+            st_obj.save()
+
+        if parsed.get('total_commission') is not None and (parsed.get('items') or parsed.get('clicks_month') is not None):
+            summary, _ = MonthlyDeliverySummary.objects.get_or_create(
+                year=local_now.year,
+                month=local_now.month,
+            )
+            summary.revenue_mercadolivre = Decimal(str(parsed['total_commission'])).quantize(Decimal('0.01'))
+            summary.save(update_fields=['revenue_mercadolivre', 'updated_at'])
+
+        _save_ml_sales_cache(parsed)
+        return parsed
+    except Exception as exc:
+        logger.warning('Falha ao ler vendas detalhadas do Mercado Livre: %s', exc)
+        if cached:
+            return cached
+        return {
+            'clicks_month': None,
+            'orders_month': 0,
+            'total_commission': 0.0,
+            'items': [],
+            'updated_at': '',
+            'error': str(exc),
+        }
+    finally:
+        if owns_browser and browser is not None:
+            try:
+                if temp_tab and temp_tab in browser.window_handles and len(browser.window_handles) > 1:
+                    browser.switch_to.window(temp_tab)
+                    browser.close()
+                if orig_tab and orig_tab in browser.window_handles:
+                    browser.switch_to.window(orig_tab)
+            except Exception:
+                pass
+
+
+def fetch_unified_sales_report(days=60, force_refresh=False):
+    """
+    Consolida as vendas reais de TODAS as lojas (Shopee Open API + Mercado Livre Afiliados)
+    com lista unificada de produtos vendidos, comissões separadas e resumo por origem.
+    """
+    from collections import defaultdict
+    from decimal import Decimal
+
+    shopee_rep = dict(fetch_shopee_sales_report(days=days, force_refresh=force_refresh))
+    ml_rep = dict(fetch_mercadolivre_sales_report(force_refresh=force_refresh))
+
+    all_items = list(shopee_rep.get('items') or []) + list(ml_rep.get('items') or [])
+    all_items.sort(key=lambda x: int(x.get('timestamp') or 0), reverse=True)
+
+    origin_agg = defaultdict(lambda: {'origin': '', 'channel': '', 'group': '', 'orders': 0, 'commission': Decimal('0')})
+    completed_cnt = 0
+    pending_cnt = 0
+    total_comm = Decimal('0')
+
+    for it in all_items:
+        if it.get('status') == 'Concluída':
+            completed_cnt += 1
+        else:
+            pending_cnt += 1
+        comm = Decimal(str(it.get('commission') or 0))
+        total_comm += comm
+        ch = it.get('origin_channel') or it.get('store') or 'Direto'
+        grp = it.get('origin_group') or 'Afiliado'
+        origin_key = f'{ch} · {grp}'
+        agg = origin_agg[origin_key]
+        agg['origin'] = origin_key
+        agg['channel'] = ch
+        agg['group'] = grp
+        agg['orders'] += 1
+        agg['commission'] += comm
+
+    by_origin = sorted(
+        [
+            {
+                'origin': v['origin'],
+                'channel': v['channel'],
+                'group': v['group'],
+                'orders': v['orders'],
+                'commission': float(v['commission'].quantize(Decimal('0.01'))),
+            }
+            for v in origin_agg.values()
+        ],
+        key=lambda x: (x['orders'], x['commission']),
+        reverse=True,
+    )
+
+    errors = [e for e in (shopee_rep.get('error'), ml_rep.get('error')) if e]
+    local_now = timezone.localtime(timezone.now())
+
+    return {
+        'total_orders': len(all_items),
+        'completed_orders': completed_cnt,
+        'pending_orders': pending_cnt,
+        'total_commission': float(total_comm.quantize(Decimal('0.01'))),
+        'shopee_orders': int(shopee_rep.get('total_orders') or 0),
+        'shopee_commission': float(shopee_rep.get('total_commission') or 0.0),
+        'mercadolivre_orders': len(ml_rep.get('items') or []),
+        'mercadolivre_commission': float(ml_rep.get('total_commission') or 0.0),
+        'by_origin': by_origin,
+        'items': all_items,
+        'updated_at': local_now.strftime('%d/%m/%Y %H:%M'),
+        'error': ' | '.join(errors) if (errors and not all_items) else '',
+    }
 
 
 def _sync_shopee_open_api_month():

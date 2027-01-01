@@ -95,39 +95,51 @@ export default function OrdersClicksPage() {
         </div>
       )}
 
-      {/* 4 KPIs Principais */}
+      {/* KPIs Principais com Comissões Separadas + Total */}
       <div className="dash-kpi-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(185px, 1fr))' }}>
-        <div className="dash-kpi-card">
-          <div className="dash-kpi-label">Total de Pedidos (Todas Lojas)</div>
-          <div className="dash-kpi-value" style={{ color: '#047857' }}>
-            {data?.total_orders_all ?? 0}
-          </div>
-          <div className="dash-kpi-sub">
-            {data?.total_orders ?? 0} detalhados Shopee + demais lojas
-          </div>
-        </div>
-
-        <div className="dash-kpi-card">
+        <div className="dash-kpi-card dash-kpi-accent" style={{ '--kpi-accent': '#e11d48' }}>
           <div className="dash-kpi-label">Comissão Shopee ({data?.days || 60}d)</div>
-          <div className="dash-kpi-value" style={{ color: '#0f172a' }}>
-            {formatBRL(data?.total_commission ?? 0)}
+          <div className="dash-kpi-value" style={{ color: '#be123c' }}>
+            {formatBRL(data?.shopee_commission ?? data?.commissions_summary?.shopee ?? 0)}
           </div>
           <div className="dash-kpi-sub">
-            <strong style={{ color: '#059669' }}>{data?.completed_orders ?? 0}</strong> concluído(s) ·{' '}
-            <strong style={{ color: '#d97706' }}>{data?.pending_orders ?? 0}</strong> pendente(s)
+            <strong>{data?.shopee_orders ?? 0}</strong> pedido(s) · Shopee Open API
           </div>
         </div>
 
-        <div className="dash-kpi-card">
-          <div className="dash-kpi-label">Cliques Oficiais no Mês</div>
-          <div className="dash-kpi-value">{data?.total_clicks_all ?? 0}</div>
-          <div className="dash-kpi-sub">Sincronizados dos painéis oficiais</div>
+        <div className="dash-kpi-card dash-kpi-accent" style={{ '--kpi-accent': '#eab308' }}>
+          <div className="dash-kpi-label">Comissão Mercado Livre</div>
+          <div className="dash-kpi-value" style={{ color: '#a16207' }}>
+            {formatBRL(data?.mercadolivre_commission ?? data?.commissions_summary?.mercadolivre ?? 0)}
+          </div>
+          <div className="dash-kpi-sub">
+            <strong>{data?.mercadolivre_orders ?? 0}</strong> pedido(s) · Painel Afiliados ML
+          </div>
         </div>
 
-        <div className="dash-kpi-card">
-          <div className="dash-kpi-label">Ofertas no Ranking de Clique</div>
-          <div className="dash-kpi-value">{mostClickable.length}</div>
-          <div className="dash-kpi-sub">Ranqueadas por cliques, alcance e desconto</div>
+        <div className="dash-kpi-card dash-kpi-accent" style={{ '--kpi-accent': '#10b981' }}>
+          <div className="dash-kpi-label">Total de Comissões</div>
+          <div className="dash-kpi-value" style={{ color: '#047857' }}>
+            {formatBRL(
+              Number(data?.shopee_commission ?? data?.commissions_summary?.shopee ?? 0)
+              + Number(data?.mercadolivre_commission ?? data?.commissions_summary?.mercadolivre ?? 0)
+              + Number(data?.commissions_summary?.amazon ?? 0)
+              + Number(data?.commissions_summary?.tiktok ?? 0)
+              + Number(data?.commissions_summary?.other ?? 0)
+            )}
+          </div>
+          <div className="dash-kpi-sub">
+            <strong style={{ color: '#059669' }}>{data?.completed_orders ?? 0}</strong> concl. ·{' '}
+            <strong style={{ color: '#d97706' }}>{data?.pending_orders ?? 0}</strong> pend.
+          </div>
+        </div>
+
+        <div className="dash-kpi-card dash-kpi-accent" style={{ '--kpi-accent': '#2563eb' }}>
+          <div className="dash-kpi-label">Pedidos & Cliques ({data?.days || 60}d)</div>
+          <div className="dash-kpi-value">{data?.total_orders_all ?? 0}</div>
+          <div className="dash-kpi-sub">
+            <strong>{data?.total_clicks_all ?? 0}</strong> cliques oficiais · {mostClickable.length} no ranking
+          </div>
         </div>
       </div>
 
@@ -202,10 +214,10 @@ export default function OrdersClicksPage() {
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.85rem', flexWrap: 'wrap', gap: '0.5rem' }}>
             <div>
               <h2 style={{ margin: 0, fontSize: '0.95rem', fontWeight: 700, color: '#0f172a' }}>
-                Pedidos que Saíram (Detalhado · Shopee Open API)
+                Pedidos que Saíram (Todas as Lojas · Shopee + Mercado Livre)
               </h2>
               <span style={{ fontSize: '0.74rem', color: '#64748b' }}>
-                Lista real dos produtos comprados pelos seus links nos últimos {data?.days || 60} dias
+                Lista real dos produtos comprados pelos seus links em todas as lojas nos últimos {data?.days || 60} dias
               </span>
             </div>
             <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#047857' }}>
@@ -241,7 +253,20 @@ export default function OrdersClicksPage() {
                           {ord.date}
                         </td>
                         <td style={{ fontWeight: 600, color: '#0f172a', maxWidth: '300px' }}>
-                          {ord.product_name}
+                          <div>{ord.product_name}</div>
+                          <div style={{ marginTop: '0.18rem' }}>
+                            <span style={{
+                              display: 'inline-block',
+                              fontSize: '0.66rem',
+                              fontWeight: 800,
+                              padding: '0.08rem 0.42rem',
+                              borderRadius: '5px',
+                              background: ord.store === 'Mercado Livre' ? '#fefce8' : (ord.store === 'Amazon' ? '#fff7ed' : '#fff1f2'),
+                              color: ord.store === 'Mercado Livre' ? '#854d0e' : (ord.store === 'Amazon' ? '#c2410c' : '#be123c'),
+                            }}>
+                              {ord.store || 'Shopee'}
+                            </span>
+                          </div>
                         </td>
                         <td style={{ textAlign: 'right', fontWeight: 600, color: '#334155', whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums' }}>
                           {formatBRL(ord.order_value)}

@@ -89,6 +89,38 @@ export default function DashboardPage({ onNavigateTab }) {
   const [activeSection, setActiveSection] = useState(
     () => sessionStorage.getItem('dash_active_section') || 'overview'
   );
+  const [cmdOpen, setCmdOpen] = useState(false);
+  const [cmdQuery, setCmdQuery] = useState('');
+  const [selectedGroupRow, setSelectedGroupRow] = useState(null);
+  const [groupChannelFilter, setGroupChannelFilter] = useState('all');
+  const [copiedOfferId, setCopiedOfferId] = useState('');
+  const [kpiFlash, setKpiFlash] = useState(false);
+  const prevTodaySentRef = React.useRef(null);
+
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setCmdOpen((prev) => !prev);
+      } else if (e.key === 'Escape') {
+        setCmdOpen(false);
+        setSelectedGroupRow(null);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
+
+  const handleCopyOfferLink = async (offer) => {
+    if (!offer?.affiliate_url) return;
+    try {
+      await navigator.clipboard.writeText(offer.affiliate_url);
+      setCopiedOfferId(String(offer.id));
+      setTimeout(() => setCopiedOfferId(''), 1800);
+    } catch {
+      setCopiedOfferId('');
+    }
+  };
 
   const handleSelectSection = (sectionId) => {
     setActiveSection(sectionId);
@@ -355,7 +387,14 @@ export default function DashboardPage({ onNavigateTab }) {
   const standoutOffers = data?.standout_offers || [];
   const siteAnalysis = data?.site_analysis || {};
   const monthlyHistory = data?.monthly_history || [];
-  const currentMonthRevenue = monthlyHistory.find((r) => r.is_current)?.revenue_total ?? 0;
+  const currentMonthRow = monthlyHistory.find((r) => r.is_current) || null;
+  const currentMonthShopee = Number(currentMonthRow?.revenue_shopee || 0);
+  const currentMonthML = Number(currentMonthRow?.revenue_mercadolivre || 0);
+  const currentMonthOther = Number(currentMonthRow?.revenue_amazon || 0)
+    + Number(currentMonthRow?.revenue_tiktok || 0)
+    + Number(currentMonthRow?.revenue_aliexpress || 0)
+    + Number(currentMonthRow?.revenue_other || 0);
+  const currentMonthRevenue = Number(currentMonthRow?.revenue_total || (currentMonthShopee + currentMonthML + currentMonthOther));
   const totalRevenueAllMonths = monthlyHistory.reduce((acc, r) => acc + (Number(r.revenue_total) || 0), 0);
   const revenueChartRows = [...monthlyHistory].slice(0, 6).reverse();
   const maxRevenueBar = Math.max(1, ...revenueChartRows.map((r) => Number(r.revenue_total) || 0));
@@ -443,6 +482,7 @@ export default function DashboardPage({ onNavigateTab }) {
   const vipVerticals = growthChannels.vip_micro_verticals || {};
   const phase3 = growthChannels.phase3 || {};
   const vipMemberEvents = data?.vip_member_events || [];
+  const vipPollPrefs = data?.vip_poll_preferences || {};
   const maxGroupPosts = Math.max(1, ...postsByGroup.map((item) => item.total_success || 0));
   const hasTiktokHistory = monthlyHistory.some((row) => (row.sent_tiktok || 0) > 0);
 
@@ -455,6 +495,24 @@ export default function DashboardPage({ onNavigateTab }) {
   const vipPct = Math.min(100, Math.round((vipSentToday / Math.max(1, vipLimit)) * 100));
 
   const isOnline = Boolean(botStatus.running && botStatus.chrome_connected);
+  useEffect(() => {
+    const curSent = botStatus.today_sent ?? 0;
+    if (prevTodaySentRef.current !== null && curSent > prevTodaySentRef.current) {
+      setKpiFlash(true);
+      const t = setTimeout(() => setKpiFlash(false), 750);
+      prevTodaySentRef.current = curSent;
+      return () => clearTimeout(t);
+    }
+    prevTodaySentRef.current = curSent;
+  }, [botStatus.today_sent]);
+
+  const filteredPostsByGroup = postsByGroup.filter((row) => {
+    const isTg = row.channel === 'telegram' || String(row.group_name || '').startsWith('[Telegram]');
+    if (groupChannelFilter === 'telegram') return isTg;
+    if (groupChannelFilter === 'whatsapp') return !isTg;
+    if (groupChannelFilter === 'attention') return (row.today_success || 0) === 0 || (row.total_failed || 0) > 10;
+    return true;
+  });
   const activeGrowthCount = [
     ytShorts.connected,
     pinterest.connected,
@@ -473,72 +531,87 @@ export default function DashboardPage({ onNavigateTab }) {
 
   return (
     <div style={{ paddingBottom: '2.5rem' }}>
-      {/* Cabeçalho limpo */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '1.4rem', flexWrap: 'wrap', gap: '1rem' }}>
-        <div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
-            <h1 style={{ fontSize: '1.45rem', fontWeight: 700, color: '#0f172a', margin: 0, letterSpacing: '-0.025em' }}>
-              {getGreeting()}, Wilson
-            </h1>
-            <span className="dash-live-pill">
-              <span style={{
-                width: '7px',
-                height: '7px',
-                borderRadius: '999px',
-                background: isOnline ? '#10b981' : '#ef4444',
-              }} />
+      {/* Hero Executive Command Banner */}
+      <section className="dash-hero-banner" aria-label="Resumo executivo">
+        <div className="dash-hero-left">
+          <div className="dash-hero-pills">
+            <span className={`dash-hero-status-pill ${isOnline ? 'is-online' : 'is-offline'}`}>
+              <span className="dash-hero-status-dot" />
               {isOnline ? 'Monitor ativo' : 'Monitor offline'}
             </span>
             {currentMonth.label && (
-              <span style={{
-                fontSize: '0.72rem',
-                fontWeight: 700,
-                padding: '0.2rem 0.6rem',
-                borderRadius: '999px',
-                background: '#eff6ff',
-                color: '#1d4ed8',
-                border: '1px solid #bfdbfe',
-              }}>
+              <span className="dash-hero-month-pill">
                 Mês vigente: {currentMonth.label}
               </span>
             )}
           </div>
-          <p style={{ fontSize: '0.82rem', color: '#64748b', margin: '0.25rem 0 0 0', textTransform: 'capitalize' }}>
-            {formatTodayDate()} · Dados zerados automaticamente a cada mês
+          <h1 className="dash-hero-title">
+            {getGreeting()}, Wilson
+          </h1>
+          <p className="dash-hero-sub">
+            {formatTodayDate()} · Painel de comando multi-canal (WhatsApp, Telegram, Vitrine & Shorts)
           </p>
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
-          {funnelSummary.vitrine_url && (
-            <a
-              href={funnelSummary.vitrine_url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="ripply-btn-outline"
+        <div className="dash-hero-actions">
+          <button
+            type="button"
+            className="cmdk-trigger-btn on-dark"
+            onClick={() => { setCmdQuery(''); setCmdOpen(true); }}
+            title="Abrir busca rápida (Ctrl+K)"
+          >
+            <Icon name="search" size={14} color="#94a3b8" />
+            <span>Buscar grupo ou ação...</span>
+            <kbd className="cmdk-kbd">Ctrl K</kbd>
+          </button>
+          <div className="dash-hero-btn-row">
+            {funnelSummary.vitrine_url && (
+              <a
+                href={funnelSummary.vitrine_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="dash-hero-btn-ghost"
+              >
+                <Icon name="external" size={14} color="#e2e8f0" />
+                Vitrine Pública
+              </a>
+            )}
+            <button
+              type="button"
+              className="dash-hero-btn-ghost"
+              onClick={handleSyncClicks}
+              disabled={syncingClicks}
             >
-              <Icon name="external" size={14} color="#475569" />
-              Vitrine Pública
-            </a>
-          )}
+              <Icon name="refresh" size={14} color="#e2e8f0" />
+              {syncingClicks ? 'Sincronizando...' : 'Sincronizar Cliques'}
+            </button>
+            <button
+              type="button"
+              className="dash-hero-btn-primary"
+              onClick={() => onNavigateTab && onNavigateTab('automation')}
+            >
+              <Icon name="plus" size={15} color="#064e3b" />
+              Disparar oferta
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {!isOnline && data && (
+        <div className="dash-action-alert" role="status">
+          <div>
+            <strong>Monitor em pausa ou Chrome 9222 desconectado.</strong>{' '}
+            <span>Confira se a janela do WhatsApp Web está aberta para retomar os disparos automáticos.</span>
+          </div>
           <button
             type="button"
             className="ripply-btn-outline"
-            onClick={handleSyncClicks}
-            disabled={syncingClicks}
+            onClick={() => handleSelectSection('channels')}
           >
-            <Icon name="refresh" size={14} color="#475569" />
-            {syncingClicks ? 'Sincronizando...' : 'Sincronizar Cliques'}
-          </button>
-          <button
-            type="button"
-            className="ripply-btn-dark"
-            onClick={() => onNavigateTab && onNavigateTab('automation')}
-          >
-            <Icon name="plus" size={14} color="#ffffff" />
-            Novo disparo
+            Ver canais →
           </button>
         </div>
-      </div>
+      )}
 
       {error && (
         <div style={{ padding: '0.75rem 1rem', marginBottom: '1rem', background: '#fef2f2', color: '#b91c1c', borderRadius: '10px', border: '1px solid #fecaca', fontSize: '0.82rem' }}>
@@ -546,14 +619,19 @@ export default function DashboardPage({ onNavigateTab }) {
         </div>
       )}
 
-      {/* 4 KPIs Executivos sempre visíveis */}
+      {/* 4 KPIs Executivos em Bento Grid */}
       <div className="dash-kpi-grid-4">
         <div
           className="dash-kpi-card dash-kpi-accent is-clickable"
           style={{ '--kpi-accent': '#10b981' }}
           onClick={() => handleSelectSection('vip')}
         >
-          <div className="dash-kpi-label">Grupo VIP · Inscritos</div>
+          <div className="dash-kpi-head">
+            <div className="dash-kpi-label">Grupo VIP · Inscritos</div>
+            <div className="dash-kpi-icon" style={{ background: '#ecfdf5', color: '#059669' }}>
+              <Icon name="users" size={16} />
+            </div>
+          </div>
           <div className="dash-kpi-value" style={{ color: '#047857' }}>
             {funnelSummary.vip_members_count ?? '—'}
           </div>
@@ -572,11 +650,16 @@ export default function DashboardPage({ onNavigateTab }) {
         </div>
 
         <div
-          className="dash-kpi-card dash-kpi-accent is-clickable"
+          className={`dash-kpi-card dash-kpi-accent is-clickable ${kpiFlash ? 'is-flashing' : ''}`}
           style={{ '--kpi-accent': '#2563eb' }}
           onClick={() => onNavigateTab && onNavigateTab('publications')}
         >
-          <div className="dash-kpi-label">Disparos Hoje</div>
+          <div className="dash-kpi-head">
+            <div className="dash-kpi-label">Disparos Hoje</div>
+            <div className="dash-kpi-icon" style={{ background: '#eff6ff', color: '#2563eb' }}>
+              <Icon name="whatsapp" size={16} />
+            </div>
+          </div>
           <div className="dash-kpi-value">{botStatus.today_sent ?? 0}</div>
           <div className="dash-kpi-sub" style={{ color: '#475569', fontWeight: 500 }}>
             {Math.max(0, (botStatus.today_sent ?? 0) - (telegramStatus.sent_today ?? 0))} WhatsApp ·{' '}
@@ -588,13 +671,27 @@ export default function DashboardPage({ onNavigateTab }) {
         <div
           className="dash-kpi-card dash-kpi-accent is-clickable"
           style={{ '--kpi-accent': '#7c3aed' }}
-          onClick={() => handleSelectSection('history')}
+          onClick={() => handleSelectSection('sales')}
         >
-          <div className="dash-kpi-label">Cliques & Comissões</div>
-          <div className="dash-kpi-value">{clicksSummary.total_clicks ?? 0}</div>
-          <div className="dash-kpi-sub">
-            <strong>{clicksSummary.total_orders ?? 0}</strong> pedidos ·{' '}
-            <strong style={{ color: '#047857' }}>{formatBRL(currentMonthRevenue)}</strong> mês
+          <div className="dash-kpi-head">
+            <div className="dash-kpi-label">Comissões · Total Mês</div>
+            <div className="dash-kpi-icon" style={{ background: '#f5f3ff', color: '#7c3aed' }}>
+              <Icon name="trendingUp" size={16} />
+            </div>
+          </div>
+          <div className="dash-kpi-value" style={{ color: '#047857' }}>
+            {formatBRL(currentMonthRevenue)}
+          </div>
+          <div className="dash-kpi-sub" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', alignItems: 'center' }}>
+            <span>Shopee <strong style={{ color: '#be123c' }}>{formatBRL(currentMonthShopee)}</strong></span>
+            <span>·</span>
+            <span>ML <strong style={{ color: '#a16207' }}>{formatBRL(currentMonthML)}</strong></span>
+            {currentMonthOther > 0 && (
+              <>
+                <span>·</span>
+                <span>Outras <strong>{formatBRL(currentMonthOther)}</strong></span>
+              </>
+            )}
           </div>
         </div>
 
@@ -603,7 +700,12 @@ export default function DashboardPage({ onNavigateTab }) {
           style={{ '--kpi-accent': '#f59e0b' }}
           onClick={() => handleSelectSection('channels')}
         >
-          <div className="dash-kpi-label">Canais & Fila</div>
+          <div className="dash-kpi-head">
+            <div className="dash-kpi-label">Canais & Fila</div>
+            <div className="dash-kpi-icon" style={{ background: '#fffbeb', color: '#d97706' }}>
+              <Icon name="zap" size={16} />
+            </div>
+          </div>
           <div className="dash-kpi-value">{activeGrowthCount}/4</div>
           <div className="dash-kpi-sub">
             {metrics.pending_offers || 0} na fila · {ytShorts.connected ? 'YT OK' : 'YT off'} · {phase3.meta_pixel_active ? 'Pixel OK' : 'Pixel off'}
@@ -638,7 +740,7 @@ export default function DashboardPage({ onNavigateTab }) {
                   Vendas Realizadas & Onde Aconteceram
                 </h2>
                 <div style={{ fontSize: '0.75rem', color: '#64748b', marginTop: '0.18rem' }}>
-                  Dados oficiais da API da Shopee (últimos 60 dias) com identificação de canal e grupo do WhatsApp
+                  Todas as lojas (Shopee Open API + Mercado Livre Afiliados) com produto vendido, comissão e origem
                   {salesReport.updated_at ? ` · Atualizado em ${salesReport.updated_at}` : ''}
                 </div>
               </div>
@@ -647,7 +749,7 @@ export default function DashboardPage({ onNavigateTab }) {
                 className="ripply-btn-dark"
                 style={{ fontSize: '0.76rem', padding: '0.42rem 0.9rem' }}
                 disabled={loadingSales}
-                onClick={() => loadSalesReport(true)}
+                onClick={async () => { await loadSalesReport(true); await loadDashboard(); }}
               >
                 {loadingSales ? 'Atualizando...' : 'Atualizar vendas agora'}
               </button>
@@ -659,38 +761,69 @@ export default function DashboardPage({ onNavigateTab }) {
               </div>
             )}
 
-            {/* 4 KPIs de Vendas */}
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '0.75rem', marginBottom: '1.1rem' }}>
-              <div style={{ padding: '0.85rem', borderRadius: '12px', background: '#f0fdf4', border: '1px solid #bbf7d0' }}>
-                <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#166534' }}>Total de Vendas</div>
-                <div style={{ fontSize: '1.45rem', fontWeight: 800, color: '#14532d', marginTop: '0.2rem' }}>
-                  {salesReport.total_orders || 0}
+            {/* KPIs de Vendas e Comissões Separadas por Loja */}
+            {(() => {
+              const shopeeVal = Number(salesReport.shopee_commission ?? salesReport.commissions_summary?.shopee ?? currentMonthShopee ?? 0);
+              const mlVal = Number(salesReport.mercadolivre_commission ?? salesReport.commissions_summary?.mercadolivre ?? currentMonthML ?? 0);
+              const otherVal = Number(salesReport.commissions_summary?.amazon ?? 0)
+                + Number(salesReport.commissions_summary?.tiktok ?? 0)
+                + Number(salesReport.commissions_summary?.other ?? 0)
+                || currentMonthOther;
+              const totalVal = shopeeVal + mlVal + otherVal;
+              const shopeeOrders = Number(salesReport.shopee_orders ?? 0);
+              const mlOrders = Number(salesReport.mercadolivre_orders ?? 0);
+              return (
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(175px, 1fr))', gap: '0.75rem', marginBottom: '1.1rem' }}>
+                  <div style={{ padding: '0.9rem', borderRadius: '14px', background: '#fff1f2', border: '1px solid #fecdd3' }}>
+                    <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#9f1239' }}>Comissão Shopee ({salesReport.days || 60}d)</div>
+                    <div style={{ fontSize: '1.45rem', fontWeight: 800, color: '#be123c', marginTop: '0.2rem', fontVariantNumeric: 'tabular-nums' }}>
+                      {formatBRL(shopeeVal)}
+                    </div>
+                    <div style={{ fontSize: '0.7rem', color: '#e11d48', marginTop: '0.15rem' }}>
+                      {shopeeOrders} pedido(s) · Shopee Open API
+                    </div>
+                  </div>
+                  <div style={{ padding: '0.9rem', borderRadius: '14px', background: '#fefce8', border: '1px solid #fde047' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.3rem' }}>
+                      <span style={{ fontSize: '0.72rem', fontWeight: 700, color: '#854d0e' }}>Comissão Mercado Livre</span>
+                      <button
+                        type="button"
+                        onClick={() => handleSelectSection('history')}
+                        style={{ fontSize: '0.68rem', fontWeight: 700, color: '#a16207', textDecoration: 'underline' }}
+                      >
+                        Editar
+                      </button>
+                    </div>
+                    <div style={{ fontSize: '1.45rem', fontWeight: 800, color: '#a16207', marginTop: '0.2rem', fontVariantNumeric: 'tabular-nums' }}>
+                      {formatBRL(mlVal)}
+                    </div>
+                    <div style={{ fontSize: '0.7rem', color: '#a16207', marginTop: '0.15rem' }}>
+                      {mlOrders} pedido(s) · Painel Afiliados ML
+                    </div>
+                  </div>
+                  <div style={{ padding: '0.9rem', borderRadius: '14px', background: '#ecfdf5', border: '1px solid #6ee7b7' }}>
+                    <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#065f46' }}>Total de Comissões ({salesReport.days || 60}d)</div>
+                    <div style={{ fontSize: '1.45rem', fontWeight: 800, color: '#047857', marginTop: '0.2rem', fontVariantNumeric: 'tabular-nums' }}>
+                      {formatBRL(totalVal)}
+                    </div>
+                    <div style={{ fontSize: '0.7rem', color: '#059669', marginTop: '0.15rem' }}>
+                      {salesReport.total_orders || (shopeeOrders + mlOrders)} pedido(s) ({salesReport.completed_orders || 0} concl. · {salesReport.pending_orders || 0} pend.)
+                    </div>
+                  </div>
+                  <div style={{ padding: '0.9rem', borderRadius: '14px', background: '#f8fafc', border: '1px solid #e2e8f0' }}>
+                    <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#475569' }}>Principal Origem</div>
+                    <div style={{ fontSize: '0.95rem', fontWeight: 800, color: '#0f172a', marginTop: '0.35rem' }}>
+                      {(salesReport.by_origin || [])[0]?.origin || 'Aguardando vendas'}
+                    </div>
+                    <div style={{ fontSize: '0.7rem', color: '#64748b', marginTop: '0.15rem' }}>
+                      {(salesReport.by_origin || [])[0]
+                        ? `${salesReport.by_origin[0].orders} venda(s) · ${formatBRL(salesReport.by_origin[0].commission)}`
+                        : 'Rastreamento por grupo ativo'}
+                    </div>
+                  </div>
                 </div>
-                <div style={{ fontSize: '0.7rem', color: '#15803d', marginTop: '0.15rem' }}>
-                  {salesReport.completed_orders || 0} concluída(s) · {salesReport.pending_orders || 0} pendente(s)
-                </div>
-              </div>
-              <div style={{ padding: '0.85rem', borderRadius: '12px', background: '#eff6ff', border: '1px solid #bfdbfe' }}>
-                <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#1e40af' }}>Comissão Acumulada</div>
-                <div style={{ fontSize: '1.45rem', fontWeight: 800, color: '#1e3a8a', marginTop: '0.2rem' }}>
-                  {formatBRL(salesReport.total_commission || 0)}
-                </div>
-                <div style={{ fontSize: '0.7rem', color: '#2563eb', marginTop: '0.15rem' }}>
-                  Shopee Open API oficial
-                </div>
-              </div>
-              <div style={{ padding: '0.85rem', borderRadius: '12px', background: '#f8fafc', border: '1px solid #e2e8f0' }}>
-                <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#475569' }}>Principal Origem</div>
-                <div style={{ fontSize: '0.95rem', fontWeight: 800, color: '#0f172a', marginTop: '0.35rem' }}>
-                  {(salesReport.by_origin || [])[0]?.origin || 'Aguardando vendas'}
-                </div>
-                <div style={{ fontSize: '0.7rem', color: '#64748b', marginTop: '0.15rem' }}>
-                  {(salesReport.by_origin || [])[0]
-                    ? `${salesReport.by_origin[0].orders} venda(s) · ${formatBRL(salesReport.by_origin[0].commission)}`
-                    : 'Rastreamento por grupo ativo'}
-                </div>
-              </div>
-            </div>
+              );
+            })()}
 
             {/* Resumo por Origem / Grupo */}
             {(salesReport.by_origin || []).length > 0 && (
@@ -750,7 +883,19 @@ export default function DashboardPage({ onNavigateTab }) {
                         </td>
                         <td style={{ padding: '0.6rem 0.5rem', fontWeight: 600, color: '#0f172a', maxWidth: '320px' }}>
                           <div>{sale.product_name}</div>
-                          <div style={{ fontSize: '0.68rem', color: '#94a3b8' }}>{sale.store}</div>
+                          <div style={{ marginTop: '0.2rem' }}>
+                            <span style={{
+                              display: 'inline-block',
+                              fontSize: '0.66rem',
+                              fontWeight: 800,
+                              padding: '0.1rem 0.45rem',
+                              borderRadius: '5px',
+                              background: sale.store === 'Mercado Livre' ? '#fefce8' : (sale.store === 'Amazon' ? '#fff7ed' : '#fff1f2'),
+                              color: sale.store === 'Mercado Livre' ? '#854d0e' : (sale.store === 'Amazon' ? '#c2410c' : '#be123c'),
+                            }}>
+                              {sale.store}
+                            </span>
+                          </div>
                         </td>
                         <td style={{ padding: '0.6rem 0.5rem' }}>
                           <span style={{
@@ -945,18 +1090,29 @@ export default function DashboardPage({ onNavigateTab }) {
                     {offer.highlight_reason}
                   </div>
 
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 'auto', fontSize: '0.72rem', color: '#64748b' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 'auto', gap: '0.5rem', fontSize: '0.72rem', color: '#64748b' }}>
                     <span>{offer.deliveries_count} envio(s)</span>
-                    {offer.affiliate_url && (
-                      <a
-                        href={offer.affiliate_url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={{ fontWeight: 700, color: '#0f172a' }}
-                      >
-                        Abrir link →
-                      </a>
-                    )}
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
+                      {offer.affiliate_url && (
+                        <>
+                          <button
+                            type="button"
+                            className={`dash-copy-btn ${copiedOfferId === String(offer.id) ? 'is-copied' : ''}`}
+                            onClick={() => handleCopyOfferLink(offer)}
+                          >
+                            {copiedOfferId === String(offer.id) ? '✓ Copiado' : 'Copiar link'}
+                          </button>
+                          <a
+                            href={offer.affiliate_url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style={{ fontWeight: 700, color: '#0f172a' }}
+                          >
+                            Abrir →
+                          </a>
+                        </>
+                      )}
+                    </div>
                   </div>
                 </div>
               );
@@ -1273,26 +1429,45 @@ export default function DashboardPage({ onNavigateTab }) {
         <div className="dash-section-panel">
         {/* Posts por Grupo */}
         <div className="ripply-card">
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.8rem' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.8rem', flexWrap: 'wrap', gap: '0.6rem' }}>
             <div>
               <h2 style={{ margin: 0, fontSize: '0.95rem', fontWeight: 700, color: '#0f172a' }}>
                 Posts por Grupo
               </h2>
               <span style={{ fontSize: '0.74rem', color: '#64748b' }}>
-                Distribuição hoje e em {currentMonth.label || 'mês vigente'}
+                Distribuição hoje e em {currentMonth.label || 'mês vigente'} · clique em qualquer grupo para ver detalhes
               </span>
             </div>
-            <button
-              type="button"
-              onClick={() => onNavigateTab && onNavigateTab('publications')}
-              style={{ fontSize: '0.78rem', fontWeight: 600, color: '#64748b' }}
-            >
-              Ver envios →
-            </button>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
+              {[
+                { key: 'all', label: `Todos (${postsByGroup.length})` },
+                { key: 'whatsapp', label: 'WhatsApp' },
+                { key: 'telegram', label: 'Telegram' },
+                { key: 'attention', label: 'Com atenção' },
+              ].map((flt) => (
+                <button
+                  key={flt.key}
+                  type="button"
+                  className={`dash-filter-pill ${groupChannelFilter === flt.key ? 'is-active' : ''}`}
+                  onClick={() => setGroupChannelFilter(flt.key)}
+                >
+                  {flt.label}
+                </button>
+              ))}
+              <button
+                type="button"
+                onClick={() => onNavigateTab && onNavigateTab('publications')}
+                style={{ fontSize: '0.78rem', fontWeight: 600, color: '#64748b', marginLeft: '0.35rem' }}
+              >
+                Ver envios →
+              </button>
+            </div>
           </div>
 
-          {!postsByGroup.length ? (
-            <p style={{ color: '#64748b', fontSize: '0.82rem', margin: 0 }}>Nenhum envio registrado por grupo ainda.</p>
+          {!filteredPostsByGroup.length ? (
+            <p style={{ color: '#64748b', fontSize: '0.82rem', margin: 0 }}>
+              {postsByGroup.length ? 'Nenhum grupo corresponde a este filtro.' : 'Nenhum envio registrado por grupo ainda.'}
+            </p>
           ) : (
             <div style={{ overflowX: 'auto' }}>
               <table className="dash-table">
@@ -1305,12 +1480,16 @@ export default function DashboardPage({ onNavigateTab }) {
                   </tr>
                 </thead>
                 <tbody>
-                  {postsByGroup.map((row) => {
+                  {filteredPostsByGroup.map((row) => {
                     const barWidth = Math.round(((row.total_success || 0) / maxGroupPosts) * 100);
                     const isTg = row.channel === 'telegram' || String(row.group_name || '').startsWith('[Telegram]');
                     const displayName = isTg ? String(row.group_name || '').replace(/^\[Telegram\]\s*/i, '') : row.group_name;
                     return (
-                      <tr key={row.group_name}>
+                      <tr
+                        key={row.group_name}
+                        className="dash-row-clickable"
+                        onClick={() => setSelectedGroupRow({ ...row, isTg, displayName })}
+                      >
                         <td style={{ fontWeight: 600, color: '#0f172a', maxWidth: '215px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                           {isTg && (
                             <span style={{
@@ -1582,6 +1761,69 @@ export default function DashboardPage({ onNavigateTab }) {
       {/* ================= ABA 3 (cont.): MOVIMENTAÇÃO VIP ================= */}
       {activeSection === 'vip' && (
         <div className="dash-section-panel" style={{ marginTop: '1rem' }}>
+      {/* Quadro de Respostas / Preferências do Grupo VIP (Enquetes) */}
+      <div className="ripply-card" style={{ marginBottom: '1rem', background: 'linear-gradient(135deg, #f0fdf4 0%, #ffffff 65%, #eff6ff 100%)', border: '1px solid #bbf7d0' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.6rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+          <div>
+            <h2 style={{ margin: 0, fontSize: '0.95rem', fontWeight: 700, color: '#0f172a' }}>
+              Quadro de Respostas · O que o Grupo VIP Deseja
+            </h2>
+            <span style={{ fontSize: '0.74rem', color: '#475569' }}>
+              O bot lê automaticamente os votos das enquetes no grupo e prioriza essas categorias e faixas de preço na fila
+            </span>
+          </div>
+          {vipPollPrefs.preferred_price_label && (
+            <span style={{
+              fontSize: '0.72rem',
+              fontWeight: 700,
+              padding: '0.2rem 0.6rem',
+              borderRadius: '999px',
+              background: '#dcfce7',
+              color: '#166534',
+            }}>
+              Faixa preferida: {vipPollPrefs.preferred_price_label}
+            </span>
+          )}
+        </div>
+
+        {(vipPollPrefs.top_topics || []).length > 0 ? (
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+            {vipPollPrefs.top_topics.map((topic, idx) => (
+              <span
+                key={topic.key}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.4rem',
+                  padding: '0.35rem 0.7rem',
+                  borderRadius: '10px',
+                  fontSize: '0.78rem',
+                  fontWeight: 700,
+                  background: idx === 0 ? '#047857' : '#ffffff',
+                  color: idx === 0 ? '#ffffff' : '#0f172a',
+                  border: idx === 0 ? '1px solid #047857' : '1px solid #cbd5e1',
+                }}
+              >
+                <span>{topic.label}</span>
+                <span style={{
+                  fontSize: '0.7rem',
+                  padding: '0.08rem 0.4rem',
+                  borderRadius: '999px',
+                  background: idx === 0 ? 'rgba(255,255,255,0.2)' : '#f1f5f9',
+                  color: idx === 0 ? '#ffffff' : '#475569',
+                }}>
+                  {topic.votes} voto(s)
+                </span>
+              </span>
+            ))}
+          </div>
+        ) : (
+          <p style={{ margin: 0, fontSize: '0.8rem', color: '#475569' }}>
+            {vipPollPrefs.summary || 'Aguardando os primeiros votos na enquete do Grupo VIP.'}
+          </p>
+        )}
+      </div>
+
       {/* Movimentação do Grupo VIP (Entradas e Saídas + Motivo) */}
       <div className="ripply-card" style={{ marginBottom: '1rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.8rem', flexWrap: 'wrap', gap: '0.5rem' }}>
@@ -2144,6 +2386,138 @@ export default function DashboardPage({ onNavigateTab }) {
           />
         </div>
       </div>
+        </div>
+      )}
+
+      {/* Barra de Comando Rápido (Ctrl+K) */}
+      {cmdOpen && (
+        <div className="cmdk-overlay" onClick={() => setCmdOpen(false)}>
+          <div className="cmdk-modal" onClick={(e) => e.stopPropagation()} role="dialog" aria-label="Busca rápida">
+            <div className="cmdk-input-wrap">
+              <Icon name="search" size={16} color="#64748b" />
+              <input
+                type="text"
+                autoFocus
+                className="cmdk-input"
+                placeholder="Buscar grupo, seção ou ação rápida..."
+                value={cmdQuery}
+                onChange={(e) => setCmdQuery(e.target.value)}
+              />
+              <button type="button" className="cmdk-esc" onClick={() => setCmdOpen(false)}>ESC</button>
+            </div>
+            <div className="cmdk-list">
+              {[
+                { type: 'Ação', label: 'Sincronizar cliques oficiais agora', run: () => { setCmdOpen(false); handleSyncClicks(); } },
+                { type: 'Ação', label: 'Abrir aba Pedidos e cliques', run: () => { setCmdOpen(false); onNavigateTab && onNavigateTab('orders'); } },
+                { type: 'Ação', label: 'Ir para Enviar ofertas (novo disparo)', run: () => { setCmdOpen(false); onNavigateTab && onNavigateTab('automation'); } },
+                { type: 'Seção', label: 'Dashboard · Resumo', run: () => { setCmdOpen(false); handleSelectSection('overview'); } },
+                { type: 'Seção', label: 'Dashboard · Vendas & Origem (Meta Ads)', run: () => { setCmdOpen(false); handleSelectSection('sales'); } },
+                { type: 'Seção', label: 'Dashboard · Canais & Escala (YT/TikTok/Stories)', run: () => { setCmdOpen(false); handleSelectSection('channels'); } },
+                { type: 'Seção', label: 'Dashboard · VIP & Grupos (Enquetes e Posts)', run: () => { setCmdOpen(false); handleSelectSection('vip'); } },
+                { type: 'Seção', label: 'Dashboard · Ofertas & Histórico Mensal', run: () => { setCmdOpen(false); handleSelectSection('history'); } },
+                ...postsByGroup.map((row) => {
+                  const isTg = row.channel === 'telegram' || String(row.group_name || '').startsWith('[Telegram]');
+                  const displayName = isTg ? String(row.group_name || '').replace(/^\[Telegram\]\s*/i, '') : row.group_name;
+                  return {
+                    type: isTg ? 'Telegram' : 'WhatsApp',
+                    label: `${displayName} (${row.today_success} hoje · ${row.total_success} mês)`,
+                    run: () => {
+                      setCmdOpen(false);
+                      handleSelectSection('vip');
+                      setSelectedGroupRow({ ...row, isTg, displayName });
+                    },
+                  };
+                }),
+              ]
+                .filter((item) => !cmdQuery.trim() || item.label.toLowerCase().includes(cmdQuery.trim().toLowerCase()) || item.type.toLowerCase().includes(cmdQuery.trim().toLowerCase()))
+                .slice(0, 10)
+                .map((item, i) => (
+                  <button key={`${item.type}-${i}`} type="button" className="cmdk-item" onClick={item.run}>
+                    <span className="cmdk-item-type">{item.type}</span>
+                    <span className="cmdk-item-label">{item.label}</span>
+                  </button>
+                ))}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Gaveta Lateral Deslizante — Detalhe do Grupo */}
+      {selectedGroupRow && (
+        <div className="group-drawer-backdrop" onClick={() => setSelectedGroupRow(null)}>
+          <aside className="group-drawer-panel" onClick={(e) => e.stopPropagation()} aria-label="Detalhes do grupo">
+            <div className="group-drawer-head">
+              <div>
+                <span className={`group-drawer-pill ${selectedGroupRow.isTg ? 'is-tg' : 'is-wa'}`}>
+                  {selectedGroupRow.isTg ? 'Telegram' : 'WhatsApp'}
+                </span>
+                <h3 className="group-drawer-title">{selectedGroupRow.displayName}</h3>
+              </div>
+              <button type="button" className="group-drawer-close" onClick={() => setSelectedGroupRow(null)}>✕</button>
+            </div>
+
+            <div className="group-drawer-kpis">
+              <div className="group-drawer-kpi">
+                <span>Hoje</span>
+                <strong style={{ color: selectedGroupRow.today_success > 0 ? '#047857' : '#64748b' }}>
+                  {selectedGroupRow.today_success || 0}
+                </strong>
+              </div>
+              <div className="group-drawer-kpi">
+                <span>Total no mês</span>
+                <strong>{selectedGroupRow.total_success || 0}</strong>
+              </div>
+              <div className="group-drawer-kpi">
+                <span>Falhas</span>
+                <strong style={{ color: (selectedGroupRow.total_failed || 0) > 0 ? '#dc2626' : '#64748b' }}>
+                  {selectedGroupRow.total_failed || 0}
+                </strong>
+              </div>
+            </div>
+
+            <div className="group-drawer-info">
+              <div className="group-drawer-info-row">
+                <span>Último envio confirmado</span>
+                <strong>
+                  {selectedGroupRow.last_sent_at
+                    ? new Date(selectedGroupRow.last_sent_at).toLocaleString('pt-BR')
+                    : 'Nenhum envio neste mês'}
+                </strong>
+              </div>
+              <div className="group-drawer-info-row">
+                <span>Diagnóstico rápido</span>
+                <strong>
+                  {selectedGroupRow.today_success > 0
+                    ? 'Ativo e recebendo ofertas normalmente hoje.'
+                    : (selectedGroupRow.total_success > 0
+                        ? 'Sem disparos hoje ainda (aguardando próxima janela/rotação).'
+                        : 'Sem envios no mês — confira se o nome exato está visível no app.')}
+                </strong>
+              </div>
+            </div>
+
+            <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
+              <button
+                type="button"
+                className="ripply-btn-dark"
+                style={{ width: '100%', justifyContent: 'center' }}
+                onClick={() => {
+                  setSelectedGroupRow(null);
+                  onNavigateTab && onNavigateTab('publications');
+                }}
+              >
+                Abrir histórico completo de envios →
+              </button>
+              <button
+                type="button"
+                className="ripply-btn-outline"
+                style={{ width: '100%', justifyContent: 'center' }}
+                onClick={() => setSelectedGroupRow(null)}
+              >
+                Fechar detalhes
+              </button>
+            </div>
+          </aside>
         </div>
       )}
     </div>

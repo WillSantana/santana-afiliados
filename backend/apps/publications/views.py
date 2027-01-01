@@ -565,6 +565,8 @@ class PublicationViewSet(viewsets.ModelViewSet):
 
         meta_ads_payload = self._build_meta_ads_payload()
 
+        from .vip_preferences import load_vip_poll_preferences
+
         return Response({
             'current_month': {
                 'year': month_bounds['year'],
@@ -605,6 +607,7 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 'vitrine_url': getattr(settings, 'AFFILIATE_BOT_VITRINE_BASE_URL', ''),
             },
             'vip_member_events': vip_member_events,
+            'vip_poll_preferences': load_vip_poll_preferences(),
             'metrics': {
                 'total_offers': total_offers,
                 'pending_offers': live_pending_offers,
@@ -935,8 +938,9 @@ class PublicationViewSet(viewsets.ModelViewSet):
     @action(detail=False, methods=['get'], url_path='sales-report')
     def sales_report_action(self, request):
         from datetime import timedelta
-        from .click_sync import fetch_shopee_sales_report
-        from .models import StoreClickStats
+        from .click_sync import fetch_unified_sales_report
+        from .models import MonthlyDeliverySummary, StoreClickStats
+        from .monthly_stats import format_month_label, get_current_month_bounds
         from .product_urls import (
             STORE_AMAZON,
             STORE_MERCADOLIVRE,
@@ -951,7 +955,34 @@ class PublicationViewSet(viewsets.ModelViewSet):
         except (TypeError, ValueError):
             days = 60
 
-        report = dict(fetch_shopee_sales_report(days=days, force_refresh=force))
+        report = dict(fetch_unified_sales_report(days=days, force_refresh=force))
+
+        # Comissões separadas por loja (mês vigente + total)
+        bounds = get_current_month_bounds()
+        month_summary = MonthlyDeliverySummary.objects.filter(
+            year=bounds['year'],
+            month=bounds['month'],
+        ).first()
+        rev_shopee_month = float(month_summary.revenue_shopee or 0) if month_summary else 0.0
+        rev_shopee_api = float(report.get('shopee_commission') or 0)
+        rev_shopee = round(max(rev_shopee_month, rev_shopee_api), 2)
+        rev_ml_month = float(month_summary.revenue_mercadolivre or 0) if month_summary else 0.0
+        rev_ml_live = float(report.get('mercadolivre_commission') or 0)
+        rev_ml = round(max(rev_ml_month, rev_ml_live), 2)
+        rev_amazon = round(float(month_summary.revenue_amazon or 0) if month_summary else 0.0, 2)
+        rev_tiktok = round(float(month_summary.revenue_tiktok or 0) if month_summary else 0.0, 2)
+        rev_other = round(
+            (float(month_summary.revenue_aliexpress or 0) + float(month_summary.revenue_other or 0))
+            if month_summary else 0.0,
+            2,
+        )
+        rev_total_all = round(rev_shopee + rev_ml + rev_amazon + rev_tiktok + rev_other, 2)
+        comm_by_store = {
+            STORE_SHOPEE: rev_shopee,
+            STORE_MERCADOLIVRE: rev_ml,
+            STORE_AMAZON: rev_amazon,
+            STORE_TIKTOK: rev_tiktok,
+        }
 
         # Resumo oficial de cliques e pedidos por loja (StoreClickStats)
         stats_map = {row.store: row for row in StoreClickStats.objects.all()}
@@ -977,6 +1008,7 @@ class PublicationViewSet(viewsets.ModelViewSet):
                 'label': get_store_display_name(s_key),
                 'clicks_month': clicks_val,
                 'orders_month': orders_val,
+                'commission_month': comm_by_store.get(s_key, 0.0),
                 'last_synced_at': row.last_synced_at.isoformat() if (row and row.last_synced_at) else None,
                 'panel_url': panel_urls.get(s_key, ''),
                 'has_item_level_api': s_key == STORE_SHOPEE,
@@ -1073,6 +1105,17 @@ class PublicationViewSet(viewsets.ModelViewSet):
         report['total_clicks_all'] = total_clicks_all
         report['total_orders_all'] = total_orders_all
         report['store_totals'] = store_totals
+        report['commissions_summary'] = {
+            'year': bounds['year'],
+            'month': bounds['month'],
+            'month_label': format_month_label(bounds['year'], bounds['month']),
+            'shopee': rev_shopee,
+            'mercadolivre': rev_ml,
+            'amazon': rev_amazon,
+            'tiktok': rev_tiktok,
+            'other': rev_other,
+            'total': rev_total_all,
+        }
         report['most_clickable_offers'] = most_clickable[:25]
         return Response(report)
 

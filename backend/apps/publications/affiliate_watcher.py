@@ -689,6 +689,55 @@ def open_whatsapp_group(browser, group_name, timeout=30):
             last_scroll = current_scroll
             time.sleep(0.08)
 
+        # 2b. Suporte a subgrupos de Comunidades (ex.: NIVAZ VENDAS):
+        # O filtro "Grupos" do WhatsApp Web oculta subgrupos de comunidades.
+        # Volta para "Tudo" e varre os primeiros blocos da lista lateral para encontrá-los.
+        try:
+            browser.execute_script("""
+                const tSpan = document.querySelector('#side span[title="Tudo"], #side span[title="All"]');
+                if (tSpan) (tSpan.closest('button') || tSpan).click();
+            """)
+            time.sleep(0.45)
+            metrics_all = browser.execute_script(
+                'const p = arguments[0]; p.scrollTop = 0; return {h: p.clientHeight || 300, sh: p.scrollHeight || 0};',
+                pane,
+            ) or {}
+            time.sleep(0.15)
+            step_all = max(150, int((metrics_all.get('h') or 300) * 0.75))
+            last_scroll_all = -1
+            for _ in range(35):
+                visible_all = browser.execute_script("""
+                    const rows = document.querySelectorAll('#pane-side [role="listitem"], #pane-side [role="row"]');
+                    const out = [];
+                    for (const r of rows) {
+                        const sp = r.querySelector('span[title]');
+                        if (sp) out.push(sp.getAttribute('title') || '');
+                    }
+                    return out;
+                """) or []
+                matched_all = next((t for t in visible_all if _is_group_match(t, group_name)), None)
+                if matched_all:
+                    for element in browser.find_elements(By.CSS_SELECTOR, '#pane-side [role="listitem"] span[title], #pane-side [role="row"] span[title]'):
+                        try:
+                            if (element.get_attribute('title') or '') == matched_all:
+                                click_group_result(element)
+                                if _is_group_match(_current_group_name(browser), group_name):
+                                    return
+                                break
+                        except WebDriverException:
+                            continue
+                cur_all = browser.execute_script(
+                    'const p = arguments[0]; p.scrollTop += arguments[1]; return p.scrollTop;',
+                    pane,
+                    step_all,
+                )
+                if cur_all == last_scroll_all:
+                    break
+                last_scroll_all = cur_all
+                time.sleep(0.08)
+        except WebDriverException:
+            pass
+
     # 3. Fallback: usar a busca do WhatsApp caso o grupo esteja muito abaixo na lista
     search_selectors = (
         '#side input[role="textbox"]',
@@ -1542,21 +1591,58 @@ def _offer_queue_priority(offer):
     if (offer.coupon or '').strip():
         score += 75
     if prod:
+        title_low = (getattr(prod, 'title', '') or '').lower()
         if _is_known_brand_title(getattr(prod, 'title', '')):
             score += 30
         price_val = float(getattr(prod, 'price', 0) or 0)
-        if 25.0 <= price_val <= 150.0:
-            score += 28
-        elif 150.0 < price_val <= 250.0:
-            score += 15
+        if 20.0 <= price_val <= 120.0:
+            # Foco Janeiro: ticket baixo/impulsivo de alta conversão (R$ 20 a R$ 120)
+            score += 42
+        elif 120.0 < price_val <= 180.0:
+            score += 24
+        elif 180.0 < price_val <= 250.0:
+            score += 12
         elif price_val > 500.0:
-            score -= 20
+            score -= 22
+
+        # Plano Estratégico Janeiro/2027: Volta às Aulas, Verão/Fitness/Saúde e Casa/Economia
+        combined_low = f'{title_low} {(offer.original_message or "").lower()}'
+        volta_aulas_kw = (
+            'mochila', 'caderno', 'estojo', 'garrafa termica', 'garrafa térmica',
+            'lapis', 'lápis', 'caneta', 'mesa estudo', 'cadeira escritorio',
+            'cadeira escritório', 'tablet', 'fone', 'escolar',
+        )
+        verao_fitness_kw = (
+            'whey', 'creatina', 'dry fit', 'dry-fit', 'camiseta', 'regata', 'short',
+            'protetor solar', 'helioderm', 'fps', 'ventilador', 'climatizador',
+            'ar condicionado', 'skincare', 'hidratante', 'treino', 'academia', 'tenis', 'tênis',
+        )
+        casa_economia_kw = (
+            'air fryer', 'airfryer', 'aspirador', 'organizador', 'pote', 'lampada',
+            'lâmpada', 'filtro', 'rodo', 'mop', 'panela', 'kit ', 'cozinha',
+        )
+        if any(k in combined_low for k in verao_fitness_kw):
+            score += 26
+        if any(k in combined_low for k in volta_aulas_kw):
+            score += 24
+        if any(k in combined_low for k in casa_economia_kw) and 0 < price_val <= 120.0:
+            score += 16
+        # Bônus para nichos de comissão alta (16%–21%) no Mercado Livre (Moda, Beleza/Pele, Fitness)
+        if (offer.store or '').lower() == STORE_MERCADOLIVRE and any(
+            k in combined_low for k in ('camiseta', 'regata', 'short', 'calca', 'calça', 'vestido', 'blusa', 'dry fit', 'protetor solar', 'skincare', 'perfume', 'creme', 'whey', 'creatina')
+        ):
+            score += 18
     text = (offer.original_message or '').lower()
     pct_matches = [int(m) for m in re.findall(r'(\d{1,2})\s*%\s*(?:off|de desconto|desconto)?', text)]
     if pct_matches:
         score += min(max(pct_matches), 60)
     if any(kw in text for kw in ('menor preço', 'menor preco', 'oferta relâmpago', 'oferta relampago', 'imperdível', 'imperdivel', 'baixou', 'cupom')):
         score += 12
+    try:
+        from .vip_preferences import score_offer_against_vip_preferences
+        score += score_offer_against_vip_preferences(offer)
+    except Exception:
+        pass
     return score
 
 
@@ -2716,6 +2802,13 @@ def sync_vip_group_members_count(browser, whatsapp_tab):
                 return (main.innerText || '').split('\\n').map(s => s.trim()).filter(Boolean);
                 """
             ) or []
+
+            # Lê automaticamente o quadro de respostas das enquetes do Grupo VIP para priorizar ofertas
+            try:
+                from .vip_preferences import sync_vip_poll_preferences_from_text
+                sync_vip_poll_preferences_from_text('\n'.join(chat_lines))
+            except Exception:
+                logger.debug('Falha ao ler votos das enquetes do grupo VIP.', exc_info=True)
 
             last_offer_context = ''
             occurrence_counter = {}

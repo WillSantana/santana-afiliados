@@ -6,7 +6,7 @@ export default function Navbar({ activeTab, setActiveTab }) {
 
   const tabs = [
     { id: 'dashboard', label: 'Dashboard', shortLabel: 'Início', icon: 'zap' },
-    { id: 'orders', label: 'Pedidos e cliques', shortLabel: 'Pedidos', icon: 'chart' },
+    { id: 'orders', label: 'Pedidos e cliques', shortLabel: 'Pedidos', icon: 'trendingUp' },
     { id: 'automation', label: 'Ofertas Encontradas', shortLabel: 'Ofertas', icon: 'automation' },
     { id: 'affiliates', label: 'Links de Afiliados', shortLabel: 'Afiliados', icon: 'link' },
     { id: 'publications', label: 'Publicações por Grupo', shortLabel: 'Envios', icon: 'whatsapp' },
