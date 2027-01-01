@@ -321,3 +321,291 @@ def validate_amazon_affiliate_link(browser, affiliate_url, expected_item_id):
             f'O link afiliado da Amazon aponta para {resolved_item_id}, diferente de {expected_item_id}.'
         )
     return True
+
+
+AMAZON_AUTO_PAGES = (
+    ('Casa e Cozinha', 'https://www.amazon.com.br/gp/bestsellers/kitchen'),
+    ('Beleza e Cuidados', 'https://www.amazon.com.br/gp/bestsellers/beauty'),
+    ('Esporte e Fitness', 'https://www.amazon.com.br/gp/bestsellers/sports'),
+    ('Papelaria e Volta as Aulas', 'https://www.amazon.com.br/gp/bestsellers/office'),
+    ('Casa e Utilidades', 'https://www.amazon.com.br/gp/bestsellers/home'),
+)
+
+
+def _extract_amazon_cards_from_html(html_text):
+    """Extrai ASIN, título e preço (R$) do HTML server-rendered da Amazon Brasil."""
+    import html as html_lib
+
+    cards = []
+    seen = set()
+    # Localiza cada ocorrência de /dp/<ASIN> e lê o trecho ao redor para título e preço
+    for match in re.finditer(r'/dp/([A-Z0-9]{10})', html_text or ''):
+        asin = match.group(1).upper()
+        if asin in seen:
+            continue
+        start = max(0, match.start() - 200)
+        end = min(len(html_text), match.end() + 2200)
+        chunk = html_text[start:end]
+
+        # Título em alt="...", title="..." ou div/span de faceout
+        title = ''
+        for pat in (
+            r'alt="([^"]{12,200})"',
+            r'_cDEzb_p13n-sc-css-line-clamp[^"]*"[^>]*>([^<]{12,200})<',
+            r'p13n-sc-truncated[^>]*>([^<]{12,200})<',
+        ):
+            tm = re.search(pat, chunk)
+            if tm:
+                cand_t = html_lib.unescape(re.sub(r'\s+', ' ', tm.group(1)).strip())
+                if len(cand_t) >= 12 and not cand_t.lower().startswith(('r$', 'amazon', 'ir para')):
+                    title = cand_t[:180]
+                    break
+        if not title:
+            continue
+
+        # Preço em R$ (ex.: R$ 59,90 ou R$&nbsp;59,90)
+        clean_chunk = html_lib.unescape(chunk).replace('\xa0', ' ')
+        pm = re.search(r'R\$\s*(\d{1,3}(?:\.\d{3})*,\d{2}|\d+,\d{2})', clean_chunk)
+        price_raw = pm.group(1) if pm else ''
+        dm = re.search(r'(\d{1,2})\s*%\s*(?:off|de desconto)', clean_chunk, re.IGNORECASE)
+        disc = int(dm.group(1)) if dm else 0
+
+        seen.add(asin)
+        cards.append({
+            'asin': asin,
+            'title': title,
+            'price_raw': price_raw,
+            'discount_pct': disc,
+        })
+        if len(cards) >= 35:
+            break
+    return cards
+
+
+def _amazon_auto_state_path():
+    import os
+    base = getattr(settings, 'MEDIA_ROOT', None) or os.path.join(settings.BASE_DIR, 'media')
+    os.makedirs(base, exist_ok=True)
+    return os.path.join(base, 'amazon_deals_state.json')
+
+
+def _load_amazon_auto_state():
+    import json
+    import os
+    path = _amazon_auto_state_path()
+    if not os.path.exists(path):
+        return {}
+    try:
+        with open(path, 'r', encoding='utf-8') as fh:
+            return json.load(fh)
+    except Exception:
+        return {}
+
+
+def _save_amazon_auto_state(state):
+    import json
+    path = _amazon_auto_state_path()
+    try:
+        with open(path, 'w', encoding='utf-8') as fh:
+            json.dump(state, fh, ensure_ascii=False, indent=2)
+    except Exception:
+        pass
+
+
+def enqueue_amazon_deals_offers(
+    browser=None,
+    fallback_tab=None,
+    max_new=6,
+    min_price=25.0,
+    max_price=180.0,
+    cooldown_hours=6.0,
+    force=False,
+):
+    """
+    Buscador leve, seguro e anti-CAPTCHA de ofertas da Amazon Brasil via HTTP direto
+    (sem travar ou trocar abas no Chrome dedicado).
+    - Roda no máximo a cada `cooldown_hours` (padrão 6h -> ~2x a 3x/dia).
+    - Rotaciona 1 página de Mais Vendidos por execução (Casa, Beleza, Fitness, Volta às Aulas).
+    - Se a Amazon pedir CAPTCHA, ativa backoff silencioso de 12h sem interromper os demais canais.
+    """
+    import requests
+    from django.utils import timezone
+    from .affiliate_watcher import is_recently_published_product
+    from .models import IncomingAffiliateOffer, IncomingOfferStatus
+
+    amazon_tag = (getattr(settings, 'AFFILIATE_BOT_AMAZON_TAG', '') or '').strip()
+    if not amazon_tag:
+        return []
+
+    # Não busca se já houver ofertas suficientes da Amazon aguardando na fila
+    pending_amz = IncomingAffiliateOffer.objects.filter(
+        store=STORE_AMAZON,
+        status=IncomingOfferStatus.PENDING,
+    ).count()
+    if not force and pending_amz >= max_new:
+        return []
+
+    now_ts = time.time()
+    state = _load_amazon_auto_state()
+    if not force:
+        backoff_until = float(state.get('captcha_backoff_until') or 0)
+        if now_ts < backoff_until:
+            return []
+        last_run = float(state.get('last_run_ts') or 0)
+        if (now_ts - last_run) < (cooldown_hours * 3600):
+            return []
+
+    page_idx = int(state.get('page_index') or 0) % len(AMAZON_AUTO_PAGES)
+    cat_label, target_url = AMAZON_AUTO_PAGES[page_idx]
+    enqueued = []
+
+    try:
+        headers = {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+            'Accept-Language': 'pt-BR,pt;q=0.9,en-US;q=0.8',
+            'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+        }
+        resp = requests.get(target_url, headers=headers, timeout=15)
+        html_text = resp.text or ''
+        head_low = html_text[:6000].lower()
+        http_blocked = (
+            resp.status_code != 200
+            or len(html_text) < 25000
+            or 'validatecaptcha' in head_low
+            or 'captchacharacters' in head_low
+            or 'digite os caracteres' in head_low
+        )
+        raw_cards = [] if http_blocked else _extract_amazon_cards_from_html(html_text)
+
+        # Fallback seguro no Chrome autenticado com timeout rígido de 18s (sem travar 300s)
+        if not raw_cards:
+            owns_browser = browser is None
+            temp_tab = None
+            orig_tab = fallback_tab
+            prev_timeout = None
+            try:
+                from selenium.common.exceptions import TimeoutException
+                if owns_browser:
+                    from selenium import webdriver
+                    from selenium.webdriver.chrome.options import Options
+                    debugger_address = getattr(settings, 'AFFILIATE_BOT_CHROME_DEBUGGER_ADDRESS', '127.0.0.1:9222')
+                    opts = Options()
+                    opts.debugger_address = debugger_address
+                    browser = webdriver.Chrome(options=opts)
+
+                if orig_tab is None:
+                    orig_tab = browser.current_window_handle
+                browser.switch_to.new_window('tab')
+                temp_tab = browser.current_window_handle
+                try:
+                    prev_timeout = browser.timeouts.page_load
+                except Exception:
+                    prev_timeout = 60
+                browser.set_page_load_timeout(18)
+                try:
+                    browser.get(target_url)
+                except TimeoutException:
+                    try:
+                        browser.execute_script('window.stop();')
+                    except Exception:
+                        pass
+                time.sleep(3)
+                cur_url = (browser.current_url or '').lower()
+                page_html = browser.page_source or ''
+                src_head = page_html[:6000].lower()
+                if (
+                    'validatecaptcha' in cur_url
+                    or 'captchacharacters' in src_head
+                    or 'digite os caracteres' in src_head
+                ):
+                    logger.info('Amazon solicitou verificação no garimpo automático; pausa silenciosa de 12h.')
+                    state['captcha_backoff_until'] = now_ts + (12 * 3600)
+                    state['last_run_ts'] = now_ts
+                    _save_amazon_auto_state(state)
+                    return []
+                raw_cards = _extract_amazon_cards_from_html(page_html)
+            finally:
+                if browser is not None:
+                    try:
+                        if prev_timeout:
+                            browser.set_page_load_timeout(prev_timeout)
+                    except Exception:
+                        pass
+                    try:
+                        if temp_tab and temp_tab in browser.window_handles and len(browser.window_handles) > 1:
+                            browser.switch_to.window(temp_tab)
+                            browser.close()
+                        if orig_tab and orig_tab in browser.window_handles:
+                            browser.switch_to.window(orig_tab)
+                    except Exception:
+                        pass
+
+        if not raw_cards:
+            state['last_run_ts'] = now_ts
+            state['page_index'] = (page_idx + 1) % len(AMAZON_AUTO_PAGES)
+            _save_amazon_auto_state(state)
+            return []
+
+        candidates = []
+        for item in raw_cards:
+            asin = (item.get('asin') or '').strip().upper()
+            title = (item.get('title') or '').strip()
+            price_val = parse_brl_price(item.get('price_raw') or '')
+            disc = int(item.get('discount_pct') or 0)
+            if not asin or not title:
+                continue
+            if price_val is not None and not (min_price <= float(price_val) <= max_price):
+                continue
+            candidates.append({
+                'asin': asin,
+                'title': title,
+                'price': float(price_val) if price_val is not None else None,
+                'discount_pct': disc,
+            })
+
+        candidates.sort(key=lambda x: (x['discount_pct'], 1 if x['price'] else 0), reverse=True)
+
+        for cand in candidates:
+            if len(enqueued) >= max_new:
+                break
+            asin = cand['asin']
+            title = cand['title']
+            item_id = f'AMZN{asin}'
+            product_url = f'https://www.amazon.com.br/dp/{asin}'
+
+            if IncomingAffiliateOffer.objects.filter(source_link=product_url).exists():
+                continue
+            recently_pub, _ = is_recently_published_product(item_id, title=title)
+            if recently_pub:
+                continue
+
+            disc_txt = f' | {cand["discount_pct"]}% OFF' if cand['discount_pct'] > 0 else ''
+            price_txt = f' | R$ {cand["price"]:.2f}'.replace('.', ',') if cand['price'] else ''
+            offer = IncomingAffiliateOffer.objects.create(
+                source_link=product_url,
+                source_group=f'Amazon {cat_label} (Auto)',
+                store=STORE_AMAZON,
+                original_message=f'[Amazon {cat_label}{disc_txt}{price_txt}] {title}',
+                status=IncomingOfferStatus.PENDING,
+                received_at=timezone.now(),
+            )
+            enqueued.append({
+                'id': offer.id,
+                'asin': asin,
+                'title': title,
+                'price': cand['price'],
+                'discount_pct': cand['discount_pct'],
+                'category': cat_label,
+            })
+
+        state['last_run_ts'] = now_ts
+        state['page_index'] = (page_idx + 1) % len(AMAZON_AUTO_PAGES)
+        state['last_category'] = cat_label
+        state['last_enqueued'] = len(enqueued)
+        _save_amazon_auto_state(state)
+        return enqueued
+    except Exception as exc:
+        logger.warning('Aviso silencioso no garimpo automático da Amazon: %s', exc)
+        state['last_run_ts'] = now_ts
+        _save_amazon_auto_state(state)
+        return []

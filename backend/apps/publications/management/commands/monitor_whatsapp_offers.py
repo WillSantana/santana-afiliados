@@ -381,6 +381,25 @@ class Command(BaseCommand):
                                 self.style.WARNING(f'Aviso no garimpo AliExpress (API): {a_exc}')
                             )
                         try:
+                            if 'amazon' in get_enabled_stores():
+                                from apps.publications.amazon_provider import enqueue_amazon_deals_offers
+                                amz_items = enqueue_amazon_deals_offers(
+                                    browser=browser,
+                                    fallback_tab=whatsapp_tab,
+                                    max_new=6,
+                                    cooldown_hours=6.0,
+                                )
+                                if amz_items:
+                                    self.stdout.write(
+                                        self.style.SUCCESS(
+                                            f'Amazon Ofertas (Auto): {len(amz_items)} oferta(s) adicionada(s) à fila.'
+                                        )
+                                    )
+                        except Exception as amz_exc:
+                            self.stdout.write(
+                                self.style.WARNING(f'Aviso no garimpo automático Amazon: {amz_exc}')
+                            )
+                        try:
                             from pathlib import Path
                             from django.conf import settings as dj_settings
                             from django.utils import timezone as dj_tz
