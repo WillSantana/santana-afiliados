@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:13:37.520036+00:00",
+  "generated_at": "2027-01-01T01:45:28.853392+00:00",
   "max_age_hours": 48,
   "vip_group_name": "Garimpo de Ofertas",
   "vip_invite_link": "https://chat.whatsapp.com/KZdtfAoUgzlImAVvrT8euC",
@@ -10,11 +10,11 @@
   "low_ticket_offer": null,
   "total": 120,
   "site_analysis": {
-    "total_offers_analyzed": 3074,
-    "offers_with_discount": 2940,
+    "total_offers_analyzed": 3076,
+    "offers_with_discount": 2942,
     "avg_discount_pct": 44.3,
     "max_discount_pct": 90,
-    "avg_savings_brl": 170.79
+    "avg_savings_brl": 170.68
   },
   "featured_deals": [
     {
@@ -79,6 +79,36 @@
     }
   ],
   "offers": [
+    {
+      "id": "15050",
+      "item_id": "SHP904101841_57372342067",
+      "title": "Sandália Infantil Feminina Menina Cereja Papete com Velcro Confortável Leve Casual Verão",
+      "price": 29.9,
+      "original_price": 49.83,
+      "discount_pct": 40,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "fashion",
+      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820lj-mw1whqea18n56c",
+      "affiliate_url": "https://s.shopee.com.br/8fV92bzcAU",
+      "published_at": "2027-01-01T01:30:37.243528+00:00"
+    },
+    {
+      "id": "15049",
+      "item_id": "SHP1515741369_22294985219",
+      "title": "Raquete Mata Mosquito Recarregável Com Base Luz UV 2 em 1",
+      "price": 38.99,
+      "original_price": 57.34,
+      "discount_pct": 32,
+      "coupon": "",
+      "store": "shopee",
+      "store_label": "Shopee",
+      "category": "beauty",
+      "thumbnail": "https://cf.shopee.com.br/file/sg-11134201-820ma-mo4fq2pdlbsx33",
+      "affiliate_url": "https://s.shopee.com.br/8poZEm75I2",
+      "published_at": "2027-01-01T01:28:32.314269+00:00"
+    },
     {
       "id": "15044",
       "item_id": "MLB27146487",
@@ -1848,36 +1878,6 @@
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_970987-MLA99507080258_112025-O.webp",
       "affiliate_url": "https://meli.la/2hVSzU2",
       "published_at": "2026-12-30T12:12:52.939906+00:00"
-    },
-    {
-      "id": "14607",
-      "item_id": "SHP1442923070_22599048739",
-      "title": "Ferramenta Pé de Cabra 60 cm (5/8″) – Alavanca de Aço para Construção",
-      "price": 23.98,
-      "original_price": 36.33,
-      "discount_pct": 34,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg03hw9nhlvo13",
-      "affiliate_url": "https://s.shopee.com.br/1D8EDxqbo",
-      "published_at": "2026-12-30T12:02:30.455620+00:00"
-    },
-    {
-      "id": "14588",
-      "item_id": "SHP1808836321_58223172382",
-      "title": "Maiô Halter Decote V Franzido Modelador Feminino Praia,maiô feminino,Franzido Na Cintura, Modelador,Para Praia E Férias.",
-      "price": 47.98,
-      "original_price": 99.96,
-      "discount_pct": 52,
-      "coupon": "",
-      "store": "shopee",
-      "store_label": "Shopee",
-      "category": "other",
-      "thumbnail": "https://cf.shopee.com.br/file/br-11134207-820m9-mvmm1xzwe9kzcf",
-      "affiliate_url": "https://s.shopee.com.br/2gDtOnVii3",
-      "published_at": "2026-12-30T11:59:15.119764+00:00"
     }
   ]
 }
